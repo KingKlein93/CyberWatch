@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-16T20:53:52.868178+00:00",
+  "updated": "2026-12-16T21:50:46.812034+00:00",
   "articles": [
+    {
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "date": "2026-12-16T21:37:40+00:00",
+      "source": "BleepingComputer",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Warner plans AI focus as Senate Intel Committee chair",
+      "summary": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture towards adversaries like Iran and Russia.",
+      "url": "https://therecord.media/warner-senate-intelligence-ai",
+      "date": "2026-12-16T21:00:00+00:00",
+      "source": "The Record",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+      "summary": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.",
+      "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+      "date": "2026-12-16T20:52:00+00:00",
+      "source": "The Record",
+      "category": "Ransomwares",
+      "priority": "À examiner"
+    },
     {
       "title": "Resy dining reservation service taken offline after security incident",
       "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
@@ -416,6 +443,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Guerre en Ukraine : Zelensky sollicite le soutien européen pour renforcer la défense du pays - France 24",
+      "summary": "Guerre en Ukraine : Zelensky sollicite le soutien européen pour renforcer la défense du pays France 24",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQWRKa3NEcEpxMUg3d3E1UXh4Y0JqRzdBZEJRUXRNcVJVWkVsR0xDQ0NjY1ZiY1NiVjNkQlhuNkNhTW4yLXRjSGFYNnNyRWRoVE52T2xWRzJVRVBnZy11ZE9QWEQtQ1hLSDhtLVBvbkk0NU1nLTlMWC14NzVTRWtFRFBybmU3a1pzMDd3NG9XczNLMzhaeF8tYzhMc0VUQkpGcldRaHp0M2R5cGJHQ0V1cjk1NW1yMTVsT0VUa01LbUZmRjVQS0w4Z3lLNFhrY2d4b3BmTVpKVzRqNjAtd0hzeWRR?oc=5",
+      "date": "2026-12-16T12:54:20+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
       "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. The attacker did obtain secrets. In a statement",
       "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
@@ -431,6 +467,15 @@
       "date": "2026-12-16T12:38:05+00:00",
       "source": "lemagit.fr (Google Actualités)",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Guerre hybride - Édition spéciale 16 décembre 2026 - 7h10 à 8h00 - RFI",
+      "summary": "Guerre hybride - Édition spéciale 16 décembre 2026 - 7h10 à 8h00 RFI",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcmYtYnlBeWgzYjlOeUJ1SWhka0Q0Ym4wOEd2WUFRQm5PbkJYVGk3SWtKTjhhRDJOOWh0VTFpaENHcEJjcWlfZ3BiNy1RWmdmRTNybWo5RTl0c2RURjRndDZWeTRLaGI2UDd2ODNGQjU0ZDFlUUw2RW9wQWQxYnRoUmZqb2V0WE92NWhNZFZ4SVp1Tlk4ZWFKUjZxLXhyMGtqUkVzdXVKVUZYcUJUeHRFWjdFRnBXY2hmYTBiTFRMRQ?oc=5",
+      "date": "2026-12-16T12:35:37+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -665,6 +710,15 @@
       "date": "2026-12-16T09:19:12+00:00",
       "source": "france3-regions.franceinfo.fr (Google Actualités)",
       "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Appels sur l'actualité - Émission spéciale - Guerre hybride : nous répondons à toutes vos questions - RFI",
+      "summary": "Appels sur l'actualité - Émission spéciale - Guerre hybride : nous répondons à toutes vos questions RFI",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeVZsVG1yOEdxa3NPSlcwZHRKRGdhc0RrZUF5dUF0MEVvTTNFUWhOSkYtXzh1YUkxYkdKU0tlejF4amZJa1I1SEIwTkhEQ3VETElmY213ZlF3OUhjY1U0Q0Z1Q3lvczFnc0l5VUI0ZnBtR1pmdkEyR05IZVdrOVNWZ2ZyUUM5Z0ZBbkhfN2QwOEw5M1hUV0Jkb3VQZnBIUXBIQzJpV3RYSVRNOTUzNkMtMDVLcHZjdFpzOFRENFF1NXhSb3MydTY3WExFWnRlWFA4aERjZ1hpbUJCMHBIeG9DZENGZGctbWlTUUMxSXVfaw?oc=5",
+      "date": "2026-12-16T08:43:47+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -1568,6 +1622,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Guide du développeur pour Gemini 3.5 Flash | Gemini platform - Google Cloud Documentation",
+      "summary": "Guide du développeur pour Gemini 3.5 Flash | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTzJKaTNXWmNtaE95YU5sVnYzNHJpQTBXYTZtZEYwOUUwVmpMZnhiWVE5MTRRX0szbVphVm1tSFc1MTJabS1uOWdkWUI4Y2RBaWZjcnNOZDEyUFhUSWU4M0ZQODh6NjY3MXZHTFJQMWpXWTU2UzJfRmQ1c1hzLWhUVlMtZVJ2VVZOMFE?oc=5",
+      "date": "2026-12-15T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Un homme se suicide dans Paris après avoir tiré sur sa femme et sur une patrouille de police - Actu.fr",
       "summary": "Un homme se suicide dans Paris après avoir tiré sur sa femme et sur une patrouille de police Actu.fr",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTXhLMFkxQnZYaThmREpTTXhJVDNadWs5QTh1YlFUMVVULW1yU0lpejZpdHdVWTM0X3cxQlJQeExaSk4xWnY2Yy1JcTRIR1ZpNGJ1VEEzM1ZWYTEtZ2pLcWI5Z3RsS1pqY2pXS0liUW0xTTM5bUJmTFRTd2JvcXNqcDhTd0ZkcjZQMDZHV2xjcExVR185SE5lMWgxdlh4eVBMempNMWN5eS14UmdSemxEaVdJTlBHTGs0UFI1czlDNUZsMm5xV1FGcFJEWGlJQWN4akJTOHJQbE9BN25fYkExX0l3?oc=5",
@@ -2450,6 +2513,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "En Transnistrie, le paradoxe d'une élection présidentielle «à la fois importante et non reconnue - RFI",
+      "summary": "En Transnistrie, le paradoxe d'une élection présidentielle «à la fois importante et non reconnue RFI",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQ2JJX0w4Qy1nZUxBN2JYNERFQzdrclVvRml5MVN3aTdmNlZYRU1QXzVKenExNWpIQmFmYUY0SC1xNjJObTdsQXVYZWJSRmdaak1lNG9YYVIwTjFrUlZCRXozb3MtWG9rNnJkRkVzUUJ3VTdRakl1dEJJTmhONEh5WTNCb0oxdll6Y3VCX2lQeGlycTl3c2lEVENFbUVNaS1IOXh4R2NJMFQzczN2RDZKY3hYVzdZZWFNM1dRSkpJR1ZnM1FneGtraEEtQ0RFQk9WeDRWZFRZU09UN3Q2?oc=5",
+      "date": "2026-12-13T05:00:57+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "En Ukraine, la défense antiaérienne peine à s’adapter au cycle très court des innovations russes - Le Monde.fr",
       "summary": "En Ukraine, la défense antiaérienne peine à s’adapter au cycle très court des innovations russes Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeTg0Y193UzNSMk1IQ0ZRQVVNUC1GX0htRXQwUnJ0bG5hbXZ0dkFhNnFZV0V5eGg4d3dmLXFxbGVWRFZSYy1TOWEyaDU0Wi1KeDR6Z2J4Q0xsaERHLV90RUdIMVEzSHFacF80Y0RFS080YU1zN2NJZ1Y1N25xeTRkYWZkRjBPRFdEaFlPMk5YZm5CQTZjQmpaWEs0bWFFd19ES19zNlRfWDZxTkd6bXhOWEozRU1LZHlYSkZwV0Fkd0l5V0M3Zl9hd1R3NDdqd0FuSXd5d0RMZGZld3hINWp4TFNpOFNsZnNjbWFaVlFNc0dCS3JSSzRVc1BKclUtQQ?oc=5",
@@ -3206,18 +3278,18 @@
       "priority": "À examiner"
     },
     {
-      "title": "Guide du développeur pour Gemini 3.5 Flash | Gemini platform - Google Cloud Documentation",
-      "summary": "Guide du développeur pour Gemini 3.5 Flash | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTzJKaTNXWmNtaE95YU5sVnYzNHJpQTBXYTZtZEYwOUUwVmpMZnhiWVE5MTRRX0szbVphVm1tSFc1MTJabS1uOWdkWUI4Y2RBaWZjcnNOZDEyUFhUSWU4M0ZQODh6NjY3MXZHTFJQMWpXWTU2UzJfRmQ1c1hzLWhUVlMtZVJ2VVZOMFE?oc=5",
+      "title": "Guide du développeur pour Gemini 3.8 Flash | Gemini platform - Google Cloud Documentation",
+      "summary": "Guide du développeur pour Gemini 3.8 Flash | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcVZaaTl5b1BHeG5MSDVwYk9hOXp6cjJtaEVURWtqUVpBZmZidnA2NHlpLXRXa1hKRmdwZ0M4U2dEWDV5TmpGcnFXSE5SWlpIaUNXTTZsdXVCWHE0RjI5czZIQ2JDbE12ajRoTmJyMS1DZDJMUXNJbXV3ZW5SMzdDV2MxRUZDSXVMRXc?oc=5",
       "date": "2026-12-11T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
     },
     {
-      "title": "Guide du développeur pour Gemini 3.8 Flash | Gemini platform - Google Cloud Documentation",
-      "summary": "Guide du développeur pour Gemini 3.8 Flash | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcVZaaTl5b1BHeG5MSDVwYk9hOXp6cjJtaEVURWtqUVpBZmZidnA2NHlpLXRXa1hKRmdwZ0M4U2dEWDV5TmpGcnFXSE5SWlpIaUNXTTZsdXVCWHE0RjI5czZIQ2JDbE12ajRoTmJyMS1DZDJMUXNJbXV3ZW5SMzdDV2MxRUZDSXVMRXc?oc=5",
+      "title": "IA générative sur la plate-forme Gemini : guide de recettes - Google Cloud Documentation",
+      "summary": "IA générative sur la plate-forme Gemini : guide de recettes Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BbldOY0VxQ3psSGp1OWNLaWg1T0tyQlZWcHR2U19IX2VxODZiSDgzall1QmhyMXBaam1FbWQ5aXJtQ3cwQ01sQVdYelhCTnNsZE5LbkJ2bm0tYjFaNm5GT2JPQnBCa2pJWWpIR0wxNkxYbzhTY3c?oc=5",
       "date": "2026-12-11T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
@@ -3921,6 +3993,15 @@
       "summary": "Compréhension des documents Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcjJldVd4cnRQcExwWXp3MkN3OS04c1VhdDcxbjAzMjJTUVR0ZnFuYlhwV2xadndtcjg2UzRscWpvS0tqOUFnT3pTcDdSV19ZVHZSdVd0SVRrRkxLZ29BSWdUZENYQzF5NlFLOWxWME0zckZ5RGZNOVk4aHI1UzRBSVRYUlBmb2VkUmtLUEFEUFl6QWhxbFpsbjJB?oc=5",
       "date": "2026-12-07T21:04:13+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Modèles Muse de Meta | Gemini platform - Google Cloud Documentation",
+      "summary": "Modèles Muse de Meta | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORDNQSDRFMFcwN2llZFpJTVlMUnBBc05xWm9MbDRQejhZWkFMdHg3TkdILXNheFZCaXFFQVFkSS12ekxsLU9JdlAxckZLdXBMVE16dXkzZWlLVDRfeHZNQmp0TjJWTXNYUGZFdnpMcTg3YVNwUURBR2YtWHVwZmRrTFBrRnI?oc=5",
+      "date": "2026-12-07T19:48:25+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
