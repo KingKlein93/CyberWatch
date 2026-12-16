@@ -1,0 +1,40 @@
+name: Actualiser CyberWatch
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 * * * *'
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: cyberwatch
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install feedparser==6.0.11
+      - run: python3 update.py
+      - run: mkdir -p public && cp index.html news.json manifest.webmanifest icon-*.png OneSignalSDKWorker.js push-config.js public/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - uses: actions/deploy-pages@v4
+        id: deployment
+      - run: python3 push.py
+        env:
+          ONESIGNAL_APP_ID: ${{ vars.ONESIGNAL_APP_ID }}
+          ONESIGNAL_API_KEY: ${{ secrets.ONESIGNAL_API_KEY }}
+          SITE_URL: ${{ steps.deployment.outputs.page_url }}
+      - run: |
+          git config user.name cyberwatch-bot
+          git config user.email cyberwatch-bot@users.noreply.github.com
+          git add news.json
+          if [ -f push-state.json ]; then git add push-state.json; fi
+          git diff --cached --quiet || git commit -m 'Actualisation CyberWatch'
+          git push
