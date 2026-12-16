@@ -2,13 +2,21 @@ import json, os, urllib.request, uuid, re
 from datetime import datetime
 from zoneinfo import ZoneInfo
 from pathlib import Path
+import urllib.error
+
 p=Path('push-state.json'); state=json.loads(p.read_text()) if p.exists() else {'seen':[], 'bulletins':[]}
 news=json.load(open('news.json')); now=datetime.now(ZoneInfo('Europe/Paris')); app=os.getenv('ONESIGNAL_APP_ID'); key=os.getenv('ONESIGNAL_API_KEY'); site=os.getenv('SITE_URL','')
 if not app or not key or not site: print('Push non configuré'); raise SystemExit(0)
 def send(tag,title,body,ident):
  payload={'app_id':app,'target_channel':'push','filters':[{'field':'tag','key':tag,'relation':'=','value':'yes'}],'headings':{'en':title},'contents':{'en':body[:180]},'url':site,'idempotency_key':str(uuid.uuid5(uuid.NAMESPACE_URL,app+ident))}
  req=urllib.request.Request('https://api.onesignal.com/notifications',data=json.dumps(payload).encode(),headers={'Authorization':'Key '+key,'Content-Type':'application/json'},method='POST')
- with urllib.request.urlopen(req,timeout=30) as r: print(r.status,tag)
+try:
+  with urllib.request.urlopen(req, timeout=30) as r:
+   print(r.status, tag, r.read().decode())
+except urllib.error.HTTPError as e:
+  print("Erreur OneSignal :", e.code)
+  print("Réponse API :", e.read().decode())
+  raise
 seen=set(state['seen']); first=not seen
 for a in news['articles']:
  url=a['url']; t=(a['title']+' '+a['summary']).lower()
