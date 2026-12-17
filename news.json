@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:24:24.180663+00:00",
+  "updated": "2026-12-17T21:40:42.975896+00:00",
   "articles": [
     {
       "title": "Booking.com warns of third-party breach exposing ID verification data",
@@ -17,6 +17,15 @@
       "date": "2026-12-17T20:10:01+00:00",
       "source": "actu.fr (Google Actualités)",
       "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
+      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "date": "2026-12-17T19:48:21+00:00",
+      "source": "The Hacker News",
+      "category": "Menaces",
       "priority": "À examiner"
     },
     {
@@ -353,8 +362,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Manifestation du 19 décembre à Paris: le parcours République-Nation interdit par la préfecture de police qui propose un rassemblement statique à Vincennes - BFM",
-      "summary": "Manifestation du 19 décembre à Paris: le parcours République-Nation interdit par la préfecture de police qui propose un rassemblement statique à Vincennes BFM",
+      "title": "Manifestation du 19 décembre à Paris: le parcours République-Nation interdit par la préfecture de police qui propose un rassemblement statique sur le cours de Vincennes - BFM",
+      "summary": "Manifestation du 19 décembre à Paris: le parcours République-Nation interdit par la préfecture de police qui propose un rassemblement statique sur le cours de Vincennes BFM",
       "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOYklFTVpBWVdxMk95Ulc0RUlJdHV6b2hJRGx5Y09RX09JNDVuNk9ER1VNTjNJMXlFVXRtU21xVjdmclN0MDV5M19PVFZyX3V3LXB1cGJ6WlF6X1I2SEpORGFNdkk3aVFHY3BTdk5qc2ZhWWl1VklDRGM2RnJMUHRHRHg3NmxiYVpuYmxZYUpObjFDSFpoNFBRVnd2ejlUQnJ1cjR2X1JCMk9hOVk1Z3dnazBQbXVMZWJBMkRyMy1TbFZKMFVsMjM2UG1maHZIdkpYOXA2WEx1VjM4RWZmbEVuN2hheEt6SVJGdjNYRmlBN3d4OVBJY000TWRuejk5ZVhTM1ZqQmxzeFJabjZkbzRkcmZHNVp3NjBkblVrX3BsWXlRRmh0c08ydHdvRGNLZmlhSmthVlZXLU9UVC00R2F5SA?oc=5",
       "date": "2026-12-17T13:58:55+00:00",
       "source": "bfmtv.com (Google Actualités)",
@@ -683,6 +692,15 @@
       "date": "2026-12-17T07:14:15+00:00",
       "source": "The Hacker News",
       "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Affaire des fausses procurations à Clichy : fidèle adjoint du maire, Patrice Pinard est soupçonné d’être le grand ordonnateur de la fraude - Le Parisien",
+      "summary": "Affaire des fausses procurations à Clichy : fidèle adjoint du maire, Patrice Pinard est soupçonné d’être le grand ordonnateur de la fraude Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQdnhQM0tEcVhSZ3lmVW14UE9kcHBHMGhsVHY0WnBpSXhzQUNMSUIyNWxWX1BUSmRudndTSG1BYy1qZHc5aGJQSkZMODk1angxVXAyajlvSUJGQ09hNjZUelNiTTlPdlQ4a3d4Tk9PN19lZTgtVk1vUUpmdXpDMXBnaTQ0NWxNSjBrVDBiSkM4RHoxRDhIODdrcWE0WTRoM2V3OE9JUkl4UlNDT2VtYmpnbVpXbzFPbUUwc1dmQUhDaUdEYlFOeHFWQkF2MElHaTljX2IwZWhTT0dyb2Q5ZWxjenhIS3NXOFczQjBvYjcyUWxkT3FZcmpkNlh2WDZpdDJCTXJCR2Vidk1SZzc2OWVCLXFTaG9VaDFQWnBoMm9ydjZralNhUldlSV82cmVhOU15TDJjc01RUFNKNmUyNEczWlF3?oc=5",
+      "date": "2026-12-17T07:10:00+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -1046,6 +1064,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Macron - Zelensky : le soutien militaire au cœur des échanges à Paris - France 24",
+      "summary": "Macron - Zelensky : le soutien militaire au cœur des échanges à Paris France 24",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdGpBWV9xeU9DRDJlWjVvSzZ5Mm9EdmRRYlBWQXlscGNTRldQeTNnclJpVkNwMTc5Q2xzQ0FDOGNfQ3VMUTNuWTk3Z2t5MUQ2UndaYUhrVkdWYk4zaUE0cm9iMUs2ZlNWQ0FyYmJGLUxLN2dmTmFuUlhyeDBzVm9jRnFGS012ak9BRzBuX2hUUXZWWkRpcHAwRFRYRUx2SkJtUmZCNDdmZC12VDJXd1dpYXU5ZjdGbkp1cWp0UTlnT1NMdVJKZ29j?oc=5",
+      "date": "2026-12-16T15:57:42+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
       "summary": "I'm back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email.",
       "url": "https://isc.sans.edu/diary/rss/33632",
@@ -1307,6 +1334,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "À Paris, Macron et Zelensky misent sur le projet d'intercepteurs de missiles Freya pour 2027 - France 24",
+      "summary": "À Paris, Macron et Zelensky misent sur le projet d'intercepteurs de missiles Freya pour 2027 France 24",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYkI0UGM0WGswZE1uVG1fOFVxSUItcGI5ZXBoMWlJWVdVQTIxS2FNb0FzbWFBWlhoMWxuZ25QUmRrYUhwR0ZvSUhWVDB2cktNNl9zOS1UbzltV0hURWI0X3R1NnNEbk1wOTFBT0hDTEdoYy1lRC1leGpqTGxjQnZLb1hUMmRPTEYzSnRsSFpCQTVkRVdiQ0NvbWlxVUJkd0hIdmo5a3FHQXdrYWZzXzg2T2k3T3RkN2NITXRURGpydF9jaGkwdWEwNUVuWXVyUnJOREtfcUs0QzFUVjJjSkE?oc=5",
+      "date": "2026-12-16T12:09:40+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Réunion de la filière « Intérieur » du G7 à Paris : quels enjeux ? - Ministère de l'Intérieur",
       "summary": "Réunion de la filière « Intérieur » du G7 à Paris : quels enjeux ? Ministère de l'Intérieur",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ2R1MzhPbk9acndDbDM0dzBBcHIwVXhodDgtRkRyYmR2NTRjc1dMZlVudjE2LWZYRmxlVzNBb0dtZ3c3Y2NHQWlLNFRORXVtUkdZaVUxV2hEdEcwU2FpV0FsN043T1QxVGlydWlaM05JZUVsSnZXc0M3Q3NnWHRWZW1fRzdBNTdmMVFUaUJhaXpUbkg5RWhDWEthVHY2dnB6eVRwNkxEdm1jNExYclNONUs1bFFxQnZjQUY1OQ?oc=5",
@@ -1538,6 +1574,15 @@
       "date": "2026-12-16T09:19:12+00:00",
       "source": "france3-regions.franceinfo.fr (Google Actualités)",
       "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "NemesIIS : la vulnérabilité de Microsoft IIS sème le chaos - Le Mag IT",
+      "summary": "NemesIIS : la vulnérabilité de Microsoft IIS sème le chaos Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNci15WU93SWJPbDkyTkV1MUQ3Q2Z5R3hzbndhdENER2lTYlRvd05DVHVvNGdOcHRSb3FRR3c5MW9GdTVXcDJrMlVmQzdWMC1qSkVUcm5rSWZUV1BMemY0dmgxbk5qTXdOTUFLczZpN0NYMk5oZHdUd2dTcmJhTmxmYk1RLVhRcEVHOVNBSUY1UQ?oc=5",
+      "date": "2026-12-16T09:08:05+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Vulnérabilités",
       "priority": "À examiner"
     },
     {
@@ -2594,6 +2639,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Dans la presse - Le Kremlin cherche-t-il une \"confrontation\" avec l'Otan ? - France 24",
+      "summary": "Dans la presse - Le Kremlin cherche-t-il une \"confrontation\" avec l'Otan ? France 24",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ193clhpUUVqckZOeHVpNXdlQ3JkRFpiLTFDakpxODZiYjZNc3NxQ2RBRUFXbWJpclF0ZlVZb0VUT3IxWGxjZklwX29VeXlnV2pHNjhIeklHTXJUMHVZR0poY2NxRjRJTUI1azFKMjE5ZnNqajd1TW9pOXNaNHpvTVU3YlNxT2J1UlA0YUpFMThYLV9id24ybDhXTGNZUVVvazBJcTYzdGpKZkpIQzdDQV9EUV9ZNmxCYmtqRw?oc=5",
+      "date": "2026-12-15T06:57:55+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "L’opération Dystopia frappe le ransomware Akira : plus de 300 serveurs saisis et un suspect arrêté",
       "summary": "Le 9 décembre 2026, l'opération Dystopia a visé le ransomware Akira : un suspect arrêté en Roumanie et plus de 300 serveurs saisis. Voici l'essentiel à retenir. Le post L’opération Dystopia frappe le ransomware Akira : plus de 300 serveurs saisis et un suspect arrêté a été publié sur IT-Connect .",
       "url": "https://www.it-connect.fr/akira-ransomware-operation-dystopia/",
@@ -2642,7 +2696,7 @@
       "title": "See all of Sergei Stroitelev’s articles in Le Monde - Le Monde.fr",
       "summary": "See all of Sergei Stroitelev’s articles in Le Monde Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMQWpFRTRqMUh2ZVl4dEVrWFVEdV9hWFFKZnQ4cGdiQWw0S1JndHVTTWRKTTZWUTZnRWtyZDd3NldHOFhkQWs2UGRPeWlVYnVWX2JnWVdoZVJrM2ktWUoxU0Ixb2NLRDA?oc=5",
-      "date": "2026-12-15T03:06:05+00:00",
+      "date": "2026-12-15T03:00:00+00:00",
       "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
@@ -3824,6 +3878,15 @@
       "date": "2026-12-11T20:40:09+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Commentez sur l'article \"Actu Paris - L’avocat Juan Branco poursuivi pour viols : la justice prononce un non-lieu\" - Actu.fr",
+      "summary": "Commentez sur l'article \"Actu Paris - L’avocat Juan Branco poursuivi pour viols : la justice prononce un non-lieu\" Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGSUxqWmFNaW5oQnNvX3ZkbEpENDZTVk1VOEtpSXNkMkUtRFJQSnN3RFdGNm5hN3VYY0NMR0lPVldqd0t1NGNXRmR5Ti1Mc0lCcGRjaTZZdFlZSS1hY0puMg?oc=5",
+      "date": "2026-12-11T20:35:15+00:00",
+      "source": "actu.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -5663,6 +5726,6 @@
       "priority": "Alerte officielle"
     }
   ],
-  "sources_ok": 42,
+  "sources_ok": 39,
   "sources_total": 43
 }
