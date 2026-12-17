@@ -1,6 +1,213 @@
 {
-  "updated": "2026-12-17T15:40:56.483474+00:00",
+  "updated": "2026-12-17T20:24:24.180663+00:00",
   "articles": [
+    {
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "date": "2026-12-17T20:19:23+00:00",
+      "source": "BleepingComputer",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Elle affirme dormir dans le coffre d'une voiture à Paris : son voyage en Guadeloupe joue contre elle devant la justice - Actu.fr",
+      "summary": "Elle affirme dormir dans le coffre d'une voiture à Paris : son voyage en Guadeloupe joue contre elle devant la justice Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTEQwcF9VVEFXS1pXZUhJZGd1WTlxQ2l1UmVKY2hrcmVRTEgtbkNtRVpiaHVWVUctV0lIRkRUNHQzUUw2QUhaUnAwQmhMbnJYbWdrc0dWOV96anhZTjAySXh5dExjc2F6Uy11M0RzYkRnMFJuNW1TM1plR1hRWXNpOGJhTDJTdDlHY1RhcVNJc2ZlSjVqWTJaajlmSC1XYXlOYUNwZEtWbnNiLS1SMzh1amo3VXNGSDNnUjhlTjQ4ZWUwNWhFQjhhMklyZEhZYzdtRnJjN2Z1M3FMU2pBQTJ4Y2Ywc1JKWlVraE5oUldZalRVRGY0Y3RLWXhPOFUtY3J6SkE?oc=5",
+      "date": "2026-12-17T20:10:01+00:00",
+      "source": "actu.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+      "summary": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance.",
+      "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+      "date": "2026-12-17T19:33:00+00:00",
+      "source": "The Record",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Drone, hélicoptère, renforts de CRS... D'importants moyens déployés ce samedi 19 décembre à Paris - BFM",
+      "summary": "Drone, hélicoptère, renforts de CRS... D'importants moyens déployés ce samedi 19 décembre à Paris BFM",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMy1NckNwMVVZcDVpVk5yQ3JxaWlNMzRaQmpWNjJGdVVEcnluakxReUgxd2ZUekJQR0FJMnZtYkhnVU05Ti1IVC00Z216emlMMnZYVzZ6VVBxbTFGSFFTbEQ3U2pTSUJRWE8zOWtCVm54SS1YNzJTcGxfQnVSMHdDR0wtd2ZIUk5vd3JtSm0yc0lSLVFOVTh5cm9CaW9KUWFLcF9VVi1vWTZOYl9LZWFwQlpuQzdXU0ZyWGRNci10M21UTjBLVGpLaHRTQUVQZWNDTFcxZjZ0VlI3Y1dIU0tvYjYxUzNJWnFNSHhneA?oc=5",
+      "date": "2026-12-17T19:31:54+00:00",
+      "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Manifestation du 19 décembre: à Paris, mobilisation \"statique\" et \"au niveau du cours de Vincennes\" - BFM",
+      "summary": "Manifestation du 19 décembre: à Paris, mobilisation \"statique\" et \"au niveau du cours de Vincennes\" BFM",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdDhSQk1oTmdxdFZROUdzR2NYRndPZWxabUZ1ajEyLUlHVDRNNGF0cmdvR1ljZ3FnbTZpQVJyN0JjeXNjbUFiR0tLNW9Ub2pPZmJ0eEpNVkVVY2FLcTFSUGZ5S3lxeDJfNm5ZckNNb05WaTZOZF80MkUxT3Q4ak9zMVUyMVVsX3oxdUEzLUdHY21KdURCTWFXX25yTEp2UmZacWNOU0xDWlJyM0REdThOLU9HdGF3TlpMcFVkOXQydExOQjQ1MHJOT2hpaDBqLXJqclRyak1EOURjQTdxNlpiMDZLNjhDZnBzZ1V6NjJ3?oc=5",
+      "date": "2026-12-17T19:24:09+00:00",
+      "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Redis suffers security breach exposing customer database backups",
+      "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "date": "2026-12-17T19:24:00+00:00",
+      "source": "BleepingComputer",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Pour one out for our incident response friends",
+      "summary": "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane.",
+      "url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "date": "2026-12-17T19:00:00+00:00",
+      "source": "Cisco Talos",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
+      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "date": "2026-12-17T18:55:47+00:00",
+      "source": "The Hacker News",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+      "summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+      "date": "2026-12-17T18:35:51+00:00",
+      "source": "SecurityWeek",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "GIPHAR ou les surprises d’un déploiement S/4 - Le Mag IT",
+      "summary": "GIPHAR ou les surprises d’un déploiement S/4 Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1CekJoTE10bC0wcFRmOFhxZ3lSNGNDTUlzTUJPREg5OE5zOWNGRHNRSjlHT0VQZGNjXzZ1ODdqUUs0UG5kaWRObGxKZ3N4b1J4a3VRaE1mQTZCbDM4Yk5wd2hONEhRd2dQVmlnNGoteU5wWlV3RWFERDhPdmc?oc=5",
+      "date": "2026-12-17T18:08:40+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Comment une architecture cloud native gère le stockage persistant - Le Mag IT",
+      "summary": "Comment une architecture cloud native gère le stockage persistant Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdDFxNXVGS1luSm5wMExHbWNqWlRMTk1yNGFxN3NvOHFjaUV1UkFlcEptSXJUS0tvWjJGWkVFWjdhZHhrd1B3alRibzE4Nkd0bkdldm5lYXZxeDc1Yll4VEZqdnVkSkk0YjhxblFEd3dsWGJOcVlDdlJlUG53aWpsOExrdklkOHdHMl92anl0aWRqeC1wUlUyYzh1UDU?oc=5",
+      "date": "2026-12-17T18:08:38+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Gemini Titanium : un modèle de cybersécurité frontière sous accès restreint - Le Mag IT",
+      "summary": "Gemini Titanium : un modèle de cybersécurité frontière sous accès restreint Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPejVyeHoyLWYyenlfdFJWNzIzNHFaanhubGxwdnVPeVNkQlc3dE1UR3FWeXMtOFBvT3BFQlFya0kwTm05R0E2RXl5Q2tORDdwVVU0eWdXZVhQc0liNTA1dDN1Q1phdzJvM1BWNW5VUXlRNWhBVURZb0pPWjNMNFZ2ZlFSUkZpU0xaZzlaU1BhUTA2MkI3WnJGQWhXRDdQckVPRlJPdXpyQWp0dUNJbGd2ZG03cExjWngt?oc=5",
+      "date": "2026-12-17T18:08:22+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
+      "summary": "More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.",
+      "url": "https://therecord.media/canada-alberta-cyberattack-data",
+      "date": "2026-12-17T17:45:00+00:00",
+      "source": "The Record",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "date": "2026-12-17T17:32:37+00:00",
+      "source": "BleepingComputer",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Face aux cyberattaques agentiques, pré-autoriser l'isolation - Le Mag IT",
+      "summary": "Face aux cyberattaques agentiques, pré-autoriser l'isolation Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ2d0VEZPdnI4dmZqdXd3Yi01dFd1X2JXMDVfSDdyVGFjMmRrWjBPSTlLOVVOdnV5ZGVSdUVMQkRqSFkzVXNqMUdaemFwcllxbFBMOXQ3cXdEMjFrVHB1emc1NTltR3laTHg0S0hLODN2OVUwMXk0U2FNR0ZNTXpDcmNHVURsQWNhck12NHphQ3ZTS0Q3RXhZZkpmVjRqQzRJQloxYg?oc=5",
+      "date": "2026-12-17T17:18:22+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics",
+      "summary": "Cloudflare et OpenDNS quittent la Belgique, menaçant la connectivité des particuliers et des entreprises. Cet article Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics est apparu en premier sur ZATAZ.COM .",
+      "url": "https://www.zataz.com/belgique-cloudflare-et-opendns-arretent-leurs-dns-publics/",
+      "date": "2026-12-17T17:08:28+00:00",
+      "source": "ZATAZ",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "L'Ukraine lance des essaims de drones : de quoi s'agit-il et pourquoi cela pourrait-il constituer une révolution ? - BBC",
+      "summary": "L'Ukraine lance des essaims de drones : de quoi s'agit-il et pourquoi cela pourrait-il constituer une révolution ? BBC",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YalNUaE54NTdlUjREN1g0VG1sUjJ4bDJ3WVQ2RlNvSXBiMWtDeGdNaVp2VnJkYjlSVnc5Wnh6aHB4aExWX25Ja1NpbzUwbV80RnhCMUgyRHhGSVQzSjR30gFkQVVfeXFMTXBWZ2kwcDViQU9aT0FtR1k4RUxSdGRFVVBGYVZpSG96c3p1aEU1N1pOdXhWX21mMWNWQzBRYTktN05VUzFkMXZ5MXVCbm84eDFBUHM5NEJ5WTd1VmEtRjVDUXhFeA?oc=5",
+      "date": "2026-12-17T17:00:22+00:00",
+      "source": "bbc.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+      "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+      "date": "2026-12-17T16:38:25+00:00",
+      "source": "BleepingComputer",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Databricks lève 4 milliards de dollars et libère son ontologie - Le Mag IT",
+      "summary": "Databricks lève 4 milliards de dollars et libère son ontologie Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb0Vqdnh3Y2ZmaHBraU1jR0VtMTdqOWEwM1M2bmtaVnRVd1BvejFIbnB4VVhQUkc2S3lOZ0xKQW5hRDZhMmJzM1dIQlRNbWV1VFhCd3ByQ0cwelUwcEVJLWFMS1l4U3NJVTVZUmVmclJUUkpnUnIwN1c0TVJEdDM2SEdoTDA4RHdFSVFQeDdNMkgxeXBjamlpczhYU3k1cjM0RW53YkFPZnFwZw?oc=5",
+      "date": "2026-12-17T16:33:32+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback",
+      "summary": "NIS 2, cyberattaques et fuites de données : Marie-Agnès Poussier-Winsback répond aux questions de ZATAZ. Cet article NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback est apparu en premier sur ZATAZ.COM .",
+      "url": "https://www.zataz.com/nis2-victimes-cyberattaques/",
+      "date": "2026-12-17T16:28:19+00:00",
+      "source": "ZATAZ",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Zelensky à Bruxelles: l'UE ouvre à l'Ukraine les derniers chapitres de ses négociations d'adhésion - RFI",
+      "summary": "Zelensky à Bruxelles: l'UE ouvre à l'Ukraine les derniers chapitres de ses négociations d'adhésion RFI",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYTU5NGw1NGJzSHpLbFpWNTFxSk1PSUwzeWg1RnJVakh2Q0h0Mm1MZDJURUNDdmw2OFhkTWhkZXdKWllPRnlLWld2aUhoYXFVX2M0a3luSVFxV29KODVmUEEzSTAtbkI5WHU3VGpYSlc3a2o2Q0hZWWZTSFlyandxYTM0NzNyaUlyYUxXQk02THhtWUVubW1PamswQ3ZnNDI0WWtvd1U2T1VxWDB6b2VoQzB2V0t3bVZUWWgyUmZqNzJVeGF6b1g4c1l3UDdNTmgzSWlIUGlBZnhuRU1HUm0wS2ljRUNiQVktMDZF?oc=5",
+      "date": "2026-12-17T16:27:41+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "« Sa décision me soulage » : la justice retire à Lucie Bernardoni l’exercice de l’autorité parentale sur sa fille de 16 ans - Le Parisien",
+      "summary": "« Sa décision me soulage » : la justice retire à Lucie Bernardoni l’exercice de l’autorité parentale sur sa fille de 16 ans Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNU252T3RVTUFVQ0FYaGRkTW93ZHBaYXdnWG16RTN0OWZHR2o0WFpZZDV2ZloxbjNNTUQ2M2JfZHhJa0VOVFh6X0hEWXZHNUpEWTZ5UTd5OWNmQzFsZzdjRGgydV9OTE5wX3FNUlk1RExDQ2VnMW9UQWdDb0M2Um90WElRU3dLdjhIdmZUSWhJdzJYY3R0QkV5Ukp2ZVA1OXhqMGloY1dkRUV6N09JeEJCNFpPeS1oWVB2YnVRTzI5ZGtvRUtGUDRmNVhqcjhtVHRDWmhtYWQyeTdFSWVsU0NOeGdHa2F5MDdDdWVYOE05NDV1Qkh0WVdJVnI0b05aZ1pYRlV6d2liY0pPSXdhUlpXUTZNRWw0Z0s0VGtCb0FDdDc?oc=5",
+      "date": "2026-12-17T16:12:45+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "EN DIRECT | Réunion du Conseil de sécurité sur la Palestine - UN News",
+      "summary": "EN DIRECT | Réunion du Conseil de sécurité sur la Palestine UN News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlQVJ0WTVQejRaVzZFV09sRmhsSEM1TjBlUzRTOHBsNWNGWW8wMmNzMnFIUE5lT29oa3lyeDZ5MEJ1ajczdWplNFc5V1VmR3ZjS0ZxZFVZWQ?oc=5",
+      "date": "2026-12-17T16:06:20+00:00",
+      "source": "news.un.org (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
     {
       "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
       "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
@@ -29,6 +236,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Ce que l’IA change dans le métier d’expert en cybersécurité",
+      "summary": "L'intelligence artificielle transforme le métier d'expert en cybersécurité, ses outils, ses missions et ses compétences. Cet article Ce que l’IA change dans le métier d’expert en cybersécurité est apparu en premier sur ZATAZ.COM .",
+      "url": "https://www.zataz.com/expert-cybersecurite-intelligence-artificielle/",
+      "date": "2026-12-17T15:00:09+00:00",
+      "source": "ZATAZ",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
       "summary": "The six-month reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) cleared the chamber in a 333-88 vote, teeing up a major test for the Democrat-controlled Congress next year.",
       "url": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
@@ -38,7 +254,7 @@
       "priority": "À examiner"
     },
     {
-      "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
       "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
       "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
       "date": "2026-12-17T14:55:00+00:00",
@@ -381,7 +597,7 @@
     },
     {
       "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. \"These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions,\" the",
+      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. UPDATE: PHP patches 15 security flaws, including 5 critical RCEs — two of which have gone unfixed for over 20 years. \"These releases are part of PHP's",
       "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
       "date": "2026-12-17T08:47:35+00:00",
       "source": "The Hacker News",
@@ -431,6 +647,15 @@
       "date": "2026-12-17T08:10:28+00:00",
       "source": "IT-Connect",
       "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Revue de presse internationale - À la Une: les Européens tentent de faire bloc derrière Volodymyr Zelensky - RFI",
+      "summary": "Revue de presse internationale - À la Une: les Européens tentent de faire bloc derrière Volodymyr Zelensky RFI",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOV29GZkF4Q2Y2R3MwR1prSXZWUGxJcW9iWndlTWhYa3pWaUlVeEg5Q0tIRUdjRGJ6RHpFVUdEYUIxM3U2cXpSZjdNWm9fNlVRY1Z6OHlkVHAtOGV0c1ljX1BWVUhCZVNCcWRVT3VSY3ljaFlDRHI0VVVaRE1jNUV5NjBoU1JLLWhVM01RN2UyVTV0eGJNbE5iWXkwWGp3TTVKTGNtRVl4MkJXOEtZbTJBWjhvVmxtT2dyR2FqY0FfWXdwRGNHOGZmNlJ4c3prb3h0NWZ5OUNTbVRzZW5wbWdqd0FvT19fYkVNRFo3dmFLaWpaalVET1hmUmJseFBfZw?oc=5",
+      "date": "2026-12-17T08:10:01+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -1370,6 +1595,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Gemini 4 Neon - Google Cloud Documentation",
+      "summary": "Gemini 4 Neon Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wV09BUmx1XzZvejZPdm9zaEFpa2FXNEtkeDQycVFIaWVMZXB4Qi04eHowT3ZzU1RteDFYT3c3dW5SZW9FQWwtdl9UY0xXOUZUVl9XRkIxRHBGZVR2aG5MVXF0OXNiMkFmSkdFdWdVMGszOTQ5MUxyQmIzNEY?oc=5",
+      "date": "2026-12-16T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Ukraine: face aux frappes russes, l’industrie fait appel à la défense antiaérienne privée - RFI",
       "summary": "Ukraine: face aux frappes russes, l’industrie fait appel à la défense antiaérienne privée RFI",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQWVOTnBYZURGODgtQUQ1TUZfSGx2dmhEcjVReE5LMVNLbUxMRENpbXRwU0dHRWJ0Sm5heXktTGlHT29neGNka2dVVkdnZjZzcWYtd3dYWFROWTJ4bC0zbEVhYWh4TVlkY0xoRFJ0LU9ROFNLaFdVTUgzdG5PMXFpY2dQdUdoZU5Sa2I3d0ZKRlRRTXpZUGxRY0c1Sk9ZMTE2WjBIQzIzeFVienVVWDlVSEl0NFJyZEF2Y2s3bXJudG4yWDN5LXc4QzhDcW9sd3A4SUZYcHdMT0pmc2NZTXc?oc=5",
@@ -2036,8 +2270,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Le président ukrainien, Volodymyr Zelensky, reçu à Paris mercredi pour une réunion sur la défense anti-aérienne - Franceinfo",
-      "summary": "Le président ukrainien, Volodymyr Zelensky, reçu à Paris mercredi pour une réunion sur la défense anti-aérienne Franceinfo",
+      "title": "Le président ukrainien, Volodymyr Zelensky, reçu à Paris mercredi pour une réunion sur la défense anti-aérienne - franceinfo",
+      "summary": "Le président ukrainien, Volodymyr Zelensky, reçu à Paris mercredi pour une réunion sur la défense anti-aérienne franceinfo",
       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPQXItbFZoM1lpQ21veUsxOVprNDh3T3BOMktEclZ1bUpaMUZ3bzZFRHM0Z3FmeXI2M0l6MVJ3YzdNdkdFeS15SWI3bkNjMlFZbnFRYlhKa0dOMFRZZ25MLVE5R0M0VEw0YzRDSjRQZWowbk1tUGJnQzk4ejdTcWI5dS02R19KQ0pSSzAwWFRXdUhTX3JUbTVyY0dhVHR4QWZVNnBleWotVXBTOUlNMWIxTTZMZTBHY1Nud00zUWFrMmZxZF9zdWpRdjZadDJHMXJIMEV6S1NDc1JOOHlZMzZRVFpDQU9YNHVxSGQxaVVzdjFUcW5MNjFOM3NjTU9uNkNqOFpfS2hMOXhQa3JsV1FRbnU5YWQ?oc=5",
       "date": "2026-12-15T13:03:38+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -2180,8 +2414,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Policier blessé par balles à Paris : le tireur retrouvé mort dans son véhicule après avoir agressé sa compagne - Franceinfo",
-      "summary": "Policier blessé par balles à Paris : le tireur retrouvé mort dans son véhicule après avoir agressé sa compagne Franceinfo",
+      "title": "Policier blessé par balles à Paris : le tireur retrouvé mort dans son véhicule après avoir agressé sa compagne - franceinfo",
+      "summary": "Policier blessé par balles à Paris : le tireur retrouvé mort dans son véhicule après avoir agressé sa compagne franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUHhvR0RPa2w2Sm15R2RQY0lUNGd6Q1YzcERYem1kWWY1TjA3clotQmx2dUhNTTA0N04wSTdhVTdTazJOV1BlSEl4YWtFbGExV1BOQmotR21zUjZVejBvQ09DV0ZOb0ZlUXpic2NsbnBEN1haNXRsdDV6UzVEcl9FUkRqaUdkZi15bmh1Wm9scmxOOGg0MWNlQUpBeFVBb0FKWm5IYUJTTkZXZGF1NVQ0Ul9fSVYxcUVLeXFSWE43US00X0xUTUx0d1hhcFZlUHUwdXFVNVNjSlpPSDhlaU1vNnBzQVE5NHRSc3p0azdKU3RJdw?oc=5",
       "date": "2026-12-15T10:07:28+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -2207,8 +2441,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Pillages du 17 octobre à Paris : \"près de 230 personnes\" ont été présentées à la justice en deux mois, selon le parquet - Franceinfo",
-      "summary": "Pillages du 17 octobre à Paris : \"près de 230 personnes\" ont été présentées à la justice en deux mois, selon le parquet Franceinfo",
+      "title": "Pillages du 17 octobre à Paris : \"près de 230 personnes\" ont été présentées à la justice en deux mois, selon le parquet - franceinfo",
+      "summary": "Pillages du 17 octobre à Paris : \"près de 230 personnes\" ont été présentées à la justice en deux mois, selon le parquet franceinfo",
       "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPaXMtZ1BiQklTOGNWQ2VTVFh3SVdnTy1DVnZFNVNocjZXS3g0aURNeE5ha2FGNDVObUR4MUpCN2VSUzg4VHluX0ExbURyTDgwOE9GY1Rqdzl0TTlmSF96RzNSY1JzM0t5S0ltbDR5VUZLSmFhU3lOY19kZGxCSmpRSmNQQkpXX0hfa2V4em5iZnB4bElzblh5MkNIN1RfWGc4R0JFeU15QUFOSlo1bXRpVm1XcktxaUNUUjZ3NlFWZl9wVVA3c0lkNHhQeV8tbm5Xckd1M1FiY3dwQ0VrTUJlV0F2bWIxb3E5V2UzVXBmc3Z4VnRfZk5UOTJoUy1HQWJCb1F4TEpaWlpVSHZUc2Qzc2FsRFJHV2s?oc=5",
       "date": "2026-12-15T08:55:23+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -2351,8 +2585,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Un homme se suicide après une tentative de féminicide à Paris - Franceinfo",
-      "summary": "Un homme se suicide après une tentative de féminicide à Paris Franceinfo",
+      "title": "Un homme se suicide après une tentative de féminicide à Paris - franceinfo",
+      "summary": "Un homme se suicide après une tentative de féminicide à Paris franceinfo",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZzBHNXVOQ3BUd0Y5alRPSklrbVhaWGVvaHpnMDJPTGFOUGFyWHUtZFA0eFN5ZGJweVVuYUtPMlJUMW4xcGx4VGh6d09SOXNmVkNnaDlNRnJBdjRBQ2JURkV3ZnRxU1JmczYzbnMzRDh6eTBLUEZDVGo3SHJvTFVmYm5iWkVlWV9ySVItUUNTNjlIUlRoaFZGbXhKYnY1QjV1aHpDSVZWSjBJMkpIV3diOFIzZjF3c0VXQWdaaQ?oc=5",
       "date": "2026-12-15T07:00:08+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -2684,8 +2918,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "225 euros pour 4h de stationnement à Paris ? - Franceinfo",
-      "summary": "225 euros pour 4h de stationnement à Paris ? Franceinfo",
+      "title": "225 euros pour 4h de stationnement à Paris ? - franceinfo",
+      "summary": "225 euros pour 4h de stationnement à Paris ? franceinfo",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNEduZkRjZEtrVld6a2cxSFhuMV9xWG1kWFp1Q0VTd040cGNLUzhkd0dHVzBEeUJTN2JCSWdxRS1sS0FjT29MUmZHUHl6WDhMa2V2Z1A4QlNWYUpyRFlrZHk2amhLVnFkNjQ4Zy1wZ004cDBVNm5Lck1VdHhTN0U3MFJRQ2ZDU0dHdy1DdWlwLVo5RVN5?oc=5",
       "date": "2026-12-14T16:00:57+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -2873,8 +3107,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Le ticket de métro en papier disparaît à Paris, après un plus d'un siècle d'existence - franceinfo",
-      "summary": "Le ticket de métro en papier disparaît à Paris, après un plus d'un siècle d'existence franceinfo",
+      "title": "Le ticket de métro en papier disparaît à Paris, après un plus d'un siècle d'existence - Franceinfo",
+      "summary": "Le ticket de métro en papier disparaît à Paris, après un plus d'un siècle d'existence Franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSVZKSTRHODFHZHliUkhUN1ZjS0dDRGNzb00xYlFVVlRuQ3hwRzAwcEZqaXRndTk1OEMxaUZ3WXptbTRVcWRlZ0hBQjE3a2lBOWJCYlQzX3ZKU28yOGh2QzZSX0lyVjEyNFR1b2lXQkFWNFZ6YUxxalctZktXMmVsSHZDSjFFMmRiV3dXZlJnRnlwR25sNndEUHZpYW1VQ2lJdzZiUDNhMDk3TTdzQVZGdE42SlVjVXh3R3dWbXZaQVVxUDdWRUgyZUdWcmV3dkYzOEV4LXI0d0F5dHM?oc=5",
       "date": "2026-12-14T10:59:48+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -2918,8 +3152,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Un jeune homme enlevé, séquestré et violenté sur fond de cryptomonnaies dans les Hauts-de-Seine - Franceinfo",
-      "summary": "Un jeune homme enlevé, séquestré et violenté sur fond de cryptomonnaies dans les Hauts-de-Seine Franceinfo",
+      "title": "Un jeune homme enlevé, séquestré et violenté sur fond de cryptomonnaies dans les Hauts-de-Seine - franceinfo",
+      "summary": "Un jeune homme enlevé, séquestré et violenté sur fond de cryptomonnaies dans les Hauts-de-Seine franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZHZFNDF4WEk2Znk0NkkxV25rWmhWaWVuenRQV2owdEhFdnFSWEh3NUs3b0gyR3c2Ti1Ud0xxcVVxcXZpRlJETmxsN2RZa2NDMG9nYWx6QTFiSUJBbVhIQTk3WmpXcjF1d0hyQ1RTakM0bkJHanBLNXU2MGVtcG0yNTFaZEo2YV9IRkhMbC1iUTI0ZjFDMHZWTnJmaHpyVG9FaHhHYVpIcXlnZjl3WnlyaHR5MTRzTHZOREFvc1VTX0VmTU1GMjJXTzRvbnViSzBLb2lLSnRkTmN0Q3RyRGdMZGdKYUtwQzd1VFc4T0t5RQ?oc=5",
       "date": "2026-12-14T10:45:46+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -3845,15 +4079,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Gemini 4 Neon - Google Cloud Documentation",
-      "summary": "Gemini 4 Neon Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wV09BUmx1XzZvejZPdm9zaEFpa2FXNEtkeDQycVFIaWVMZXB4Qi04eHowT3ZzU1RteDFYT3c3dW5SZW9FQWwtdl9UY0xXOUZUVl9XRkIxRHBGZVR2aG5MVXF0OXNiMkFmSkdFdWdVMGszOTQ5MUxyQmIzNEY?oc=5",
-      "date": "2026-12-11T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Inférence par lot avec Gemini - Google Cloud Documentation",
       "summary": "Inférence par lot avec Gemini Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTXZUNlo3ZjQ5eXU1VTRxdzF4eDNNdDhVYS03OVFmcUxwUU1hVmc5NDZrUDhSSkZGVkRfekI2ajVHWC1ZdU5jUzBMeEtMZURIZVBqY20wR3UzVE52SUc2VEZwNjYxaE1hRWM5djByd1hTSk8tUTF2SC1YY2xNbDNhMjIwT05uMmppZ1Z3cHFWTzM3TlRHLWVVcmhR?oc=5",
@@ -4247,6 +4472,15 @@
       "date": "2026-12-10T23:53:23+00:00",
       "source": "lemagit.fr (Google Actualités)",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Ukraine: le gouverneur de la Banque centrale démissionne en raison de divergences avec Zelensky - RFI",
+      "summary": "Ukraine: le gouverneur de la Banque centrale démissionne en raison de divergences avec Zelensky RFI",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMk5LeVhJdGJPOGRtSGN2b0ttQ3ZuUHlTM21kMW1BMnlNa3hTWk1PUUlLQWJKRnkweG5Yd2RVSnZlZS12SFpibk5aZzlsNGVpa3duWFNTSy05QndnRzFpNEtOdkFKOWl4dkNpVjNoOG1fakdBQ3lwY244NjcwODZpVG5FZFBnZDh0dmdvajBwM0huVWxJOC13bkwwcC05Qkx0WnhDUHBlNkU2ZWtkZ1c2YjlBVHlndERPelIzM3BLNnVyWnRQS1JGNUNkVE4yNENZOVlzdg?oc=5",
+      "date": "2026-12-10T22:30:40+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
