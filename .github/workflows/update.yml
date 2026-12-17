@@ -2,7 +2,9 @@ name: Actualiser CyberWatch
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 * * * *'
+    - cron: '0 0,12 * * *'
+      timezone: Europe/Paris
+    - cron: '17 * * * *'
 permissions:
   contents: write
   pages: write
@@ -26,12 +28,16 @@ jobs:
           path: public
       - uses: actions/deploy-pages@v4
         id: deployment
-      - run: python3 push.py
+      - name: Bulletins et alertes OneSignal
+        id: push
+        run: python3 push.py
         env:
           ONESIGNAL_APP_ID: ${{ vars.ONESIGNAL_APP_ID }}
           ONESIGNAL_API_KEY: ${{ secrets.ONESIGNAL_API_KEY }}
           SITE_URL: ${{ steps.deployment.outputs.page_url }}
-      - run: |
+      - name: Sauvegarder la collecte et les envois acceptés
+        if: always() && !cancelled() && steps.deployment.outcome == 'success'
+        run: |
           git config user.name cyberwatch-bot
           git config user.email cyberwatch-bot@users.noreply.github.com
           git add news.json

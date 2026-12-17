@@ -3,6 +3,7 @@ import os
 import urllib.request
 import urllib.error
 import uuid
+import time
 import re
 from datetime import datetime
 from zoneinfo import ZoneInfo
@@ -21,8 +22,15 @@ key = os.getenv('ONESIGNAL_API_KEY', '').strip()
 site = os.getenv('SITE_URL', '').strip()
 
 if not app or not key or not site:
-    print('Push non configuré')
-    raise SystemExit(0)
+    raise SystemExit('::error::Vérifier ONESIGNAL_APP_ID, ONESIGNAL_API_KEY et SITE_URL')
+if app not in Path('push-config.js').read_text():
+    raise SystemExit('::error::App ID différent de push-config.js')
+
+def save():
+    tmp = p.with_suffix('.tmp')
+    tmp.write_text(json.dumps(state))
+    tmp.replace(p)
+
 
 def send(tag, title, body, ident):
     payload = {
@@ -40,7 +48,7 @@ def send(tag, title, body, ident):
         'contents': {'en': body[:180]},
         'url': site,
         'idempotency_key': str(
-            uuid.uuid5(uuid.NAMESPACE_URL, app + ident)
+            uuid.uuid5(uuid.NAMESPACE_URL, app + ident + state.get('retry', {}).get(ident, ''))
         )
     }
 
@@ -54,14 +62,59 @@ def send(tag, title, body, ident):
         method='POST'
     )
 
-    try:
-        with urllib.request.urlopen(req, timeout=30) as r:
-            print('OneSignal HTTP:', r.status, tag)
-            print('Réponse:', r.read().decode())
-    except urllib.error.HTTPError as e:
-        print('Erreur OneSignal:', e.code)
-        print('Réponse API:', e.read().decode().replace(key, '***'))
-        raise
+    for attempt in range(3):
+        wait = 2 ** (attempt + 1)
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                result = json.load(r)
+            mid = result.get('id')
+            if not mid or not str(mid).strip():
+                print(f"::warning::{tag} sans ID OneSignal. Vérifier audience, tags et abonnement. "
+                      + str(result.get('errors', ''))[:300].replace(key, '***'))
+                return False
+            print(f"OneSignal accepté | {tag} | {ident if tag in ('noon','midnight') else 'alerte'} | ID {mid}")
+            return True
+        except urllib.error.HTTPError as e:
+            print(f"::error::OneSignal {tag} HTTP {e.code}: " +
+                  e.read().decode(errors='replace').replace(key,'***')[:350])
+            if e.code != 429 and e.code < 500:
+                raise
+            delay = e.headers.get('Retry-After','')
+            if delay.isdigit():
+                wait = max(wait,int(delay))
+            elif e.code == 429:
+                wait = 60
+        except (OSError, ValueError):
+            print(f"::warning::OneSignal {tag} indisponible")
+        if attempt == 2 or wait > 120:
+            raise RuntimeError(f"Envoi {tag} à reprendre au prochain passage")
+        time.sleep(wait)
+
+slot = now.date().isoformat() + (
+    'T12' if now.hour >= 12 else 'T00'
+)
+
+if slot not in state['bulletins']:
+    accepted = send(
+        'noon' if now.hour >= 12 else 'midnight',
+        'CyberWatch · Bulletin ' + (
+            'de midi' if now.hour >= 12 else 'de minuit'
+        ),
+        'Les dernières actualités cyber, Ukraine et Paris sont disponibles.',
+        slot
+    )
+    if not accepted:
+        # A definitive response without a message may be cached by OneSignal.
+        state['retry'] = {slot: str(uuid.uuid4())}
+        save()
+    if accepted:
+        state.pop('retry', None)
+        state['bulletins'].append(slot)
+        state['bulletins'] = state['bulletins'][-14:]
+        save()
+else:
+    accepted = True
+    print(f'{slot} déjà enregistré')
 
 seen = set(state['seen'])
 first = not seen
@@ -107,21 +160,7 @@ for a in news['articles']:
 
     seen.add(url)
 
-slot = now.date().isoformat() + (
-    'T12' if now.hour >= 12 else 'T00'
-)
-
-if slot not in state['bulletins']:
-    send(
-        'noon' if now.hour >= 12 else 'midnight',
-        'CyberWatch · Bulletin ' + (
-            'de midi' if now.hour >= 12 else 'de minuit'
-        ),
-        'Les dernières actualités cyber, Ukraine et Paris sont disponibles.',
-        slot
-    )
-    state['bulletins'].append(slot)
-
-state['seen'] = list(seen)
-state['bulletins'] = state['bulletins'][-14:]
-p.write_text(json.dumps(state))
+state['seen'] = sorted(seen)
+save()
+if not accepted:
+    raise SystemExit('::error::Bulletin non créé. Nouvelle tentative au prochain passage dans le même créneau.')
