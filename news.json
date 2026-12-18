@@ -1,6 +1,69 @@
 {
-  "updated": "2026-12-18T19:45:30.435654+00:00",
+  "updated": "2026-12-18T23:42:45.907711+00:00",
   "articles": [
+    {
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "date": "2026-12-18T22:41:27+00:00",
+      "source": "BleepingComputer",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "date": "2026-12-18T21:11:31+00:00",
+      "source": "BleepingComputer",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "\"La CGT n'y sera pas\", réagit le co-sécrétaire général du syndicat à Paris, à propos du rassemblement statique organisé cours de Vincennes - franceinfo",
+      "summary": "\"La CGT n'y sera pas\", réagit le co-sécrétaire général du syndicat à Paris, à propos du rassemblement statique organisé cours de Vincennes franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPVDZ4Z21hWXl6Vld5bTI0Zi1USjZWX0NGc2hqaTlrUjVkenhHYkZITTEyTGRfTFpKaXJ4VWxRdGlEeW5Ka1BTdGNzNzFoWHhPMHJMV0E4OG5GSEJ3WGRXejF6SjFWV0xfaFBHUWJrLWU1enJCaHBkN0hpSEZ6eTEteGtaLTZnbDM0QS15VkU4YVNmYlh5QWgwWGpPWlhTdTBBbmFFVmxVQm1yNjZNRlhqQnNOdlRWWFgyTlhjZ1lwdmxOR0RNRVNVbTZiamM2UFY4dWRnYmVsRVBVNWxPRWJEblp1UWdfY2poZ1A3bnNFQnY1eFJ6RWFrVHZ6c0UxanRRVTk1OUFQT0ROTlplX3hROFc3Y0s4Q3ZwRVNSZGtzRktyQQ?oc=5",
+      "date": "2026-12-18T20:49:58+00:00",
+      "source": "franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "France Les budgets de l'Etat et de la Sécurité sociale pour 2027 définitivement adoptés - Reuters",
+      "summary": "France Les budgets de l'Etat et de la Sécurité sociale pour 2027 définitivement adoptés Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWWE4MC1tVDV2TGVzNV9jM09weERoa0NsTGFfY0RBTGdsLUI4WGxXUlZDaGhNSzNwV0w3OWFvN2tNWlhsdFRpeVl5azBkUV9WSVZIbjAySldQR1BYOVJ4aWtLRHN4dDZwcGxSczNHWm5UYUROcHRPUEFkQjFUZVEwNkJ6cDV2Z3d0RnNXRnd4VlZWRlJoem9zb0N2NXJMR0xBZ0dEaHBIaXJILUxUY3NtNFZkNEQ5X3F2?oc=5",
+      "date": "2026-12-18T20:31:44+00:00",
+      "source": "reuters.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "date": "2026-12-18T20:12:09+00:00",
+      "source": "BleepingComputer",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Le laboratoire d’IA de Salesforce parie sur l’amélioration auto-récursive - Le Mag IT",
+      "summary": "Le laboratoire d’IA de Salesforce parie sur l’amélioration auto-récursive Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTkgwSy1WSHl1aWNYZGJ1MUFNbnN6Zm1YdW90aHFHcE1lVEVBVS0yd0lOOE56aFMzNDd4b0dyTjRKbDc2T2VZdUJvZXVJNlhUdEZkcU1UVHd6ZGt5cElTVGlUR2NfNk1DUjZnNkNDWmRBY0JfeUtXQmNMcWFCaGFfY2pBMmJOQ1JYRTRyWHNlbmlNemFkXzR5Z2ZVS1IwRmZic0NMOTZycDROUmYyR2VsYVN4UlBuUQ?oc=5",
+      "date": "2026-12-18T20:01:50+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "date": "2026-12-18T19:54:51+00:00",
+      "source": "BleepingComputer",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
     {
       "title": "Cette loi lui permet de louer deux appartements à Paris pour seulement 1 000 euros par mois : son propriétaire enrage - Actu.fr",
       "summary": "Cette loi lui permet de louer deux appartements à Paris pour seulement 1 000 euros par mois : son propriétaire enrage Actu.fr",
@@ -35,6 +98,33 @@
       "date": "2026-12-18T19:01:11+00:00",
       "source": "leparisien.fr (Google Actualités)",
       "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "CetraFS, un stockage pour Proxmox équivalant à VMFS pour VMware - Le Mag IT",
+      "summary": "CetraFS, un stockage pour Proxmox équivalant à VMFS pour VMware Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUVNfaGV4Rk81ZEJ1QmVkdGY1cE1JdDBUQXVCdVNSSElNZDhjdFFkQi1mZ29LZUkzQ25aQlN5dHhhc1JhcVppeVRSZEgzV0VYdHR0a1gwT2NpNmpxcEpnSzVDUU00eVJrZ25MSDZLVU1pcXdHT3dqSE05VGdMLVpaQllaZHE2bjFURjF5c2JHdFluSGRHd09WaENCLUpnNjJya0d5U0prX1J5QQ?oc=5",
+      "date": "2026-12-18T18:47:45+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "IAM : 6 tendances à surveiller en 2027 - Le Mag IT",
+      "summary": "IAM : 6 tendances à surveiller en 2027 Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbWdKWnYtUWpDZ3BKSUZJMWZNOGtLWmt0SEFoSC1sV1QzcEJlNnlOTVFtbFlRTG0tUVlwdWZwLU5lbGFyaEQ3ZkcxeTBPaEo0bE9JR3BGNmViTVNDNk1TVkRZTVRCclVZd2ZPck5wNHJYVW5iTVFzSFpmU3Fpc2N3S1NTcm9rclU?oc=5",
+      "date": "2026-12-18T18:47:45+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Cyberhebdo du 18 décembre 2026 : le secteur de l’énergie polonais dans la tourmente - Le Mag IT",
+      "summary": "Cyberhebdo du 18 décembre 2026 : le secteur de l’énergie polonais dans la tourmente Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zc0xpVWZ1bkU5aDBVUUt4RFFld200S19SMnhMczhRY0Zub201SVBpX2hqNDQtbVlnVXppME4zb3BjOWtCTTc3XzhDQ3FISDBUNVJfdHZvWGxwOGZrNURsUzh6VXd4bUVObHlIYW05Wnpsd0x4dU9Idnc5ZXJQVWM?oc=5",
+      "date": "2026-12-18T18:47:45+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
       "priority": "À examiner"
     },
     {
@@ -83,21 +173,12 @@
       "priority": "À examiner"
     },
     {
-      "title": "CetraFS, un stockage pour Proxmox équivalant à VMFS pour VMware - Le Mag IT",
-      "summary": "CetraFS, un stockage pour Proxmox équivalant à VMFS pour VMware Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUVNfaGV4Rk81ZEJ1QmVkdGY1cE1JdDBUQXVCdVNSSElNZDhjdFFkQi1mZ29LZUkzQ25aQlN5dHhhc1JhcVppeVRSZEgzV0VYdHR0a1gwT2NpNmpxcEpnSzVDUU00eVJrZ25MSDZLVU1pcXdHT3dqSE05VGdMLVpaQllaZHE2bjFURjF5c2JHdFluSGRHd09WaENCLUpnNjJya0d5U0prX1J5QQ?oc=5",
-      "date": "2026-12-18T17:37:06+00:00",
-      "source": "lemagit.fr (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "IAM : 6 tendances à surveiller en 2027 - Le Mag IT",
-      "summary": "IAM : 6 tendances à surveiller en 2027 Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbWdKWnYtUWpDZ3BKSUZJMWZNOGtLWmt0SEFoSC1sV1QzcEJlNnlOTVFtbFlRTG0tUVlwdWZwLU5lbGFyaEQ3ZkcxeTBPaEo0bE9JR3BGNmViTVNDNk1TVkRZTVRCclVZd2ZPck5wNHJYVW5iTVFzSFpmU3Fpc2N3S1NTcm9rclU?oc=5",
-      "date": "2026-12-18T17:37:05+00:00",
-      "source": "lemagit.fr (Google Actualités)",
-      "category": "Menaces",
+      "title": "« On a peur de l’après » : grand magasin parisien, le BHV va être placé en liquidation judiciaire - Le Parisien",
+      "summary": "« On a peur de l’après » : grand magasin parisien, le BHV va être placé en liquidation judiciaire Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUGw3WXRLV2VJWjdkVU1xMmV0clVDVlRsSmVURHhvSHFPRlI0R2hfZ2ctUi1rT1hOTEI1UDZxbVlSLVNIZE9Xc05xVGdEOGlVZUNLaEF3Wk9sV2REWmN5cVV5dTF1TndDVS16bUJSSnNQZlVRdnp4NTNlbUpoY3FpQjJvY182YVpRb0x5MERMd0sxZ3Ixc0g4ODVkZC1hLThuaFpTdmI0RU9LbTJpbThtVDRrTFBYenQ4R2I1VzRJTjduQmhfSEs5emZmOHk2clA0cUUyVk9zbUVxbUZXcnFZ?oc=5",
+      "date": "2026-12-18T17:31:21+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -105,7 +186,7 @@
       "summary": "Manifestation du 19 décembre à Paris : parcours, stations de métro et Vélib' fermées, dispositif de sécurité… À quoi s’attendre ce samedi ? France 3 Régions",
       "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQOUxlV1B1T3RrWmdzem1WVks3X1ZuS05DTGFTaFAwUVNRS0xGaUxfN0NsaGN6X25tOVJubVRmM29LQXFyOXVyaXlHRzZ2cUVSc3FMb0tJcF9VazBOclRKaklHbXUzVlNwOW11M2RyMlZHWVZEM3JUelE4U2J2Uk1fejNhcWlwYldHb0RoNEIyWjloMi1tNi1wWDFfa3dVc0x6OFRrXzdodVBNNWhpSWZHOWdVb2FJX25hSlJNeWU1WHREdFlaeUNmUWQ0UDJvX0h5NzBBdXBDemtwVlVFRkJYLXNsNVZkVXNFM1dHMUROZ2VFVWVjd19wVDZGMkF4SUh0ZGN5cVAxV2Q0OFlYa21vc19VUElQeW1jNWE1b21jVkFsT2MtMVIxYmVuUFBLcTBZNEE?oc=5",
       "date": "2026-12-18T17:11:24+00:00",
-      "source": "france3-regions.franceinfo.fr (Google Actualités)",
+      "source": "franceinfo.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -116,15 +197,6 @@
       "date": "2026-12-18T17:03:23+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Oleg Orlov, dissident en exil : « Bien qu’opposant à Poutine, en tant que citoyen russe, j’ai ma part de responsabilité dans la guerre atroce contre l’Ukraine » - Le Monde.fr",
-      "summary": "Oleg Orlov, dissident en exil : « Bien qu’opposant à Poutine, en tant que citoyen russe, j’ai ma part de responsabilité dans la guerre atroce contre l’Ukraine » Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPM3RfamJUSmRNMEtnREx5TU9GTElKdWhCZXd0cHYtMENqbHE5bXVlV2c1MTJpaGtpVlIyU19qcnFKQ2F4NzB0TEVkR0x4TlNvd3hHRjdZZGNUQ0twTC1JYWVXN2huZTdNOFpNaWhwOFFERkVwWlZ4VHBPYXVidkRrZlpCbjN2Q1JqbU9fb3BDR0EtTS1QZUpfblNHUzRvNVl3S2Z2UENEOWh2eF9EdFdnMWNrYVJETjllUWZ3TFZ5Xy1HLWhQVUI5SUM5WXFVR0txVnlpT2tlVnVYckRvVXlwUUg0WTMxUWk1SVgzUjhRNExSOUFfT2FRZThtODQ2cTRHTXZUbFhpemFzNURhZURBSFEyQ1diaHNtVnFkeG11ZkR1U0RrMjY5VjhMM3JuU2RTSGgzcGc2Z3BES25XQ3UxTm5rMDFORTBT?oc=5",
-      "date": "2026-12-18T17:00:04+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -142,15 +214,6 @@
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
       "date": "2026-12-18T17:00:00+00:00",
       "source": "Microsoft Security",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Cyberhebdo du 18 décembre 2026 : le secteur de l'énergie polonais dans la tourmente - Le Mag IT",
-      "summary": "Cyberhebdo du 18 décembre 2026 : le secteur de l'énergie polonais dans la tourmente Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zc0xpVWZ1bkU5aDBVUUt4RFFld200S19SMnhMczhRY0Zub201SVBpX2hqNDQtbVlnVXppME4zb3BjOWtCTTc3XzhDQ3FISDBUNVJfdHZvWGxwOGZrNURsUzh6VXd4bUVObHlIYW05Wnpsd0x4dU9Idnc5ZXJQVWM?oc=5",
-      "date": "2026-12-18T16:52:06+00:00",
-      "source": "lemagit.fr (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
     },
@@ -223,6 +286,15 @@
       "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNSTFzSTFxWF9vUElmVmVMaGQwMkFVeVotY2wyNEJzaFV1SmFCNnoyQnk4UXJvY010WjNrUjMtb1JVeWp5QmRwQ3NzUmRsT3JDc1ZGa3BYR2tPeV9rVkQ3Z3FocmVMMFV6ZzkxanlNbTFDd2ZrTmd5bjgxQ1k2V0JfY2JnY3hVN1FmbHRqd1gzMjhVOTIwZnRiSkVKYUtRdmJSVzVTYzJraWQ0OGd5bGlpOWRvY1BSVVFxc09qWUxMTWlMMloySVB0Qk1aSnB5eG44RWcxUkk5MmlBR0dIZy10Yy0wZFZBdDFFRU5VbC1MeGNCNjFHemdZaThnclotUHBhOVRRRjZfU0ZLV0JRYUJlcHdB?oc=5",
       "date": "2026-12-18T15:21:26+00:00",
       "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Parcours, dispositif policier, appels aux pillages… À quoi faut-il s’attendre samedi 19 décembre pour le « Noël du peuple - Le Parisien",
+      "summary": "Parcours, dispositif policier, appels aux pillages… À quoi faut-il s’attendre samedi 19 décembre pour le « Noël du peuple Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQRDZOMVk3dzhGUkdZdVN2SjdLU1ZvVExuMXBEbmFlSVVndDEyZkp0azZETmI1TFFTbjg2OERmcEFJa0taTk5JSFJ3UWZMWE52VnZ0NzV6bHZIckp0NmREVGZFM2xDRUlCUEQ1M2xxakVoT2FjbEYwOEloUUdOMzZnbWNCcUpqRDVmQnVqS3NLOVlTUGRyMWNnWm5rSlNFVXRXal9Demx4TGU2Q0dlV0d4U084RWZsYVVheEMzT2V5Q2tSNGpRdGk4NjVyMzN1Y0hPV2FNN0pnWVdxLThFR2JlYUMzbkVsR192TFJ2UERDbXFkcnpzdVJOWVJrSXkyMkRVSUFaemNXejVYSG9pTXZuQWNCMENEWHRTWC1n?oc=5",
+      "date": "2026-12-18T15:21:22+00:00",
+      "source": "leparisien.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -542,6 +614,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "El Aynaoui backs Morocco to repeat World Cup heroics on home soil - Reuters",
+      "summary": "El Aynaoui backs Morocco to repeat World Cup heroics on home soil Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaVlQNnV6b3JHODVYY1ViX0ktQUQzUXlDdTZGLTRiTWdWVl85OGxael9ob2VxRzZPTXJrQnI3bkVocG9Qc1RHcEoyaEx3THJZenMzX1hrRG1EMDVNVzlRZ3VtdExubEZOY1Zib2Y2M2o5eW9hVzRoSFJXWDlZSFFLbmd3ZmVqcVZ5bTYxMURuaGlMTDRmQk9IRFBZU0d0T3REMjRzYzBUS2RQMl9lSEE?oc=5",
+      "date": "2026-12-18T10:38:27+00:00",
+      "source": "reuters.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "\"Un dispositif extrêmement robuste\": la porte-parole de la préfecture de police de Paris détaille le dispositif prévu pour la manifestation du 19 décembre - BFM",
       "summary": "\"Un dispositif extrêmement robuste\": la porte-parole de la préfecture de police de Paris détaille le dispositif prévu pour la manifestation du 19 décembre BFM",
       "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNVXNJMEg4YTFJUTJDeUVqV3YtdUtUSGhBM2x2LTlpUWl3SzBoS3JBMC10bERvdDF5MGpJNzNLdW4xU1pGZGJ4MW1Zc0FwMXNMcVE1bFl5V2RVZGs5ZWF6MDBGUUQ0TF9YdEtzeFJ2ei1RaHBXd1ozdDVDaFIzbHlfS3BBN3NXQnkwQ3NteGVSSmg5ZEtPS2M2QWEwODJvVmRvTGtvQklURm9iWkN2dVE1TGRXWTByMWdsZFNseS10V1ZaZUJMRmc3SkFJSW9zcDZoMm9YTWw1ZjdiMmh3OC0xYS1KUkVDbzJBMVg0NEFKS280Y3ZJS3JndW4yS3ZoS202eUJ6VEg1emNwYU9SeGdxT0pBYWZKZ29wMVR5UEdFR1BhQ3RFUnl2TUEzc1RFUHlYSk1aeVRBYW11MUU?oc=5",
@@ -574,6 +655,15 @@
       "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPenpMZWkwNGpSUlFMYVFvTGxDZjJhMVZPZUlMLTlLdS1XcDZhX2xWa0wzTU00cEVrNUJ6dzZjXzFDR3ZOQjRjd051QjMyZTl6aTZFelU1UE5zR2dTQ3VwSDNpZGVCX3ZxbmQwZFR3djdITDBDcW8tRUZKQnpsYTdYS3A0NXNvdHYwYld0NVRuRF9jVGdWVXdlaG9Sc0NVb1VZc2hnbWFBNFpuZ0VLZ2tkVzVTeGZFVmdYcXROdld2VDNyLUVRUm00VVBCeXpnY080dHhwUW1UOHpiZ3luY3Z0M01lbGRDWVFYc05jWUktdWJZaEN3WmdDdmtycWFNZHAxRm9QeXR6X3VicEZoVUVXWTBfMWlRR2pvUWtZX19WUjJpUnR6SWNETUpXWG1kY2pu?oc=5",
       "date": "2026-12-18T10:04:43+00:00",
       "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Mobilisation du 19 décembre : la justice confirme l'interdiction du parcours entre République et Nation à Paris - franceinfo",
+      "summary": "Mobilisation du 19 décembre : la justice confirme l'interdiction du parcours entre République et Nation à Paris franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNWG1LVERTVHBIdzZncVBJVGpvaFBzZjBjclh5dnp4MFBzOGxLX1JrWHp2enJ5aVI2b1FUbHVmdkFheXl5TlgzdlZEZnowS0QzWVJBcVpNZHZYU2pndVVma3pTdDlabEJvU2pHT3YyYjM1TF9pQUR3RWR2djluRXJSanlPTFJtem9lcTM1cTN4N3F5S0xUWWRGalNOaExGa0JDZFl5bHZsT2kwSGhoNjZUWFdlUmZVZlRsWFROVGJkanRyZi0xdXRCLWR2RjgzLWczYUUzcW5jckpReUVvUjJqRTg4NEg1eVRNaTRoT05ibGxsYzlCSzlKVl85bnFpcDlYNGplYlQ4RnNURko3YXBSYkNtb2FtTGs4cFYyU3hMdzVEX09fSVZLRnpIQnZxS05lWDFXdnNubnVCaGhkZWRqRw?oc=5",
+      "date": "2026-12-18T09:46:00+00:00",
+      "source": "franceinfo.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -713,6 +803,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Ukraine : le pont de Crimée de nouveau frappé par l'armée ukrainienne - France 24",
+      "summary": "Ukraine : le pont de Crimée de nouveau frappé par l'armée ukrainienne France 24",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWG5FU3l0UTZ4YVpJQmZLWlMwLU9MdnpuQWFoY1NvS2pMQWdwWG43bFEwb1hmQ1BDVHBkZGpYVXBaWGdPR2UxeXZvUmtqM0wyc1kxbTJMR2NxTE9IelJwc3kya0NGYmN6dHpVdlhFdmxmcVNJbnJwaERFMFF0VlBrY0VxeTVKSHRWMXZEb2x0QVBIaEJfY2F3TTM2SkZycDNoMGkwcVhnQ0pXOXJfNEd1bTVqVlhIUlNGRHBOdGdIWHU2R0NTVWFmelZ2SzU5eUN3WXln?oc=5",
+      "date": "2026-12-18T07:06:59+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Ukraine: le pont de Crimée de nouveau attaqué, selon les autorités russes - RFI",
       "summary": "Ukraine: le pont de Crimée de nouveau attaqué, selon les autorités russes RFI",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPc0VuLVdBYUNJM0lRb2JTUFFwT2lUU1c3ZWJmZnk4Ny1oZFlqUXAzNVY4Y2NsUU9uN2JfRkVhcjVjXzRPYWFfbFlncnN3bDZYRGhuR1kyME5NNG9XTDRNeTJlQzU0QTJQWk5CV25pdU8yTHhSRGxEYmFkdlRoanIwVWJja29IN3VMS19fay1aWW1EbFpLX1FCQTRoLV9CZVpaMlN3anRPR0ZubkxSSEhUcUtLTVEtaTNWMk9ZeHFya0tLTWs?oc=5",
@@ -743,6 +842,15 @@
       "title": "Ukraine: trois morts dans une frappe ukrainienne dans la région de Lougansk (autorités prorusses) - RFI",
       "summary": "Ukraine: trois morts dans une frappe ukrainienne dans la région de Lougansk (autorités prorusses) RFI",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORFVtZG02Q2E2czNPdEZCRGJ2bzlVVTBEQlk3NEJoOF8tX1B3ZUhyN3JkZ0tGcTR3ak9jRUlnTkZHQUJBUm5UYm1nV3dlbmJkTGtkdzJldGNHUWRCdHBWZjNWdUQ3NnFmV29EaTVwS0luUjlxSDkwMVVqVmJZbFVxWUJPN2FVM0dZSWNGcUhXMkRBSVRCSXlWYUx0Y09rYmtpdjl1Z1E4Zm5JbDk1QnRGallteEN6U25oZF9JdVFXQ0IyQ3NvNl9RM3EwY0NnWXFjVFJhTnZ4c3c2WGc?oc=5",
+      "date": "2026-12-18T06:21:49+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Ukraine: trois morts dans une frappe ukrainienne dans la région de Lougansk (autorités prorusses) - RFI",
+      "summary": "Ukraine: trois morts dans une frappe ukrainienne dans la région de Lougansk (autorités prorusses) RFI",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTnFWcl9kSlJGb0YyRFVyd3JQaVJiQXhCcGFoQUdETW00aXFJaVN3MFR4eldrUzlwM1BDOFktMmtRbnNQdWQ2Vnk4b29mNlNLSTQtMDJMNVpReFU1LVVqYTg0ZU5pNXBHeEU4b0pMSVJ0NkJWTEtQb2tyeXNIa2prR1FQbGFQTmhRMng1WF9mTTVjRG12MlFfZmxWTlZuWHA0aDMyMlU3MmdnR0lwZ296TTI0VjdwMU5EdkFpZDF0WFdPMGdrbVJITThCOUZxM2pWV0pfS0o2TTU0Zw?oc=5",
       "date": "2026-12-18T06:21:49+00:00",
       "source": "rfi.fr (Google Actualités)",
       "category": "Russie-Ukraine",
@@ -848,6 +956,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Oleg Orlov, dissident en exil : « Bien qu’opposant à Poutine, en tant que citoyen russe, j’ai ma part de responsabilité dans la guerre atroce contre l’Ukraine » - Le Monde.fr",
+      "summary": "Oleg Orlov, dissident en exil : « Bien qu’opposant à Poutine, en tant que citoyen russe, j’ai ma part de responsabilité dans la guerre atroce contre l’Ukraine » Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPM3RfamJUSmRNMEtnREx5TU9GTElKdWhCZXd0cHYtMENqbHE5bXVlV2c1MTJpaGtpVlIyU19qcnFKQ2F4NzB0TEVkR0x4TlNvd3hHRjdZZGNUQ0twTC1JYWVXN2huZTdNOFpNaWhwOFFERkVwWlZ4VHBPYXVidkRrZlpCbjN2Q1JqbU9fb3BDR0EtTS1QZUpfblNHUzRvNVl3S2Z2UENEOWh2eF9EdFdnMWNrYVJETjllUWZ3TFZ5Xy1HLWhQVUI5SUM5WXFVR0txVnlpT2tlVnVYckRvVXlwUUg0WTMxUWk1SVgzUjhRNExSOUFfT2FRZThtODQ2cTRHTXZUbFhpemFzNURhZURBSFEyQ1diaHNtVnFkeG11ZkR1U0RrMjY5VjhMM3JuU2RTSGgzcGc2Z3BES25XQ3UxTm5rMDFORTBT?oc=5",
+      "date": "2026-12-17T23:19:41+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Après le déraillement d'une rame d'essai sur la ligne Paris-Toulouse, Jean Castex parle de \"dégâts très importants\" sur 200 km de voies - franceinfo",
       "summary": "Après le déraillement d'une rame d'essai sur la ligne Paris-Toulouse, Jean Castex parle de \"dégâts très importants\" sur 200 km de voies franceinfo",
       "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQaXpDSjhGcGwtc0dSb0pVQV83TXBzS01nVFZhcGNacWFwak50ODZRMDE5TkViMzNyTTYxeDJzNHJQZ1A5ZGtOM1BvN3VZQWZwSWdHREJIX2VQeFlZS1gxTS04MDN5M1VaS0pDOXMwUmtzdzM5ZHJnLW1JZkVzUFhxUTVzMXZQbVJoQ1FPT1hKYkhCRXFOSm5iTEJwZkNsR0stUThURm9ET2dMTDd4cHY0SlctNkIzeHFPQ0F0YnpESXZ6ODN1c3VKNXN3c0dSOG5YUDkwcE10b0E0U0dEYnNPTkFsa1VtZ0pSUEtGcG0zbVM4OUNidTByNUhLb3hYSlpSN01SeWs2VGRvN01icE1pcWF1b1ZrWDF5a283M0lqNmtGQQ?oc=5",
@@ -898,6 +1015,15 @@
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTEQwcF9VVEFXS1pXZUhJZGd1WTlxQ2l1UmVKY2hrcmVRTEgtbkNtRVpiaHVWVUctV0lIRkRUNHQzUUw2QUhaUnAwQmhMbnJYbWdrc0dWOV96anhZTjAySXh5dExjc2F6Uy11M0RzYkRnMFJuNW1TM1plR1hRWXNpOGJhTDJTdDlHY1RhcVNJc2ZlSjVqWTJaajlmSC1XYXlOYUNwZEtWbnNiLS1SMzh1amo3VXNGSDNnUjhlTjQ4ZWUwNWhFQjhhMklyZEhZYzdtRnJjN2Z1M3FMU2pBQTJ4Y2Ywc1JKWlVraE5oUldZalRVRGY0Y3RLWXhPOFUtY3J6SkE?oc=5",
       "date": "2026-12-17T20:10:01+00:00",
       "source": "actu.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Dans les Hauts-de-Seine, un cadre bancaire séquestré à son domicile pendant près d'une heure - franceinfo",
+      "summary": "Dans les Hauts-de-Seine, un cadre bancaire séquestré à son domicile pendant près d'une heure franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZXl1NkYwcjV0Rk52X3k2STktMTNHN05kTmVycGFqdG1DZlkwS0padEQ4SmpLWHNRSmk4TjZscTJ6akpPR1BGb2h5dTh5UVJxTV9xaE9sNDY4LV9JNDFJVTZTY3F5V2pWSXNsbHZoUzNONHo5ZThIQnQzenFMdXhBMWl4dmg2dlk0NTRDdC1NdU42VnJKWjlWTEVjZnhHcVhsU1BRNjI3c2g4RVZHczFrblNOc2tPZUV5bkVBZHlpTHlUSlgzTW9MSEpkcnN1aVpPVGNERVhaZjdXaEk?oc=5",
+      "date": "2026-12-17T20:06:35+00:00",
+      "source": "franceinfo.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -1244,6 +1370,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Avec « Poker », un exercice de raid nucléaire avec l’Allemagne, la France poursuit pas à pas la construction de sa « dissuasion avancée » avec ses partenaires européens - Le Monde.fr",
+      "summary": "Avec « Poker », un exercice de raid nucléaire avec l’Allemagne, la France poursuit pas à pas la construction de sa « dissuasion avancée » avec ses partenaires européens Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPNkZtQkFHZVZscktXeEwxeEYzM1RjcHdJLUxhRHJpWF82ckZrZWFWTG5Yc2tYRnFMRURPalRNaXFvY2hhT0pPM2N5bk1xcFpMd3pmUXhTUXRKcEVCbGpqeXZwdjJ4QzhJNUlpNTZReXBKOENUbTE5UDFOenotQkdmMllydnpYOUdibzByM3V6UGJ1STM3U2JCRFpUUGNHLVBDSjJoOFBmX1c3ZFk3czdGbTRZSkUzeE1EZXN0YWpwOGtXRDR5b2hGMHNJcGFvSl94aldBRGRJcTUycWdrRjNoejRYdVA1U3dEUm5TdlhFdDJReWJjOEpZUmNoa1Z6Y0h2RnZDRG5KYV9MbVZTeWxBWHBwMW9Nc1h0SngzTXdyNkVyU1IwSW5rMzNkNlBDdzhPbTFrTjBpcjhSc3dGOEd3Qy1BUDBSdXJpcVk0OUxsOHg4UQ?oc=5",
+      "date": "2026-12-17T14:00:09+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Manifestation du 19 décembre à Paris: le parcours République-Nation interdit par la préfecture de police qui propose un rassemblement statique sur le cours de Vincennes - BFM",
       "summary": "Manifestation du 19 décembre à Paris: le parcours République-Nation interdit par la préfecture de police qui propose un rassemblement statique sur le cours de Vincennes BFM",
       "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOYklFTVpBWVdxMk95Ulc0RUlJdHV6b2hJRGx5Y09RX09JNDVuNk9ER1VNTjNJMXlFVXRtU21xVjdmclN0MDV5M19PVFZyX3V3LXB1cGJ6WlF6X1I2SEpORGFNdkk3aVFHY3BTdk5qc2ZhWWl1VklDRGM2RnJMUHRHRHg3NmxiYVpuYmxZYUpObjFDSFpoNFBRVnd2ejlUQnJ1cjR2X1JCMk9hOVk1Z3dnazBQbXVMZWJBMkRyMy1TbFZKMFVsMjM2UG1maHZIdkpYOXA2WEx1VjM4RWZmbEVuN2hheEt6SVJGdjNYRmlBN3d4OVBJY000TWRuejk5ZVhTM1ZqQmxzeFJabjZkbzRkcmZHNVp3NjBkblVrX3BsWXlRRmh0c08ydHdvRGNLZmlhSmthVlZXLU9UVC00R2F5SA?oc=5",
@@ -1475,6 +1610,15 @@
       "date": "2026-12-17T10:12:52+00:00",
       "source": "leparisien.fr (Google Actualités)",
       "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Appels sur l'actualité - G20 de Trump : l’Ukraine au cœur des débats, mais absente du texte final? - RFI",
+      "summary": "Appels sur l'actualité - G20 de Trump : l’Ukraine au cœur des débats, mais absente du texte final? RFI",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcGNGLTJNek93Q0tjT19SMDhQOWtRMURycHBkeklQaXFTXzlNNklWVDNrMUxoRDdLY0xGUDROZ093cmNoN3daUURGaFFjR2UtRVZLaWhzdW84WDlCZ1VzMEVuUzduM1RLdVlReThNMFF5cVlpSmZwNmdiOGE5M0NndFJZQ1VpZUdvNWZDbU0xTTRobW5WNXJNSVFTblFJYzB6anRJUFdBWVNIY0hBTXRkZGZiOGdwZTFna3VQNkV3c3NEalFHS3VPc3B4eFpOaWlka3c0MXBYNHUtVUhYVzNSWg?oc=5",
+      "date": "2026-12-17T10:10:36+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -2648,9 +2792,36 @@
       "priority": "À examiner"
     },
     {
-      "title": "Gemini 3.5 Transcribe | Gemini platform - Google Cloud Documentation",
-      "summary": "Gemini 3.5 Transcribe | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY1JpMXplQ00tZ1VWOE1EaHVvdEhuZEZscmt2NnhsYmtTSXNPNmxZR3RHUE1GYWtVV0hKVXhqQ0lnSGVVeExjTWtpR3I3TDBfQkRUZTJqVTlMbndoTV9kMGtpZFNScS03OWdIbnV4NGFKNVhnQzZGUlRVX1ZzTUt3TU1hTElrRm8?oc=5",
+      "title": "Gemini 3.5 Live Translate | Gemini platform - Google Cloud Documentation",
+      "summary": "Gemini 3.5 Live Translate | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWFpUUnVJdW9ES05rY1pCWjhzT2NYd2hHZW5idjFDV09QQVVJMTNKMWxSckstZjZfaWVPLTlXSnc4enc2d2YzUXdKTXVPc19RdmdMVjhPVWdqZEJRVi1WMXo2Y2IxTFB0aVhhTDBNZ1J6OWpyRFlkeTNBaXZDNDBOQ0lZSi1oR3FFMktlQQ?oc=5",
+      "date": "2026-12-16T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Présentation de la mise en cache de contexte - Google Cloud Documentation",
+      "summary": "Présentation de la mise en cache de contexte Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSmFWUEVUR2dfaF9EeXhRNzk3cEJIbjdQTXBKY2YxQjdjT0FpWXlSS09WTnhia0tMY2prNkhuQkxidUFIbGpIZXlPQzFKX3c1bkdaR19ydGZ3SnZxUWM0SFVwblppeF9LVkc4SU5jZWlKYjdNSGhzSjF4TTZQNkgweFFoaWk5bmo5bTgxVXBnNEU?oc=5",
+      "date": "2026-12-16T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "PayGo prioritaire | Gemini platform - Google Cloud Documentation",
+      "summary": "PayGo prioritaire | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNakZCUFl2VEtrdksxVFdNdGhEb0dncWRXSEk2NGZqMXU1NVhjWnptanJHaC0zbXFrNHZ4ZHJZMF9zM2g5c0tYcW5VODNRMW5ieS1STHVybHRoeFl4VW0xbnBnS3ZwM2ZJdW5IYUtPMEN1RlVWZnk5R2FILWxjS3ZIM01PeW1mQWlaa2lyWHRBNzVEeVRIQWFUNw?oc=5",
+      "date": "2026-12-16T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "PayGo standard | Gemini platform - Google Cloud Documentation",
+      "summary": "PayGo standard | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ080Mjh4Y1F5cHFqV1JuVUJTNFhscmtmQUNZaWN4NC03ZDlROWZNM2FZU2xmNk9BTzVPYldYMzZQaVlzRkZXZFUtZmU0dF8tMi1EVU5fYk1EWHdGUmRhdXdpblg2eUktYzQ3NEJpWnRad0MxWHhBSHhrRFg3VUpMR0xYdzhXdTd0THRSU0RDQVZDTE5qODA0eQ?oc=5",
       "date": "2026-12-16T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
@@ -3656,15 +3827,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Obtenir une clé API Google Cloud | Gemini platform - Google Cloud Documentation",
-      "summary": "Obtenir une clé API Google Cloud | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85c0xnYWpjaFBpU0JWeVF3cXcxS1dyRHg2YVZLdm52M1RHTzJocmRpMWVWcnZKSjR2TXRkelR3WFRkZXFZLXB0ZDVHNFJod0NBQUl0MWhBaGoxNlV4RlhzMjVPX1MyZ2dWQ2VhZHZOMi02MVlseFgzUUZCeXlyZw?oc=5",
-      "date": "2026-12-15T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Un homme se suicide dans Paris après avoir tiré sur sa femme et sur une patrouille de police - Actu.fr",
       "summary": "Un homme se suicide dans Paris après avoir tiré sur sa femme et sur une patrouille de police Actu.fr",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTXhLMFkxQnZYaThmREpTTXhJVDNadWs5QTh1YlFUMVVULW1yU0lpejZpdHdVWTM0X3cxQlJQeExaSk4xWnY2Yy1JcTRIR1ZpNGJ1VEEzM1ZWYTEtZ2pLcWI5Z3RsS1pqY2pXS0liUW0xTTM5bUJmTFRTd2JvcXNqcDhTd0ZkcjZQMDZHV2xjcExVR185SE5lMWgxdlh4eVBMempNMWN5eS14UmdSemxEaVdJTlBHTGs0UFI1czlDNUZsMm5xV1FGcFJEWGlJQWN4akJTOHJQbE9BN25fYkExX0l3?oc=5",
@@ -4610,6 +4772,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Gemini 3.5 Transcribe | Gemini platform - Google Cloud Documentation",
+      "summary": "Gemini 3.5 Transcribe | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY1JpMXplQ00tZ1VWOE1EaHVvdEhuZEZscmt2NnhsYmtTSXNPNmxZR3RHUE1GYWtVV0hKVXhqQ0lnSGVVeExjTWtpR3I3TDBfQkRUZTJqVTlMbndoTV9kMGtpZFNScS03OWdIbnV4NGFKNVhnQzZGUlRVX1ZzTUt3TU1hTElrRm8?oc=5",
+      "date": "2026-12-13T10:08:49+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Des prisons du Burkina Faso à celles de Russie, l’intrigant itinéraire d’un combattant finlandais en Ukraine - Le Monde.fr",
       "summary": "Des prisons du Burkina Faso à celles de Russie, l’intrigant itinéraire d’un combattant finlandais en Ukraine Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOcDZiSXJjX2ZPYkF4WUJWQmdyWTVDUlNlRG5iZzVZVDJ0TFQtMGFNZFlsWUJrbjJOMmtoZkxCcXZVelRESGlFXy1qN2JpNExPaUlXVmhZVEFveXlLQzVKUVFmRG1MME1hbDN5c1A4Y2EybnFMSllGbXNJNVA0Znh2a3ZxbmxwUDN5VkxVM2hTRFBJMEtWTDhwS0pKaldWbUlpMTIxd1o2R2sxelE3Q3hKdkx2ODBtc1pPRjhkRDVRUktsWkdUVUpzdWxZR0xZLUtBcFhIbnlyZXZFM0dVS01fRXg5WXJuZ3F4S045ZkstcDYxWEhSNTJrZ0s4aTZPSzI5dmxBSjVR?oc=5",
@@ -4895,6 +5066,15 @@
       "date": "2026-12-12T05:11:07+00:00",
       "source": "bfmtv.com (Google Actualités)",
       "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Guide des prompts pour la génération de vidéos | Gemini platform - Google Cloud Documentation",
+      "summary": "Guide des prompts pour la génération de vidéos | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaTNGcGxlZVZVMTllaXR4dE1US3RLWE5aV2VDRnVVbVJ3MlVzcnFVeTkzX053ZmxpeGlmajdxTWhiSmpJNi1ReWJDNUhuV3ItV2Q4anYzRXFKQ0VHV2xrNFYyalRreThKRDVVeHExTEowOWtCVWZwY2I1M0FFNEhmREwwa3dvME9aTEcwS25KdHg?oc=5",
+      "date": "2026-12-12T04:19:42+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
       "priority": "À examiner"
     },
     {
@@ -5267,15 +5447,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "URLs de contexte | Gemini platform - Google Cloud Documentation",
-      "summary": "URLs de contexte | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPck1vYnZOU1E4dzdVZzVMMXQtc3phRlhCN3R0MnZIZVUyVnczMFpjcWhvMkxOOTE0XzRPLU5pQVNxb3JDcTNIOTFwZUNWZHJQMUNOWE1ZVVBVMEhUZmJDRHNQYUptcmg0RFRvVVhBdUkwQVhVaENkZXRCMnYxbHRFRnJn?oc=5",
-      "date": "2026-12-11T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Résoudre les problèmes liés à l'API Gemini Live - Google Cloud Documentation",
       "summary": "Résoudre les problèmes liés à l'API Gemini Live Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdzBqYzAwTWg1bXhsTy1zazdpZl9OMW1YX1JYb3BoUEZLLUJWd1paeDFUdFA0dzdDdGNlaWN2REZsY3FBYVNXbVZXakpYb1JKdUc5UEFkQVRocnJ3RXVIaGpxVXBiSmFQb1BKa3RZVm84WFk1RDdqWE04NzhTRVo5VDU0R0owVTc5Tl9R?oc=5",
@@ -5306,15 +5477,6 @@
       "title": "Mode rapide avec les modèles Anthropic Claude | Gemini platform - Google Cloud Documentation",
       "summary": "Mode rapide avec les modèles Anthropic Claude | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaWFreUpFdW8ycDVnN2JnNHpaYkRRNG9nb3hNOXJtX3JaalZwYTFudnh2QnpmX0w5S0hMTWpEZXdaT2FzTi1FdWMxSGRibDdyVXpJSm1KZ3hyTEVYTEdLa2ZGUW5EdnNwcVR4cW4ycVlqRlliQ25RM1BuY3dKU0VWM3BpRzI1MURsR3I0RFhJTzhFMlhF?oc=5",
-      "date": "2026-12-11T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Limites de la génération d'images avec Gemini - Google Cloud Documentation",
-      "summary": "Limites de la génération d'images avec Gemini Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNFpjMU5YME1JbDZjTHdpUWR4a2xNd0g2SjZEbXZwV2g0aUxQSG9OYnhPN0tLYnBJZGVZcnNCUDlHZEpDWXQyMV9KNHZjblliRTNtOS1mUTFPdkJqWTNBUG5oMERvRlV2QWF1YjlwU2lGSmgxMmltR2lVSTQ5UzdBZTBuWVRyWFBKeDk1TU0tcnhnbmpSN2E3ZkdjeVBkNVlqTmd6Q3Jtd3JQYzg?oc=5",
       "date": "2026-12-11T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
@@ -5411,27 +5573,9 @@
       "priority": "À examiner"
     },
     {
-      "title": "Gemini 3.5 Live Translate | Gemini platform - Google Cloud Documentation",
-      "summary": "Gemini 3.5 Live Translate | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWFpUUnVJdW9ES05rY1pCWjhzT2NYd2hHZW5idjFDV09QQVVJMTNKMWxSckstZjZfaWVPLTlXSnc4enc2d2YzUXdKTXVPc19RdmdMVjhPVWdqZEJRVi1WMXo2Y2IxTFB0aVhhTDBNZ1J6OWpyRFlkeTNBaXZDNDBOQ0lZSi1oR3FFMktlQQ?oc=5",
-      "date": "2026-12-11T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Modèles Grok xAI | Gemini platform - Google Cloud Documentation",
       "summary": "Modèles Grok xAI | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNjVsb0dMaXNfQ0NqN0lWb3cya19Kc1RadlVsV1d1VzlYT0pXbVNXWDVRdG5VZ0l5NnVCRnJvMUE2SkJ3dV9Lb1AzUzJ6OEd1TkkycTF2V3IzRkN0LVBoazBoNHd3U0xOOUxyNVllRllyM1oyODZuYU53alUyZ1JrWFhPeFc?oc=5",
-      "date": "2026-12-11T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Bonnes pratiques pour générer des vidéos | Gemini platform - Google Cloud Documentation",
-      "summary": "Bonnes pratiques pour générer des vidéos | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON1JHbTkxbjZucEhXWk8yUG56WHZnZ2Nwank4S3dubDJ0WFE3ckFLUWROYV9zYUk4MHJKYng5bEtScHVIYk1VdUlnc1FOOWlLQzJiT3pMNHFYVEhqRTZaY09jMDNDYTFvYWd5WHJyZnA2R1V2ZUNkZmx4b1lrWjJwU2RjYV8?oc=5",
       "date": "2026-12-11T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
@@ -5487,6 +5631,15 @@
       "summary": "Muse Wonder 1.0 | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb1lFX1hJeWNBck5FRFZNYnJrczU1MU5yeVV3MEJaOFJBdFMzUG9MT09CSFdhX2NjWWxhVE0xcVc4LVJjTC1CeUhWRWlEbDBBdEtSVERUOXlZMFBESkVaZ25qNE0yRE9YNzljWnlLSHktWmFHOHg5RGdBSEhQSXlFUmdHWG45RlUzdi11VWpudnlDMTdiNThBYzRR?oc=5",
       "date": "2026-12-11T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Bonnes pratiques pour générer des vidéos | Gemini platform - Google Cloud Documentation",
+      "summary": "Bonnes pratiques pour générer des vidéos | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON1JHbTkxbjZucEhXWk8yUG56WHZnZ2Nwank4S3dubDJ0WFE3ckFLUWROYV9zYUk4MHJKYng5bEtScHVIYk1VdUlnc1FOOWlLQzJiT3pMNHFYVEhqRTZaY09jMDNDYTFvYWd5WHJyZnA2R1V2ZUNkZmx4b1lrWjJwU2RjYV8?oc=5",
+      "date": "2026-12-11T03:53:37+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
@@ -6230,6 +6383,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "URLs de contexte | Gemini platform - Google Cloud Documentation",
+      "summary": "URLs de contexte | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPck1vYnZOU1E4dzdVZzVMMXQtc3phRlhCN3R0MnZIZVUyVnczMFpjcWhvMkxOOTE0XzRPLU5pQVNxb3JDcTNIOTFwZUNWZHJQMUNOWE1ZVVBVMEhUZmJDRHNQYUptcmg0RFRvVVhBdUkwQVhVaENkZXRCMnYxbHRFRnJn?oc=5",
+      "date": "2026-12-08T17:45:50+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Présentation de l'API Gemini Live - Google Cloud Documentation",
       "summary": "Présentation de l'API Gemini Live Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nTFlwdmpqXy1Da1l2LXl5NmRyQ1F1RFJPU29hVWZDZHF5OGRlNXFzcGtraFZTVDZveXk5VGFPdWx4TFh3S1VyT1IyaXFzLWZQd0pZbUNKRmdLdmlpUEQtbWl5SG1EcHlzX3gtNjN4WTBwYTBOdmc?oc=5",
@@ -6284,6 +6446,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Limites de la génération d'images avec Gemini - Google Cloud Documentation",
+      "summary": "Limites de la génération d'images avec Gemini Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNFpjMU5YME1JbDZjTHdpUWR4a2xNd0g2SjZEbXZwV2g0aUxQSG9OYnhPN0tLYnBJZGVZcnNCUDlHZEpDWXQyMV9KNHZjblliRTNtOS1mUTFPdkJqWTNBUG5oMERvRlV2QWF1YjlwU2lGSmgxMmltR2lVSTQ5UzdBZTBuWVRyWFBKeDk1TU0tcnhnbmpSN2E3ZkdjeVBkNVlqTmd6Q3Jtd3JQYzg?oc=5",
+      "date": "2026-12-07T23:36:28+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
       "summary": "Palo Alto Networks brings two original AI security papers to NeurIPS 2026, introducing new ways to test model alignment and safeguard AI evaluators. The post Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference appeared first on Unit 42 .",
       "url": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
@@ -6306,6 +6477,24 @@
       "summary": "Modèles Muse de Meta | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORDNQSDRFMFcwN2llZFpJTVlMUnBBc05xWm9MbDRQejhZWkFMdHg3TkdILXNheFZCaXFFQVFkSS12ekxsLU9JdlAxckZLdXBMVE16dXkzZWlLVDRfeHZNQmp0TjJWTXNYUGZFdnpMcTg3YVNwUURBR2YtWHVwZmRrTFBrRnI?oc=5",
       "date": "2026-12-07T19:48:25+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Obtenir une clé API Google Cloud | Gemini platform - Google Cloud Documentation",
+      "summary": "Obtenir une clé API Google Cloud | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85c0xnYWpjaFBpU0JWeVF3cXcxS1dyRHg2YVZLdm52M1RHTzJocmRpMWVWcnZKSjR2TXRkelR3WFRkZXFZLXB0ZDVHNFJod0NBQUl0MWhBaGoxNlV4RlhzMjVPX1MyZ2dWQ2VhZHZOMi02MVlseFgzUUZCeXlyZw?oc=5",
+      "date": "2026-12-07T18:34:59+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Compréhension des images | Gemini platform - Google Cloud Documentation",
+      "summary": "Compréhension des images | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ1lBYnpkTDlBWDNRZE5EZlVFTEFPeVV1SldNRVJOV2N6ZGNKVTl0Nk5tXzYwZzgtNVNtZW1WRHdBd1RFakVLNkp4bnNDNGlLa3FKcm50YkJ1TTAtaDg1bC1wbVppb0F0QmJBYXl3OHZWOURvNDdFdnZaRTd1NG16dnRTVFoydnk3OTJSX01OZXZxWGt6NEE?oc=5",
+      "date": "2026-12-07T18:33:02+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
@@ -6914,6 +7103,6 @@
       "priority": "Alerte officielle"
     }
   ],
-  "sources_ok": 42,
+  "sources_ok": 41,
   "sources_total": 43
 }
