@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-17T21:40:42.975896+00:00",
+  "updated": "2026-12-18T01:30:09.983915+00:00",
   "articles": [
+    {
+      "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+      "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager&#;x26;#;39;s) are flooded with variations of the same message from senior leadership: \"Saw this in the news: are we vulnerable? What are we doing about it?\"",
+      "url": "https://isc.sans.edu/diary/rss/33636",
+      "date": "2026-12-18T01:04:20+00:00",
+      "source": "SANS ISC",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Protestant contre le placement d’un enfant par la justice, des gens du voyage bloquent la RN24 qui relie Rennes à Lorient - Le Parisien",
+      "summary": "Protestant contre le placement d’un enfant par la justice, des gens du voyage bloquent la RN24 qui relie Rennes à Lorient Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQRWM2VnFjNWRRVVRBbVhMNkNpekRZQXlRVjV6aEwyYS1SVm16dzByYjAyX2FOVU5DRUdlLXhPUkFSUUFhRGg1eTM1d2NSRzlwOUM2SDBtTTFVeFEzTkVhOUtCdndMNDN0NXJ2MTJCVHhlaldyaUNJX3ctWVlsVnNteDl5azdLUG1PMi0xS1FLRUVFZG82MkJ3ZWNvR3p5bnoxcHljLUtUR1ZDaVozN21fX1ZKY21Hek1DaEJqcnBRQUtfaGE3aDJQVkJpVTFRbjZKbEhmRkxTNW9qU3NvZXZtMzVEWW9PaUNfajBhcktwZHpvQTNqdkZiYUtTUEpyRXhySXJ0blhYR0ZyMmF1bXQwRGxuNGY2OXZSa3I2MnJrcGtVUFpGQ0E?oc=5",
+      "date": "2026-12-17T23:37:38+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "GIPHAR ou les surprises d’un déploiement S/4 - Le Mag IT",
+      "summary": "GIPHAR ou les surprises d’un déploiement S/4 Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1CekJoTE10bC0wcFRmOFhxZ3lSNGNDTUlzTUJPREg5OE5zOWNGRHNRSjlHT0VQZGNjXzZ1ODdqUUs0UG5kaWRObGxKZ3N4b1J4a3VRaE1mQTZCbDM4Yk5wd2hONEhRd2dQVmlnNGoteU5wWlV3RWFERDhPdmc?oc=5",
+      "date": "2026-12-17T22:18:22+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Comment une architecture cloud native gère le stockage persistant - Le Mag IT",
+      "summary": "Comment une architecture cloud native gère le stockage persistant Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdDFxNXVGS1luSm5wMExHbWNqWlRMTk1yNGFxN3NvOHFjaUV1UkFlcEptSXJUS0tvWjJGWkVFWjdhZHhrd1B3alRibzE4Nkd0bkdldm5lYXZxeDc1Yll4VEZqdnVkSkk0YjhxblFEd3dsWGJOcVlDdlJlUG53aWpsOExrdklkOHdHMl92anl0aWRqeC1wUlUyYzh1UDU?oc=5",
+      "date": "2026-12-17T22:18:22+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "How Project Hyenas found a missing reference in ksmbd",
+      "summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog .",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+      "date": "2026-12-17T21:07:16+00:00",
+      "source": "Microsoft Security",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
     {
       "title": "Booking.com warns of third-party breach exposing ID verification data",
       "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
@@ -92,27 +137,18 @@
       "priority": "À examiner"
     },
     {
-      "title": "GIPHAR ou les surprises d’un déploiement S/4 - Le Mag IT",
-      "summary": "GIPHAR ou les surprises d’un déploiement S/4 Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1CekJoTE10bC0wcFRmOFhxZ3lSNGNDTUlzTUJPREg5OE5zOWNGRHNRSjlHT0VQZGNjXzZ1ODdqUUs0UG5kaWRObGxKZ3N4b1J4a3VRaE1mQTZCbDM4Yk5wd2hONEhRd2dQVmlnNGoteU5wWlV3RWFERDhPdmc?oc=5",
-      "date": "2026-12-17T18:08:40+00:00",
-      "source": "lemagit.fr (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Comment une architecture cloud native gère le stockage persistant - Le Mag IT",
-      "summary": "Comment une architecture cloud native gère le stockage persistant Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdDFxNXVGS1luSm5wMExHbWNqWlRMTk1yNGFxN3NvOHFjaUV1UkFlcEptSXJUS0tvWjJGWkVFWjdhZHhrd1B3alRibzE4Nkd0bkdldm5lYXZxeDc1Yll4VEZqdnVkSkk0YjhxblFEd3dsWGJOcVlDdlJlUG53aWpsOExrdklkOHdHMl92anl0aWRqeC1wUlUyYzh1UDU?oc=5",
-      "date": "2026-12-17T18:08:38+00:00",
-      "source": "lemagit.fr (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Gemini Titanium : un modèle de cybersécurité frontière sous accès restreint - Le Mag IT",
       "summary": "Gemini Titanium : un modèle de cybersécurité frontière sous accès restreint Le Mag IT",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPejVyeHoyLWYyenlfdFJWNzIzNHFaanhubGxwdnVPeVNkQlc3dE1UR3FWeXMtOFBvT3BFQlFya0kwTm05R0E2RXl5Q2tORDdwVVU0eWdXZVhQc0liNTA1dDN1Q1phdzJvM1BWNW5VUXlRNWhBVURZb0pPWjNMNFZ2ZlFSUkZpU0xaZzlaU1BhUTA2MkI3WnJGQWhXRDdQckVPRlJPdXpyQWp0dUNJbGd2ZG03cExjWngt?oc=5",
+      "date": "2026-12-17T18:08:22+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Databricks lève 4 milliards de dollars et libère son ontologie - Le Mag IT",
+      "summary": "Databricks lève 4 milliards de dollars et libère son ontologie Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb0Vqdnh3Y2ZmaHBraU1jR0VtMTdqOWEwM1M2bmtaVnRVd1BvejFIbnB4VVhQUkc2S3lOZ0xKQW5hRDZhMmJzM1dIQlRNbWV1VFhCd3ByQ0cwelUwcEVJLWFMS1l4U3NJVTVZUmVmclJUUkpnUnIwN1c0TVJEdDM2SEdoTDA4RHdFSVFQeDdNMkgxeXBjamlpczhYU3k1cjM0RW53YkFPZnFwZw?oc=5",
       "date": "2026-12-17T18:08:22+00:00",
       "source": "lemagit.fr (Google Actualités)",
       "category": "Menaces",
@@ -137,8 +173,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Face aux cyberattaques agentiques, pré-autoriser l'isolation - Le Mag IT",
-      "summary": "Face aux cyberattaques agentiques, pré-autoriser l'isolation Le Mag IT",
+      "title": "Face aux cyberattaques agentiques, pré-autoriser l’isolation - Le Mag IT",
+      "summary": "Face aux cyberattaques agentiques, pré-autoriser l’isolation Le Mag IT",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ2d0VEZPdnI4dmZqdXd3Yi01dFd1X2JXMDVfSDdyVGFjMmRrWjBPSTlLOVVOdnV5ZGVSdUVMQkRqSFkzVXNqMUdaemFwcllxbFBMOXQ3cXdEMjFrVHB1emc1NTltR3laTHg0S0hLODN2OVUwMXk0U2FNR0ZNTXpDcmNHVURsQWNhck12NHphQ3ZTS0Q3RXhZZkpmVjRqQzRJQloxYg?oc=5",
       "date": "2026-12-17T17:18:22+00:00",
       "source": "lemagit.fr (Google Actualités)",
@@ -173,15 +209,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Databricks lève 4 milliards de dollars et libère son ontologie - Le Mag IT",
-      "summary": "Databricks lève 4 milliards de dollars et libère son ontologie Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb0Vqdnh3Y2ZmaHBraU1jR0VtMTdqOWEwM1M2bmtaVnRVd1BvejFIbnB4VVhQUkc2S3lOZ0xKQW5hRDZhMmJzM1dIQlRNbWV1VFhCd3ByQ0cwelUwcEVJLWFMS1l4U3NJVTVZUmVmclJUUkpnUnIwN1c0TVJEdDM2SEdoTDA4RHdFSVFQeDdNMkgxeXBjamlpczhYU3k1cjM0RW53YkFPZnFwZw?oc=5",
-      "date": "2026-12-17T16:33:32+00:00",
-      "source": "lemagit.fr (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback",
       "summary": "NIS 2, cyberattaques et fuites de données : Marie-Agnès Poussier-Winsback répond aux questions de ZATAZ. Cet article NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback est apparu en premier sur ZATAZ.COM .",
       "url": "https://www.zataz.com/nis2-victimes-cyberattaques/",
@@ -209,8 +236,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "EN DIRECT | Réunion du Conseil de sécurité sur la Palestine - UN News",
-      "summary": "EN DIRECT | Réunion du Conseil de sécurité sur la Palestine UN News",
+      "title": "Cisjordanie : la colonisation israélienne s’accélère malgré les injonctions de l’ONU - UN News",
+      "summary": "Cisjordanie : la colonisation israélienne s’accélère malgré les injonctions de l’ONU UN News",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlQVJ0WTVQejRaVzZFV09sRmhsSEM1TjBlUzRTOHBsNWNGWW8wMmNzMnFIUE5lT29oa3lyeDZ5MEJ1ajczdWplNFc5V1VmR3ZjS0ZxZFVZWQ?oc=5",
       "date": "2026-12-17T16:06:20+00:00",
       "source": "news.un.org (Google Actualités)",
@@ -515,6 +542,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Entouré des Européens, Volodymyr Zelensky réclame \"la paix\" en Ukraine pour 2027 - France 24",
+      "summary": "Entouré des Européens, Volodymyr Zelensky réclame \"la paix\" en Ukraine pour 2027 France 24",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNkdiUndqVG5ZZUdsSFlJZ1JGMDZMWWlpM1dJQ2t0ZWw1ZGlyNTd2SjZ6U0ZUb2NXM3J3aXVhWENDNXpEMk1FZzdTTlF6c2JsZkNRb0NxNi05d0xGUGxWYlgxUGJTYjdRZW1LSUIzbEN5bWdHMXRSMW9qNlJ5enZNdGNaOEo1TFpSeDBsNXc1V21EVUpnb2R6TmVENzNYOFZRcUtfZ2pTLUhvLUhmbnBsaVBqdDA2QQ?oc=5",
+      "date": "2026-12-17T11:23:51+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
       "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
@@ -668,6 +704,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Revue de presse internationale - À la Une: les Européens tentent de faire bloc derrière Volodymyr Zelensky - RFI",
+      "summary": "Revue de presse internationale - À la Une: les Européens tentent de faire bloc derrière Volodymyr Zelensky RFI",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTktUMU1SV3dSeG5jY0FBc2hVYTEwRFNJa0tOREFTeUxzYk5SeEgweDQ1cHFueV9WMlJ2RFA2elN3cXdGZWR5dlJreW1UdV9MeUhiZmxxY242ZXk4Qk0xQ1VveXVYUndzODA2d3p6b1NfTXNHR3F0eVVUVFBmVHh6OUp2d3RYN204YVduSVhKZlRLU1Q4aDIyQUlRUV9NYko4WnA5dHZUd2w2U1diWmpET3I3TlR4VDZ6b0dXQi02bW1fT05NM2FkSkR6SmJOWFhBTVRvMU02THYwMUNkZThxTnhXdXU2Sy03NjR2STdSbw?oc=5",
+      "date": "2026-12-17T08:10:01+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
       "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired. \"The incident that",
       "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
@@ -701,6 +746,15 @@
       "date": "2026-12-17T07:10:00+00:00",
       "source": "leparisien.fr (Google Actualités)",
       "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Entouré de ses alliés européens, Volodymyr Zelensky espère \"la paix\" pour 2027 - France 24",
+      "summary": "Entouré de ses alliés européens, Volodymyr Zelensky espère \"la paix\" pour 2027 France 24",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOd2Q2RDZzY0FLUjZseVIyeFF1dE1ONDlKclRkZ21WaHd0Z01MUjV6MkNRMHVBWVkxYUZqeHBqZWs0RVBtWS1ZZHRzUmIza0JlcERMNGVDUV96a1Y1SDc4eW04NGRxZnppTnV6Y1Baa2c3UHhUam12TDVBSkdWQmstUHRPLVlyaFdoOG4wSy1kNnVpUGM1WWJiM0lkSUJoZ05fV0x5RmdGaVpXc2h1LWhYWW83V0JQak8zNnhJWlFlV1BHNlA5QW9zUE43NUQwWk40ZXBZbndHdTBsZTR4T095blNKTQ?oc=5",
+      "date": "2026-12-17T06:32:53+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -1199,6 +1253,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Les pronostics du Quinté de Paris-Vincennes du 17 décembre 2026 par Jack Vautrin - Outre-mer La 1ère",
+      "summary": "Les pronostics du Quinté de Paris-Vincennes du 17 décembre 2026 par Jack Vautrin Outre-mer La 1ère",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLUNxVzBheWNXN1loSnN2MTdXWFZaOHN3MS1EMXQ5Tm1BTnpOaml6YjlmbTNsdHprd0V5NHdEYmZMTzRHU1dPWGY3SmhIbVpYV1B4OXRXWHFiZFV1WGtVX1pJbUdnVkRIMXgxNTJFaUtnNzVVNUZmYU1DR2J2ek53RkJ2U2kwQlNaZWhjMzJfVGUwNkVaT0ZVNzBEX1J4VkE5QVl0TmNJbk5ZcENIb3h6M0llcExodG1oeDJoT1V5Yw?oc=5",
+      "date": "2026-12-16T13:47:59+00:00",
+      "source": "franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "Scottish health board warned twice before hackers stole two decades of patient data",
       "summary": "Britain’s data protection regulator fined a Scottish health board over a ransomware attack in 2024 that compromised personal information on hundreds of thousands of people — including children’s mental health records, genetic test results and sexual health information.",
       "url": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
@@ -1643,6 +1706,15 @@
       "title": "Gemini 4 Neon - Google Cloud Documentation",
       "summary": "Gemini 4 Neon Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wV09BUmx1XzZvejZPdm9zaEFpa2FXNEtkeDQycVFIaWVMZXB4Qi04eHowT3ZzU1RteDFYT3c3dW5SZW9FQWwtdl9UY0xXOUZUVl9XRkIxRHBGZVR2aG5MVXF0OXNiMkFmSkdFdWdVMGszOTQ5MUxyQmIzNEY?oc=5",
+      "date": "2026-12-16T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Guide du développeur pour Gemini 3.8 Flash | Gemini platform - Google Cloud Documentation",
+      "summary": "Guide du développeur pour Gemini 3.8 Flash | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcVZaaTl5b1BHeG5MSDVwYk9hOXp6cjJtaEVURWtqUVpBZmZidnA2NHlpLXRXa1hKRmdwZ0M4U2dEWDV5TmpGcnFXSE5SWlpIaUNXTTZsdXVCWHE0RjI5czZIQ2JDbE12ajRoTmJyMS1DZDJMUXNJbXV3ZW5SMzdDV2MxRUZDSXVMRXc?oc=5",
       "date": "2026-12-16T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
@@ -2153,6 +2225,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Ex æquo avec Paris, Dijon est la 2e métropole la plus équipée en radars automatiques, par kilomètre de route - France 3 Régions",
+      "summary": "Ex æquo avec Paris, Dijon est la 2e métropole la plus équipée en radars automatiques, par kilomètre de route France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPYnItY09SN3h3bXdUZ2hjdXl1d2JCSDBMVWFsVk1lSEl2TUhDalNwWXIxc0M0a0Y1UHZyaHNIMHRQMG01QW9lT255OUhlZVcwOWR4OFFLYWhJdWozdktRSjU3cjZ1eHpvWm4xc1Bkb3JXS09sRHNrdVlSQ1ljNUdYNEloNnRKVjJWNmw3VnA4TjNGeldUQzdfYThNd3FNMTZtS0tOcEZmdW03VlRvZk1sRHF1Y3J2X3lNU2haXzdYYnBTOU5PTU5oSW1Dam13NG9RSjZFZHNHQmZMU0Rzd0t5S0RPbnVCMHFoTWU3SEZLMlZMNnF6cWhXX2VjOFgtYjZYdTVuQjZfZm9QY08xSV9hSUgwc3ZZM2dUejJwQ0Zpd0lhUQ?oc=5",
+      "date": "2026-12-15T15:38:19+00:00",
+      "source": "france3-regions.franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "Budget 2027 de Paris : quelles sont les principales mesures du premier budget d'Emmanuel Grégoire ? - France 3 Régions",
       "summary": "Budget 2027 de Paris : quelles sont les principales mesures du premier budget d'Emmanuel Grégoire ? France 3 Régions",
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNUXFIZFUzc0dNUVRpUUJLT2tzdHdQMTI3Vm5wRlJpd1RKRTBkNTNsSDZCRHloVkRUb2tpWUwzbDV6NW9oSldkMF91ZFpKT3ZOdER1bnB4encwTDFHLVJmRnVuX3NMLUEzbVh1YXNoU2FRenoyamtfQWkxSkJ5MmNDVHpMajYtWV91RS1yZVE3MS1RbkhVLWhVOWVoSkF2VjNJNkktZnFGOUpaU1FJelVwUlVqT1Z0TUk3d1N5Sm0zNWlNUHN4S1FGTHZNbVBhZTZiMktlczd0cFhCV0tNSHNYRDh0VnFGV2FwWFZBMVRBdlQ1a2NTNzlYVi1pbl9xRGJqOEE?oc=5",
@@ -2504,6 +2585,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Violences du 17 octobre: \"Rien dans les constatations n'ont permis de repérer la récurrence d'une politisation\", déclare la procureure de la République de Paris - BFM",
+      "summary": "Violences du 17 octobre: \"Rien dans les constatations n'ont permis de repérer la récurrence d'une politisation\", déclare la procureure de la République de Paris BFM",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOUWxLdEhmcWh6TVRKWEFDNTZ5U0tkektrRWlqa1FiWTRwOUVSRWpsTTdIMWhxdFlCZFdIbnNaZV9rXzhzekx6dUxUdUJjckVTUDktWVZjT3dzRWpIZW9CQVh6RzdGandBNC1EWHRYY2tDWjVXOGFYNlMtS2E2eFZzMDk4SldHRkJKYzJkQWJIR2U5TDRTbDlfN2ZuMUx1UkNNVXBLTEk5NUtKZEJpdlJJZG5vNURPdTJXSFcyWmpLSTFZdGRka1oyTHVnZ0Y5OEREYlhXTmNZdC1veEhlYUViN3ExbFFGYmRLeHNkamZpWGI0dzJ0RVppVzhWRGY3Q05nckZpZlgwbGNsRVhCNU5maGEzSFZ6Mm1sa2RZMVVnUF85anZGN0VmdW1LbTBlSHEzNFI4ZmhKWGdBb1ZJWW53VjhR?oc=5",
+      "date": "2026-12-15T08:38:52+00:00",
+      "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "Pillages du 17 octobre à Paris: la procureure annonce \"près de 230 personnes traduites devant la justice\" à ce stade - BFM",
       "summary": "Pillages du 17 octobre à Paris: la procureure annonce \"près de 230 personnes traduites devant la justice\" à ce stade BFM",
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQeWpGR0t5WlJWLVU3bjRLY1d0ZmdkYWEwaGRFV3dQTE9lQ1FhY3lHVzFsZWNmcXB2bFZTbFhPQkZwZk1yM3ZDMGVxZjZvaXlNUjB3czJxbVRPYllnTEVEV2dkZXJVMV9GM190UmY5VmxqRHp6QzVyTU01RnJScl9lem9zeGRkNVctclBhbTU1TFpRU0w3NTF3Z2gxSF9teERpbUF3WWtHYUZ2QXlYS0xHVUVCSS0wamhrWm52SkgzM0VUdGkzSksxQ3ltX1hjZ3lRTkpNRHhPUFVXTW55dmRza09RUDQ4YTVINU83Wm9MYnphb0ZhemtFczBkV2NFSnp1aTk5YTRnRTlYWVJM?oc=5",
@@ -2689,6 +2779,15 @@
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRnJnQ1VDX0NHWVBzRWpCNm1TVzlSNEtTbGhoRS1WZG1lNnE3Z0sxVHBkR3RtYVpsVjBNZ1lyMnQ0WlhtZ3VpQUdNQnRIdGhtVnJKVjdQVk4xamxWRGo1Qi03TkNuWHcxb3FHMGlGZE5NWmhVdlhkVHNQdGhLYlpxbVlLbFlRS0FlNjRqWXA5TzE2UldNbGdVSEozQVE3V2VYcmV4d0xaLVp4U1B0ZWYzVkgxbXF5OTJoRDExeFJ0bDV0MUpVeTVYSkk4ekNSdE5OVHRJeXRYbWllTFFFVG1KYzNfTnpsYzBfa19nNlhn?oc=5",
       "date": "2026-12-15T04:31:15+00:00",
       "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Ukraine: à Kiev, la promesse de gratuité des transports n'est pas encore tenue - RFI",
+      "summary": "Ukraine: à Kiev, la promesse de gratuité des transports n'est pas encore tenue RFI",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOal9weW1EV0U2VG5BN3hRYXFub2lPNTR6d2dITHh3dTV6R0ZOQ2Itd2Z0eEd6NDVFMFpiZjFhM3pHUVB0anM4RHk0WnNFWmJDdnphYlpJSDJBbWVGUlhZc3lFNE1OTXJqeEZOVHFXeTY3WXJVQXpncmg1cnl6T2h3OHU3c2Z3M2MyOGVlX1pCNEJrRFNYUFd6X2k0S3hQTTB4b1VaU0NoMU1DOWdJajlzaWFvd1N6VmhwTWROVDRqa0RUZw?oc=5",
+      "date": "2026-12-15T03:54:31+00:00",
+      "source": "rfi.fr (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
@@ -4115,8 +4214,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "L’avènement de la station de travail IA - LeMagIT",
-      "summary": "L’avènement de la station de travail IA LeMagIT",
+      "title": "L’avènement de la station de travail IA - Le Mag IT",
+      "summary": "L’avènement de la station de travail IA Le Mag IT",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5DUTl5YnNwRUhhVkxZMGVocjRKcU1xcWJ2aXNFa3NZVTBuQkRHZlc5TU1ldGhDM2NtLUVxZUV4d1Y5VUtTYklGZzRXX2lYdy1fTGhGb3pydUFUbFRjYTNhcEl4bmRFRmJGbkRHYWw4SVFpLUNacDFn?oc=5",
       "date": "2026-12-11T10:32:05+00:00",
       "source": "lemagit.fr (Google Actualités)",
@@ -4334,15 +4433,6 @@
       "title": "Bonnes pratiques pour générer des vidéos | Gemini platform - Google Cloud Documentation",
       "summary": "Bonnes pratiques pour générer des vidéos | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON1JHbTkxbjZucEhXWk8yUG56WHZnZ2Nwank4S3dubDJ0WFE3ckFLUWROYV9zYUk4MHJKYng5bEtScHVIYk1VdUlnc1FOOWlLQzJiT3pMNHFYVEhqRTZaY09jMDNDYTFvYWd5WHJyZnA2R1V2ZUNkZmx4b1lrWjJwU2RjYV8?oc=5",
-      "date": "2026-12-11T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Guide du développeur pour Gemini 3.8 Flash | Gemini platform - Google Cloud Documentation",
-      "summary": "Guide du développeur pour Gemini 3.8 Flash | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcVZaaTl5b1BHeG5MSDVwYk9hOXp6cjJtaEVURWtqUVpBZmZidnA2NHlpLXRXa1hKRmdwZ0M4U2dEWDV5TmpGcnFXSE5SWlpIaUNXTTZsdXVCWHE0RjI5czZIQ2JDbE12ajRoTmJyMS1DZDJMUXNJbXV3ZW5SMzdDV2MxRUZDSXVMRXc?oc=5",
       "date": "2026-12-11T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
@@ -5726,6 +5816,6 @@
       "priority": "Alerte officielle"
     }
   ],
-  "sources_ok": 39,
+  "sources_ok": 42,
   "sources_total": 43
 }
