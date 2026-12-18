@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T01:30:09.983915+00:00",
+  "updated": "2026-12-18T01:59:50.147780+00:00",
   "articles": [
     {
       "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
@@ -2684,6 +2684,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Modèles Claude d'Anthropic sur Google Cloud - Google Cloud Documentation",
+      "summary": "Modèles Claude d'Anthropic sur Google Cloud Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZTd0VE1QVS1xN2dMM2o2a1Ffb25BR0F5VnludkljWTViYU9xdDJLN3lNb0c3RFFvNkRPY0piTHNBUUtqRDZodVlvVm9mU1JVX1F1RjlzOG9GZEpWNG9UMnhpX29ZdGtKMzZaVV93VkZkdE5pVnZzTGxhVnRRaThKM2JUdHpOeHc?oc=5",
+      "date": "2026-12-15T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Un homme se suicide dans Paris après avoir tiré sur sa femme et sur une patrouille de police - Actu.fr",
       "summary": "Un homme se suicide dans Paris après avoir tiré sur sa femme et sur une patrouille de police Actu.fr",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTXhLMFkxQnZYaThmREpTTXhJVDNadWs5QTh1YlFUMVVULW1yU0lpejZpdHdVWTM0X3cxQlJQeExaSk4xWnY2Yy1JcTRIR1ZpNGJ1VEEzM1ZWYTEtZ2pLcWI5Z3RsS1pqY2pXS0liUW0xTTM5bUJmTFRTd2JvcXNqcDhTd0ZkcjZQMDZHV2xjcExVR185SE5lMWgxdlh4eVBMempNMWN5eS14UmdSemxEaVdJTlBHTGs0UFI1czlDNUZsMm5xV1FGcFJEWGlJQWN4akJTOHJQbE9BN25fYkExX0l3?oc=5",
@@ -5073,15 +5082,6 @@
       "summary": "Lister et compter les jetons | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOE5HekdYdFhWbmJvSjM0bTdxWW9YcWpNYkRxLVQzUDI5ZjFLdDUwRE5NekJRbWFHRnJXa2F6dEZGZW5tR0ZqOE0xNkwyWWo3WmdtbHhCUElWbTZmbVZLdlVGSmlsbUNSS05WVm0tNy1IdjBLSlhYb1dhTmJWMzEtNWxRN09ESUFyVEE?oc=5",
       "date": "2026-12-09T12:05:38+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Modèles Claude d'Anthropic sur Google Cloud - Google Cloud Documentation",
-      "summary": "Modèles Claude d'Anthropic sur Google Cloud Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZTd0VE1QVS1xN2dMM2o2a1Ffb25BR0F5VnludkljWTViYU9xdDJLN3lNb0c3RFFvNkRPY0piTHNBUUtqRDZodVlvVm9mU1JVX1F1RjlzOG9GZEpWNG9UMnhpX29ZdGtKMzZaVV93VkZkdE5pVnZzTGxhVnRRaThKM2JUdHpOeHc?oc=5",
-      "date": "2026-12-09T05:11:43+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
