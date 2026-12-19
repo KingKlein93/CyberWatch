@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T15:55:19.811864+00:00",
+  "updated": "2026-12-19T16:15:33.846534+00:00",
   "articles": [
     {
       "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
@@ -26,6 +26,15 @@
       "date": "2026-12-19T15:17:34+00:00",
       "source": "BleepingComputer",
       "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Ils ont disparu depuis plusieurs jours à Londres : la police britannique recherche huit adolescents tunisiens - Le Parisien",
+      "summary": "Ils ont disparu depuis plusieurs jours à Londres : la police britannique recherche huit adolescents tunisiens Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQMWlqWmxCaGJjVDVfaDdWVnJVN2kxRDM2MGw2VmdGX1hkelhFM1JWbjR1NTNtRzJXbHNVSDNCWlN5aDV3MTgwbmhFVU1MUGVDeHBpTlFDZUZYVnlkNHBHUnpoeU9lam5LUGh3M2d3WktiMkZLajc3ZU5DUV9BVlBEUjBETEJIUnM2V0hXRmJiSjBqSTY0V0w2QTlTTV9DVncweHhUVnVvelBiei1Xak1jNmdvUzhHc3ZMNmVuV0ZrRGRsbUVzeFJlSTRsN2pSZDRQbEJOazc0Q0hYOWRlYklqRTRhSTdjMHMtMXZsS0JDc1RCXzgyeFQ4ZTRsS242OTJzX3VlejJBbXhILWprRjlHdS1Yck5lUEE?oc=5",
+      "date": "2026-12-19T14:49:51+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -7127,6 +7136,15 @@
       "date": "2026-11-30T22:00:04+00:00",
       "source": "Unit 42",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Objet : Multiples vulnérabilités dans les produits VMware - cyber.gouv.fr",
+      "summary": "Objet : Multiples vulnérabilités dans les produits VMware cyber.gouv.fr",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10VElYRmMyQ2FpZnNQdWZFTW5fdEFMd0FOVmpvYlEzUVVpcVhDakNaaTY0dko3Q3FPU1NjRkk1ZUFlZnNsT3c3czhlVE9hTnJ4bXJVemo2YURMWHJJalZneUtnYw?oc=5",
+      "date": "2026-11-25T20:53:11+00:00",
+      "source": "cyber.gouv.fr (Google Actualités)",
+      "category": "Vulnérabilités",
       "priority": "À examiner"
     },
     {
