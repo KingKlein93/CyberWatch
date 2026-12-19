@@ -1,13 +1,148 @@
 {
-  "updated": "2026-12-19T10:45:58.153536+00:00",
+  "updated": "2026-12-19T15:44:39.493221+00:00",
   "articles": [
     {
-      "title": "Oleg Orlov, dissident en exil : « Bien qu’opposant à Poutine, en tant que citoyen russe, je porte une part de culpabilité dans la guerre atroce contre l’Ukraine » - Le Monde.fr",
-      "summary": "Oleg Orlov, dissident en exil : « Bien qu’opposant à Poutine, en tant que citoyen russe, je porte une part de culpabilité dans la guerre atroce contre l’Ukraine » Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPM3RfamJUSmRNMEtnREx5TU9GTElKdWhCZXd0cHYtMENqbHE5bXVlV2c1MTJpaGtpVlIyU19qcnFKQ2F4NzB0TEVkR0x4TlNvd3hHRjdZZGNUQ0twTC1JYWVXN2huZTdNOFpNaWhwOFFERkVwWlZ4VHBPYXVidkRrZlpCbjN2Q1JqbU9fb3BDR0EtTS1QZUpfblNHUzRvNVl3S2Z2UENEOWh2eF9EdFdnMWNrYVJETjllUWZ3TFZ5Xy1HLWhQVUI5SUM5WXFVR0txVnlpT2tlVnVYckRvVXlwUUg0WTMxUWk1SVgzUjhRNExSOUFfT2FRZThtODQ2cTRHTXZUbFhpemFzNURhZURBSFEyQ1diaHNtVnFkeG11ZkR1U0RrMjY5VjhMM3JuU2RTSGgzcGc2Z3BES25XQ3UxTm5rMDFORTBT?oc=5",
-      "date": "2026-12-19T10:13:29+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
+      "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+      "date": "2026-12-19T15:26:32+00:00",
+      "source": "BleepingComputer",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Mobilisation du 19 décembre à Paris: des tirs de gaz lacrymogène ont été utilisés par les forces de l'ordre pour disperser les cortèges - BFM",
+      "summary": "Mobilisation du 19 décembre à Paris: des tirs de gaz lacrymogène ont été utilisés par les forces de l'ordre pour disperser les cortèges BFM",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQek9kbGNqV1hrWkMweHFWOTBsTGM4MWdaUXQxUm9YOUdzckc4Zk9OeFR3NGNENHZXMk1CSG9GSVhkb01iMUtnb2NQNTFXRmQybVp4V3cwbV8xSnlObVp0aHNQUXk3QmZHVDNGWEY2WTBidEhwd2pZWE1JcEptU0FGbkt0NUU5eFRMOUVsSmIwLTEyWVBJZjBsQjdoU2NPN2pZWEt4S3R3LXVadjhQNGNxRF9zVHZDT0syVjl2cU5TaHlxcWE0cmdRbFJwaUtwc1haWkhaaG9CdmM4cXNEenJ1VjEzdnhYQ0wyRERKd2pySmFIeVlUZTRQemViYVNoWXJEdHRNeXVLX1ZvWUl3YlNzRldYXzZZckNJYlFTSkMySzlzNmsy?oc=5",
+      "date": "2026-12-19T15:25:51+00:00",
+      "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "date": "2026-12-19T15:17:34+00:00",
+      "source": "BleepingComputer",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Le point sur les rassemblements à Paris et en régions pour la mobilisation du 19 décembre - franceinfo",
+      "summary": "Le point sur les rassemblements à Paris et en régions pour la mobilisation du 19 décembre franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSkNUTEtTdF9odFAtWVlTR2ZYMFRBUlhWX3FiQk81UFliNG9qZlVSZVliRkIzQjktQkZYX1VISEhJdmdXaXhLNlZuRWFiZW5yY1E2Y0dmcnZJWk1Na0d5Z0FPLWRFZ19xX1RCN2hYUEdldVNmQ3BYU1FtMmdXRFJ5SlVPZUhTSXI3Q1BLeEJwSm1TMDQ3X1hfZm1PQ3hHVEo2R25BbkJFbFF6Y1NsLUZndmVXMGNWNEJNSF9sejFJTDhGVFQ5aHJlUFBBc082NWZMX1ZSRUU1bVAzaktndFgyNmxWZXpsZw?oc=5",
+      "date": "2026-12-19T14:46:04+00:00",
+      "source": "franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Manifestation du 19 décembre : plusieurs gares RER fermées ce samedi, « on s’en prend encore aux banlieusards - Le Parisien",
+      "summary": "Manifestation du 19 décembre : plusieurs gares RER fermées ce samedi, « on s’en prend encore aux banlieusards Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNZ0c4TGtLaE9DcUExZ2JBRDRKZ2xiU3hKd3dIN3hxdVBza2tHZHlXV0ltTktJRkRXd2pQX2xjbjFUYlhvU0xqbmMyQ2FWcWJZWnFsYU1GQ0V3QnZucjc5TEFNZnh1bTNPY1RIVnpDMFNyeG14NXpDWGJxeDd1azVvd0EzQWY3c1IteW4yMmtPRjNVWTA1Tmc4V3p3amtmTC1BRHhvNG82N19sRkxjaFlqdG5ZeVZEMzJ4THJmWDRSQkk0bHNwYXhXZkFhY1UxYkpiQXVrQ2NkVDg3WXFuSXhyM3R5SXRhVXd4ZlVWeHhUSFNVUEpfVS1XSlpWRDczaS1aZUJqM2UtaVB2a1JSMmRLWEZKU2kxMXFkNkZxOHNhQWdOekszNkhqVEZrRk43TTYzRVJrRXRJTQ?oc=5",
+      "date": "2026-12-19T14:25:25+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Violée à 18 ans dans une cité du Val-de-Marne, Milly obtient une troisième condamnation - Actu.fr",
+      "summary": "Violée à 18 ans dans une cité du Val-de-Marne, Milly obtient une troisième condamnation Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcy1LYzFmajMwUHFOeElGbmFXeVlyNGs0LWhaLUdRWV9WWUVKcnd4OVhBZ1RjOVpiQzE3V2FZNmRMcWtFWWNkR3NhQXMwak9DOHFBY0s0Qm9SNTY3c3kxbHBuVTJqRER2eHVsaGpRdThmMllFdHgwSkh3Y2puVTFJWEN3c1dha1lYTDctTFh1S3NmaVFCaU80RGxSNlJ0d0pVX3dNcGx5Q0JULWxLM0JhNmk3ZGdaYmRDRVIxYS1qTjRaNzlGVlQwbERvbk5EVXlwbTVFN2IwbTVKV3MwUG45Z0Q1WjdqOVJSMXlN?oc=5",
+      "date": "2026-12-19T13:58:02+00:00",
+      "source": "actu.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Leocare piraté : les données d’assurés dérobées",
+      "summary": "Leocare victime d'un piratage : données personnelles, IBAN et immatriculations dérobés. Cet article Leocare piraté : les données d’assurés dérobées est apparu en premier sur ZATAZ.COM .",
+      "url": "https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/",
+      "date": "2026-12-19T13:38:13+00:00",
+      "source": "ZATAZ",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Jacquie et Michel : deux fuites affichées !",
+      "summary": "Jacquie et Michel : deux fuites revendiquées, avec des risques de sextorsion. Cet article Jacquie et Michel : deux fuites affichées ! est apparu en premier sur ZATAZ.COM .",
+      "url": "https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/",
+      "date": "2026-12-19T13:05:38+00:00",
+      "source": "ZATAZ",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+      "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+      "date": "2026-12-19T12:58:06+00:00",
+      "source": "SecurityWeek",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Auchan et Waltio : la vengeance d’un pirate informatique",
+      "summary": "Pirate informatique : Auchan et Waltio voient leurs données ressurgir, sur fond de règlement de comptes. Cet article Auchan et Waltio : la vengeance d’un pirate informatique est apparu en premier sur ZATAZ.COM .",
+      "url": "https://www.zataz.com/pirate-informatique-waltio-auchan/",
+      "date": "2026-12-19T12:51:40+00:00",
+      "source": "ZATAZ",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Mobilisation du 19 décembre: un rassemblement sauvage dans les rues de Montmartre à Paris, une intervention policière est en cours - BFM",
+      "summary": "Mobilisation du 19 décembre: un rassemblement sauvage dans les rues de Montmartre à Paris, une intervention policière est en cours BFM",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOZGYxMW92ZUNJcTJLS21qQWlTMFdDU1Q2WlBRSW1WTS11eldBZzZfR1YtOFhiYzFGWnQyVjJoTjBhaGFFc1ZfSmFaeTNsYXlFT0lOZzhXY19qZm9rM19DMHFSY1Y4cVY0RXRDektYdk5KczRqV0Q3NkNUTkx0Z3RaR21PZUVfWUxITXExT1QzZEpwZEVvR2VnS2QzUkx0RG1kMVlSeTFhRHJYcWlFVzJvelhFaEpwQXVvS2FIZGlMV2FZdDZuM0dqVUtYamE0LTE1Ml9lR0hTc0RxZDhWSW16YVAzb2NfZGFpTEtaT2JYLWhXSHRJNmZzU2JhVnhOSkk5QjIycU12QlZDcXRrVmdmN2oyUVpPWVMwMDFTNg?oc=5",
+      "date": "2026-12-19T12:38:44+00:00",
+      "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Magic Box : quand les pirates jouent à la boîte mystère",
+      "summary": "Magic box : une boîte mystère cybercriminelle expose des données personnelles. Cet article Magic Box : quand les pirates jouent à la boîte mystère est apparu en premier sur ZATAZ.COM .",
+      "url": "https://www.zataz.com/magic-box-quand-les-pirates-jouent-a-la-boite-mystere/",
+      "date": "2026-12-19T12:29:11+00:00",
+      "source": "ZATAZ",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+      "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+      "date": "2026-12-19T12:24:27+00:00",
+      "source": "SecurityWeek",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Direct Manifestations du 19 décembre à Paris : 600 manifestants dans la capitale à 14 heures, selon le ministère de l'Intérieur - Actu.fr",
+      "summary": "Direct Manifestations du 19 décembre à Paris : 600 manifestants dans la capitale à 14 heures, selon le ministère de l'Intérieur Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNellZYWJvQ0EtWXhxOVc5b2prNjdDN00wTzdiSzlvMTFoZkZmblFNam1xd3VtNktvTTdUdmZub0Fqaklvc0hSclpfTllGMzF0TzJ6MWltZFotRFZhd01hU3d1UnpvdW9TTWkzYzBZUnpqWEcxQUNRQzhIR3BIbGpxRHJVRWJybmczX0QtbUg0MzAtcmsyZGVTdlh0MDZGaFRjRVhOdllQUTVKZGNfZWpiYWdRUXppaDJMWEtvT0pPSG5TT2x3VGx4U3loVXllYWhMb1NMVHB3SEVDeFFzWU1qZTFrQ1A1ZHN3UF9BVlBvN3ptaThabVVpcHh4NlBlUQ?oc=5",
+      "date": "2026-12-19T12:01:07+00:00",
+      "source": "actu.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Banque alimentaire : une fuite de données revendiquée",
+      "summary": "Une fuite présumée expose des données personnelles et sociales attribuées aux bénéficiaires de la Banque alimentaire. Cet article Banque alimentaire : une fuite de données revendiquée est apparu en premier sur ZATAZ.COM .",
+      "url": "https://www.zataz.com/banque-alimentaire-pirate/",
+      "date": "2026-12-19T11:42:24+00:00",
+      "source": "ZATAZ",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Manifestations : les réseaux sociaux sous surveillance",
+      "summary": "Manifestations du 19 décembre : comment le cyber-renseignement détecte les appels à la violence sur les réseaux sociaux. Cet article Manifestations : les réseaux sociaux sous surveillance est apparu en premier sur ZATAZ.COM .",
+      "url": "https://www.zataz.com/manifestations-les-reseaux-sociaux-sous-surveillance/",
+      "date": "2026-12-19T11:19:45+00:00",
+      "source": "ZATAZ",
+      "category": "Menaces",
       "priority": "À examiner"
     },
     {
@@ -17,6 +152,15 @@
       "date": "2026-12-19T10:13:12+00:00",
       "source": "actu.fr (Google Actualités)",
       "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Créer une voix personnalisée avec la conception vocale | Gemini platform - Google Cloud Documentation",
+      "summary": "Créer une voix personnalisée avec la conception vocale | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYVpkRHBNWWdCdWtSOVA3YUR2NjVqSUpVQlF5dmJMaDFpd2s0azdWckFwX3BabmhESDRqUlh2QzFoZWpvUERtVk5YeXE2SWJ4VnN2dnloc3g1bF9ybGF3TGk3R293a2praEJFa29DX3MtRUt5dDRaQkx0MW94MUhFRDRqYXlaeWwyQnNWdmlxdw?oc=5",
+      "date": "2026-12-19T09:41:47+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
       "priority": "À examiner"
     },
     {
@@ -254,6 +398,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "See all of Paco Cerda’s articles in Le Monde - Le Monde.fr",
+      "summary": "See all of Paco Cerda’s articles in Le Monde Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VTzhZNXdEb214Z3JuSTNlWjd2dG4xUEI5V0RVeFpIM0NKSXRDN1lndHFhVTBVdXUwaEdMbkJER25ZZE1iRFkyYlRrX09jVldpb3VuYzl5bllrYW9PZnc?oc=5",
+      "date": "2026-12-18T18:13:47+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Justice : Marie-Hélène Fabiani, la première femme corse élue bâtonnière du barreau de Paris - France 3 Régions",
       "summary": "Justice : Marie-Hélène Fabiani, la première femme corse élue bâtonnière du barreau de Paris France 3 Régions",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdEVXMlM2Y0lwRXJJNlhVOHg2Ui12ZmlLbnJoMV8tb2FlaUJRYTd4MVNKcV8yb1E0VER1b0xjY2lZWlBjbWJ1bXJFQVpiR0dSSUxyXzg2VFFydy1SOTIySDNvbERod292MGNTSlpxd25Qc2xTZ182dzdXc0pTNkxOcFI0UXh0bmdqNlBpSUZqZ29fX0Jja3VnQVRDTWQwRzJXRHZmbDV6Ynl1UnNQNGlha0VXRlUta3RDcE9HRnR4ZnlyUTZSNTd1OGxfVHpCWXQ3OEtxX2FvcXpKSU9ZOC14RXk1aEdNaWFBLXZ2UjlRdnZmNVpna2RNcHFB?oc=5",
@@ -323,6 +476,15 @@
       "date": "2026-12-18T17:03:23+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Oleg Orlov, dissident en exil : « Bien qu’opposant à Poutine, en tant que citoyen russe, je porte une part de culpabilité dans la guerre atroce contre l’Ukraine » - Le Monde.fr",
+      "summary": "Oleg Orlov, dissident en exil : « Bien qu’opposant à Poutine, en tant que citoyen russe, je porte une part de culpabilité dans la guerre atroce contre l’Ukraine » Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPM3RfamJUSmRNMEtnREx5TU9GTElKdWhCZXd0cHYtMENqbHE5bXVlV2c1MTJpaGtpVlIyU19qcnFKQ2F4NzB0TEVkR0x4TlNvd3hHRjdZZGNUQ0twTC1JYWVXN2huZTdNOFpNaWhwOFFERkVwWlZ4VHBPYXVidkRrZlpCbjN2Q1JqbU9fb3BDR0EtTS1QZUpfblNHUzRvNVl3S2Z2UENEOWh2eF9EdFdnMWNrYVJETjllUWZ3TFZ5Xy1HLWhQVUI5SUM5WXFVR0txVnlpT2tlVnVYckRvVXlwUUg0WTMxUWk1SVgzUjhRNExSOUFfT2FRZThtODQ2cTRHTXZUbFhpemFzNURhZURBSFEyQ1diaHNtVnFkeG11ZkR1U0RrMjY5VjhMM3JuU2RTSGgzcGc2Z3BES25XQ3UxTm5rMDFORTBT?oc=5",
+      "date": "2026-12-18T17:00:01+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -440,6 +602,15 @@
       "date": "2026-12-18T15:21:00+00:00",
       "source": "The Record",
       "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Périscolaire à Paris : \"Certains enfants attendent depuis 10 mois d'être auditionnés\" dénoncent des parents d’élèves rassemblés à Place d'Italie - France 3 Régions",
+      "summary": "Périscolaire à Paris : \"Certains enfants attendent depuis 10 mois d'être auditionnés\" dénoncent des parents d’élèves rassemblés à Place d'Italie France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPT1prRC16U2hJN1Y0Mm1MN1pLX01DejJrS243SkdwWE1aaVNIOFVETjZzVEhqSVJjMmVPSkhYek05R3RQd2Z4dndLTVVMYW4zNzdnTjdJY2NhV0RLUkVrU3lKSjd5VnRSemk3VjdSRXY2WHNRaVo2Ty14dnpIYlRYRjhZN0hRdFR4UEd0NEVrak5iOGs2a0I2ak9Na09Ja3B0eGQ4S2tER2o3b1JhTFFZcG5zMjFUZ3Q5VUp6d2phZEFHU1B1WWpCVDFXdmU1ZjV2YnROcTVKb0FrV2kwakJDS2NSOUhqbEp6aTFPVTZLaGpIVHNWWGlOM3QwelZZTzBzYVFjNjFSZlRGVXBmLUZ1Xy02MUs5NkYtc2YxRXRLbG9IejlTRUwwRU5JOUphSjRRWFdLY1JIY0RScG1UM1E?oc=5",
+      "date": "2026-12-18T15:11:59+00:00",
+      "source": "france3-regions.franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -821,8 +992,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Reporters - Malgré la guerre, l'Ukraine rave encore - France 24",
-      "summary": "Reporters - Malgré la guerre, l'Ukraine rave encore France 24",
+      "title": "Malgré la guerre, l'Ukraine rave encore - Reporters - France 24",
+      "summary": "Malgré la guerre, l'Ukraine rave encore - Reporters France 24",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMFNHQ2FnUzkxd2xQRG9ZTl9iUTRfNDNqU0I5US1nZ1R5VmxjWHRhcGdKUXJ2WEd1NERYSzVOeDBaZlBlUFFwOGVGWFItVFpXZ29ZVktzbkxQVXRzTkRJQTBWUTZzSlhEWXdBQ1JGbE5mWE94RVo1Tjg0UE5zWTl0LVVoLS1XTjFoZ0hXQm5NSEZOTXJJVFFQLXlwNFVaYnZHMDR4TDg5NkdIeEZxd29majlB?oc=5",
       "date": "2026-12-18T09:27:29+00:00",
       "source": "france24.com (Google Actualités)",
@@ -908,6 +1079,24 @@
       "date": "2026-12-18T08:13:51+00:00",
       "source": "BleepingComputer",
       "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Concevoir des requêtes de chat - Google Cloud Documentation",
+      "summary": "Concevoir des requêtes de chat Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSnVSZ3J2UFl2UkxFQ09QajdBa2VnejNzME9RWnhMWkRudGk4OV9UdHlMQjFOZ0NCU3o5TEhSUFFyTmMyOUlibllLYzNUX1N6NG9yTXc3eEx5MFZjTkpiNW5wcWFqeTYxeWVibmh6MFU5d3c5TndlM1NrMC1uNzFlVWNBVThKYVdlb1JWSg?oc=5",
+      "date": "2026-12-18T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Toute l’actualité en continu - Le Monde.fr",
+      "summary": "Toute l’actualité en continu Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DZUp4OHZkQndfLUdidTZVaHJObGhTWGo1MGVwUmpKa1E2NTFnb3c1VjZJYmYtbFVJeUcxWHE2bzZNUFVlc1JxZFFtZ3A1dEszSXF0Ri1RR1dLVjgtSnV4WnlR?oc=5",
+      "date": "2026-12-18T07:49:59+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -1889,6 +2078,15 @@
       "date": "2026-12-17T08:01:26+00:00",
       "source": "The Hacker News",
       "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Gestion des données - Le Mag IT",
+      "summary": "Gestion des données Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAyN0t5ei1iX1oxMVlBSFVsWUJEcFpUWnlfSzhYSU5mTG5EWkxIQTlkb2RFeXNGN0xfMGJhRlBVR2t4RFdkUE92VnhiVE5rNWpQUW9HT3psY1lzcnVnNjU1N0J3aw?oc=5",
+      "date": "2026-12-17T08:00:00+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
       "priority": "À examiner"
     },
     {
@@ -3858,7 +4056,7 @@
       "summary": "Passée par les crises des Gilets jaunes et du Covid à Paris : qui est Virginie Brunner, la nouvelle préfète de police déléguée des Bouches-du-Rhône France 3 Régions",
       "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOV2VibzNtc1RyUFlTck9iVVl6ZU9WY2hEbDJMc2xYMF9iUDdiNzI5cC1TZ0JwNy1feGVPNGctTHB5UnVwWEgycDZNYzJGa25veHp0ZzM1UW9PcDA3YUtvamdEV2dnWS1OVFJnamM0RW14UzN3MGVQdUhSejBDOUgxYVVKaHR2Q0NwOU83ak9WQWlZY0VFa05BSi1VVHAxTzIzUEFZTVBmMjNmUkx0ZmZTbUpwa3dsYjRsTXg2ZWVCbTdXaFJMZTVJa2plZElod0pXNV9YbnJqZGhjV0M1Q0lHSGRxeW1QTjE5NXJ6d0dDS2dSZ2JBeEVfbWs5b3R5TExiZUFUMTJrbHFUZHp5UjVPQ1hjdmhRQkxuS1VCa0ZUVjdZLUV1bTVMc3RGSWQxVlNGWWd4Uy1iU0k5X01BbzRTTmhDQ3NvZlAwY0ZvZDZHRmtFUWxub04yNXJHdjF4YlpmbGZTY1NoUFQ?oc=5",
       "date": "2026-12-15T10:23:35+00:00",
-      "source": "france3-regions.franceinfo.fr (Google Actualités)",
+      "source": "franceinfo.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -3872,8 +4070,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Policier blessé par balles à Paris : le tireur retrouvé mort dans son véhicule après avoir agressé sa compagne - Franceinfo",
-      "summary": "Policier blessé par balles à Paris : le tireur retrouvé mort dans son véhicule après avoir agressé sa compagne Franceinfo",
+      "title": "Policier blessé par balles à Paris : le tireur retrouvé mort dans son véhicule après avoir agressé sa compagne - franceinfo",
+      "summary": "Policier blessé par balles à Paris : le tireur retrouvé mort dans son véhicule après avoir agressé sa compagne franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUHhvR0RPa2w2Sm15R2RQY0lUNGd6Q1YzcERYem1kWWY1TjA3clotQmx2dUhNTTA0N04wSTdhVTdTazJOV1BlSEl4YWtFbGExV1BOQmotR21zUjZVejBvQ09DV0ZOb0ZlUXpic2NsbnBEN1haNXRsdDV6UzVEcl9FUkRqaUdkZi15bmh1Wm9scmxOOGg0MWNlQUpBeFVBb0FKWm5IYUJTTkZXZGF1NVQ0Ul9fSVYxcUVLeXFSWE43US00X0xUTUx0d1hhcFZlUHUwdXFVNVNjSlpPSDhlaU1vNnBzQVE5NHRSc3p0azdKU3RJdw?oc=5",
       "date": "2026-12-15T10:07:28+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -3994,15 +4192,6 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmphRE42anZnR2hlR19WVHdJYTNoWGV3Ym1GNld4eWVXbWpDcml6Q1JlbjBUTzBGSWFYUGJHS3VVYTd1QloyM28yN2F1a1VjTHl3ek9TeVlGSUVZcGJnT0FFaVdya0VyY0Q1MC1zemE3U3pBYzR2RUhxdjZOdlFzai1VaWxoS3JPQWFrZHc4aw?oc=5",
       "date": "2026-12-15T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Gestion des données - Le Mag IT",
-      "summary": "Gestion des données Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAyN0t5ei1iX1oxMVlBSFVsWUJEcFpUWnlfSzhYSU5mTG5EWkxIQTlkb2RFeXNGN0xfMGJhRlBVR2t4RFdkUE92VnhiVE5rNWpQUW9HT3psY1lzcnVnNjU1N0J3aw?oc=5",
-      "date": "2026-12-15T08:00:00+00:00",
-      "source": "lemagit.fr (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
     },
@@ -4196,8 +4385,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Un homme tire sur sa compagne puis sur des policiers en plein Paris avant de se suicider - Franceinfo",
-      "summary": "Un homme tire sur sa compagne puis sur des policiers en plein Paris avant de se suicider Franceinfo",
+      "title": "Un homme tire sur sa compagne puis sur des policiers en plein Paris avant de se suicider - franceinfo",
+      "summary": "Un homme tire sur sa compagne puis sur des policiers en plein Paris avant de se suicider franceinfo",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSzd3RjM3VnE1bkZuZ3FwaUtnQlEwM1VQRHZ0eVNCeUNrNmVjR21zRHR6T1FSb3BSckJrWGRSa1dLa1pxZ0RqcGJGY21BWndTVmtNVF9UTU5lay1iOXB6LVAzUEdYLUVtRlRKYmVrLU14LUc5NzJoZmc1QmNJV2EtUE8wdGtITVhPOEFsZVZycEpCaTlqR1NvdEVRRGdnRVFwU1ZMRUg2c3I2bXYtYmFmVVlac1lUWnRxX0pCcHdseVFlVV9UT0E?oc=5",
       "date": "2026-12-14T23:11:21+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -4340,8 +4529,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "INFO RADIO FRANCE. Pillages du 17 octobre à Paris : vaste coup de filet en cours, plusieurs suspects en garde à vue - Franceinfo",
-      "summary": "INFO RADIO FRANCE. Pillages du 17 octobre à Paris : vaste coup de filet en cours, plusieurs suspects en garde à vue Franceinfo",
+      "title": "INFO RADIO FRANCE. Pillages du 17 octobre à Paris : vaste coup de filet en cours, plusieurs suspects en garde à vue - franceinfo",
+      "summary": "INFO RADIO FRANCE. Pillages du 17 octobre à Paris : vaste coup de filet en cours, plusieurs suspects en garde à vue franceinfo",
       "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQTnRZXzlVSWw4SXJCTG1jWEwyV0dkd1lXY2V6RWl2bDdTMWtkbUI2TWg1R3AyTHpyRFNoS2Jfdl90c2ZBNURBdzNXclV5UG5YQkdXM0JvYjREZDNjY1d1Qkotbkw4WXh6SVg0dmpUd0Y3bUxCalZHT0xBMGxvVnpuZ0tQV0xjblJuZXRWVHA2OVZtM0xFSHdzQk1FRF9pR01qMnBkZmVJTFFuMVVBVUxtNHdTdEdiVDNjUTJwSWFaVThfVVlLYnVEYnJkZVR1UXNybzVvd0N2d04xM0ZmOXNrRjR4VWNfc0dfdlAtMk1Sa1FLZExnRDNDNXcxUGEzTGVwQmh2UzVOS3J3MlRKTzRud0w1cw?oc=5",
       "date": "2026-12-14T18:35:32+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -4610,8 +4799,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "L'Unef dénonce une \"répression organisée par la préfecture de police\", après l'interdiction de rassemblement devant 16 lycées parisiens - Franceinfo",
-      "summary": "L'Unef dénonce une \"répression organisée par la préfecture de police\", après l'interdiction de rassemblement devant 16 lycées parisiens Franceinfo",
+      "title": "L'Unef dénonce une \"répression organisée par la préfecture de police\", après l'interdiction de rassemblement devant 16 lycées parisiens - franceinfo",
+      "summary": "L'Unef dénonce une \"répression organisée par la préfecture de police\", après l'interdiction de rassemblement devant 16 lycées parisiens franceinfo",
       "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQN2libTE5WTlySS1HVTJ3ZVRQS1o4eHRyNFVvb0gxaEhRcHRVaF93R3NjcV9jYzBiZDkzcHY5RC1wLVVnOGRyLTYtRXA1dWtWQ1VwSEk2TVFwelVfbHhLclpYY1VkTGhkcDlaZk54VmQ2REJ6RnlWQ2RiNWw3Q2tNeFJWaEtFWGttRWhfd1E1VTRSYUhPVlIxa2VkZl9zZS1QakNEejd4T1ZZb3ZsdHpxNGxsVHVMTXJ6V3Y0Zld2dWJvcVJXV0JlNWZzODRLb1ppdS1oSkx5UzEtZXVrdU5uc0tmSUVhNDIybWdtT1VKRzN1VHM5TXFQMWFMSUN0eEhkZVB5SkNqRnppT1d1WkZkektjNF9fUkZzT0pfN05fR2xoeGp1T2NVLU9OYmRoNTlXdmc?oc=5",
       "date": "2026-12-14T11:25:38+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -5084,6 +5273,15 @@
       "date": "2026-12-13T04:47:35+00:00",
       "source": "rfi.fr (Google Actualités)",
       "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Bonnes pratiques pour la génération d'images avec Gemini - Google Cloud Documentation",
+      "summary": "Bonnes pratiques pour la génération d'images avec Gemini Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTkFVdkpHd1k2SW16dXZjb1FjV095UXprdUlpRkJUVDhvcUhXT0pTR0VVWEZCVUNNQ0lRVjF6WFRzX0l0T2JfdC1adEtkUnBXVDZqOWhIdzNTcnVfbzNvOHhnMDVZSVl6d2dEV3pzd1ZxUmpFY1dmbkhaZTFxVnZrMG1tQWxJUGotOEVveEI1eThYbFpoUVhUaHdNeVVobW5kT0VyWVBCTkNWNmdOM19Z?oc=5",
+      "date": "2026-12-12T22:24:32+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
       "priority": "À examiner"
     },
     {
@@ -5870,6 +6068,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Recommandations LoRA et QLoRA pour les LLM | Gemini platform - Google Cloud Documentation",
+      "summary": "Recommandations LoRA et QLoRA pour les LLM | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVkU5bGwxUFJtMzN0Q2VaMjFTRWg0MWhnREFuNkQwYzFTRDRWc2E1cmxCUzVnMVVOM0xhNXpnMDVDRTZYX0dhZWlTQ1E1ZGNqTDJEai1CaVNRMHhoLXAwWnFqTWp6dHVHRXd3MnJuTkFSNDM4QktucnNzZGJ2djZnMVpB?oc=5",
+      "date": "2026-12-11T05:47:09+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Bonnes pratiques pour générer des vidéos | Gemini platform - Google Cloud Documentation",
       "summary": "Bonnes pratiques pour générer des vidéos | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON1JHbTkxbjZucEhXWk8yUG56WHZnZ2Nwank4S3dubDJ0WFE3ckFLUWROYV9zYUk4MHJKYng5bEtScHVIYk1VdUlnc1FOOWlLQzJiT3pMNHFYVEhqRTZaY09jMDNDYTFvYWd5WHJyZnA2R1V2ZUNkZmx4b1lrWjJwU2RjYV8?oc=5",
@@ -6504,6 +6711,15 @@
       "summary": "Présentation de Gen AI Evaluation Service Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DZzhmQ2dWaklldUlUSWV3bldaTXVMZlJWU0hKMnlMS1RHXzluNHR3b3FIWC1VYnNxUU1FeHp1cHdTZmhRLWRla0oxNkhSLU5HekQzSkpCYzhhOTN5QjJuUGxuV1JqTTJNS2JtX0tUMzVrcXRzZEljbA?oc=5",
       "date": "2026-12-09T23:05:37+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Surveillance des utilisations abusives | Gemini platform - Google Cloud Documentation",
+      "summary": "Surveillance des utilisations abusives | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR2JWMzAweHd4eUFfQjItS055UW16YVh4bjN0cGc1QUhybjJaaTg2NXFSdTdvclR1RHR4V2RNMzgwRF9IYk5rUjRWREdkR0lFQlZsNVJhc2ZpWjE1eTNxQlNWdk9QbUk1eHBfNjB6dGRFbEZ5d3k0Q3FMcU5hV05ZUUpGSTdhellldlE?oc=5",
+      "date": "2026-12-09T21:52:25+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
