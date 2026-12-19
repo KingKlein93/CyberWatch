@@ -1,1 +1,0 @@
-window.CYBERWATCH_APP_ID = "13ee78cc-b78c-4b96-8fc7-0950998c6937";
