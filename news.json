@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-19T23:00:40.489349+00:00",
+  "updated": "2026-12-20T01:44:37.021479+00:00",
   "articles": [
+    {
+      "title": "Le Monde - World news, culture and opinion from the unique perspective of the leading French newspaper - Le Monde.fr",
+      "summary": "Le Monde - World news, culture and opinion from the unique perspective of the leading French newspaper Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3VHU4YjB5b19iSGVkcEJ1LTVIUFpEZFVVbGdMT2tPNGlBZzZoaVBPYVdFRGl2bzg0cWVNNUFrc2hzSURXa0F1VUZjX0VQQWdlTDF6NW4tdERBQzMwb0hsZXhnQm1iZw?oc=5",
+      "date": "2026-12-20T00:13:21+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
     {
       "title": "Ukraine: soupçonnée de braconnage, une influenceuse chasse française visée par une enquête après la mort d'un cerf - RFI",
       "summary": "Ukraine: soupçonnée de braconnage, une influenceuse chasse française visée par une enquête après la mort d'un cerf RFI",
@@ -8,6 +17,15 @@
       "date": "2026-12-19T22:26:45+00:00",
       "source": "rfi.fr (Google Actualités)",
       "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "\"Je crois qu'on a été invisibles\" : à Paris, une capitale verrouillée par les forces de l'ordre et une mobilisation en berne - franceinfo",
+      "summary": "\"Je crois qu'on a été invisibles\" : à Paris, une capitale verrouillée par les forces de l'ordre et une mobilisation en berne franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNaGhVVVREVjQ3MEdiRFRCOXlsQkNvLS12SjVOXzhOM3FvdmVuV0xHLXpEcHJ6RmlLRXdrZkNjb3lQaWZxLU5oOExOSDJyRWF3UnYyZzdVVUxoU2x1QmNMcnE4QzFva0FTamt2X3Q4a1FOdk40NXYzdWQ3TEdnSG9XNHZaTHJXSTNCOWdNakZPSi13c2ZFM295V0FJRkNERGl3QTcxT3FycnhMTTBidWNoak9jbVZLaFczUC01cUp5U1FSMk1NMWc3a0NObWg1LXhIMnhOaXM2aEpDNjNqUG1iWklpRV9hRkp4WXJrdFc3bUJ6QWhpRVc1N25oLVhRSWpSbTZLdUhxaE13eVBsMEE?oc=5",
+      "date": "2026-12-19T18:35:29+00:00",
+      "source": "franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -35,15 +53,6 @@
       "date": "2026-12-19T16:40:16+00:00",
       "source": "bfmtv.com (Google Actualités)",
       "category": "Police Paris",
-      "priority": "À examiner"
-    },
-    {
-      "title": "La Roumanie accuse la Russie d’attaques de drones en mer Noire, l’UE condamne « ces actions irresponsables » - Le Monde.fr",
-      "summary": "La Roumanie accuse la Russie d’attaques de drones en mer Noire, l’UE condamne « ces actions irresponsables » Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOVk5OLUlsOTB4X1YtN3JkRjYwODl1QmZKYkZnZHlnT056eEdJRlBXcVl6cm1qMTZnUmd1enc4N1FkMVVBQ3BzTWZIVGpjUzlkS1JFdEVHcjFUdC1LZHZ3YTNZYkNlOUR1dDRzZERabFk1aENtRm5yd2tQenZnR2tUazlqRjFvWjBCOTB4MkNxaVVHZWJEbFY0b04zVG5oWWhCWmRNRGJwOWR2N3d1Wjl1cmwzd3dIY2JfX3A1ZFpjOTVNQUhPSUIwSzRCSE9yTzBpVElHOW1aX2hWX1pkV1VxYk9kSTQxeWZkbHM3R1V0THFhdVMzSTYxb2xPV0puWG1KVTNadVUtS1c?oc=5",
-      "date": "2026-12-19T16:39:46+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -350,6 +359,15 @@
       "date": "2026-12-19T06:49:06+00:00",
       "source": "The Hacker News",
       "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "La Roumanie accuse la Russie d’attaques de drones en mer Noire, l’UE condamne « ces actions irresponsables » - Le Monde.fr",
+      "summary": "La Roumanie accuse la Russie d’attaques de drones en mer Noire, l’UE condamne « ces actions irresponsables » Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOVk5OLUlsOTB4X1YtN3JkRjYwODl1QmZKYkZnZHlnT056eEdJRlBXcVl6cm1qMTZnUmd1enc4N1FkMVVBQ3BzTWZIVGpjUzlkS1JFdEVHcjFUdC1LZHZ3YTNZYkNlOUR1dDRzZERabFk1aENtRm5yd2tQenZnR2tUazlqRjFvWjBCOTB4MkNxaVVHZWJEbFY0b04zVG5oWWhCWmRNRGJwOWR2N3d1Wjl1cmwzd3dIY2JfX3A1ZFpjOTVNQUhPSUIwSzRCSE9yTzBpVElHOW1aX2hWX1pkV1VxYk9kSTQxeWZkbHM3R1V0THFhdVMzSTYxb2xPV0puWG1KVTNadVUtS1c?oc=5",
+      "date": "2026-12-19T01:40:48+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -1100,8 +1118,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Malgré la guerre, l'Ukraine rave encore - Reporters - France 24",
-      "summary": "Malgré la guerre, l'Ukraine rave encore - Reporters France 24",
+      "title": "Reporters - Malgré la guerre, l'Ukraine rave encore - France 24",
+      "summary": "Reporters - Malgré la guerre, l'Ukraine rave encore France 24",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMFNHQ2FnUzkxd2xQRG9ZTl9iUTRfNDNqU0I5US1nZ1R5VmxjWHRhcGdKUXJ2WEd1NERYSzVOeDBaZlBlUFFwOGVGWFItVFpXZ29ZVktzbkxQVXRzTkRJQTBWUTZzSlhEWXdBQ1JGbE5mWE94RVo1Tjg0UE5zWTl0LVVoLS1XTjFoZ0hXQm5NSEZOTXJJVFFQLXlwNFVaYnZHMDR4TDg5NkdIeEZxd29majlB?oc=5",
       "date": "2026-12-18T09:27:29+00:00",
       "source": "france24.com (Google Actualités)",
@@ -2783,8 +2801,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "\"Dès qu'il y a une manif, tout est bouclé, donc on ne bosse pas\" : à Paris, les commerçants redoutent la journée du 19 décembre - Franceinfo",
-      "summary": "\"Dès qu'il y a une manif, tout est bouclé, donc on ne bosse pas\" : à Paris, les commerçants redoutent la journée du 19 décembre Franceinfo",
+      "title": "\"Dès qu'il y a une manif, tout est bouclé, donc on ne bosse pas\" : à Paris, les commerçants redoutent la journée du 19 décembre - franceinfo",
+      "summary": "\"Dès qu'il y a une manif, tout est bouclé, donc on ne bosse pas\" : à Paris, les commerçants redoutent la journée du 19 décembre franceinfo",
       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQRlF6b083UlViUDJRUEJNcm00Y0xLT2MtVUJmUUtJZ3pYMVpCTWg2b2ZFbGZMMVkyWXlSakxvRkJHYldZWnpDYUZKT1NCaURvRjJsdlBVMHhORzdlYW13dDZLczNWOXVmY3JSNTNUaGFYUzBnYU84THU1ZFF1YmNoWWdNdmRjRmgzUUtiWTQtd3lmSjFQNVZoTjFWbWt4NzNsTjkxQW9LdEdmV3BqTlNSZFRUXzk1M2VSYjJSWDUtTE1XdGZTTUN6ZGFXdDFMUmQ1Zkd3cFZRaHJCVXBvUkhnRGhSdFVGWnM4eFV3eDc0REZRZmxFbDdOMU5Ucm43QlB3LXdSZmVhb3ZhcWxyT2ZPSDNnSVhXd3ZnNTU3cQ?oc=5",
       "date": "2026-12-16T13:27:50+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -3346,6 +3364,15 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rUS1EMDdlQkcyMmIwSDZESDdqamFTZDJGdThCTmFmZFpwUlpNSnVTckZnd3R2UURGemNmdnVHWlcwcnlqUzBGOEk4WUQwVGdIem1ZMQ?oc=5",
       "date": "2026-12-16T08:00:00+00:00",
       "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Inférence par lot avec Gemini - Google Cloud Documentation",
+      "summary": "Inférence par lot avec Gemini Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTXZUNlo3ZjQ5eXU1VTRxdzF4eDNNdDhVYS03OVFmcUxwUU1hVmc5NDZrUDhSSkZGVkRfekI2ajVHWC1ZdU5jUzBMeEtMZURIZVBqY20wR3UzVE52SUc2VEZwNjYxaE1hRWM5djByd1hTSk8tUTF2SC1YY2xNbDNhMjIwT05uMmppZ1Z3cHFWTzM3TlRHLWVVcmhR?oc=5",
+      "date": "2026-12-16T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
     },
@@ -4358,6 +4385,24 @@
       "priority": "À examiner"
     },
     {
+      "title": "Recherche sur le Web avec les modèles Anthropic Claude - Google Cloud Documentation",
+      "summary": "Recherche sur le Web avec les modèles Anthropic Claude Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdFJHT0YycU1HU2haTDN5d2U1YTJDMmlPbkhDYlVTYXZqTThhZlIzNlBCVzRNdWN0R2pvbVJaMTBtaWJNTTg5ZEFhTE1VLWRaQ25YRXRhWnhaV3RSTy1QbVc0dU03MDRRMjNuZzdMcXBMZXhvZlNwVHNkbmpPdzdKX2hycWl0RDROOHRxVkZuNGNtSGJ3UUE?oc=5",
+      "date": "2026-12-15T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Base de données - Le Mag IT",
+      "summary": "Base de données Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yNFBqNXJnY2VOdzJOLUNhX2NDQTEybzFZVVhaajNMcjdfZnZuVzljZ2t5dENhZVcxeXoxenYzOGF6X2R1TzgtS0ptWU41MEFpdHItUHpnTE9VdmF5bkE?oc=5",
+      "date": "2026-12-15T08:00:00+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Tester les valeurs de paramètres - Google Cloud Documentation",
       "summary": "Tester les valeurs de paramètres Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdlFKZVpubVFGSTA3STFPV0htMld1eFljT3ZEVEhvaG9IYk4weUtkWFp4anV6TURDZW1NdFJ6NUN3Y0sxdWhDc1FVQWJERGV6STNHSXhiWDVUWmFaVUZRSUNFYlJXOUV2bUFaSUtCSGlvZWZ3QVY5aHZsMWlsZ3I0TE5HSTFmVFpfVl9vaWZyTU1pdkRI?oc=5",
@@ -4520,8 +4565,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Un homme tire sur sa compagne puis sur des policiers en plein Paris avant de se suicider - Franceinfo",
-      "summary": "Un homme tire sur sa compagne puis sur des policiers en plein Paris avant de se suicider Franceinfo",
+      "title": "Un homme tire sur sa compagne puis sur des policiers en plein Paris avant de se suicider - franceinfo",
+      "summary": "Un homme tire sur sa compagne puis sur des policiers en plein Paris avant de se suicider franceinfo",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSzd3RjM3VnE1bkZuZ3FwaUtnQlEwM1VQRHZ0eVNCeUNrNmVjR21zRHR6T1FSb3BSckJrWGRSa1dLa1pxZ0RqcGJGY21BWndTVmtNVF9UTU5lay1iOXB6LVAzUEdYLUVtRlRKYmVrLU14LUc5NzJoZmc1QmNJV2EtUE8wdGtITVhPOEFsZVZycEpCaTlqR1NvdEVRRGdnRVFwU1ZMRUg2c3I2bXYtYmFmVVlac1lUWnRxX0pCcHdseVFlVV9UT0E?oc=5",
       "date": "2026-12-14T23:11:21+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -4934,8 +4979,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "L'Unef dénonce une \"répression organisée par la préfecture de police\", après l'interdiction de rassemblement devant 16 lycées parisiens - Franceinfo",
-      "summary": "L'Unef dénonce une \"répression organisée par la préfecture de police\", après l'interdiction de rassemblement devant 16 lycées parisiens Franceinfo",
+      "title": "L'Unef dénonce une \"répression organisée par la préfecture de police\", après l'interdiction de rassemblement devant 16 lycées parisiens - franceinfo",
+      "summary": "L'Unef dénonce une \"répression organisée par la préfecture de police\", après l'interdiction de rassemblement devant 16 lycées parisiens franceinfo",
       "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQN2libTE5WTlySS1HVTJ3ZVRQS1o4eHRyNFVvb0gxaEhRcHRVaF93R3NjcV9jYzBiZDkzcHY5RC1wLVVnOGRyLTYtRXA1dWtWQ1VwSEk2TVFwelVfbHhLclpYY1VkTGhkcDlaZk54VmQ2REJ6RnlWQ2RiNWw3Q2tNeFJWaEtFWGttRWhfd1E1VTRSYUhPVlIxa2VkZl9zZS1QakNEejd4T1ZZb3ZsdHpxNGxsVHVMTXJ6V3Y0Zld2dWJvcVJXV0JlNWZzODRLb1ppdS1oSkx5UzEtZXVrdU5uc0tmSUVhNDIybWdtT1VKRzN1VHM5TXFQMWFMSUN0eEhkZVB5SkNqRnppT1d1WkZkektjNF9fUkZzT0pfN05fR2xoeGp1T2NVLU9OYmRoNTlXdmc?oc=5",
       "date": "2026-12-14T11:25:38+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -5987,15 +6032,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Inférence par lot avec Gemini - Google Cloud Documentation",
-      "summary": "Inférence par lot avec Gemini Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTXZUNlo3ZjQ5eXU1VTRxdzF4eDNNdDhVYS03OVFmcUxwUU1hVmc5NDZrUDhSSkZGVkRfekI2ajVHWC1ZdU5jUzBMeEtMZURIZVBqY20wR3UzVE52SUc2VEZwNjYxaE1hRWM5djByd1hTSk8tUTF2SC1YY2xNbDNhMjIwT05uMmppZ1Z3cHFWTzM3TlRHLWVVcmhR?oc=5",
-      "date": "2026-12-11T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Ancrage avec la recherche Web parallèle - Google Cloud Documentation",
       "summary": "Ancrage avec la recherche Web parallèle Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQai1KQkhSMkhHb241U0NPUUdDdVVxcEhlbnNRWWRKcjZMenJHTnFyS3JSYW1lM2xTdk5iWms4QjZBazgta0Y4MWdVUVBOeGFhNTM4SzAtc2tnR3l5OG9Oa0ZBRG1qUjl1bm5xRjAwcDg4b241blVwU1FFZ3k2S3ZmbWxEMkZTRWZNMmhKUExGSE1ZUTQwbl8waDhDTGVSRmM?oc=5",
@@ -6856,15 +6892,6 @@
       "url": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/",
       "date": "2026-12-09T17:40:58+00:00",
       "source": "Unit 42",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Recherche sur le Web avec les modèles Anthropic Claude - Google Cloud Documentation",
-      "summary": "Recherche sur le Web avec les modèles Anthropic Claude Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdFJHT0YycU1HU2haTDN5d2U1YTJDMmlPbkhDYlVTYXZqTThhZlIzNlBCVzRNdWN0R2pvbVJaMTBtaWJNTTg5ZEFhTE1VLWRaQ25YRXRhWnhaV3RSTy1QbVc0dU03MDRRMjNuZzdMcXBMZXhvZlNwVHNkbmpPdzdKX2hycWl0RDROOHRxVkZuNGNtSGJ3UUE?oc=5",
-      "date": "2026-12-09T16:05:49+00:00",
-      "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
     },
