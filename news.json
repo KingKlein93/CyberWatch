@@ -1,6 +1,105 @@
 {
-  "updated": "2026-12-20T08:08:47.385088+00:00",
+  "updated": "2026-12-20T14:32:43.084882+00:00",
   "articles": [
+    {
+      "title": "Guerre en Ukraine : « L’objectif de Vladimir Poutine est de faire entériner le principe qu’un Etat peut obtenir, par la seule force, une modification officielle des frontières » - Le Monde.fr",
+      "summary": "Guerre en Ukraine : « L’objectif de Vladimir Poutine est de faire entériner le principe qu’un Etat peut obtenir, par la seule force, une modification officielle des frontières » Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQd0VkaWJoYzNYZlEtVnMybHZMdlFQQmVUd0tIS0I3TFZ5dmNxdFc1QWEtbWtJcG50SENtNElzWFRZV3BEUzF5N0hIdXVmOHlqNWVLUlM4blpmT0JYNUdqemNVYXdnd1ZYV3c4aDgxX05Eb2cwWm5ZOE91Mm9TcEhVQnJXTXBLR3BvcjZVZjZ5OXNlOEQ4SWJ3X0xLUXE4dUY1anFsaWpZTndubzBoMDZ3Zk1SWHhkcVJ6eHpQajNYdTZxcFhCWF9rUzNacHN3bnNKU0xYanZlVFdkd3gtbzk1eVBZcmgzQzh1Z21DVWFnTGQ3WXZONDF2ZThuaWMwVENwOUQzMTkzZjNHTnJCVmdnUl9rclRoTXVmeVlCMUlxQWNWWlU3ck9fZDNwU3FvSExlQnNBRm02QTFzWkE2YjM5YVF1b3dDZDMyS3Boa3ZZNE5CWHFhanc?oc=5",
+      "date": "2026-12-20T13:00:12+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Manifestations : la CRS 8, spécialisée dans les violences urbaines, déployée à Paris - 20 Minutes",
+      "summary": "Manifestations : la CRS 8, spécialisée dans les violences urbaines, déployée à Paris 20 Minutes",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVHNCZklCMEhzeVhKem1TdjBxeDBCcm5jZmdhUFRNOGQ2VmF5WktGSHpjbnEtTjRwWThTbVVJb0tSTExrOUF1S1dMMHVESmtsS2twemhUd2RVcVB6blFZS0g2eVNQNkhKUG12cVNOYjNna1J1VC1YVXUxMWFYZEN5TDl1ak9Wd25YZ0xWX1pDRGt0Y1d3LTZnd3J3TWt5bE5sUEZjcnByWkJVdUxwbnFVaGpNdm9ISlRSTmUzTGVR?oc=5",
+      "date": "2026-12-20T12:46:00+00:00",
+      "source": "20minutes.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "date": "2026-12-20T11:00:00+00:00",
+      "source": "SecurityWeek",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "INFO BFMTV : La CRS 8 déployée aux Halles à Paris ce dimanche pour prévenir les pillages - BFM",
+      "summary": "INFO BFMTV : La CRS 8 déployée aux Halles à Paris ce dimanche pour prévenir les pillages BFM",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdGJWcm1nZnZWTHFMb1F4X2JNVzhhZjJUZ09EelR1TUpiMExQZERPRnBIbHlhRXNoZmFMTW5RU2pydUNsNnYxSXZ1Ry1USVNLR29uX25DWVpWSlVlVjBkZnF5Q0djSHdXalgtX09qOTN6akUzZkVOZGxUT0RYeEIzUG9YNGVoMHFyMHEydkdWOGNxOG5fNTZIWXQ0QmVmOWtnbmtkb2hDOGN5aGxNSWFIN3hMUzVXQ3dWZlJiVVFXTk9CNUw3VnpWN2xuZFl4WURTWGNpZWxrUWdlV0xZelZITGZ3Mkg?oc=5",
+      "date": "2026-12-20T10:59:35+00:00",
+      "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "INFO BFMTV : La CRS 8 déployée aux Halles à Paris ce dimanche à 14h pour prévenir les risques de pillages - BFM",
+      "summary": "INFO BFMTV : La CRS 8 déployée aux Halles à Paris ce dimanche à 14h pour prévenir les risques de pillages BFM",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQd2M2c2RpbUpBM2RhSnF6U3VNVV9la1dyeEdFZWpicEhCTlRuSFo5VmlVZFJhN1VsVUtJdkhJampIVkRQNE1mZ2VWaDVJamk1U1JHTTE1bUZvbTQ4SzFreUVYSXFkS2pKb0R3NVRnSnFaWk45dHptYUtBcFc3WGtzZGNEVmtkSXBaaW4tWGt6ekljU3VHVlNUOTY5dTBwRDQ5TzdSMVdYSlRIYW5BcDgwTjJrOWhjR0FpXzJhYWowMTlxUHVvLVd6SEVVNVpTSTN5ZGVPalZTZzRnNl8zNWFldWNsd0hIRFZaNzJfV2VZSWRIWUJGbFFXbTM2VQ?oc=5",
+      "date": "2026-12-20T10:34:56+00:00",
+      "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "INFO BFMTV. La CRS 8 déployée aux Halles à Paris ce dimanche pour prévenir les risques de pillages - BFM",
+      "summary": "INFO BFMTV. La CRS 8 déployée aux Halles à Paris ce dimanche pour prévenir les risques de pillages BFM",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOY1g0ZU96NHlYNm95aDFXX0VRbUhIelBwV2xmb0Y3a01yZ3ZFQ1pwWTFzWUtyYk5HQmpHVWVQdGtGODlXVHI2Z1BNbElPRUlZN2MtWkJpLVJmaXBoWG4ycXBnR3hJQ1ZIdnlZQ1d3RkxrWEZEeU9ROEtNbFMtN2NRUnFaak9nYUs4TFlhQlEzMUYtVGtpV3hhdFkxN3A2c0lWYXVqeWpQNkNfelljOV9PcVp4T0N3Sl9GeEo4eXBFQ3dtYTBsazNzZmdyNUVFV0RSMkFncXRZTklpT0FVemJvMXFjWHludjFGZWVj?oc=5",
+      "date": "2026-12-20T10:24:53+00:00",
+      "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Le pont de Crimée de nouveau attaqué par l'Ukraine, selon un responsable russe - France 24",
+      "summary": "Le pont de Crimée de nouveau attaqué par l'Ukraine, selon un responsable russe France 24",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYjFqYmw1VFhNZmxqcjRvcmF3QmNiMnM3aGE3WGoxSUVha3BnbXRoY1BhQ2gyY2xxQVZBMXNpMVoyY1lMWFRSbnl2TVJHNVVjbjctUzJ2WS1leTNiMjdpZV9nQ2VJZV8xX0tqaG45UTlOVTF2N080RVNXN1FnMkp4V05TYXdfcGlQRGFsekVaVWNad2lKVGN6WWtvTDEtZUlpZWU4LXZRVzU3RmRmVE5CY1JXWXFQZkUxcGlUbExrd1VJY044aWNzMkl3alh0d2pXbzBuODROZw?oc=5",
+      "date": "2026-12-20T09:35:46+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Faux iPhone 18 Pro Max : attention à l’arnaque",
+      "summary": "ZATAZ détecte des ventes de faux iPhone 18 Pro Max. Découvrez les dangers et les recours possibles. Cet article Faux iPhone 18 Pro Max : attention à l’arnaque est apparu en premier sur ZATAZ.COM .",
+      "url": "https://www.zataz.com/faux-iphone-18-pro-max-attention-a-larnaque/",
+      "date": "2026-12-20T09:28:51+00:00",
+      "source": "ZATAZ",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Toyota France : 15 000 données B2B revendiquées par un pirate",
+      "summary": "Toyota France visé par une revendication de fuite de 15 000 données personnelles, commerciales et transactionnelles. Cet article Toyota France : 15 000 données B2B revendiquées par un pirate est apparu en premier sur ZATAZ.COM .",
+      "url": "https://www.zataz.com/toyota-france-15-000-donnees-b2b-revendiquees-par-un-pirate/",
+      "date": "2026-12-20T09:19:00+00:00",
+      "source": "ZATAZ",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Leboncoin : pourquoi changer votre mot de passe ?",
+      "summary": "ZATAZ découvre une annonce cybercriminelle ciblant les utilisateurs de Leboncoin. Voici comment sécuriser votre compte. Cet article Leboncoin : pourquoi changer votre mot de passe ? est apparu en premier sur ZATAZ.COM .",
+      "url": "https://www.zataz.com/leboncoin-pourquoi-changer-votre-mot-de-passe/",
+      "date": "2026-12-20T09:17:55+00:00",
+      "source": "ZATAZ",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Fuites de données : la NBA et la LNB dans le viseur",
+      "summary": "NBA et LNB : des pirates revendiquent des documents confidentiels du basketball professionnel. Cet article Fuites de données : la NBA et la LNB dans le viseur est apparu en premier sur ZATAZ.COM .",
+      "url": "https://www.zataz.com/fuites-de-donnees-la-nba-et-la-lnb-dans-le-viseur/",
+      "date": "2026-12-20T08:54:02+00:00",
+      "source": "ZATAZ",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
     {
       "title": "Le pont de Crimée de nouveau attaqué par l'Ukraine, le trafic suspendu - RFI",
       "summary": "Le pont de Crimée de nouveau attaqué par l'Ukraine, le trafic suspendu RFI",
@@ -56,6 +155,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Les renseignements américains attribuent aux services secrets russes les explosions meurtrières dans une usine serbe, selon le « New York Times » - Le Monde.fr",
+      "summary": "Les renseignements américains attribuent aux services secrets russes les explosions meurtrières dans une usine serbe, selon le « New York Times » Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQOEVXZnFCQWttcVdjOGhfLVdiZy03em40U1NxaDVtVU1sdVN6ODRaRklUVmlPVkJoSnNBY3VOMWN2bE8yUGJJeDM2WXV0eDFKRzRuaXNGNDFXTk1GTmpOYl8zQmNmNEsyNlJ5ZkxyRXUtUHdhMkRlcXUtZ3d0TTV1M1FLckQ1dzNoTG1UdWcxYnE3TmFLUnVud2NBYUZsWVYwcm01aVV0NmZrTDdYcHZkNExuc3ZfTDVjRFppbmtSX2trSDdCS1BxeGliVEZpXzZneTFDbnh3S05Cd1RaUlpVeXZMdC1HM0JoREptaU1QMFBBOEFaTGtRUEhGWUxVRGVPbXhnTlRQSnRqYVNDVDVIUjRPSTRKeGZ6eVVhOGRSSzBmaDRLTGxCWndjSnFGWl9ZZjdWZy0xdmMtdw?oc=5",
+      "date": "2026-12-19T19:50:47+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Plastiques du Val de Loire SA (ALPVL.PA) | Stock Price & Latest News - Reuters",
       "summary": "Plastiques du Val de Loire SA (ALPVL.PA) | Stock Price & Latest News Reuters",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VVXNlVHRtcTFPa1N3d3RZT2g3SEFPelRybGNlWDJzSzM4NDFrbkFpc212YlBDVWhMdzdEUThjRTZmOVh3S3p4RHFndlU0SGR3U2pfY2NWbl9lMWtIcHc3N3VSZElhdjRHUU9KcHhR?oc=5",
@@ -65,8 +173,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "\"Je crois qu'on a été invisibles\" : à Paris, une capitale verrouillée par les forces de l'ordre et une mobilisation en berne - Franceinfo",
-      "summary": "\"Je crois qu'on a été invisibles\" : à Paris, une capitale verrouillée par les forces de l'ordre et une mobilisation en berne Franceinfo",
+      "title": "\"Je crois qu'on a été invisibles\" : à Paris, une capitale verrouillée par les forces de l'ordre et une mobilisation en berne - franceinfo",
+      "summary": "\"Je crois qu'on a été invisibles\" : à Paris, une capitale verrouillée par les forces de l'ordre et une mobilisation en berne franceinfo",
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNaGhVVVREVjQ3MEdiRFRCOXlsQkNvLS12SjVOXzhOM3FvdmVuV0xHLXpEcHJ6RmlLRXdrZkNjb3lQaWZxLU5oOExOSDJyRWF3UnYyZzdVVUxoU2x1QmNMcnE4QzFva0FTamt2X3Q4a1FOdk40NXYzdWQ3TEdnSG9XNHZaTHJXSTNCOWdNakZPSi13c2ZFM295V0FJRkNERGl3QTcxT3FycnhMTTBidWNoak9jbVZLaFczUC01cUp5U1FSMk1NMWc3a0NObWg1LXhIMnhOaXM2aEpDNjNqUG1iWklpRV9hRkp4WXJrdFc3bUJ6QWhpRVc1N25oLVhRSWpSbTZLdUhxaE13eVBsMEE?oc=5",
       "date": "2026-12-19T18:35:29+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -116,6 +224,15 @@
       "date": "2026-12-19T16:40:16+00:00",
       "source": "bfmtv.com (Google Actualités)",
       "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "La Roumanie accuse la Russie d’attaques de drones en mer Noire, l’UE condamne « ces actions irresponsables » - Le Monde.fr",
+      "summary": "La Roumanie accuse la Russie d’attaques de drones en mer Noire, l’UE condamne « ces actions irresponsables » Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOVk5OLUlsOTB4X1YtN3JkRjYwODl1QmZKYkZnZHlnT056eEdJRlBXcVl6cm1qMTZnUmd1enc4N1FkMVVBQ3BzTWZIVGpjUzlkS1JFdEVHcjFUdC1LZHZ3YTNZYkNlOUR1dDRzZERabFk1aENtRm5yd2tQenZnR2tUazlqRjFvWjBCOTB4MkNxaVVHZWJEbFY0b04zVG5oWWhCWmRNRGJwOWR2N3d1Wjl1cmwzd3dIY2JfX3A1ZFpjOTVNQUhPSUIwSzRCSE9yTzBpVElHOW1aX2hWX1pkV1VxYk9kSTQxeWZkbHM3R1V0THFhdVMzSTYxb2xPV0puWG1KVTNadVUtS1c?oc=5",
+      "date": "2026-12-19T16:39:46+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -170,6 +287,15 @@
       "date": "2026-12-19T15:16:02+00:00",
       "source": "bfmtv.com (Google Actualités)",
       "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "La Roumanie accuse la Russie après des frappes de drones contre trois navires marchands en mer Noire - RFI",
+      "summary": "La Roumanie accuse la Russie après des frappes de drones contre trois navires marchands en mer Noire RFI",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdkY0NXlDVE55eDliel9MV2liTmo5VlYxemx3d2JvVjFRNzhFSUhSQURmRHZmbFV6OVdFQndqX1ZEekFoMmN3MW5QcXFzaXZEeVFaM09OSWx1OGZVZ2NPVkRVcDNlY1Zsa0kySDg4ZWtabVNGY3Zsemlmd3R2bF9uTHpWckpiaGo3N0ExRUNmMl9yaC1uZkl1XzFULUNMYWU1cDl3dERSdFVBam82aXpubWxPdm81RFFYbU1tVHZkYUIyTGJmYXNEdk42M1pzOXVsaWs2RTdScXB1MW8?oc=5",
+      "date": "2026-12-19T15:10:04+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -272,8 +398,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Manifestations du 19 décembre à Paris : des cortèges sauvages en cours de dispersion, au moins 44 interpellations - Actu.fr",
-      "summary": "Manifestations du 19 décembre à Paris : des cortèges sauvages en cours de dispersion, au moins 44 interpellations Actu.fr",
+      "title": "Manifestations du 19 décembre à Paris : des cortèges sauvages en cours de dispersion, au moins 183 interpellations - Actu.fr",
+      "summary": "Manifestations du 19 décembre à Paris : des cortèges sauvages en cours de dispersion, au moins 183 interpellations Actu.fr",
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNellZYWJvQ0EtWXhxOVc5b2prNjdDN00wTzdiSzlvMTFoZkZmblFNam1xd3VtNktvTTdUdmZub0Fqaklvc0hSclpfTllGMzF0TzJ6MWltZFotRFZhd01hU3d1UnpvdW9TTWkzYzBZUnpqWEcxQUNRQzhIR3BIbGpxRHJVRWJybmczX0QtbUg0MzAtcmsyZGVTdlh0MDZGaFRjRVhOdllQUTVKZGNfZWpiYWdRUXppaDJMWEtvT0pPSG5TT2x3VGx4U3loVXllYWhMb1NMVHB3SEVDeFFzWU1qZTFrQ1A1ZHN3UF9BVlBvN3ptaThabVVpcHh4NlBlUQ?oc=5",
       "date": "2026-12-19T12:01:07+00:00",
       "source": "actu.fr (Google Actualités)",
@@ -389,15 +515,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "La Roumanie accuse la Russie d’attaques de drones en mer Noire, l’UE condamne « ces actions irresponsables » - Le Monde.fr",
-      "summary": "La Roumanie accuse la Russie d’attaques de drones en mer Noire, l’UE condamne « ces actions irresponsables » Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOVk5OLUlsOTB4X1YtN3JkRjYwODl1QmZKYkZnZHlnT056eEdJRlBXcVl6cm1qMTZnUmd1enc4N1FkMVVBQ3BzTWZIVGpjUzlkS1JFdEVHcjFUdC1LZHZ3YTNZYkNlOUR1dDRzZERabFk1aENtRm5yd2tQenZnR2tUazlqRjFvWjBCOTB4MkNxaVVHZWJEbFY0b04zVG5oWWhCWmRNRGJwOWR2N3d1Wjl1cmwzd3dIY2JfX3A1ZFpjOTVNQUhPSUIwSzRCSE9yTzBpVElHOW1aX2hWX1pkV1VxYk9kSTQxeWZkbHM3R1V0THFhdVMzSTYxb2xPV0puWG1KVTNadVUtS1c?oc=5",
-      "date": "2026-12-19T07:40:48+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
-      "priority": "À examiner"
-    },
-    {
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
       "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the",
       "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
@@ -434,8 +551,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Mobilisation du 19 décembre : la justice confirme l'interdiction du parcours entre République et Nation à Paris - Franceinfo",
-      "summary": "Mobilisation du 19 décembre : la justice confirme l'interdiction du parcours entre République et Nation à Paris Franceinfo",
+      "title": "Mobilisation du 19 décembre : la justice confirme l'interdiction du parcours entre République et Nation à Paris - franceinfo",
+      "summary": "Mobilisation du 19 décembre : la justice confirme l'interdiction du parcours entre République et Nation à Paris franceinfo",
       "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPMkhTTE14T21zN3NXNUp6N1lXRk5weTlBQUtzaUNOZ1FDWFBOSlF4c2pqWGctdVpzMXRqMXpiTmpsb1JIQ3lUUHVVeWQ5UURqWjYyZ0lOUnBEMHk0QklNSG1SS0ZGRzROYURoZk5aaGVTTmJsVW5pMjVNNS1aNFlPY2N4ZWI3VW9reXlhX2c0d3dJZkQxelZ2UDNIbU1ZbWJrS0dTUlBzTVpwRDJ3dkE3QTF2SVRYc0FrWlhZUHN1Sm1RNDlHQTIzU3Q1bms4VnpoRXlTQmNvUGNGZHY2NV9VUmdJc1Bod0RESFllVl9lRWNmNUdRMU1ueUJXTXJ1aFpLLVlfSVZwYjMydw?oc=5",
       "date": "2026-12-18T23:11:19+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -461,8 +578,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "\"La CGT n'y sera pas\", réagit le co-sécrétaire général du syndicat à Paris, à propos du rassemblement statique organisé cours de Vincennes - Franceinfo",
-      "summary": "\"La CGT n'y sera pas\", réagit le co-sécrétaire général du syndicat à Paris, à propos du rassemblement statique organisé cours de Vincennes Franceinfo",
+      "title": "\"La CGT n'y sera pas\", réagit le co-sécrétaire général du syndicat à Paris, à propos du rassemblement statique organisé cours de Vincennes - franceinfo",
+      "summary": "\"La CGT n'y sera pas\", réagit le co-sécrétaire général du syndicat à Paris, à propos du rassemblement statique organisé cours de Vincennes franceinfo",
       "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPVDZ4Z21hWXl6Vld5bTI0Zi1USjZWX0NGc2hqaTlrUjVkenhHYkZITTEyTGRfTFpKaXJ4VWxRdGlEeW5Ka1BTdGNzNzFoWHhPMHJMV0E4OG5GSEJ3WGRXejF6SjFWV0xfaFBHUWJrLWU1enJCaHBkN0hpSEZ6eTEteGtaLTZnbDM0QS15VkU4YVNmYlh5QWgwWGpPWlhTdTBBbmFFVmxVQm1yNjZNRlhqQnNOdlRWWFgyTlhjZ1lwdmxOR0RNRVNVbTZiamM2UFY4dWRnYmVsRVBVNWxPRWJEblp1UWdfY2poZ1A3bnNFQnY1eFJ6RWFrVHZ6c0UxanRRVTk1OUFQT0ROTlplX3hROFc3Y0s4Q3ZwRVNSZGtzRktyQQ?oc=5",
       "date": "2026-12-18T20:49:58+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -1163,8 +1280,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Mobilisation du 19 décembre : la justice confirme l'interdiction du parcours entre République et Nation à Paris - Franceinfo",
-      "summary": "Mobilisation du 19 décembre : la justice confirme l'interdiction du parcours entre République et Nation à Paris Franceinfo",
+      "title": "Mobilisation du 19 décembre : la justice confirme l'interdiction du parcours entre République et Nation à Paris - franceinfo",
+      "summary": "Mobilisation du 19 décembre : la justice confirme l'interdiction du parcours entre République et Nation à Paris franceinfo",
       "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNWG1LVERTVHBIdzZncVBJVGpvaFBzZjBjclh5dnp4MFBzOGxLX1JrWHp2enJ5aVI2b1FUbHVmdkFheXl5TlgzdlZEZnowS0QzWVJBcVpNZHZYU2pndVVma3pTdDlabEJvU2pHT3YyYjM1TF9pQUR3RWR2djluRXJSanlPTFJtem9lcTM1cTN4N3F5S0xUWWRGalNOaExGa0JDZFl5bHZsT2kwSGhoNjZUWFdlUmZVZlRsWFROVGJkanRyZi0xdXRCLWR2RjgzLWczYUUzcW5jckpReUVvUjJqRTg4NEg1eVRNaTRoT05ibGxsYzlCSzlKVl85bnFpcDlYNGplYlQ4RnNURko3YXBSYkNtb2FtTGs4cFYyU3hMdzVEX09fSVZLRnpIQnZxS05lWDFXdnNubnVCaGhkZWRqRw?oc=5",
       "date": "2026-12-18T09:46:00+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -1181,8 +1298,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Reporters - Malgré la guerre, l'Ukraine rave encore - France 24",
-      "summary": "Reporters - Malgré la guerre, l'Ukraine rave encore France 24",
+      "title": "Malgré la guerre, l'Ukraine rave encore - Reporters - France 24",
+      "summary": "Malgré la guerre, l'Ukraine rave encore - Reporters France 24",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMFNHQ2FnUzkxd2xQRG9ZTl9iUTRfNDNqU0I5US1nZ1R5VmxjWHRhcGdKUXJ2WEd1NERYSzVOeDBaZlBlUFFwOGVGWFItVFpXZ29ZVktzbkxQVXRzTkRJQTBWUTZzSlhEWXdBQ1JGbE5mWE94RVo1Tjg0UE5zWTl0LVVoLS1XTjFoZ0hXQm5NSEZOTXJJVFFQLXlwNFVaYnZHMDR4TDg5NkdIeEZxd29majlB?oc=5",
       "date": "2026-12-18T09:27:29+00:00",
       "source": "france24.com (Google Actualités)",
@@ -1294,6 +1411,78 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZzBXcVd2TFhnQl85OUdNeVQ0Rkk5d19XOEJfc0dDU2tIX1Z2RW5lbWdBRURVUklNenhzeW96WkRadUFMRkJtNW1Sa3pqdVFCbWthSnNkc3BDZjM4SGVQWC1EQ1FFTWE0T3Fia2RKWDdHNHJabmN3SmhHVGdqcHNnVlI2M2NBY19OY2I0SA?oc=5",
       "date": "2026-12-18T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Gemini 4 Neon - Google Cloud Documentation",
+      "summary": "Gemini 4 Neon Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wV09BUmx1XzZvejZPdm9zaEFpa2FXNEtkeDQycVFIaWVMZXB4Qi04eHowT3ZzU1RteDFYT3c3dW5SZW9FQWwtdl9UY0xXOUZUVl9XRkIxRHBGZVR2aG5MVXF0OXNiMkFmSkdFdWdVMGszOTQ5MUxyQmIzNEY?oc=5",
+      "date": "2026-12-18T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Guide du développeur pour Gemini 3.8 Flash | Gemini platform - Google Cloud Documentation",
+      "summary": "Guide du développeur pour Gemini 3.8 Flash | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcVZaaTl5b1BHeG5MSDVwYk9hOXp6cjJtaEVURWtqUVpBZmZidnA2NHlpLXRXa1hKRmdwZ0M4U2dEWDV5TmpGcnFXSE5SWlpIaUNXTTZsdXVCWHE0RjI5czZIQ2JDbE12ajRoTmJyMS1DZDJMUXNJbXV3ZW5SMzdDV2MxRUZDSXVMRXc?oc=5",
+      "date": "2026-12-18T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Guide des prompts pour la génération de vidéos | Gemini platform - Google Cloud Documentation",
+      "summary": "Guide des prompts pour la génération de vidéos | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaTNGcGxlZVZVMTllaXR4dE1US3RLWE5aV2VDRnVVbVJ3MlVzcnFVeTkzX053ZmxpeGlmajdxTWhiSmpJNi1ReWJDNUhuV3ItV2Q4anYzRXFKQ0VHV2xrNFYyalRreThKRDVVeHExTEowOWtCVWZwY2I1M0FFNEhmREwwa3dvME9aTEcwS25KdHg?oc=5",
+      "date": "2026-12-18T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Utiliser les modèles ouverts Gemma - Google Cloud Documentation",
+      "summary": "Utiliser les modèles ouverts Gemma Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbEZ4SVRTVmtFZUlwVm1PWHM3SVEydWJCMWpVcHRmTTVkc29SQ3QzUmFKQ2RqSFlIc3c5M19nTW5sWHZEaGRSak1qQWhiZHVGMkxtRGItVmRSanJkcXNuTjZfNVUyRDg5Y1E2OUJfV1FiQ0t3T2pUVmJSM1liUFdFWGxrRWVjZXc?oc=5",
+      "date": "2026-12-18T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Obtenir une clé API Google Cloud | Gemini platform - Google Cloud Documentation",
+      "summary": "Obtenir une clé API Google Cloud | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85c0xnYWpjaFBpU0JWeVF3cXcxS1dyRHg2YVZLdm52M1RHTzJocmRpMWVWcnZKSjR2TXRkelR3WFRkZXFZLXB0ZDVHNFJod0NBQUl0MWhBaGoxNlV4RlhzMjVPX1MyZ2dWQ2VhZHZOMi02MVlseFgzUUZCeXlyZw?oc=5",
+      "date": "2026-12-18T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Gemini 3 Flash - Google Cloud Documentation",
+      "summary": "Gemini 3 Flash Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JMERWSzhqeldZOGhNTnhQbWxHTHBuTUU4LXB2TVhZQ3NxVGZtQXZkb0owMzFpLVZMTnN2T2xQYjZGWVU2SWp5UHdKREt4dVlkcWhfaTQ2MHRxVVAyOW1QdDJaNkwwRVpfRk1pU3BGMmJHOVNfYWt4dk03SDJ3Zw?oc=5",
+      "date": "2026-12-18T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Activer les modèles partenaires - Google Cloud Documentation",
+      "summary": "Activer les modèles partenaires Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdUtQalpYdWtuazFjdnZFRFhTWjRXSlhhVkQyQWlZMDY0dWZDeDhMSVRSOUVzaExRN3FKbjhiZkU1aDEzWEc1NkdGT1JZZkhMV2FuQmxHWEF4U2w5Q1lmNmVHLWxZemY3UWp5eFFHSlJ1a2pCck82TzJqWjRSM28xVGVLaEM4N3R3VUVreGVxRTJaZHM2c2trYUVERQ?oc=5",
+      "date": "2026-12-18T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Virtualisation du stockage - Le Mag IT",
+      "summary": "Virtualisation du stockage Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DRFdvY1lUa0ZTRHNpUDdlWmxtTC12U1kwSFBodmxvRDlKS0NxMlhEMGRROE1HMFJtLVlaRU9IRUQxR3lsT1BlZnJzXzBXMU1XYW1pY1Q3cmtLcTQzQ3VIWWVQY1RUSHQtV0UzUg?oc=5",
+      "date": "2026-12-18T08:00:00+00:00",
+      "source": "lemagit.fr (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
     },
@@ -1955,8 +2144,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Mobilisation du 19 décembre : le parcours entre République et Nation interdit à Paris par la préfecture de police, un \"rassemblement statique\" proposé sur le cours de Vincennes - Franceinfo",
-      "summary": "Mobilisation du 19 décembre : le parcours entre République et Nation interdit à Paris par la préfecture de police, un \"rassemblement statique\" proposé sur le cours de Vincennes Franceinfo",
+      "title": "Mobilisation du 19 décembre : le parcours entre République et Nation interdit à Paris par la préfecture de police, un \"rassemblement statique\" proposé sur le cours de Vincennes - franceinfo",
+      "summary": "Mobilisation du 19 décembre : le parcours entre République et Nation interdit à Paris par la préfecture de police, un \"rassemblement statique\" proposé sur le cours de Vincennes franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNVDVLU2steXdQTFM2V0Vob2xZUUw0NUtDZndtdVVBbm1KYlo5eC1zMjFnWlZnSlpoVk5sQ0tqYlpXLXZGU2VzXzNpSk0yamxUMDd3c2Y0VFhzYXctYkpodldMb0UtY1lIY2RBdWFyNWZ0TmpyY1hnLURQNTlqTUg1SXJKSjJWU3JxelMxYms4bVpUeGNwSGlaRDRzOHRoQ1k3MHREUVlmMTd0WGpTR01PVS1VVXE3TUpBSnhsa0Z6Q2VkaXF4dVNNMzRxNUp1ZEI3b21jMXkycHFpUi1NdmdYbFpWQXpGeHpjb3Y5Sy1sTVdnOXpPaXpfM2ozay11S1Bhc2tUS2IyMHo1ckVZUzZJZGhIS21Kb2d4VHZnVVJyM0x2QXFmZS1PdzYyRFpKU2FYRkZmNUZyYWpoajVoTjJZUWtJQ3hMNGlMV0phUFViYmI2QzA?oc=5",
       "date": "2026-12-17T13:38:49+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -2594,8 +2783,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Russie-Ukraine: échange de prisonniers / UE: combien coûte la guerre hybride? / Cinéma: sortie d'Avengers: Doomsday... - Le français facile avec RFI",
-      "summary": "Russie-Ukraine: échange de prisonniers / UE: combien coûte la guerre hybride? / Cinéma: sortie d'Avengers: Doomsday... Le français facile avec RFI",
+      "title": "Journal en français facile - Russie-Ukraine: échange de prisonniers / UE: combien coûte la guerre hybride? / Cinéma: sortie d'Avengers: Doomsday... - Le français facile avec RFI",
+      "summary": "Journal en français facile - Russie-Ukraine: échange de prisonniers / UE: combien coûte la guerre hybride? / Cinéma: sortie d'Avengers: Doomsday... Le français facile avec RFI",
       "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQLXYyTUVQanhWMEYwYjlqY09obE96b3dnN3k4VnBlYnFWeUNkSGI4VnRTM2x5ZkYzVHJzMWxmSmpNYkVvU0VPekMtZW5Fd1k1ckk5OVRSdXpJRDEwT0Q1SC12QVJTbDBDOC05V0xpTllpTHp3aDNrNk45NE9uR0RhZnNPXzhORjg2T3pJUmdpYkYzbzJvdXhMUzFnanVEWHQ4VWVueGN4ZGk4NGJORl9FMjJzYzA0d0VueDg1dVVMVmdCT3pzU1IwcElldDJSdm5LcktCLXdDVFg0cmxPVnpENEtyMHBlY2ZfQU54MXpTbTFLNm91ZEdXanZiWkVFTVhST0tmMHpTeW1Ed2lDZWcwQ2VGUTBEYTJ5cjd2Ymw4V0VpOUI0NDhKaVVpN0Y?oc=5",
       "date": "2026-12-16T18:13:40+00:00",
       "source": "rfi.fr (Google Actualités)",
@@ -2873,8 +3062,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "\"Dès qu'il y a une manif, tout est bouclé, donc on ne bosse pas\" : à Paris, les commerçants redoutent la journée du 19 décembre - Franceinfo",
-      "summary": "\"Dès qu'il y a une manif, tout est bouclé, donc on ne bosse pas\" : à Paris, les commerçants redoutent la journée du 19 décembre Franceinfo",
+      "title": "\"Dès qu'il y a une manif, tout est bouclé, donc on ne bosse pas\" : à Paris, les commerçants redoutent la journée du 19 décembre - franceinfo",
+      "summary": "\"Dès qu'il y a une manif, tout est bouclé, donc on ne bosse pas\" : à Paris, les commerçants redoutent la journée du 19 décembre franceinfo",
       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQRlF6b083UlViUDJRUEJNcm00Y0xLT2MtVUJmUUtJZ3pYMVpCTWg2b2ZFbGZMMVkyWXlSakxvRkJHYldZWnpDYUZKT1NCaURvRjJsdlBVMHhORzdlYW13dDZLczNWOXVmY3JSNTNUaGFYUzBnYU84THU1ZFF1YmNoWWdNdmRjRmgzUUtiWTQtd3lmSjFQNVZoTjFWbWt4NzNsTjkxQW9LdEdmV3BqTlNSZFRUXzk1M2VSYjJSWDUtTE1XdGZTTUN6ZGFXdDFMUmQ1Zkd3cFZRaHJCVXBvUkhnRGhSdFVGWnM4eFV3eDc0REZRZmxFbDdOMU5Ucm43QlB3LXdSZmVhb3ZhcWxyT2ZPSDNnSVhXd3ZnNTU3cQ?oc=5",
       "date": "2026-12-16T13:27:50+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -3323,24 +3512,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Gemini 4 Neon - Google Cloud Documentation",
-      "summary": "Gemini 4 Neon Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wV09BUmx1XzZvejZPdm9zaEFpa2FXNEtkeDQycVFIaWVMZXB4Qi04eHowT3ZzU1RteDFYT3c3dW5SZW9FQWwtdl9UY0xXOUZUVl9XRkIxRHBGZVR2aG5MVXF0OXNiMkFmSkdFdWdVMGszOTQ5MUxyQmIzNEY?oc=5",
-      "date": "2026-12-16T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Guide du développeur pour Gemini 3.8 Flash | Gemini platform - Google Cloud Documentation",
-      "summary": "Guide du développeur pour Gemini 3.8 Flash | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcVZaaTl5b1BHeG5MSDVwYk9hOXp6cjJtaEVURWtqUVpBZmZidnA2NHlpLXRXa1hKRmdwZ0M4U2dEWDV5TmpGcnFXSE5SWlpIaUNXTTZsdXVCWHE0RjI5czZIQ2JDbE12ajRoTmJyMS1DZDJMUXNJbXV3ZW5SMzdDV2MxRUZDSXVMRXc?oc=5",
-      "date": "2026-12-16T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Modèles avec réflexion | Gemini platform - Google Cloud Documentation",
       "summary": "Modèles avec réflexion | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRnZRbHhCMzJHTWczM0FnRl9yVnVrUEx2S2RiVWttamVpQXpyOHI2blpvdURzZm1zMV9XODFLN3h0ZjUzZzJuVk9pbV9aZm1CT2JsRDVibkZWVFFqay1jaTNFcDNzNXUxRE9YNGFyek9yR25JSjlab3c1blhkNXI0RG5kMDliNEU?oc=5",
@@ -3443,6 +3614,15 @@
       "title": "Inférence par lot avec Gemini - Google Cloud Documentation",
       "summary": "Inférence par lot avec Gemini Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTXZUNlo3ZjQ5eXU1VTRxdzF4eDNNdDhVYS03OVFmcUxwUU1hVmc5NDZrUDhSSkZGVkRfekI2ajVHWC1ZdU5jUzBMeEtMZURIZVBqY20wR3UzVE52SUc2VEZwNjYxaE1hRWM5djByd1hTSk8tUTF2SC1YY2xNbDNhMjIwT05uMmppZ1Z3cHFWTzM3TlRHLWVVcmhR?oc=5",
+      "date": "2026-12-16T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Déploiements et points de terminaison | Gemini platform - Google Cloud Documentation",
+      "summary": "Déploiements et points de terminaison | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyRUl4Tk1QeklJU1RwSk8wN0NMTWgwMzZkb1BMVFJvQ1FxTFpxWXRLZ0RlbWRtZDNOaXdxd3JtN3BwMWlVaktHTXI0azBqT2RhV3FtRkJoU3puOGtKeWlIczNnekZQV2lORDJfb0VCVUo5SDJXOUFIM0FySQ?oc=5",
       "date": "2026-12-16T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
@@ -4304,8 +4484,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Policier blessé par balles à Paris : le tireur retrouvé mort dans son véhicule après avoir agressé sa compagne - Franceinfo",
-      "summary": "Policier blessé par balles à Paris : le tireur retrouvé mort dans son véhicule après avoir agressé sa compagne Franceinfo",
+      "title": "Policier blessé par balles à Paris : le tireur retrouvé mort dans son véhicule après avoir agressé sa compagne - franceinfo",
+      "summary": "Policier blessé par balles à Paris : le tireur retrouvé mort dans son véhicule après avoir agressé sa compagne franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUHhvR0RPa2w2Sm15R2RQY0lUNGd6Q1YzcERYem1kWWY1TjA3clotQmx2dUhNTTA0N04wSTdhVTdTazJOV1BlSEl4YWtFbGExV1BOQmotR21zUjZVejBvQ09DV0ZOb0ZlUXpic2NsbnBEN1haNXRsdDV6UzVEcl9FUkRqaUdkZi15bmh1Wm9scmxOOGg0MWNlQUpBeFVBb0FKWm5IYUJTTkZXZGF1NVQ0Ul9fSVYxcUVLeXFSWE43US00X0xUTUx0d1hhcFZlUHUwdXFVNVNjSlpPSDhlaU1vNnBzQVE5NHRSc3p0azdKU3RJdw?oc=5",
       "date": "2026-12-15T10:07:28+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -4637,8 +4817,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Un homme tire sur sa compagne puis sur des policiers en plein Paris avant de se suicider - Franceinfo",
-      "summary": "Un homme tire sur sa compagne puis sur des policiers en plein Paris avant de se suicider Franceinfo",
+      "title": "Un homme tire sur sa compagne puis sur des policiers en plein Paris avant de se suicider - franceinfo",
+      "summary": "Un homme tire sur sa compagne puis sur des policiers en plein Paris avant de se suicider franceinfo",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSzd3RjM3VnE1bkZuZ3FwaUtnQlEwM1VQRHZ0eVNCeUNrNmVjR21zRHR6T1FSb3BSckJrWGRSa1dLa1pxZ0RqcGJGY21BWndTVmtNVF9UTU5lay1iOXB6LVAzUEdYLUVtRlRKYmVrLU14LUc5NzJoZmc1QmNJV2EtUE8wdGtITVhPOEFsZVZycEpCaTlqR1NvdEVRRGdnRVFwU1ZMRUg2c3I2bXYtYmFmVVlac1lUWnRxX0pCcHdseVFlVV9UT0E?oc=5",
       "date": "2026-12-14T23:11:21+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -5753,15 +5933,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Guide des prompts pour la génération de vidéos | Gemini platform - Google Cloud Documentation",
-      "summary": "Guide des prompts pour la génération de vidéos | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaTNGcGxlZVZVMTllaXR4dE1US3RLWE5aV2VDRnVVbVJ3MlVzcnFVeTkzX053ZmxpeGlmajdxTWhiSmpJNi1ReWJDNUhuV3ItV2Q4anYzRXFKQ0VHV2xrNFYyalRreThKRDVVeHExTEowOWtCVWZwY2I1M0FFNEhmREwwa3dvME9aTEcwS25KdHg?oc=5",
-      "date": "2026-12-12T04:19:42+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Demander des prédictions avec les modèles Claude - Google Cloud Documentation",
       "summary": "Demander des prédictions avec les modèles Claude Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLV9nQUM2RmV1RmYxVUl5cXZLVFJ5VVVWQ0ZHdXpReXZJMmhrLTFpLTA3R2VBT1V0bVVJRGJZYXZWSUI5bTVydWFHMHZ2WUtEM2dLaFNST1l5eEwyRE5JS2lIbmhOVE9HRUJpczF1OHBGMWpEdHBOall4NkpuNTJVZzZsN3lzNllfLTNfalhmOU5yS2gtR3c?oc=5",
@@ -5822,15 +5993,6 @@
       "date": "2026-12-11T21:35:28+00:00",
       "source": "france24.com (Google Actualités)",
       "category": "Russie-Ukraine",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Déploiements et points de terminaison | Gemini platform - Google Cloud Documentation",
-      "summary": "Déploiements et points de terminaison | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyRUl4Tk1QeklJU1RwSk8wN0NMTWgwMzZkb1BMVFJvQ1FxTFpxWXRLZ0RlbWRtZDNOaXdxd3JtN3BwMWlVaktHTXI0azBqT2RhV3FtRkJoU3puOGtKeWlIczNnekZQV2lORDJfb0VCVUo5SDJXOUFIM0FySQ?oc=5",
-      "date": "2026-12-11T20:40:09+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
       "priority": "À examiner"
     },
     {
@@ -7076,15 +7238,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Utiliser les modèles ouverts Gemma - Google Cloud Documentation",
-      "summary": "Utiliser les modèles ouverts Gemma Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbEZ4SVRTVmtFZUlwVm1PWHM3SVEydWJCMWpVcHRmTTVkc29SQ3QzUmFKQ2RqSFlIc3c5M19nTW5sWHZEaGRSak1qQWhiZHVGMkxtRGItVmRSanJkcXNuTjZfNVUyRDg5Y1E2OUJfV1FiQ0t3T2pUVmJSM1liUFdFWGxrRWVjZXc?oc=5",
-      "date": "2026-12-08T21:49:07+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
       "summary": "Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as \"critical.\" Microsoft notes that 2 of the vulnerabilities disclosed this month have been exploited in the wild.",
       "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
@@ -7215,15 +7368,6 @@
       "summary": "Modèles Muse de Meta | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORDNQSDRFMFcwN2llZFpJTVlMUnBBc05xWm9MbDRQejhZWkFMdHg3TkdILXNheFZCaXFFQVFkSS12ekxsLU9JdlAxckZLdXBMVE16dXkzZWlLVDRfeHZNQmp0TjJWTXNYUGZFdnpMcTg3YVNwUURBR2YtWHVwZmRrTFBrRnI?oc=5",
       "date": "2026-12-07T19:48:25+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Obtenir une clé API Google Cloud | Gemini platform - Google Cloud Documentation",
-      "summary": "Obtenir une clé API Google Cloud | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85c0xnYWpjaFBpU0JWeVF3cXcxS1dyRHg2YVZLdm52M1RHTzJocmRpMWVWcnZKSjR2TXRkelR3WFRkZXFZLXB0ZDVHNFJod0NBQUl0MWhBaGoxNlV4RlhzMjVPX1MyZ2dWQ2VhZHZOMi02MVlseFgzUUZCeXlyZw?oc=5",
-      "date": "2026-12-07T18:34:59+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
