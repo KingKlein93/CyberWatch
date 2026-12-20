@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-20T01:55:51.193000+00:00",
+  "updated": "2026-12-20T08:08:47.385088+00:00",
   "articles": [
+    {
+      "title": "Le pont de Crimée de nouveau attaqué par l'Ukraine, le trafic suspendu - RFI",
+      "summary": "Le pont de Crimée de nouveau attaqué par l'Ukraine, le trafic suspendu RFI",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYWxSZkVkVWszU0Q4M3U5X2VzNDRHS0ptWWRva2p5WVJVUDNEc2RlQW9xOTRqNGdHaFo5UlcwMTV3VjIyLW56V1NoZXE5ZUdnTFA5blJ5UEloOHlidkRZWnJwNWE0QzIzbDdTMkxIM0tHUjR6VldYUWl6dnJfNWRnNGZYSFhpSWxNTTRkWmlubThoTmRsWFlralZVeTRvSzdBMXk4UHNybVhuZUJ3ZkNiVHNSTnk5NG1HUEE?oc=5",
+      "date": "2026-12-20T06:23:31+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "À Kharkiv, le collectif Some People fait revivre la culture malgré la guerre - France 24",
+      "summary": "À Kharkiv, le collectif Some People fait revivre la culture malgré la guerre France 24",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaWY1TTJHRjZLS2RqenczYWFOVWZLckJ5OFZpVS1FdVBoOEQySEJMV0w0S1NrNXdsWlRlTFo0aXVCR295MXBlUzdCb1c2SkhZU2NqTjU5UGs5MHNWaFNadUlFTXhBR3hiWlVVVlF6WG9jdEZOdVFrNjV4SlJHbTBIQTYzd1dVUWdYaFdpcXI4Zw?oc=5",
+      "date": "2026-12-20T05:46:53+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Se former et s'entraîner en ligne - cyber.gouv.fr",
+      "summary": "Se former et s'entraîner en ligne cyber.gouv.fr",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FRXVjeWp0Szh5YVgwWnFkVGF5ZVQwYkp6R2ctSFNPaXhHeV9TVlZDUmEyeldqdTZwWEN1dVpBSVctd21nOFpPRDEzMW9BblNxcmVIQ0Nub19NV09mM2c?oc=5",
+      "date": "2026-12-20T03:22:06+00:00",
+      "source": "cyber.gouv.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Qu'est-ce que la cybersécurité - cyber.gouv.fr",
+      "summary": "Qu'est-ce que la cybersécurité cyber.gouv.fr",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZT3k1bEFITk1JWlFJOGdEaEtSV3VYZThhNUdOeDB1a2h0ellPZ1ljempybVp1bkRIZjhrVldRUTF5am5IQTNFNDZELUFyeWNLbTJKcnlkak91SEY2ZU9CYXJ6TkV1YTQ?oc=5",
+      "date": "2026-12-20T02:50:23+00:00",
+      "source": "cyber.gouv.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
     {
       "title": "Le Monde - World news, culture and opinion from the unique perspective of the leading French newspaper - Le Monde.fr",
       "summary": "Le Monde - World news, culture and opinion from the unique perspective of the leading French newspaper Le Monde.fr",
@@ -20,11 +56,29 @@
       "priority": "À examiner"
     },
     {
-      "title": "\"Je crois qu'on a été invisibles\" : à Paris, une capitale verrouillée par les forces de l'ordre et une mobilisation en berne - franceinfo",
-      "summary": "\"Je crois qu'on a été invisibles\" : à Paris, une capitale verrouillée par les forces de l'ordre et une mobilisation en berne franceinfo",
+      "title": "Plastiques du Val de Loire SA (ALPVL.PA) | Stock Price & Latest News - Reuters",
+      "summary": "Plastiques du Val de Loire SA (ALPVL.PA) | Stock Price & Latest News Reuters",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VVXNlVHRtcTFPa1N3d3RZT2g3SEFPelRybGNlWDJzSzM4NDFrbkFpc212YlBDVWhMdzdEUThjRTZmOVh3S3p4RHFndlU0SGR3U2pfY2NWbl9lMWtIcHc3N3VSZElhdjRHUU9KcHhR?oc=5",
+      "date": "2026-12-19T19:00:47+00:00",
+      "source": "reuters.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "\"Je crois qu'on a été invisibles\" : à Paris, une capitale verrouillée par les forces de l'ordre et une mobilisation en berne - Franceinfo",
+      "summary": "\"Je crois qu'on a été invisibles\" : à Paris, une capitale verrouillée par les forces de l'ordre et une mobilisation en berne Franceinfo",
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNaGhVVVREVjQ3MEdiRFRCOXlsQkNvLS12SjVOXzhOM3FvdmVuV0xHLXpEcHJ6RmlLRXdrZkNjb3lQaWZxLU5oOExOSDJyRWF3UnYyZzdVVUxoU2x1QmNMcnE4QzFva0FTamt2X3Q4a1FOdk40NXYzdWQ3TEdnSG9XNHZaTHJXSTNCOWdNakZPSi13c2ZFM295V0FJRkNERGl3QTcxT3FycnhMTTBidWNoak9jbVZLaFczUC01cUp5U1FSMk1NMWc3a0NObWg1LXhIMnhOaXM2aEpDNjNqUG1iWklpRV9hRkp4WXJrdFc3bUJ6QWhpRVc1N25oLVhRSWpSbTZLdUhxaE13eVBsMEE?oc=5",
       "date": "2026-12-19T18:35:29+00:00",
       "source": "franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Colère sociale: 73.000 personnes ont manifesté en France, dont 5.500 à Paris selon le ministère de l'Intérieur, l'Union étudiante annonce plus de 100.000 participants en France - BFM",
+      "summary": "Colère sociale: 73.000 personnes ont manifesté en France, dont 5.500 à Paris selon le ministère de l'Intérieur, l'Union étudiante annonce plus de 100.000 participants en France BFM",
+      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNRjRqZUtVbmUwRjBrTksySWdRRnlmQ0gwNXFkNlRGYkI5MkJmN0VpMzY5NDlGdGFVeURQT1RLaEt6TjZUYkVmekI0SGpaOEtObGhjbXNZdlh3NnpTR2E5M3FudGJJVm9zcmVwdFA5OG1rN01lUkFuYVJBM1BsODVqTkRGVzZXVWtLR0k1VzZxejBNWjNITmFDSFZXWnFLVDNCNE1xOGpxQWFuem1iNGd3YkFxM3FSZ2pKdngxd3hpWDJIdTBSRW1ldlRvRFJiVVd0UUk1UE9nUjBzMDg0by1RbU9Ud1BiQ1FmcU5FblAwYW1QVzRMdDFaQnNsS0NWWHZmVWo3QnQ4YWpXUjB3RjhaczJJMmJMaF9Hc0Fxc0J6LXdDVWZtWHBKVU9HMHlIRjhCRldZaUZ2emp0ZUJCcGNKSkRmWVNPWW1OcjBoNWxZelFSY0FvQW9V?oc=5",
+      "date": "2026-12-19T18:31:01+00:00",
+      "source": "bfmtv.com (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -335,6 +389,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "La Roumanie accuse la Russie d’attaques de drones en mer Noire, l’UE condamne « ces actions irresponsables » - Le Monde.fr",
+      "summary": "La Roumanie accuse la Russie d’attaques de drones en mer Noire, l’UE condamne « ces actions irresponsables » Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOVk5OLUlsOTB4X1YtN3JkRjYwODl1QmZKYkZnZHlnT056eEdJRlBXcVl6cm1qMTZnUmd1enc4N1FkMVVBQ3BzTWZIVGpjUzlkS1JFdEVHcjFUdC1LZHZ3YTNZYkNlOUR1dDRzZERabFk1aENtRm5yd2tQenZnR2tUazlqRjFvWjBCOTB4MkNxaVVHZWJEbFY0b04zVG5oWWhCWmRNRGJwOWR2N3d1Wjl1cmwzd3dIY2JfX3A1ZFpjOTVNQUhPSUIwSzRCSE9yTzBpVElHOW1aX2hWX1pkV1VxYk9kSTQxeWZkbHM3R1V0THFhdVMzSTYxb2xPV0puWG1KVTNadVUtS1c?oc=5",
+      "date": "2026-12-19T07:40:48+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
       "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the",
       "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
@@ -371,17 +434,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "La Roumanie accuse la Russie d’attaques de drones en mer Noire, l’UE condamne « ces actions irresponsables » - Le Monde.fr",
-      "summary": "La Roumanie accuse la Russie d’attaques de drones en mer Noire, l’UE condamne « ces actions irresponsables » Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOVk5OLUlsOTB4X1YtN3JkRjYwODl1QmZKYkZnZHlnT056eEdJRlBXcVl6cm1qMTZnUmd1enc4N1FkMVVBQ3BzTWZIVGpjUzlkS1JFdEVHcjFUdC1LZHZ3YTNZYkNlOUR1dDRzZERabFk1aENtRm5yd2tQenZnR2tUazlqRjFvWjBCOTB4MkNxaVVHZWJEbFY0b04zVG5oWWhCWmRNRGJwOWR2N3d1Wjl1cmwzd3dIY2JfX3A1ZFpjOTVNQUhPSUIwSzRCSE9yTzBpVElHOW1aX2hWX1pkV1VxYk9kSTQxeWZkbHM3R1V0THFhdVMzSTYxb2xPV0puWG1KVTNadVUtS1c?oc=5",
-      "date": "2026-12-19T01:40:48+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Mobilisation du 19 décembre : la justice confirme l'interdiction du parcours entre République et Nation à Paris - franceinfo",
-      "summary": "Mobilisation du 19 décembre : la justice confirme l'interdiction du parcours entre République et Nation à Paris franceinfo",
+      "title": "Mobilisation du 19 décembre : la justice confirme l'interdiction du parcours entre République et Nation à Paris - Franceinfo",
+      "summary": "Mobilisation du 19 décembre : la justice confirme l'interdiction du parcours entre République et Nation à Paris Franceinfo",
       "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPMkhTTE14T21zN3NXNUp6N1lXRk5weTlBQUtzaUNOZ1FDWFBOSlF4c2pqWGctdVpzMXRqMXpiTmpsb1JIQ3lUUHVVeWQ5UURqWjYyZ0lOUnBEMHk0QklNSG1SS0ZGRzROYURoZk5aaGVTTmJsVW5pMjVNNS1aNFlPY2N4ZWI3VW9reXlhX2c0d3dJZkQxelZ2UDNIbU1ZbWJrS0dTUlBzTVpwRDJ3dkE3QTF2SVRYc0FrWlhZUHN1Sm1RNDlHQTIzU3Q1bms4VnpoRXlTQmNvUGNGZHY2NV9VUmdJc1Bod0RESFllVl9lRWNmNUdRMU1ueUJXTXJ1aFpLLVlfSVZwYjMydw?oc=5",
       "date": "2026-12-18T23:11:19+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -407,8 +461,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "\"La CGT n'y sera pas\", réagit le co-sécrétaire général du syndicat à Paris, à propos du rassemblement statique organisé cours de Vincennes - franceinfo",
-      "summary": "\"La CGT n'y sera pas\", réagit le co-sécrétaire général du syndicat à Paris, à propos du rassemblement statique organisé cours de Vincennes franceinfo",
+      "title": "\"La CGT n'y sera pas\", réagit le co-sécrétaire général du syndicat à Paris, à propos du rassemblement statique organisé cours de Vincennes - Franceinfo",
+      "summary": "\"La CGT n'y sera pas\", réagit le co-sécrétaire général du syndicat à Paris, à propos du rassemblement statique organisé cours de Vincennes Franceinfo",
       "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPVDZ4Z21hWXl6Vld5bTI0Zi1USjZWX0NGc2hqaTlrUjVkenhHYkZITTEyTGRfTFpKaXJ4VWxRdGlEeW5Ka1BTdGNzNzFoWHhPMHJMV0E4OG5GSEJ3WGRXejF6SjFWV0xfaFBHUWJrLWU1enJCaHBkN0hpSEZ6eTEteGtaLTZnbDM0QS15VkU4YVNmYlh5QWgwWGpPWlhTdTBBbmFFVmxVQm1yNjZNRlhqQnNOdlRWWFgyTlhjZ1lwdmxOR0RNRVNVbTZiamM2UFY4dWRnYmVsRVBVNWxPRWJEblp1UWdfY2poZ1A3bnNFQnY1eFJ6RWFrVHZ6c0UxanRRVTk1OUFQT0ROTlplX3hROFc3Y0s4Q3ZwRVNSZGtzRktyQQ?oc=5",
       "date": "2026-12-18T20:49:58+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -677,6 +731,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Actu Paris - Blocus des lycées : la justice suspend le dispositif \"casseurs payeurs\" de Valérie Pécresse - Actu.fr",
+      "summary": "Actu Paris - Blocus des lycées : la justice suspend le dispositif \"casseurs payeurs\" de Valérie Pécresse Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hOGFjY2FEdzdYSVI1U2lxQXdPcGsyRW02RGRrdFhIZXJlWXFpcXQyTjd2UkZsYVplRGVobUFEU1dzT0ZZRjlNWHRJUjVQUUhGWDFSckdmQ09NMmE1MHp3Nw?oc=5",
+      "date": "2026-12-18T15:50:15+00:00",
+      "source": "actu.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "Manifestation du 19 décembre à Paris: \"On veut juste travailler correctement\", confie Evie Melloul, gérante d'une imprimerie à Cours de Vincennes - BFM",
       "summary": "Manifestation du 19 décembre à Paris: \"On veut juste travailler correctement\", confie Evie Melloul, gérante d'une imprimerie à Cours de Vincennes BFM",
       "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQdVlnNXpsQm53REt4VkZYQXVpbVpWTmIteGg0R2YtVF9mQ2luSkRyT1JaaXBpODc4VkRTRTBldk84TTdNX3VscnpFTDhsQzhQbHIwR3hjTklYWEpUOE0yWjJkTFJ6cko5OS1EWTlpVG1mNFQ4Q2NYc3lKaWcyRjlOM2NyNktLSTlVVlBmSmR4ME1GaWd2eXdEeG5iTGxLcmlIdE1lQnJxSUxJeWlJbkswRk9GYkxxbDZ1Rk5iR1lIM3p0Q1ZqSXNuOXhsazBIUkozbFRQcE1jWDNqT3FCdWVWNzdaMktfS1BPbWNvcmdPRk16b0FCWFpJeE43NnhRS1NWOVNTaEdDODNsQjVKdmFrbFY2bGp6N1ZBWHpkNWZNQ25QbXM?oc=5",
@@ -755,15 +818,6 @@
       "date": "2026-12-18T15:10:38+00:00",
       "source": "ZATAZ",
       "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Actu Paris - Blocus des lycées : la justice suspend le dispositif \"casseurs payeurs\" de Valérie Pécresse - Actu.fr",
-      "summary": "Actu Paris - Blocus des lycées : la justice suspend le dispositif \"casseurs payeurs\" de Valérie Pécresse Actu.fr",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hOGFjY2FEdzdYSVI1U2lxQXdPcGsyRW02RGRrdFhIZXJlWXFpcXQyTjd2UkZsYVplRGVobUFEU1dzT0ZZRjlNWHRJUjVQUUhGWDFSckdmQ09NMmE1MHp3Nw?oc=5",
-      "date": "2026-12-18T15:01:34+00:00",
-      "source": "actu.fr (Google Actualités)",
-      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -1109,8 +1163,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Mobilisation du 19 décembre : la justice confirme l'interdiction du parcours entre République et Nation à Paris - franceinfo",
-      "summary": "Mobilisation du 19 décembre : la justice confirme l'interdiction du parcours entre République et Nation à Paris franceinfo",
+      "title": "Mobilisation du 19 décembre : la justice confirme l'interdiction du parcours entre République et Nation à Paris - Franceinfo",
+      "summary": "Mobilisation du 19 décembre : la justice confirme l'interdiction du parcours entre République et Nation à Paris Franceinfo",
       "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNWG1LVERTVHBIdzZncVBJVGpvaFBzZjBjclh5dnp4MFBzOGxLX1JrWHp2enJ5aVI2b1FUbHVmdkFheXl5TlgzdlZEZnowS0QzWVJBcVpNZHZYU2pndVVma3pTdDlabEJvU2pHT3YyYjM1TF9pQUR3RWR2djluRXJSanlPTFJtem9lcTM1cTN4N3F5S0xUWWRGalNOaExGa0JDZFl5bHZsT2kwSGhoNjZUWFdlUmZVZlRsWFROVGJkanRyZi0xdXRCLWR2RjgzLWczYUUzcW5jckpReUVvUjJqRTg4NEg1eVRNaTRoT05ibGxsYzlCSzlKVl85bnFpcDlYNGplYlQ4RnNURko3YXBSYkNtb2FtTGs4cFYyU3hMdzVEX09fSVZLRnpIQnZxS05lWDFXdnNubnVCaGhkZWRqRw?oc=5",
       "date": "2026-12-18T09:46:00+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -1229,6 +1283,15 @@
       "title": "Gemini 4 Argon - Google Cloud Documentation",
       "summary": "Gemini 4 Argon Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9NYXdqbnl0MlhtUlVGTDBBRXdwSVE3VU5kZEkxc1Q2VjN1dGhRd2VmdWdsdWs0NjNmbV9Rd1p2clE0R0xaV2JoZ214RWplaTdDUjQxZGRqRXVaM0d5SUN6ZXpoZE5ZUlVnWVQwRlllN0RGUjNFdVRla3I4eXFhUQ?oc=5",
+      "date": "2026-12-18T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Exécuter une évaluation - Google Cloud Documentation",
+      "summary": "Exécuter une évaluation Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZzBXcVd2TFhnQl85OUdNeVQ0Rkk5d19XOEJfc0dDU2tIX1Z2RW5lbWdBRURVUklNenhzeW96WkRadUFMRkJtNW1Sa3pqdVFCbWthSnNkc3BDZjM4SGVQWC1EQ1FFTWE0T3Fia2RKWDdHNHJabmN3SmhHVGdqcHNnVlI2M2NBY19OY2I0SA?oc=5",
       "date": "2026-12-18T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
@@ -2531,8 +2594,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Journal en français facile - Russie-Ukraine: échange de prisonniers / UE: combien coûte la guerre hybride? / Cinéma: sortie d'Avengers: Doomsday... - Le français facile avec RFI",
-      "summary": "Journal en français facile - Russie-Ukraine: échange de prisonniers / UE: combien coûte la guerre hybride? / Cinéma: sortie d'Avengers: Doomsday... Le français facile avec RFI",
+      "title": "Russie-Ukraine: échange de prisonniers / UE: combien coûte la guerre hybride? / Cinéma: sortie d'Avengers: Doomsday... - Le français facile avec RFI",
+      "summary": "Russie-Ukraine: échange de prisonniers / UE: combien coûte la guerre hybride? / Cinéma: sortie d'Avengers: Doomsday... Le français facile avec RFI",
       "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQLXYyTUVQanhWMEYwYjlqY09obE96b3dnN3k4VnBlYnFWeUNkSGI4VnRTM2x5ZkYzVHJzMWxmSmpNYkVvU0VPekMtZW5Fd1k1ckk5OVRSdXpJRDEwT0Q1SC12QVJTbDBDOC05V0xpTllpTHp3aDNrNk45NE9uR0RhZnNPXzhORjg2T3pJUmdpYkYzbzJvdXhMUzFnanVEWHQ4VWVueGN4ZGk4NGJORl9FMjJzYzA0d0VueDg1dVVMVmdCT3pzU1IwcElldDJSdm5LcktCLXdDVFg0cmxPVnpENEtyMHBlY2ZfQU54MXpTbTFLNm91ZEdXanZiWkVFTVhST0tmMHpTeW1Ed2lDZWcwQ2VGUTBEYTJ5cjd2Ymw4V0VpOUI0NDhKaVVpN0Y?oc=5",
       "date": "2026-12-16T18:13:40+00:00",
       "source": "rfi.fr (Google Actualités)",
@@ -2810,8 +2873,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "\"Dès qu'il y a une manif, tout est bouclé, donc on ne bosse pas\" : à Paris, les commerçants redoutent la journée du 19 décembre - franceinfo",
-      "summary": "\"Dès qu'il y a une manif, tout est bouclé, donc on ne bosse pas\" : à Paris, les commerçants redoutent la journée du 19 décembre franceinfo",
+      "title": "\"Dès qu'il y a une manif, tout est bouclé, donc on ne bosse pas\" : à Paris, les commerçants redoutent la journée du 19 décembre - Franceinfo",
+      "summary": "\"Dès qu'il y a une manif, tout est bouclé, donc on ne bosse pas\" : à Paris, les commerçants redoutent la journée du 19 décembre Franceinfo",
       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQRlF6b083UlViUDJRUEJNcm00Y0xLT2MtVUJmUUtJZ3pYMVpCTWg2b2ZFbGZMMVkyWXlSakxvRkJHYldZWnpDYUZKT1NCaURvRjJsdlBVMHhORzdlYW13dDZLczNWOXVmY3JSNTNUaGFYUzBnYU84THU1ZFF1YmNoWWdNdmRjRmgzUUtiWTQtd3lmSjFQNVZoTjFWbWt4NzNsTjkxQW9LdEdmV3BqTlNSZFRUXzk1M2VSYjJSWDUtTE1XdGZTTUN6ZGFXdDFMUmQ1Zkd3cFZRaHJCVXBvUkhnRGhSdFVGWnM4eFV3eDc0REZRZmxFbDdOMU5Ucm43QlB3LXdSZmVhb3ZhcWxyT2ZPSDNnSVhXd3ZnNTU3cQ?oc=5",
       "date": "2026-12-16T13:27:50+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -4268,8 +4331,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Pillages du 17 octobre à Paris : \"près de 230 personnes\" ont été présentées à la justice en deux mois, selon le parquet - Franceinfo",
-      "summary": "Pillages du 17 octobre à Paris : \"près de 230 personnes\" ont été présentées à la justice en deux mois, selon le parquet Franceinfo",
+      "title": "Pillages du 17 octobre à Paris : \"près de 230 personnes\" ont été présentées à la justice en deux mois, selon le parquet - franceinfo",
+      "summary": "Pillages du 17 octobre à Paris : \"près de 230 personnes\" ont été présentées à la justice en deux mois, selon le parquet franceinfo",
       "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPaXMtZ1BiQklTOGNWQ2VTVFh3SVdnTy1DVnZFNVNocjZXS3g0aURNeE5ha2FGNDVObUR4MUpCN2VSUzg4VHluX0ExbURyTDgwOE9GY1Rqdzl0TTlmSF96RzNSY1JzM0t5S0ltbDR5VUZLSmFhU3lOY19kZGxCSmpRSmNQQkpXX0hfa2V4em5iZnB4bElzblh5MkNIN1RfWGc4R0JFeU15QUFOSlo1bXRpVm1XcktxaUNUUjZ3NlFWZl9wVVA3c0lkNHhQeV8tbm5Xckd1M1FiY3dwQ0VrTUJlV0F2bWIxb3E5V2UzVXBmc3Z4VnRfZk5UOTJoUy1HQWJCb1F4TEpaWlpVSHZUc2Qzc2FsRFJHV2s?oc=5",
       "date": "2026-12-15T08:55:23+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -4988,8 +5051,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "L'Unef dénonce une \"répression organisée par la préfecture de police\", après l'interdiction de rassemblement devant 16 lycées parisiens - franceinfo",
-      "summary": "L'Unef dénonce une \"répression organisée par la préfecture de police\", après l'interdiction de rassemblement devant 16 lycées parisiens franceinfo",
+      "title": "L'Unef dénonce une \"répression organisée par la préfecture de police\", après l'interdiction de rassemblement devant 16 lycées parisiens - Franceinfo",
+      "summary": "L'Unef dénonce une \"répression organisée par la préfecture de police\", après l'interdiction de rassemblement devant 16 lycées parisiens Franceinfo",
       "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQN2libTE5WTlySS1HVTJ3ZVRQS1o4eHRyNFVvb0gxaEhRcHRVaF93R3NjcV9jYzBiZDkzcHY5RC1wLVVnOGRyLTYtRXA1dWtWQ1VwSEk2TVFwelVfbHhLclpYY1VkTGhkcDlaZk54VmQ2REJ6RnlWQ2RiNWw3Q2tNeFJWaEtFWGttRWhfd1E1VTRSYUhPVlIxa2VkZl9zZS1QakNEejd4T1ZZb3ZsdHpxNGxsVHVMTXJ6V3Y0Zld2dWJvcVJXV0JlNWZzODRLb1ppdS1oSkx5UzEtZXVrdU5uc0tmSUVhNDIybWdtT1VKRzN1VHM5TXFQMWFMSUN0eEhkZVB5SkNqRnppT1d1WkZkektjNF9fUkZzT0pfN05fR2xoeGp1T2NVLU9OYmRoNTlXdmc?oc=5",
       "date": "2026-12-14T11:25:38+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -7126,6 +7189,15 @@
       "url": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
       "date": "2026-12-07T23:00:42+00:00",
       "source": "Unit 42",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Obsolescence des modèles ouverts - Google Cloud Documentation",
+      "summary": "Obsolescence des modèles ouverts Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNkhjRmNXamFLU3g0aGNNcFBHbDRURW5ibkJNajlQaUszVmFzd0cxTlRhYVdYYWMtdzd3aDVNQVhlS1dlRDNQSzRLTHZOYWpTSWExdjgwMG1oVkVNQWlOVmtqSERmNnRjQ0ROdVdkTGZMeU81Y3cyVS1Mc1NhZlZSWUZEdTEzVFVueVlN?oc=5",
+      "date": "2026-12-07T21:31:35+00:00",
+      "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
     },
