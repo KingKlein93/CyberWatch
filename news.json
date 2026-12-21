@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-21T01:56:06.147934+00:00",
+  "updated": "2026-12-21T05:38:07.707453+00:00",
   "articles": [
+    {
+      "title": "Son nom de famille pose problème à sa hiérarchie : en Seine-Saint-Denis, un gendarme obtient justice - Actu.fr",
+      "summary": "Son nom de famille pose problème à sa hiérarchie : en Seine-Saint-Denis, un gendarme obtient justice Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNanRONWJSd2ZRWlNPMjhWMUpqLXFwOURiQ0N2TUpOTmRCblo1VWI3VVJrQnlPckwycmMwV2MyNEFTMFVtb3NMT2lITkd6Tzhkcl9COVBMX1c5LThhNHVjSTdFNHM2bmgtV3Q2aUJfOG1EQ3FiTktGV0t6RHMzU0NmOHpJbFhuWnRRSl9RRTFlbkYtQWVxWFNOa1RqcWp4aVFvbzNsVng1aGgwNWJicGQwcW9iZnFVMjNzQS1RVC1Za0NXWHNMZ0ZfMi1YSDBsNTE5Vjlhb21aT2JwYTZPUUUzOHpRTUNoNEhURjl5Ym5xandlbXM2Tmc?oc=5",
+      "date": "2026-12-21T05:06:01+00:00",
+      "source": "actu.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Mykhaïlo Fedorov, ex-ministre de la défense ukrainien : « Nous vivons la dernière guerre faite par des humains » - Le Monde.fr",
+      "summary": "Mykhaïlo Fedorov, ex-ministre de la défense ukrainien : « Nous vivons la dernière guerre faite par des humains » Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPcUFpWUgyOGtvZGNDdHVaSl91ZmNaV05USm1BMm1lZmdjczdmcnZ6dE9HRkhnV1NmMk52U2ZHVENWRmxJZy1WRkJPVXQ0YVBleW1rQkxCa3pJTDd6aGFUdjkyeVlBN2xSaVNueWh3cFVybktyOG9tU0tqa0hWN3lmMVpYUllDTVRiS0FIaG9qTFpzRWY0NHFaUUNhNWxoLXYwVV9yNEp4NUVndXhzYWNIRVk4V3NaT3ZmcXVwRW9ZM0o5NUtmdXA0OGJ1bXZRVnFSQ25jSzFMQXZiQ0tHSFJpN1B2bDBxbnpBMTkwbW1XTkEzSUM3ZVBhZFo3dnUxeklBbXpvQTluV3BJbk0?oc=5",
+      "date": "2026-12-21T05:00:22+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "date": "2026-12-21T03:53:54+00:00",
+      "source": "BleepingComputer",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
+      "summary": "",
+      "url": "https://isc.sans.edu/diary/rss/33642",
+      "date": "2026-12-21T02:05:17+00:00",
+      "source": "SANS ISC",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
     {
       "title": "Russie: sous la menace constante des frappes ukrainiennes, Belgorod, ville usée et transformée - RFI",
       "summary": "Russie: sous la menace constante des frappes ukrainiennes, Belgorod, ville usée et transformée RFI",
@@ -227,6 +263,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Ukraine : au moins quatre morts dans des frappes russes à Zaporijjia - France 24",
+      "summary": "Ukraine : au moins quatre morts dans des frappes russes à Zaporijjia France 24",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeFBzM012V0ROSnhXY2loQUhrTkNvdjV0dHZkZzJaVmtrSFVPOF9GSHByV2dmRE9ZbXRyclFBUHpuSF8xZUYtMVYxczJhR0dPelduMGVJV3pSY2VhRk14Y3BGdGhVWWdENXVCdWpEd2pEd1hPUjRBZ2ZoZ2MwRmtBVHV2TFhRRzRXU3BVUElmcEo4eVpFaGxuaVh6cVhRMWI3bVVNUmlWRDhjaVZUaEVGcjBpMVVLWFJEdGFuRDNFWGNDQ0JGN25FM3R6c0pRQXduMUdJcnpobDc?oc=5",
+      "date": "2026-12-20T06:49:21+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Le pont de Crimée de nouveau attaqué par l'Ukraine, le trafic suspendu - RFI",
       "summary": "Le pont de Crimée de nouveau attaqué par l'Ukraine, le trafic suspendu RFI",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYWxSZkVkVWszU0Q4M3U5X2VzNDRHS0ptWWRva2p5WVJVUDNEc2RlQW9xOTRqNGdHaFo5UlcwMTV3VjIyLW56V1NoZXE5ZUdnTFA5blJ5UEloOHlidkRZWnJwNWE0QzIzbDdTMkxIM0tHUjR6VldYUWl6dnJfNWRnNGZYSFhpSWxNTTRkWmlubThoTmRsWFlralZVeTRvSzdBMXk4UHNybVhuZUJ3ZkNiVHNSTnk5NG1HUEE?oc=5",
@@ -241,6 +286,15 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaWY1TTJHRjZLS2RqenczYWFOVWZLckJ5OFZpVS1FdVBoOEQySEJMV0w0S1NrNXdsWlRlTFo0aXVCR295MXBlUzdCb1c2SkhZU2NqTjU5UGs5MHNWaFNadUlFTXhBR3hiWlVVVlF6WG9jdEZOdVFrNjV4SlJHbTBIQTYzd1dVUWdYaFdpcXI4Zw?oc=5",
       "date": "2026-12-20T05:46:53+00:00",
       "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Guerre en Ukraine : « L’objectif de Vladimir Poutine est de faire entériner le principe qu’un Etat peut obtenir, par la seule force, une modification officielle des frontières » - Le Monde.fr",
+      "summary": "Guerre en Ukraine : « L’objectif de Vladimir Poutine est de faire entériner le principe qu’un Etat peut obtenir, par la seule force, une modification officielle des frontières » Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQd0VkaWJoYzNYZlEtVnMybHZMdlFQQmVUd0tIS0I3TFZ5dmNxdFc1QWEtbWtJcG50SENtNElzWFRZV3BEUzF5N0hIdXVmOHlqNWVLUlM4blpmT0JYNUdqemNVYXdnd1ZYV3c4aDgxX05Eb2cwWm5ZOE91Mm9TcEhVQnJXTXBLR3BvcjZVZjZ5OXNlOEQ4SWJ3X0xLUXE4dUY1anFsaWpZTndubzBoMDZ3Zk1SWHhkcVJ6eHpQajNYdTZxcFhCWF9rUzNacHN3bnNKU0xYanZlVFdkd3gtbzk1eVBZcmgzQzh1Z21DVWFnTGQ3WXZONDF2ZThuaWMwVENwOUQzMTkzZjNHTnJCVmdnUl9rclRoTXVmeVlCMUlxQWNWWlU3ck9fZDNwU3FvSExlQnNBRm02QTFzWkE2YjM5YVF1b3dDZDMyS3Boa3ZZNE5CWHFhanc?oc=5",
+      "date": "2026-12-20T05:31:23+00:00",
+      "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
@@ -281,15 +335,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Guerre en Ukraine : « L’objectif de Vladimir Poutine est de faire entériner le principe qu’un Etat peut obtenir, par la seule force, une modification officielle des frontières » - Le Monde.fr",
-      "summary": "Guerre en Ukraine : « L’objectif de Vladimir Poutine est de faire entériner le principe qu’un Etat peut obtenir, par la seule force, une modification officielle des frontières » Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQd0VkaWJoYzNYZlEtVnMybHZMdlFQQmVUd0tIS0I3TFZ5dmNxdFc1QWEtbWtJcG50SENtNElzWFRZV3BEUzF5N0hIdXVmOHlqNWVLUlM4blpmT0JYNUdqemNVYXdnd1ZYV3c4aDgxX05Eb2cwWm5ZOE91Mm9TcEhVQnJXTXBLR3BvcjZVZjZ5OXNlOEQ4SWJ3X0xLUXE4dUY1anFsaWpZTndubzBoMDZ3Zk1SWHhkcVJ6eHpQajNYdTZxcFhCWF9rUzNacHN3bnNKU0xYanZlVFdkd3gtbzk1eVBZcmgzQzh1Z21DVWFnTGQ3WXZONDF2ZThuaWMwVENwOUQzMTkzZjNHTnJCVmdnUl9rclRoTXVmeVlCMUlxQWNWWlU3ck9fZDNwU3FvSExlQnNBRm02QTFzWkE2YjM5YVF1b3dDZDMyS3Boa3ZZNE5CWHFhanc?oc=5",
-      "date": "2026-12-20T01:12:03+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
-      "priority": "À examiner"
-    },
-    {
       "title": "World news, culture and opinion from the unique perspective of the leading French newspaper - Le Monde.fr",
       "summary": "World news, culture and opinion from the unique perspective of the leading French newspaper Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3VHU4YjB5b19iSGVkcEJ1LTVIUFpEZFVVbGdMT2tPNGlBZzZoaVBPYVdFRGl2bzg0cWVNNUFrc2hzSURXa0F1VUZjX0VQQWdlTDF6NW4tdERBQzMwb0hsZXhnQm1iZw?oc=5",
@@ -326,8 +371,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "\"Je crois qu'on a été invisibles\" : à Paris, une capitale verrouillée par les forces de l'ordre et une mobilisation en berne - franceinfo",
-      "summary": "\"Je crois qu'on a été invisibles\" : à Paris, une capitale verrouillée par les forces de l'ordre et une mobilisation en berne franceinfo",
+      "title": "\"Je crois qu'on a été invisibles\" : à Paris, une capitale verrouillée par les forces de l'ordre et une mobilisation en berne - Franceinfo",
+      "summary": "\"Je crois qu'on a été invisibles\" : à Paris, une capitale verrouillée par les forces de l'ordre et une mobilisation en berne Franceinfo",
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNaGhVVVREVjQ3MEdiRFRCOXlsQkNvLS12SjVOXzhOM3FvdmVuV0xHLXpEcHJ6RmlLRXdrZkNjb3lQaWZxLU5oOExOSDJyRWF3UnYyZzdVVUxoU2x1QmNMcnE4QzFva0FTamt2X3Q4a1FOdk40NXYzdWQ3TEdnSG9XNHZaTHJXSTNCOWdNakZPSi13c2ZFM295V0FJRkNERGl3QTcxT3FycnhMTTBidWNoak9jbVZLaFczUC01cUp5U1FSMk1NMWc3a0NObWg1LXhIMnhOaXM2aEpDNjNqUG1iWklpRV9hRkp4WXJrdFc3bUJ6QWhpRVc1N25oLVhRSWpSbTZLdUhxaE13eVBsMEE?oc=5",
       "date": "2026-12-19T18:35:29+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -749,8 +794,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "\"La CGT n'y sera pas\", réagit le co-sécrétaire général du syndicat à Paris, à propos du rassemblement statique organisé cours de Vincennes - franceinfo",
-      "summary": "\"La CGT n'y sera pas\", réagit le co-sécrétaire général du syndicat à Paris, à propos du rassemblement statique organisé cours de Vincennes franceinfo",
+      "title": "\"La CGT n'y sera pas\", réagit le co-sécrétaire général du syndicat à Paris, à propos du rassemblement statique organisé cours de Vincennes - Franceinfo",
+      "summary": "\"La CGT n'y sera pas\", réagit le co-sécrétaire général du syndicat à Paris, à propos du rassemblement statique organisé cours de Vincennes Franceinfo",
       "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPVDZ4Z21hWXl6Vld5bTI0Zi1USjZWX0NGc2hqaTlrUjVkenhHYkZITTEyTGRfTFpKaXJ4VWxRdGlEeW5Ka1BTdGNzNzFoWHhPMHJMV0E4OG5GSEJ3WGRXejF6SjFWV0xfaFBHUWJrLWU1enJCaHBkN0hpSEZ6eTEteGtaLTZnbDM0QS15VkU4YVNmYlh5QWgwWGpPWlhTdTBBbmFFVmxVQm1yNjZNRlhqQnNOdlRWWFgyTlhjZ1lwdmxOR0RNRVNVbTZiamM2UFY4dWRnYmVsRVBVNWxPRWJEblp1UWdfY2poZ1A3bnNFQnY1eFJ6RWFrVHZ6c0UxanRRVTk1OUFQT0ROTlplX3hROFc3Y0s4Q3ZwRVNSZGtzRktyQQ?oc=5",
       "date": "2026-12-18T20:49:58+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -3269,8 +3314,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "\"Dès qu'il y a une manif, tout est bouclé, donc on ne bosse pas\" : à Paris, les commerçants redoutent la journée du 19 décembre - franceinfo",
-      "summary": "\"Dès qu'il y a une manif, tout est bouclé, donc on ne bosse pas\" : à Paris, les commerçants redoutent la journée du 19 décembre franceinfo",
+      "title": "\"Dès qu'il y a une manif, tout est bouclé, donc on ne bosse pas\" : à Paris, les commerçants redoutent la journée du 19 décembre - Franceinfo",
+      "summary": "\"Dès qu'il y a une manif, tout est bouclé, donc on ne bosse pas\" : à Paris, les commerçants redoutent la journée du 19 décembre Franceinfo",
       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQRlF6b083UlViUDJRUEJNcm00Y0xLT2MtVUJmUUtJZ3pYMVpCTWg2b2ZFbGZMMVkyWXlSakxvRkJHYldZWnpDYUZKT1NCaURvRjJsdlBVMHhORzdlYW13dDZLczNWOXVmY3JSNTNUaGFYUzBnYU84THU1ZFF1YmNoWWdNdmRjRmgzUUtiWTQtd3lmSjFQNVZoTjFWbWt4NzNsTjkxQW9LdEdmV3BqTlNSZFRUXzk1M2VSYjJSWDUtTE1XdGZTTUN6ZGFXdDFMUmQ1Zkd3cFZRaHJCVXBvUkhnRGhSdFVGWnM4eFV3eDc0REZRZmxFbDdOMU5Ucm43QlB3LXdSZmVhb3ZhcWxyT2ZPSDNnSVhXd3ZnNTU3cQ?oc=5",
       "date": "2026-12-16T13:27:50+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -4682,8 +4727,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Policier blessé par balles à Paris : le tireur retrouvé mort dans son véhicule après avoir agressé sa compagne - franceinfo",
-      "summary": "Policier blessé par balles à Paris : le tireur retrouvé mort dans son véhicule après avoir agressé sa compagne franceinfo",
+      "title": "Policier blessé par balles à Paris : le tireur retrouvé mort dans son véhicule après avoir agressé sa compagne - Franceinfo",
+      "summary": "Policier blessé par balles à Paris : le tireur retrouvé mort dans son véhicule après avoir agressé sa compagne Franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUHhvR0RPa2w2Sm15R2RQY0lUNGd6Q1YzcERYem1kWWY1TjA3clotQmx2dUhNTTA0N04wSTdhVTdTazJOV1BlSEl4YWtFbGExV1BOQmotR21zUjZVejBvQ09DV0ZOb0ZlUXpic2NsbnBEN1haNXRsdDV6UzVEcl9FUkRqaUdkZi15bmh1Wm9scmxOOGg0MWNlQUpBeFVBb0FKWm5IYUJTTkZXZGF1NVQ0Ul9fSVYxcUVLeXFSWE43US00X0xUTUx0d1hhcFZlUHUwdXFVNVNjSlpPSDhlaU1vNnBzQVE5NHRSc3p0azdKU3RJdw?oc=5",
       "date": "2026-12-15T10:07:28+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -5042,8 +5087,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Un homme tire sur sa compagne puis sur des policiers en plein Paris avant de se suicider - franceinfo",
-      "summary": "Un homme tire sur sa compagne puis sur des policiers en plein Paris avant de se suicider franceinfo",
+      "title": "Un homme tire sur sa compagne puis sur des policiers en plein Paris avant de se suicider - Franceinfo",
+      "summary": "Un homme tire sur sa compagne puis sur des policiers en plein Paris avant de se suicider Franceinfo",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSzd3RjM3VnE1bkZuZ3FwaUtnQlEwM1VQRHZ0eVNCeUNrNmVjR21zRHR6T1FSb3BSckJrWGRSa1dLa1pxZ0RqcGJGY21BWndTVmtNVF9UTU5lay1iOXB6LVAzUEdYLUVtRlRKYmVrLU14LUc5NzJoZmc1QmNJV2EtUE8wdGtITVhPOEFsZVZycEpCaTlqR1NvdEVRRGdnRVFwU1ZMRUg2c3I2bXYtYmFmVVlac1lUWnRxX0pCcHdseVFlVV9UT0E?oc=5",
       "date": "2026-12-14T23:11:21+00:00",
       "source": "franceinfo.fr (Google Actualités)",
