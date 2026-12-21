@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-21T20:07:49.688445+00:00",
+  "updated": "2026-12-21T22:39:32.267894+00:00",
   "articles": [
+    {
+      "title": "GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source",
+      "summary": "GPT-6.2 Cyber, la nouvelle IA d'OpenAI spécialisée en cybersécurité, trouve des failles dans des firmwares et les corrige sans le code source. Le post GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/openai-gpt-6-2-cyber-firmwares/",
+      "date": "2026-12-21T22:34:02+00:00",
+      "source": "IT-Connect",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+      "summary": "We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies. The post Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks appeared first on Unit 42 .",
+      "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+      "date": "2026-12-21T22:15:05+00:00",
+      "source": "Unit 42",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+      "summary": "Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang and the BreachForums forum.",
+      "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+      "date": "2026-12-21T21:20:00+00:00",
+      "source": "The Record",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Linux 7.4 : Binder en Rust, ext4 plus rapide, fin d’Hyper-V 2012… Découvrez les nouveautés !",
+      "summary": "Linux 7.4 est disponible : le pilote Binder d'Android passe entièrement à Rust, ext4 accélère et Hyper-V 2012 est abandonné. Voici l'essentiel. Le post Linux 7.4 : Binder en Rust, ext4 plus rapide, fin d’Hyper-V 2012… Découvrez les nouveautés ! a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/linux-7-4-nouveautes-rust-binder-ext4/",
+      "date": "2026-12-21T21:19:00+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+      "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+      "date": "2026-12-21T21:02:55+00:00",
+      "source": "BleepingComputer",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "NetBird protège ses tunnels WireGuard avec un échange de clés post-quantique (ML-KEM)",
+      "summary": "NetBird 0.85 ajoute un échange de clés post-quantique ML-KEM à ses tunnels WireGuard. Voici comment activer cette option et ses limites actuelles. Le post NetBird protège ses tunnels WireGuard avec un échange de clés post-quantique (ML-KEM) a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/netbird-ml-kem-post-quantique-wireguard/",
+      "date": "2026-12-21T20:28:07+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
     {
       "title": "Apache et mod_php : deux failles critiques vieilles de plus de 20 ans corrigées dans PHP",
       "summary": "Deux failles critiques de mod_php (CVE-2026-151113 et CVE-2026-150630) sont corrigées dans PHP. Voici comment savoir si votre serveur Apache est concerné. Le post Apache et mod_php : deux failles critiques vieilles de plus de 20 ans corrigées dans PHP a été publié sur IT-Connect .",
@@ -209,21 +263,21 @@
       "priority": "À examiner"
     },
     {
+      "title": "Pernod Ricard passe ses agents IA à l’alambic - Le Mag IT",
+      "summary": "Pernod Ricard passe ses agents IA à l’alambic Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObVpxRGV5dDBKMkFkRllOSDlwb3BYRlpRNjkzMWs1c0d1dV9LcUVfV00zRHM3SlNfb293SHNNWlZEOG5aODRaTmxZdVNfeUZFX1dNLVdWd1VaVzFXS01udmNHcTZRaFJBc1dma0NmQ3lpbjRQUHBPaUlPZ3hXYUZHVVk3ZUxnXzZ4M0tKbVYxeXBwZw?oc=5",
+      "date": "2026-12-21T15:15:57+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
       "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner",
       "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
       "date": "2026-12-21T15:10:41+00:00",
       "source": "The Hacker News",
       "category": "Fuites de données",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Pernod Ricard passe ses agents IA à l’alambic - Le Mag IT",
-      "summary": "Pernod Ricard passe ses agents IA à l’alambic Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObVpxRGV5dDBKMkFkRllOSDlwb3BYRlpRNjkzMWs1c0d1dV9LcUVfV00zRHM3SlNfb293SHNNWlZEOG5aODRaTmxZdVNfeUZFX1dNLVdWd1VaVzFXS01udmNHcTZRaFJBc1dma0NmQ3lpbjRQUHBPaUlPZ3hXYUZHVVk3ZUxnXzZ4M0tKbVYxeXBwZw?oc=5",
-      "date": "2026-12-21T15:01:12+00:00",
-      "source": "lemagit.fr (Google Actualités)",
-      "category": "Menaces",
       "priority": "À examiner"
     },
     {
@@ -248,7 +302,7 @@
       "title": "Pourquoi le fait de lire des livres aux enfants dès leur plus jeune âge améliore-t-il leur vie ? - BBC",
       "summary": "Pourquoi le fait de lire des livres aux enfants dès leur plus jeune âge améliore-t-il leur vie ? BBC",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1V3dWTG1LZ3FVZG5kQ1JpdHFIV28xT3kxMXRuU3EwVlo2ZENuVEZ5dWRSbnkwRFZ6b096RE51MVJMVmZiVTBsQ0FoVzcxdnJqUlV3LWotNjhHd0dkMFRv0gFkQVVfeXFMT0ZmWDUzOU44bVgzbmNwZGdFRjhTT2ttZGZTSU5nNWtFMDVIR2NHdnlGMmt4ak16T3Q1YkYybnVobDB4ZndqcDBkSjR1a3NXa2dYUUtDaXZLRGR4WWlfb1UtcExIZQ?oc=5",
-      "date": "2026-12-21T14:50:57+00:00",
+      "date": "2026-12-21T14:52:46+00:00",
       "source": "bbc.com (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
@@ -596,6 +650,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Accusations de violences sexuelles : la justice recherche d’éventuelles victimes d’un homme d’Église ayant exercé à Béziers et Montpellier - Le Parisien",
+      "summary": "Accusations de violences sexuelles : la justice recherche d’éventuelles victimes d’un homme d’Église ayant exercé à Béziers et Montpellier Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNdjdYUUQtMTAtMDRaazVtUzhOMjkzMjJhbGlsSHBnUmtHTDFOcGZjd3BzY0RrNnBwdkltSGxIYzJlWGpndkJHV3RNaTRXN2ZUaGJNQ0NwdW81Ri02WlV2elByMEg0V0Vyd3FfaTdTTTlXdkZkMGRsX0hTNTc4NXZTRTRjZkNTbTNpNVlXRVRORVNPMmZnWTNNbEM2a1hIb2JsTTVodGFYcE5JZG5GaGY3cE0wWGtRTXVUMnNkOUx1VFRHdzJwdDg0WmMwR2o3ZFpCcG9VREktQmh4WFpwVWVrSElNcXlhdWdTWkRTT19MT3MzM2dpbGhuVFlTM2Q2NktLOGJGMWhkRVZ2czFiZlE?oc=5",
+      "date": "2026-12-20T16:08:39+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "Seine-Saint-Denis : Après la mort d’un homme dans un commissariat, les causes « pas encore déterminées » - 20 Minutes",
       "summary": "Seine-Saint-Denis : Après la mort d’un homme dans un commissariat, les causes « pas encore déterminées » 20 Minutes",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYVBXUnJBZUtGbkZ0NkN3UEk2bUVfQlJXMHBxSnNyV1YtWjVHOG1jTzFOdEZsRUs4UFA1MW1yUXNzZDJKWUFNY09HWnhzLWpTemo1OEdrTlhxU3dFckl0T1pmQnNNeExrVjkwQlNQLVRvRk54WHhLcDd1RUZlQnhheWxWNmNJZUIzcGl3b2ROWURKVVdXeWxCNjRmUkN5OFhsNW0tNUJpOHhwMG5BMnVHM2g2YmxHY2NMUVQ4LWpiYWpzcW8?oc=5",
@@ -881,6 +944,15 @@
       "date": "2026-12-19T22:26:45+00:00",
       "source": "rfi.fr (Google Actualités)",
       "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Paris : des tensions sporadiques à Châtelet - 19/12 - BFM",
+      "summary": "Paris : des tensions sporadiques à Châtelet - 19/12 BFM",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbFVnSi1HRlR0TFRtWER6TGlNaThyNEY3Mmo2bXlpTm9mMGVlVUhOWnNyQVdKSGo5SmN0TG1oZEZhdXl1WTg1LTJ4eWN6ME8zeWxwckl3VVpRWDMweHRJQXBRMUE4WkZkRkRvSzVmY21HN3d2Wnhjcm1DZmhZRGtUUHZlcDJqRERIczFTZ3NOaGIxRnJFdXI5c1lpejA1Y2xaMTA4eUtLMVVPb3lSaFVyLWQtM084ZUlYdklnc3Bzdk5KMTBxalZkQ1RMWQ?oc=5",
+      "date": "2026-12-19T20:57:31+00:00",
+      "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -1223,15 +1295,6 @@
       "date": "2026-12-19T09:52:27+00:00",
       "source": "franceinfo.fr (Google Actualités)",
       "category": "Police Paris",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Créer une voix personnalisée avec la conception vocale | Gemini platform - Google Cloud Documentation",
-      "summary": "Créer une voix personnalisée avec la conception vocale | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYVpkRHBNWWdCdWtSOVA3YUR2NjVqSUpVQlF5dmJMaDFpd2s0azdWckFwX3BabmhESDRqUlh2QzFoZWpvUERtVk5YeXE2SWJ4VnN2dnloc3g1bF9ybGF3TGk3R293a2praEJFa29DX3MtRUt5dDRaQkx0MW94MUhFRDRqYXlaeWwyQnNWdmlxdw?oc=5",
-      "date": "2026-12-19T09:41:47+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
       "priority": "À examiner"
     },
     {
@@ -2216,6 +2279,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Créer une voix personnalisée avec la conception vocale | Gemini platform - Google Cloud Documentation",
+      "summary": "Créer une voix personnalisée avec la conception vocale | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYVpkRHBNWWdCdWtSOVA3YUR2NjVqSUpVQlF5dmJMaDFpd2s0azdWckFwX3BabmhESDRqUlh2QzFoZWpvUERtVk5YeXE2SWJ4VnN2dnloc3g1bF9ybGF3TGk3R293a2praEJFa29DX3MtRUt5dDRaQkx0MW94MUhFRDRqYXlaeWwyQnNWdmlxdw?oc=5",
+      "date": "2026-12-18T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Concevoir des requêtes de chat - Google Cloud Documentation",
       "summary": "Concevoir des requêtes de chat Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSnVSZ3J2UFl2UkxFQ09QajdBa2VnejNzME9RWnhMWkRudGk4OV9UdHlMQjFOZ0NCU3o5TEhSUFFyTmMyOUlibllLYzNUX1N6NG9yTXc3eEx5MFZjTkpiNW5wcWFqeTYxeWVibmh6MFU5d3c5TndlM1NrMC1uNzFlVWNBVThKYVdlb1JWSg?oc=5",
@@ -2261,27 +2333,9 @@
       "priority": "À examiner"
     },
     {
-      "title": "Guide des prompts pour la génération de vidéos | Gemini platform - Google Cloud Documentation",
-      "summary": "Guide des prompts pour la génération de vidéos | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaTNGcGxlZVZVMTllaXR4dE1US3RLWE5aV2VDRnVVbVJ3MlVzcnFVeTkzX053ZmxpeGlmajdxTWhiSmpJNi1ReWJDNUhuV3ItV2Q4anYzRXFKQ0VHV2xrNFYyalRreThKRDVVeHExTEowOWtCVWZwY2I1M0FFNEhmREwwa3dvME9aTEcwS25KdHg?oc=5",
-      "date": "2026-12-18T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Utiliser les modèles ouverts Gemma - Google Cloud Documentation",
       "summary": "Utiliser les modèles ouverts Gemma Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbEZ4SVRTVmtFZUlwVm1PWHM3SVEydWJCMWpVcHRmTTVkc29SQ3QzUmFKQ2RqSFlIc3c5M19nTW5sWHZEaGRSak1qQWhiZHVGMkxtRGItVmRSanJkcXNuTjZfNVUyRDg5Y1E2OUJfV1FiQ0t3T2pUVmJSM1liUFdFWGxrRWVjZXc?oc=5",
-      "date": "2026-12-18T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Obtenir une clé API Google Cloud | Gemini platform - Google Cloud Documentation",
-      "summary": "Obtenir une clé API Google Cloud | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85c0xnYWpjaFBpU0JWeVF3cXcxS1dyRHg2YVZLdm52M1RHTzJocmRpMWVWcnZKSjR2TXRkelR3WFRkZXFZLXB0ZDVHNFJod0NBQUl0MWhBaGoxNlV4RlhzMjVPX1MyZ2dWQ2VhZHZOMi02MVlseFgzUUZCeXlyZw?oc=5",
       "date": "2026-12-18T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
@@ -3275,6 +3329,15 @@
       "date": "2026-12-17T11:18:45+00:00",
       "source": "leparisien.fr (Google Actualités)",
       "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "L'équipe de football pour aveugles du Soudan du Sud vise une qualification pour les Jeux paralympiques - BBC",
+      "summary": "L'équipe de football pour aveugles du Soudan du Sud vise une qualification pour les Jeux paralympiques BBC",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByOWx6bFI4N0Y2Q21sSHo3Vzd4aHkyWVNKc01CQnZqRWpoeS1kWWk0Y0FMTnEteFRFYXlSeTREQUtyb1VndEJWUEl0VGo3dlpKVzJmVHk5QjVyM21iSHFJ0gFkQVVfeXFMTXF3UVU2THkydjBYTTZleU15QnRzRXRFLXIyODZvNm1zMWVCWDhud2M2N1pzeE9SRmFuTlpYS1pvSXowVHB6SkJWM1BWQ2lSbUVNdVhqV3lVel9vX2xzMG9iSW85Qw?oc=5",
+      "date": "2026-12-17T11:14:40+00:00",
+      "source": "bbc.com (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -5501,6 +5564,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Visas intra-africains : le Top 10 des pays africains les plus ouverts en 2026, selon l'UA et la BAD - BBC",
+      "summary": "Visas intra-africains : le Top 10 des pays africains les plus ouverts en 2026, selon l'UA et la BAD BBC",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91TmhHQlVtOEV3Y3dLeFlsQUZDS0N5MFQzZm5nZkpaei11VWVKaXRDUXJhNG5JR0ltREZMTmpVSWRZQjJoTGI3YU1HZ3RFaHRlYnVkVkpKU2xuTjhTT1NV?oc=5",
+      "date": "2026-12-15T10:17:59+00:00",
+      "source": "bbc.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Une vidéo pornographique publiée sur l’ENT d’un collège",
       "summary": "Onze collégiens face à une vidéo porno sur la plateforme où ils consultent leurs devoirs. Bienvenue dans les 1ers outils pro des enfants ! Cet article Une vidéo pornographique publiée sur l’ENT d’un collège est apparu en premier sur ZATAZ.COM .",
       "url": "https://www.zataz.com/ecole-outil-video/",
@@ -7004,6 +7076,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Guide des prompts pour la génération de vidéos | Gemini platform - Google Cloud Documentation",
+      "summary": "Guide des prompts pour la génération de vidéos | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaTNGcGxlZVZVMTllaXR4dE1US3RLWE5aV2VDRnVVbVJ3MlVzcnFVeTkzX053ZmxpeGlmajdxTWhiSmpJNi1ReWJDNUhuV3ItV2Q4anYzRXFKQ0VHV2xrNFYyalRreThKRDVVeHExTEowOWtCVWZwY2I1M0FFNEhmREwwa3dvME9aTEcwS25KdHg?oc=5",
+      "date": "2026-12-12T04:19:42+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Demander des prédictions avec les modèles Claude - Google Cloud Documentation",
       "summary": "Demander des prédictions avec les modèles Claude Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLV9nQUM2RmV1RmYxVUl5cXZLVFJ5VVVWQ0ZHdXpReXZJMmhrLTFpLTA3R2VBT1V0bVVJRGJZYXZWSUI5bTVydWFHMHZ2WUtEM2dLaFNST1l5eEwyRE5JS2lIbmhOVE9HRUJpczF1OHBGMWpEdHBOall4NkpuNTJVZzZsN3lzNllfLTNfalhmOU5yS2gtR3c?oc=5",
@@ -8390,6 +8471,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Obtenir une clé API Google Cloud | Gemini platform - Google Cloud Documentation",
+      "summary": "Obtenir une clé API Google Cloud | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85c0xnYWpjaFBpU0JWeVF3cXcxS1dyRHg2YVZLdm52M1RHTzJocmRpMWVWcnZKSjR2TXRkelR3WFRkZXFZLXB0ZDVHNFJod0NBQUl0MWhBaGoxNlV4RlhzMjVPX1MyZ2dWQ2VhZHZOMi02MVlseFgzUUZCeXlyZw?oc=5",
+      "date": "2026-12-07T18:34:59+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Compréhension des images | Gemini platform - Google Cloud Documentation",
       "summary": "Compréhension des images | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ1lBYnpkTDlBWDNRZE5EZlVFTEFPeVV1SldNRVJOV2N6ZGNKVTl0Nk5tXzYwZzgtNVNtZW1WRHdBd1RFakVLNkp4bnNDNGlLa3FKcm50YkJ1TTAtaDg1bC1wbVppb0F0QmJBYXl3OHZWOURvNDdFdnZaRTd1NG16dnRTVFoydnk3OTJSX01OZXZxWGt6NEE?oc=5",
@@ -9029,6 +9119,6 @@
       "priority": "Alerte officielle"
     }
   ],
-  "sources_ok": 42,
+  "sources_ok": 41,
   "sources_total": 43
 }
