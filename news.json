@@ -1,12 +1,75 @@
 {
-  "updated": "2026-12-22T17:53:57.448725+00:00",
+  "updated": "2026-12-22T19:19:11.339321+00:00",
   "articles": [
+    {
+      "title": "Licence Microsoft 365 Copilot : ce qui est inclus et ce qui est facturé en Copilot Credits",
+      "summary": "Que comprend la licence Microsoft 365 Copilot et quels services sont facturés en Copilot Credits ? Tarifs, modes d'achat, suivi des coûts : on fait le point. Le post Licence Microsoft 365 Copilot : ce qui est inclus et ce qui est facturé en Copilot Credits a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/licence-microsoft-365-copilot-credits/",
+      "date": "2026-12-22T19:00:00+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "date": "2026-12-22T18:50:58+00:00",
+      "source": "BleepingComputer",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "En 2027, les offres SecNumCloud du Français OUTSCALE rejoindront la marketplace de l’Américain AWS - Le Mag IT",
+      "summary": "En 2027, les offres SecNumCloud du Français OUTSCALE rejoindront la marketplace de l’Américain AWS Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObW54U3BoVHM0Si1WMVoxXzg0d1ljS0Z6WjVMVEMyMXNsaEotSHZSeUhZcjFXZ3Z0T3p5dkJxSjFvdWlSeWpCZUZ0akJBLXZEZUNUcnlTdnlQaUxnWEJIUmJTOTZPNVhoazhqTmdhUnlteElHbzFuNFFyQXRfd2x0TTVySFN5RXhKNlh4TzBsc21lcnVQcDVNOTVPQ09CSXZsb014a1BSVklNR0RrS0hjRm84SzlXZHhwR25oNmRIQnVrT21WZVBheUxCcldVY3djdjA1czRINA?oc=5",
+      "date": "2026-12-22T18:46:05+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "FTC sues Roblox, alleging it failed to protect children from predators",
+      "summary": "At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players.",
+      "url": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+      "date": "2026-12-22T18:14:00+00:00",
+      "source": "The Record",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "date": "2026-12-22T17:42:41+00:00",
+      "source": "The Hacker News",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
     {
       "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
       "summary": "In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised.",
       "url": "https://therecord.media/uk-labor-party-data-breach",
       "date": "2026-12-22T17:39:00+00:00",
       "source": "The Record",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Volodymyr Zelensky et Donald Trump se sont entretenus avant les trêves de fin d'année en Ukraine - RFI",
+      "summary": "Volodymyr Zelensky et Donald Trump se sont entretenus avant les trêves de fin d'année en Ukraine RFI",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQlVVcGRJSUJWM0tXVU5MejRKSHU4ZHJMRzg3bTBJbnI1SkdWdkNYTl9LcHVuRFdVM1BHUml6TUVFVXFoUnNiV3lEOE1DdU5JSjNPRVdtYzM2OV9SRnlJSmV0WlVkb2hrSE5ZbllveTR6ZkJ4T0ZpS2R1dUlVa3JxMF9JUFpjVFQtLW5WZzhSY2ZsZmdOMzRIb3NYcWdKRkc5aDJWTFdMblZlTlpFUS1MU0lzTFRDY2NmaFVYNzZXVHIwRnl2Y1dkUW9NSU1GbnVGRFpoUk5VZ2ZIQzdj?oc=5",
+      "date": "2026-12-22T17:31:45+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
+      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "date": "2026-12-22T17:31:20+00:00",
+      "source": "The Hacker News",
       "category": "Menaces",
       "priority": "À examiner"
     },
@@ -512,6 +575,15 @@
       "date": "2026-12-22T06:00:00+00:00",
       "source": "IT-Connect",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "\"Une histoire qui n'existe pas dans les manuels scolaires\" : à Paris, le 1er janvier devient une journée de reconnaissance pour les travailleurs immigrés - France 3 Régions",
+      "summary": "\"Une histoire qui n'existe pas dans les manuels scolaires\" : à Paris, le 1er janvier devient une journée de reconnaissance pour les travailleurs immigrés France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNajhzX3hhTHpLOWczYnRWVHpfSWd4QlBtdEt1SV95eUo5ZW4wc1VkVmJHdngtOGQwTFBmQTg5SjlVUmt4VkE4RVVZaVUySW0welN3aHNrN1RTZVcwNVBibzJTTmI2RGItdmNHLUFibE5VUmg2QUZDYXhlZHBhZXdzZno4a0xhRE1PN05zZnRleXF0dVpwdVV6d3RSdVk4S044RjdFWktqZmZqQlVTQ2YtRmloeUIyT1ZEaFFmQnZxNzV1YVViUHhSZW5RUEZ5ekhLV2xPVzA2MGRELTVRRFVlUWp5bEJRVlEzODF6ZmRUbnotZlVXRHBaUERueEN0ZzdrcjJ2enZSR0pWdlZUQUVSdEU3d0VEaWJFYjlKcDdnYmJQZTJkWC1PR3d2c0Q1NzN4VGVaWFRtTF9BY3dzRk9kNExjb3Y3ZjI3?oc=5",
+      "date": "2026-12-22T05:15:03+00:00",
+      "source": "france3-regions.franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -1406,6 +1478,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Actu Paris - Manifestations à Paris : cette unité de police spécialisée dans les violences urbaines déployée aux Halles - Actu.fr",
+      "summary": "Actu Paris - Manifestations à Paris : cette unité de police spécialisée dans les violences urbaines déployée aux Halles Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEcGRacGZmaFdIckxBS2hGX3pkN2QxS0c3T09yWnFKVEJJWUNIcnpkVVFIbEQ2Y3ZNVG42aVdGQ2xXN3RZR002THprS3hIdXBhNm5wenV0akJRbVlOUDVjSQ?oc=5",
+      "date": "2026-12-20T16:36:58+00:00",
+      "source": "actu.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
       "summary": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
       "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
@@ -1447,15 +1528,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYVBXUnJBZUtGbkZ0NkN3UEk2bUVfQlJXMHBxSnNyV1YtWjVHOG1jTzFOdEZsRUs4UFA1MW1yUXNzZDJKWUFNY09HWnhzLWpTemo1OEdrTlhxU3dFckl0T1pmQnNNeExrVjkwQlNQLVRvRk54WHhLcDd1RUZlQnhheWxWNmNJZUIzcGl3b2ROWURKVVdXeWxCNjRmUkN5OFhsNW0tNUJpOHhwMG5BMnVHM2g2YmxHY2NMUVQ4LWpiYWpzcW8?oc=5",
       "date": "2026-12-20T16:01:00+00:00",
       "source": "20minutes.fr (Google Actualités)",
-      "category": "Police Paris",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Actu Paris - Manifestations à Paris : cette unité de police spécialisée dans les violences urbaines déployée aux Halles - Actu.fr",
-      "summary": "Actu Paris - Manifestations à Paris : cette unité de police spécialisée dans les violences urbaines déployée aux Halles Actu.fr",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEcGRacGZmaFdIckxBS2hGX3pkN2QxS0c3T09yWnFKVEJJWUNIcnpkVVFIbEQ2Y3ZNVG42aVdGQ2xXN3RZR002THprS3hIdXBhNm5wenV0akJRbVlOUDVjSQ?oc=5",
-      "date": "2026-12-20T15:45:44+00:00",
-      "source": "actu.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -1996,6 +2068,15 @@
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcy1LYzFmajMwUHFOeElGbmFXeVlyNGs0LWhaLUdRWV9WWUVKcnd4OVhBZ1RjOVpiQzE3V2FZNmRMcWtFWWNkR3NhQXMwak9DOHFBY0s0Qm9SNTY3c3kxbHBuVTJqRER2eHVsaGpRdThmMllFdHgwSkh3Y2puVTFJWEN3c1dha1lYTDctTFh1S3NmaVFCaU80RGxSNlJ0d0pVX3dNcGx5Q0JULWxLM0JhNmk3ZGdaYmRDRVIxYS1qTjRaNzlGVlQwbERvbk5EVXlwbTVFN2IwbTVKV3MwUG45Z0Q1WjdqOVJSMXlN?oc=5",
       "date": "2026-12-19T13:58:02+00:00",
       "source": "actu.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Versailles : un homme de 49 ans renversé par un membre du GIGN qui rentrait chez lui - Le Parisien",
+      "summary": "Versailles : un homme de 49 ans renversé par un membre du GIGN qui rentrait chez lui Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQXzc5SXBGWG1STGdHSUc0N1BpczdRZmlldDJkaGRrUkpIT0NyYjlOR05NeklLcmowRzNLSmNfV3A2N3h5aEtKWHd5dFA3a3JqakcwdzVkWlhqbEo1ZHVKVWxhbXJ0OXI3R1doeGFpUWpBUmFJb0FSN1o4TlZkdUtKTWdKeVc4YWhZejBNd1dOS3NhN2E0VEVNeVhhOTNKZHlSc19WamIwRDNYclRXRkp0WGxTX0VYa1d0UFA5MzBTd3VvRkJCbnZ6NEVTOWlLZ2JGUVJPMHM4ZHA3eVh6dEFlOUJ5ZUc0Y3ZWdDlLcFBlNHlCbjhmdERQOFlFb0lNeDZGYWR2eVJnR0IxdDNVakVEMUdHYzlhcnREOGVYam9FRFhNWWNfcjNjV210RQ?oc=5",
+      "date": "2026-12-19T13:55:50+00:00",
+      "source": "leparisien.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -5768,6 +5849,15 @@
       "date": "2026-12-16T05:00:00+00:00",
       "source": "IT-Connect",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "La guerre hybride, une «tradition d’influence politique» dont Poutine a renouvelé les méthodes - RFI",
+      "summary": "La guerre hybride, une «tradition d’influence politique» dont Poutine a renouvelé les méthodes RFI",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOEtyZFN5R3BLaFVEakh4NGF6R0h6dXpMT1VDaGhESmUzXzhYSmo3UTFFQjJjTFlhdGdQWWo4aW5XRG9DV2lZOFU2M2xCeUxDM3hMUlJMQzlFa0ZoTjJlbUNTa2xUTGtMWlU1Y3FvbFdLYjlLWkh0c0daQlhfYjZnZG5Xc1RWelV6Q01RZmdKRG5uQmtUWnd3dXlBT05NNzZDTXowQkdCUXp5OHVxRHd5eGRhWENnSmxaUUt5NWtPbDJDTkdQek9OS1FQZ2ZlaEpzbFJvVTB3?oc=5",
+      "date": "2026-12-16T04:50:49+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
