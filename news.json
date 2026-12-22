@@ -1,6 +1,303 @@
 {
-  "updated": "2026-12-22T11:35:24.152481+00:00",
+  "updated": "2026-12-22T17:53:57.448725+00:00",
   "articles": [
+    {
+      "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
+      "summary": "In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised.",
+      "url": "https://therecord.media/uk-labor-party-data-breach",
+      "date": "2026-12-22T17:39:00+00:00",
+      "source": "The Record",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Ukraine : des centaines de milliers d’enfants contraints de vivre leur enfance sous terre - UN News",
+      "summary": "Ukraine : des centaines de milliers d’enfants contraints de vivre leur enfance sous terre UN News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WOVM5VGhDSFo2Z2pJcUEwc1Joa2tuNHVVOUtXUHFSV0p0RVBRSnRmUS1TTzJub3NVQ3NfdXdpLWNoeDBpZDl0M2R1OEJGUzJ6QTFELVJSbw?oc=5",
+      "date": "2026-12-22T16:59:37+00:00",
+      "source": "news.un.org (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+      "summary": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+      "date": "2026-12-22T16:33:51+00:00",
+      "source": "SecurityWeek",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "date": "2026-12-22T16:32:08+00:00",
+      "source": "BleepingComputer",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
+      "summary": "Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to developments in cyberthreats from AI.",
+      "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
+      "date": "2026-12-22T16:20:00+00:00",
+      "source": "The Record",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle d’un routeur sans mot de passe",
+      "summary": "Une faille critique vieille de 13 ans permet de prendre le contrôle d'un routeur OpenWrt sans mot de passe. Versions concernées, correctif : voici l'essentiel. Le post OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle d’un routeur sans mot de passe a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/faille-openwrt-uhttpd-acces-root/",
+      "date": "2026-12-22T16:15:00+00:00",
+      "source": "IT-Connect",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "SAP rachète le français Pigment pour en faire sa future plateforme de planification de référence - Le Mag IT",
+      "summary": "SAP rachète le français Pigment pour en faire sa future plateforme de planification de référence Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY0twam1OSkY0c0x3NEhHUjZOT3hJT3BYcTdfcXVtX3VjamdsVFhTS3FQZ0dKcHJhNV9qM3d2Vkw3WTVhcjFlTFdCdDFaeWRUVFZSaTVWbjI3ZFBWQ3BXS0c4VmxyNUVWNmN4YTZKVlozdXc4Skh6Nmkzc0hlUTNTd3F6Ujd5MUlqN1JtUEhLdXVBd052bEk0aW1qN3NPYVBqbEZwQW1ycGZkY3BtcC1lcldDNjZqdEFPUnhNYm95SzE1X1lkR3hnU3IyNEpkS2R3RHN5clQtTQ?oc=5",
+      "date": "2026-12-22T15:55:57+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Offres de Noël chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows 11 Pro à 12.25€",
+      "summary": "Notre partenaire GoDeal24 propose une nouvelle vente flash avec des prix très intéressants sur les licences Windows 11, Office 2024 et même Windows 10 LTSC. Le post Offres de Noël chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows 11 Pro à 12.25€ a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/bon-plan-des-promos-sur-les-licences-office-2021-windows-10-et-windows-11/",
+      "date": "2026-12-22T15:52:17+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "date": "2026-12-22T15:36:47+00:00",
+      "source": "BleepingComputer",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "iOS 27.3.1 : Apple corrige une faille zero-day dans l’outil de sauvegarde de l’iPhone (CVE-2026-145459)",
+      "summary": "Apple a publié iOS 27.3.1 pour corriger la CVE-2026-145459, une faille zero-day dans l'outil de sauvegardes de l'iPhone et de l'iPad. Elle a été exploitée. Le post iOS 27.3.1 : Apple corrige une faille zero-day dans l’outil de sauvegarde de l’iPhone (CVE-2026-145459) a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/ios-27-3-1-faille-zero-day-cve-2026-145459/",
+      "date": "2026-12-22T15:30:27+00:00",
+      "source": "IT-Connect",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
+      "summary": "After discovering the hackers in USPS systems, they “took appropriate steps to investigate, contain, and remediate the activity.”",
+      "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+      "date": "2026-12-22T15:30:00+00:00",
+      "source": "The Record",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Pantin : un homme en garde à vue met le feu à sa couverture dans sa cellule, le commissariat évacué - Le Parisien",
+      "summary": "Pantin : un homme en garde à vue met le feu à sa couverture dans sa cellule, le commissariat évacué Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOM01tUEhtR25pb0pvRHBTYWdYQmF5Vmd6RFhkOVdtRzVWVVN3VzAyTjhQTDFiellOdHBHeTNZTDUtUW1LbXdTMXBGMzVTUE55M3ZGdmhpd1lNUmF2dkJ0TDdkZU1rOWxnUVAyODk4Vml6TktwRlJuYXRXR09sV2FNakhKYnUwbGQ2Y0E0aExiRHc0cU1YSVFEQ3VFcWJ3NzFkTE55ZjlUYWlxNEp4d3FDUTRBNmhRbXBmYm10b3d5a25NUmNJTmkybS00d0Q5b3lqZGhHdUhSbG1XRndlMGlSdEJHWC1tdjlVdUk5VkVBRWpiUlJYVFR1S1F1dTAxa1VKdDhzWFpNcjRuTEN6UzcwejhQOA?oc=5",
+      "date": "2026-12-22T15:16:54+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Paris, le - Préfecture de Police",
+      "summary": "Paris, le Préfecture de Police",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONnVadHNmM1NyU3ZkNXRGNmtLRlhwb1Y2SGhCTW5PdUtzRHR1bXNuNm9kNkNWNi0wbzI0Vm9HTU1zUUVNOUFxUk1pNUZRODh4M3dQbGgwXzQzcHloT0JfRUpad2RMelVfdTZ2T3IzRXFjSkZXXzFMazRzTjBfZ2dMTDNXT2tGbmZsdU5hUjNrXzlkT2dVcjBwOFFjaWY1UUlWR3c?oc=5",
+      "date": "2026-12-22T15:02:47+00:00",
+      "source": "interieur.gouv.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline. The",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "date": "2026-12-22T14:53:38+00:00",
+      "source": "The Hacker News",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Contrôle de l’IA : les USA adoptent une loi à la sévérité inédite - Le Mag IT",
+      "summary": "Contrôle de l’IA : les USA adoptent une loi à la sévérité inédite Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGdRaGdoWGlYQzJBOHZDN3UtWjZnMWtTR1p1MEZxdkJQMk42Vnp6RXFaVnk4MDFQOFo0eWZtZzBfZFA0S2pDbTBlZDgxeWcxNnY2bkdoQ0NQUjVxb3NYa0Vma0h0N05iQ1hBVGNfaWdZTlN6aklqMHBfajY4QlZnTm50ZzYtN1UyZUg0VVpuczNodVliU0NUd181RzVoWVFlOVZOTnpXc0Z2UQ?oc=5",
+      "date": "2026-12-22T14:36:12+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Game Over: Continue?",
+      "summary": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/game-over-continue/",
+      "date": "2026-12-22T14:30:00+00:00",
+      "source": "SecurityWeek",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Suspected cyberattack disrupts major Russian pharmacy chains",
+      "summary": "Four major Russian pharmacy chains have suspended operations following a suspected cyberattack, leaving customers in Moscow and St. Petersburg unable to purchase medications at affected stores or place orders online.",
+      "url": "https://therecord.media/russia-pharmacies-cyberattack-outage",
+      "date": "2026-12-22T14:15:00+00:00",
+      "source": "The Record",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Claude Opus 5.6 et Sonnet 5.6 : Anthropic maîtrise un peu mieux la génération de tokens - Le Mag IT",
+      "summary": "Claude Opus 5.6 et Sonnet 5.6 : Anthropic maîtrise un peu mieux la génération de tokens Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSldKQzZldXBveFZDYTc5NGFGdlBTUlNmZFBDSTJSY2RtZzFTZ0N5NWtERnpjS0ZsTmpTMUEwUksyb3FpcTdlOHRqQTU5MkZ3akhwU0xERFFRSldqaUxwLUY5WVNYSEN6Y0VZNUZmT05HLThmSy1yc1BQYUFQdFZlNGhOWEZtLWdRSGRvcFZLNm1CMzYzV1FPRVBpaGVQa09ha3d2MG5QUHRlZE02cTJTcWRRYWFCb0VpcVJtQm1SOVNFbjRfRnc?oc=5",
+      "date": "2026-12-22T14:05:57+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+      "summary": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+      "date": "2026-12-22T13:47:29+00:00",
+      "source": "SecurityWeek",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Après bientôt cinq ans de guerre en Ukraine, quelles leçons pour l'armée française ? - France 24",
+      "summary": "Après bientôt cinq ans de guerre en Ukraine, quelles leçons pour l'armée française ? France 24",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOOTMwVHcycHUwcnpBZjRNbkp1NUJsYnhkUk5Db2lhYVJ5WmFYSzR6b3pfeGJoZlFtMjNhdnlfYmc0VFFfamw3c3BOSjgyNlRiWGM3Z2x2OXhJZkRwbFd1amk1Zm1kX2I0dExHWE9oeWRwVGZVcFJZbk5MZVhVUlpWaHo4UVh5dHBZWGVacU1pc3FRNnBIdHNiQ292WkNBbTQ2R0JqTVhBcTRwZUtGMng0R0txNFVRQnlTNWtnUDZrUTdvSXpINUYySlFtZXZTcWEtc3lYdnJHZ1ZGaGlNYjRpYU5NSFMtcDJoQlE?oc=5",
+      "date": "2026-12-22T13:42:50+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+      "summary": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+      "date": "2026-12-22T13:33:46+00:00",
+      "source": "SecurityWeek",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+      "summary": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+      "date": "2026-12-22T12:26:58+00:00",
+      "source": "SecurityWeek",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "AI agents used in hacking campaign targeting US, European defense industries",
+      "summary": "In a report published Monday, cybersecurity firm Hunt.io said it had discovered evidence of an operation in which AI agents were used to identify potential victims, exploit security vulnerabilities, assess the success of attacks and determine their next steps, often without human intervention.",
+      "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+      "date": "2026-12-22T12:19:00+00:00",
+      "source": "The Record",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+      "summary": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+      "date": "2026-12-22T12:18:55+00:00",
+      "source": "SecurityWeek",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Archetyp dark web marketplace admin gets nine years in prison",
+      "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+      "date": "2026-12-22T12:17:34+00:00",
+      "source": "BleepingComputer",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Joanne Young : Son ex-mari condamné à la prison à vie pour viol et abus - BBC",
+      "summary": "Joanne Young : Son ex-mari condamné à la prison à vie pour viol et abus BBC",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fMTVfMWlaYXMxU2VxSVRPRThPVXFzblV2c1I0ejRxSGV3MWlGaW1PS1pYWUFSYmF6R2dqeXZLYzltazB1RWhmbFN0REdrTlNpclMzb045bThxenA1OHU00gFkQVVfeXFMTXNObzA2VTZYdG5fZXlfcjdROUpMTWhKYUlnZF9uQmFnTFhFWFlvYUxETTc0MXl2c1o4UmNjSkNQRWw0TERKY3lDNGM2Y1FneU1NSHNHb1h0OW90T3U2cnMtbmEySQ?oc=5",
+      "date": "2026-12-22T12:13:21+00:00",
+      "source": "bbc.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5. \"Like previous models, Opus 5.6 and Sonnet 5.6",
+      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "date": "2026-12-22T12:01:04+00:00",
+      "source": "The Hacker News",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.",
+      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "date": "2026-12-22T12:00:00+00:00",
+      "source": "The Hacker News",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Paris: une centaine de personnes ont \"renversé des barrières et mis le feu à des poubelles\" lors d'une manifestation non déclarée à l'occasion de l'anniversaire d'Emmanuel Macron - BFM",
+      "summary": "Paris: une centaine de personnes ont \"renversé des barrières et mis le feu à des poubelles\" lors d'une manifestation non déclarée à l'occasion de l'anniversaire d'Emmanuel Macron BFM",
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNWFFibUgtUFFmLWdEdUZsT2hsUjY0Vkd2NUx2M0U1VmJFZGpma05neTN1YUY4bVlfamFDZ0hUM0hidUp4OGlCT1NuZHZ5em9EeTloNmk3cnhucjA5d1dLR2pqS2tPUEVxWVo4UnlLXzM5SlJZdkRZVkVrN3l2QVN2Um95d09wdVdfbk5tNUtwdzhTVlQ5RzFKUHVKNFJGTHR5eFdmenBYUk5KaHlOMF9RV1FFc1ZmcU5sMnZtZjI2WXZEVFZhY3VOcldocGtvT0VSdTNGeFBiWWNCNUZSRVlKOHpmSW8zSUZIVzNta0dwVl9zMk5ZakFWR1p6SkxydnNrM0FYRUNHaUxiWU95SUNtUEU3Sy1HY1RyTTVDVHg1eGI5UTFlSHE1NnR0M2Z4SVYwVWdNSDRmNGdnbDQwNjFXaldrNjcxWXdoRjdOcjVqQjRWSS00YTAtMjVDcw?oc=5",
+      "date": "2026-12-22T11:58:58+00:00",
+      "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
+      "summary": "Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023. The post US Charges Two Suspected ShinyHunters Hackers Held in France appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
+      "date": "2026-12-22T11:52:33+00:00",
+      "source": "SecurityWeek",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "9e journée de grève à l'Opéra de Paris : plusieurs spectacles perturbés, les salariés réclament des hausses de salaires - France 3 Régions",
+      "summary": "9e journée de grève à l'Opéra de Paris : plusieurs spectacles perturbés, les salariés réclament des hausses de salaires France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPR3VUUUlweHJXSWd0MmpBTmstbWZ3dHlYTEYzNkVFQ19aZFVvcmtXaVB5N1ZPQjdUN21oeW9ybDlKM3hESGttTURHdG4zUXBRbF9POHBFMUQ4NTd5MWR5Zlg3LV9mZEdQSkZMUjVxcWdqeERCY2E2SXU1and3WkYyYnJRd3UzcW5mRTdNNUh6NkRnaWI2U2g2RjQ0Q3lfcGFuWWFaWkFoWnZjSWFST3htVWtUV2F3cllvUTVCTEQ4ZGktSGQxbXgxekZ0VmxWSTh5VjJCalBTYWhtZGpsZElDZWVvZlpLaGFCZ00xcmZIUU9qN1h0MHNuXzNQWGVTUk9wcURDSF9fZDEtM2pxcEMwOFRzSGdOZVhuUEtZX3hB?oc=5",
+      "date": "2026-12-22T11:30:42+00:00",
+      "source": "france3-regions.franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Ukraine: Kiev frappe une cible russe avec son missile balistique national et réclame davantage de défense antiaérienne - RFI",
+      "summary": "Ukraine: Kiev frappe une cible russe avec son missile balistique national et réclame davantage de défense antiaérienne RFI",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZWYtM1BZZ0JoQWl1dkE2MkJsT19ld0JyX2FCaTJ2Q0d0d1JleVNMU0NpLUNqeUxjSEFTMlVGS2RNSXdsbG9uS1BTbmtqLTljd0xNV3plUzJuVEpKUmZzLWpxSE5yWGZQNzBmUWt6VGU3bVRYanVsaVp3cU9pSy1GTXhJUndjRTZubmZ2dlZHTXNRQWhqaDNoVE11MjBwbHM2Z1FxTDBFeml0RHA1Qy1aTmFpRjQyNjhZOUdPeW5NQUk5ZzBubEcxdDBQak1vNzJBQ28wOWZsUFNlQ1k0RmZCUXhDck5WdjRYTGtIbmZEQ1VibElFa3lIaU52ei1jUHc?oc=5",
+      "date": "2026-12-22T11:30:12+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "La France rouvre son consulat à Benghazi, espérant regagner de l’influence dans l’Est libyen - Le Monde.fr",
+      "summary": "La France rouvre son consulat à Benghazi, espérant regagner de l’influence dans l’Est libyen Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUTM5RGoxTHlacHFRR1NJb01jNExSVndzd1ZKQnhIVlFNZ1cyNWZNTXdzQk10UWJmbjgyNXItR1JjWVF6bVJiUHIwZXVjb1VMMy1OVEVhekQwNzFaRlpaeWFUMU9LX3JIMXFmWmdxZnFHdGh2QzRvUlZQYXRabXFBb3RqLWdzT0w2WG5vYlFiejVMUWNUekpRNV9mNEpfX2RPd1lsUnhMTnNpc1BrLWVFdnZmaVAyNldYelJ1andtc0o1cjVFVDJiVVh3N0xqTHNwazdVdnhEc0tUWVBHZE9QMU9QLXAxeWZ0eXlsc01UcTk?oc=5",
+      "date": "2026-12-22T11:23:24+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
     {
       "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
       "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
@@ -20,12 +317,48 @@
       "priority": "À examiner"
     },
     {
+      "title": "La police lance un appel à témoins après la disparition d’Amélie Poquet, 28 ans, en pleine nuit à La Rochelle - Le Parisien",
+      "summary": "La police lance un appel à témoins après la disparition d’Amélie Poquet, 28 ans, en pleine nuit à La Rochelle Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNQzVKRjgwSTBlSDhtb1gycnJIdTdiSE5HSlNlY2V5T1VjUEJzVnFlYWJpc1k4VUhZNktqSXVhaHk0aXdOR09qVlktd3UxUk9sb0c3cVlIV3pEYWVzS3RwclhqNExpM3lMUWRQdTFpRVdtMkhkNzZBbWxZaTV4YzAycV9tXzN5OTVLRG1QWVlJT1doc19PajBZdmZ4a2hpY1RJWmZzdXNmNkxsRnRmdVlVVHZNbVdqQ1U5V0R0VHp2YzBOeEdjWVF2TG11M0tBTnlHSHpZRmV6SGxLRUtvSDcxZFRLX3Z0RURYdm9oeHdZdzFhb3dDQ1dKeGFxclR1dUd5bzFmLWV4YW5UdGRZWmFyZEVhdGtSTkdyZEdva1FaSHY?oc=5",
+      "date": "2026-12-22T11:06:41+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Le Conseil de Paris veut une journée d’hommage aux travailleurs immigrés - 20 Minutes",
+      "summary": "Le Conseil de Paris veut une journée d’hommage aux travailleurs immigrés 20 Minutes",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOX0VHTGtONXBtSV9vZ1JZRG5nMHpjTXJXd2F1UDduUnI1ZTYtdHZveFFLQ2hlVEt3SUJXV0tHbkNFMFpodW5VQ2wyZ2hSeUZmWnNGRnl0MzVvaGViUVMzUWNVWk1KU1AyUjBRT0pzNXlzNFduYjZudFNRY0RUTXlhRVM0emFzTEJtVHI2MW1GUjdwSVRTMldPOU8tWkFXSXdvQ0F5SkcwTkVJc1BGSUdvbnUxMFVkaU44cEZsbk5ENngwQUl0d2c?oc=5",
+      "date": "2026-12-22T11:01:00+00:00",
+      "source": "20minutes.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Illegal Dumping: the Gendarmerie’s Efforts as Illustrated by the Example of the Île-De-France Region - Ministère de l'Intérieur",
+      "summary": "Illegal Dumping: the Gendarmerie’s Efforts as Illustrated by the Example of the Île-De-France Region Ministère de l'Intérieur",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPejU0Tjc2WmVDMU1iN2xtVWhXQ09oaTJfVE1fS0llUXZNSWlqYVlRR0dZclRrazdiSmdwdXJtdTg1TDlUZUdOLXVjdFV3cF8zdXZyQnRzU003N1pZWHlsdzZvanh3WjREUVZVZmZJY3ZnWmNTXzZtaXB3MWEtT0FJeWcwLS1ja1ZYTk9WdFA1U1BRbzlXbnI3cFQ4ODRRQ0tkdW1IOEE3YVRpQmpGTnBUYjZRVU9KYm55bXZFQ1ZoaFEzWmJsTXFrTmZJUHdCNGJyUjZWZ0NnMG1URFpsV3NIemVvb1R2UTl6RjNhbkdHZmFLMFdNMnRtaXZndURjdldjUDJJVTU1Qkd2aVI1cjhJ?oc=5",
+      "date": "2026-12-22T10:50:29+00:00",
+      "source": "interieur.gouv.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
       "summary": "Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared first on SecurityWeek .",
       "url": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
       "date": "2026-12-22T10:50:26+00:00",
       "source": "SecurityWeek",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Compagnie du Bois Sauvage SA (CBOS.BR) | Stock Price & Latest News - Reuters",
+      "summary": "Compagnie du Bois Sauvage SA (CBOS.BR) | Stock Price & Latest News Reuters",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEemFKTUZHNkd1Q2xNdGNJbUxPQzVYOW1wT1JpWXVMYWJPZGktMVdPQkVkRXdXZ2FERFVhdUYyLXVTN0hMTEhtWlBqUnp4aGlTUGRXM3Y3Umw1Q2REclNLa1ZJRlZPd043LVJXTw?oc=5",
+      "date": "2026-12-22T10:35:38+00:00",
+      "source": "reuters.com (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -83,7 +416,7 @@
       "priority": "À examiner"
     },
     {
-      "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
       "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
       "date": "2026-12-22T09:01:11+00:00",
@@ -353,6 +686,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Paris : une manifestation « à l’occasion des 49 ans d’Emmanuel Macron » dégénère, quelques débordements constatés - Le Parisien",
+      "summary": "Paris : une manifestation « à l’occasion des 49 ans d’Emmanuel Macron » dégénère, quelques débordements constatés Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPUzhOb0xDdGJQY0k1TDNXeHNENUF6NHczRVdOcmdmLTUyWnVDa0s4Z1FHUDBCV244bk9YcnRabXBpcUtEU3l3SkxJRlFyQnhfSFRKcWVzWU41MjFoLVY0QXVKMFR6S0RLV25PS0xyRnRZV0pOWkFUNTlKT0E3QnduQ19xQmJnUnBmWVhZN3hMcV9iN0dnSUZyazU5M2gtbEdrUjdsLUlPQUxkUHBDZkVhLTRKYmRUUEpfN2pfbmI2SnRWSzdvVHBpWTByM1BTWkgweU5SMGFqT1FpMVFLVmZRbVd3VktQclJPWFBYWDQ0ejh2XzFIbEFoTU1LdzBQZmlFNW80eTZWN2FBSXI4S3c?oc=5",
+      "date": "2026-12-21T22:11:14+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "ShinyHunters : deux Français inculpés aux États-Unis",
       "summary": "ShinyHunters : deux Français inculpés aux États-Unis pour piratage, extorsion et exploitation de BreachForums. Cet article ShinyHunters : deux Français inculpés aux États-Unis est apparu en premier sur ZATAZ.COM .",
       "url": "https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/",
@@ -560,6 +902,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Déraillement sur le Paris-Toulouse, la ligne rouvre cinq jours plus tôt - 20 Minutes",
+      "summary": "Déraillement sur le Paris-Toulouse, la ligne rouvre cinq jours plus tôt 20 Minutes",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNzBSSHNCc3p0SGN6c1UtbmpxX0l2Wk9VRGxTNHI1UFRrRTVGb1h6ZzN1cmJEc0ZyRUl1Q3lRRlBRS25hWmV1eVc2V0dtYWhwMUlmVzk5WGtlVGY3ZUtZaVBua1VVbDRjQ2UyVmN6WFRRYXZqVmlyOG8xa2FyWjhQcy15NFBpSVBEcU5ud09LUHJSTElNMWtDNHE4UUVJWGpyUVpSR0VHX0dZbDNDN1dVWXBLSUx3SXF2Unh5cw?oc=5",
+      "date": "2026-12-21T15:50:00+00:00",
+      "source": "20minutes.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "Carte de presse : une fuite menace les journalistes",
       "summary": "Fuite de données de la CCIJP : 156 242 personnes exposées et de nouveaux risques pour les journalistes français. Cet article Carte de presse : une fuite menace les journalistes est apparu en premier sur ZATAZ.COM .",
       "url": "https://www.zataz.com/carte-de-presse-une-fuite-menace-les-journalistes/",
@@ -713,6 +1064,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Vitraux de Notre-Dame de Paris : Stéphane Bern s’en prend à Emmanuel Macron - 20 Minutes",
+      "summary": "Vitraux de Notre-Dame de Paris : Stéphane Bern s’en prend à Emmanuel Macron 20 Minutes",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0o2c1lDVGNwU3psTXpybnc2VjVRR2tEeWZoUVFsYzY3S0dMNTNqenNjR3BFYXNxS3JFbXQxY3BfdHU1MjM4TkVJQ2pQNFJlVk9OZDdlcF9JSUlVUHhIRzA1T1lkTGNCdHE3VUE5YXlMNnpYa3FEWjdwYWZTVXFHUjBtbDNZTWVWelFCRV8wUTdFZUJRLW1IOXpsV0ZZQ0k2NUZHMzFiRzMwUnhVZWo3ODNoMmRtdlZqU19GVkl3Z0hZUkdIMFh2Yg?oc=5",
+      "date": "2026-12-21T13:01:00+00:00",
+      "source": "20minutes.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "Nestlé data breach exposed information of 1 million accounts",
       "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
@@ -772,6 +1132,15 @@
       "url": "https://isc.sans.edu/diary/rss/33644",
       "date": "2026-12-21T12:07:47+00:00",
       "source": "SANS ISC",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Fonds partenarial économie de proximité (Communauté de communes des Portes Euréliennes d'Ile de France) - cyber.gouv.fr",
+      "summary": "Fonds partenarial économie de proximité (Communauté de communes des Portes Euréliennes d'Ile de France) cyber.gouv.fr",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zLUZ6Y185YU8yT0NMa2lqMVJhOUgxb243R3Jra0kwTFRDTVh5RFlTTmgzLTFRcmI1Q2JiQUpwYmJadF9mZEl1U0NyaTRlcEMycjhZcDM0c283N09aa1E?oc=5",
+      "date": "2026-12-21T11:51:48+00:00",
+      "source": "cyber.gouv.fr (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
     },
@@ -890,6 +1259,24 @@
       "date": "2026-12-21T08:22:30+00:00",
       "source": "bbc.com (Google Actualités)",
       "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Gemini 3.8 Flash Cyber | Gemini platform - Google Cloud Documentation",
+      "summary": "Gemini 3.8 Flash Cyber | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV1kzb0lZQ1hySlRzR0d4MGtMT3liOGw5Mjgycy12aFVhMlFwd29BR2pzQ3I1VkJhSFJlTXRiZkpOQ0RTblNOaDFBcVRqSy1GTTVFTWJuWkp2OGxNOHZ2YTBReG1IWkVja01DNC1WMDZCSjljZ1dwMDkwVzEtNDBnSVhNSE5mV0lM?oc=5",
+      "date": "2026-12-21T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Gemini Nano Banana 3 - Google Cloud Documentation",
+      "summary": "Gemini Nano Banana 3 Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM1E5SVo0aDZFeDJyVFBVbXY2VDE4OFdTRlIwdVFaZUhSWEZWX3NCMVlBQzJFY1ZodnpKeFZReEN6dDA2a0RhQV9nMTF4Ny1mT1kyekZHRXBXZWE2d0VyYkhZYnVyVHVfQjE1YldENW5pNl9xUWFhTFdJVXN4X3dBZjhMNU56UQ?oc=5",
+      "date": "2026-12-21T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
       "priority": "À examiner"
     },
     {
@@ -1028,9 +1415,27 @@
       "priority": "À examiner"
     },
     {
+      "title": "REPLAY. Le FC Sochaux-Montbéliard crée l'exploit en éliminant le Paris FC en 32e de finale de la Coupe de France. - France 3 Régions",
+      "summary": "REPLAY. Le FC Sochaux-Montbéliard crée l'exploit en éliminant le Paris FC en 32e de finale de la Coupe de France. France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPelVXcnc1Y0VpTTlQUmxWNXBVRFZOa1BxTlR1NlZqZS16MWxLRE9ZTDRlVmdSbEwzWUkxbzVFMkRsTjQ5TmR4dVB0ZWtmN19pTHBKSlBweVIzbE5VLUg3X0ZjdE9sZVdudjBqeDNuTUx6aXR0dWpvQ1VhMHQ0aTFIY0NiZmVXVEIyVTM1dDdEUXhYdV85b1VUcjIwOFdKYm9ocGtqVHVqVzNadThVcWZlRndNUUlROUFyeXg2VUU5bUs2S2FyM0lDZ0ZXeEdENXZ4VVFzUzA1ajZrWWRPNEJ1Y0REcmkyNm5XX3ZOREFqY0ZmWlVIS0RrUjBrdkdFcjZoak9DRE9KdTBPZkUyU25rVW5KX28?oc=5",
+      "date": "2026-12-20T16:09:00+00:00",
+      "source": "france3-regions.franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "Accusations de violences sexuelles : la justice recherche d’éventuelles victimes d’un homme d’Église ayant exercé à Béziers et Montpellier - Le Parisien",
       "summary": "Accusations de violences sexuelles : la justice recherche d’éventuelles victimes d’un homme d’Église ayant exercé à Béziers et Montpellier Le Parisien",
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNdjdYUUQtMTAtMDRaazVtUzhOMjkzMjJhbGlsSHBnUmtHTDFOcGZjd3BzY0RrNnBwdkltSGxIYzJlWGpndkJHV3RNaTRXN2ZUaGJNQ0NwdW81Ri02WlV2elByMEg0V0Vyd3FfaTdTTTlXdkZkMGRsX0hTNTc4NXZTRTRjZkNTbTNpNVlXRVRORVNPMmZnWTNNbEM2a1hIb2JsTTVodGFYcE5JZG5GaGY3cE0wWGtRTXVUMnNkOUx1VFRHdzJwdDg0WmMwR2o3ZFpCcG9VREktQmh4WFpwVWVrSElNcXlhdWdTWkRTT19MT3MzM2dpbGhuVFlTM2Q2NktLOGJGMWhkRVZ2czFiZlE?oc=5",
+      "date": "2026-12-20T16:08:39+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Accusations de violences sexuelles : la justice recherche d’éventuelles victimes du prêtre Xavier Zabaleta à Béziers et Montpellier - Le Parisien",
+      "summary": "Accusations de violences sexuelles : la justice recherche d’éventuelles victimes du prêtre Xavier Zabaleta à Béziers et Montpellier Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNQ25FbW9mdDQxRnJaS1dZczdiS3JJNVp4b1ZQR0RlckV5Mmx5QkR2NXcxemFNU3VqOWZJN3FTd2NORlVpNjNMWGJhUkFMTDFFVVlTZEV0eTdSSWI1WHNhX0YwT2hyb3Zrai1NLWtOWWI5SFM4U1BLa2FVLUtodWh2UVdIRTlvZVkycmYzeXd2Tnc3eG5OT0xXMDNqRmpnVUNyZjZ3aGRkTGFiWWhCYzZ4cTZpaXV0NFdCMDl6TE5wOHNha3REVmkwaWVFNkFZeVpaWUp6RmNzYWtDQTIyZ3JrcDIwZjN5RVgxQktkWWZ5eWxwWVBkRHVHTnhaOGc4VlV4QXY2VXp4VW45Mmhnd2RhR1RabENyR1k3eEZHYjlkWjVtMGVQVW94emcyVFF3ckRqMXN3?oc=5",
       "date": "2026-12-20T16:08:39+00:00",
       "source": "leparisien.fr (Google Actualités)",
       "category": "Police Paris",
@@ -1091,6 +1496,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Fonds Partenarial Economie de Proximité (Communauté de communes Vierzon-Sologne-Berry) - cyber.gouv.fr",
+      "summary": "Fonds Partenarial Economie de Proximité (Communauté de communes Vierzon-Sologne-Berry) cyber.gouv.fr",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vQ2pYTUpKeER1ekVMa0hJc3hIay1qV0w3NzRmU1Z2TzJqcVlRZXg0ZUZVY0Z6QmR3RmRJNXU0Nk9FWGowcVItMGVuMGVNTWV3cy03bjY4RU03SWRWWHc?oc=5",
+      "date": "2026-12-20T14:49:04+00:00",
+      "source": "cyber.gouv.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Le pont de Crimée de nouveau attaqué par l'Ukraine - France 24",
       "summary": "Le pont de Crimée de nouveau attaqué par l'Ukraine France 24",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3pVQ2lqLVBGN1dFdWluMGpDMms3ejZQcmdkbDRqOGd1RDhYQ1hfUVhLcWcydk9TQThwazBOS0xTTWl3MHFoV1dhQ3hTQ3VQdk9iZkRQNHg2RkluZjdFejhFVURKdmJ6YnZJb2x6MHFZUWpzNWNnbzZCT29RdnUwQ0tLSkxmMHNjdXdkTGF6cEU0NUhmNTQyWWx5VERjTzB3c0R5Uzg1LS1oT0sySnpsYXJWTQ?oc=5",
@@ -1109,10 +1523,19 @@
       "priority": "À examiner"
     },
     {
+      "title": "\"Tout est calme\", alors que la CRS 8 est déployée aux Halles à Paris pour prévenir les risques de pillages - BFM",
+      "summary": "\"Tout est calme\", alors que la CRS 8 est déployée aux Halles à Paris pour prévenir les risques de pillages BFM",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNZ3E5aFhlNzd5c2hqQWxYTS0wTFdtWThMQVFxOHo4MjJmX3Fnd2NQOFlpbktSaDZVNnVrNFdJRzhRR1EzcTc0d21ndGV1ekUtUlpOVFhPU0dqUFZWd1RkazJPNl9qS0F4RnpMejVFcXM3RmNoZjVGeFduMDNBR1N0N0FzQ0FWWXVHeTdnS1N2NkZjWmdYdUJweVczZndfMFl0X3U5VXVfWHY4bVRVYUN5TlFSR09WQTlxZzBLQWNRVEJwVHFtSmtFVzRwUnBmZUROYTh3SS12U0dxTlNQQ19XMlNwYjNMT0c5VThkSUVNR3MwOFVPYzhqaXB4aw?oc=5",
+      "date": "2026-12-20T13:41:06+00:00",
+      "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "Guerre en Ukraine : « L’objectif de Vladimir Poutine est de faire entériner le principe qu’un Etat peut obtenir, par la seule force, une modification officielle des frontières » - Le Monde.fr",
       "summary": "Guerre en Ukraine : « L’objectif de Vladimir Poutine est de faire entériner le principe qu’un Etat peut obtenir, par la seule force, une modification officielle des frontières » Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQd0VkaWJoYzNYZlEtVnMybHZMdlFQQmVUd0tIS0I3TFZ5dmNxdFc1QWEtbWtJcG50SENtNElzWFRZV3BEUzF5N0hIdXVmOHlqNWVLUlM4blpmT0JYNUdqemNVYXdnd1ZYV3c4aDgxX05Eb2cwWm5ZOE91Mm9TcEhVQnJXTXBLR3BvcjZVZjZ5OXNlOEQ4SWJ3X0xLUXE4dUY1anFsaWpZTndubzBoMDZ3Zk1SWHhkcVJ6eHpQajNYdTZxcFhCWF9rUzNacHN3bnNKU0xYanZlVFdkd3gtbzk1eVBZcmgzQzh1Z21DVWFnTGQ3WXZONDF2ZThuaWMwVENwOUQzMTkzZjNHTnJCVmdnUl9rclRoTXVmeVlCMUlxQWNWWlU3ck9fZDNwU3FvSExlQnNBRm02QTFzWkE2YjM5YVF1b3dDZDMyS3Boa3ZZNE5CWHFhanc?oc=5",
-      "date": "2026-12-20T13:00:12+00:00",
+      "date": "2026-12-20T13:00:06+00:00",
       "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
@@ -1253,6 +1676,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Revue de presse des hebdomadaires français - À la Une: la guerre en Ukraine responsable d'un désastre écologique - RFI",
+      "summary": "Revue de presse des hebdomadaires français - À la Une: la guerre en Ukraine responsable d'un désastre écologique RFI",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxONmNxQzlPU0JiRVV4RkZfR0RDSlhuZ2JoZjd6RzN5V3A4MlNzVmcxUFBzSXlodTNIWHVhbXNpQjI1YjNUWG8xREhJSzFCYWI2b0lzNDl5S01oVEdnZlhjQkl4bEoyRHJ1UFRqOVVIVnFkcTJnRHU3bkkxSGVESmp5WnMtbEQyMlJkVmFvWjF1OWgwN0xIMVJOMVlQdXhBenVuSmUxcGZZc2Y5YldQZm5LUUVKUDQxZUtsT1Y1MjJCODMycUZSZWx1dDZSZXlMY1pvMmpzWjBYRlRDVnh5cmFUanlycVhNY25SQWM3Y0NPajFmaEFLUy1HX3phZHpwZw?oc=5",
+      "date": "2026-12-20T08:25:54+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Ukraine : au moins quatre morts dans des frappes russes à Zaporijjia - France 24",
       "summary": "Ukraine : au moins quatre morts dans des frappes russes à Zaporijjia France 24",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeFBzM012V0ROSnhXY2loQUhrTkNvdjV0dHZkZzJaVmtrSFVPOF9GSHByV2dmRE9ZbXRyclFBUHpuSF8xZUYtMVYxczJhR0dPelduMGVJV3pSY2VhRk14Y3BGdGhVWWdENXVCdWpEd2pEd1hPUjRBZ2ZoZ2MwRmtBVHV2TFhRRzRXU3BVUElmcEo4eVpFaGxuaVh6cVhRMWI3bVVNUmlWRDhjaVZUaEVGcjBpMVVLWFJEdGFuRDNFWGNDQ0JGN25FM3R6c0pRQXduMUdJcnpobDc?oc=5",
@@ -1303,15 +1735,6 @@
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZGxkTGRyQU0xdWcteXdGSHFSUkRnNmxSSDhpdi0yMUhlQ0JoYlhlSkl6ZVBmZWlsSF9RaTNNQTVJLTdhMGlHcm9tREJZa1ZWNTkxQ1BObFM1TU9jNjNudFRsNDFBYlhIVHFWbVZHN2tmZXRLMVhjcWpNNVRNdFJzNXp2X2t0UUdfX1pQM21kOWVjd0FRUHd5NTRPZDZGU2VZUFVJYUZvNkZlSno0OG5XTkY5NkcyZ3QwaXppNEtkbHc1a3lWYkw2SEx2RUxObk9LM0cxalduMVY1Y0pRYjZJ?oc=5",
       "date": "2026-12-20T05:08:12+00:00",
       "source": "bfmtv.com (Google Actualités)",
-      "category": "Police Paris",
-      "priority": "À examiner"
-    },
-    {
-      "title": "REPLAY. Le FC Sochaux-Montbéliard crée l'exploit en éliminant le Paris FC en 32e de finale de la Coupe de France. - France 3 Régions",
-      "summary": "REPLAY. Le FC Sochaux-Montbéliard crée l'exploit en éliminant le Paris FC en 32e de finale de la Coupe de France. France 3 Régions",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPelVXcnc1Y0VpTTlQUmxWNXBVRFZOa1BxTlR1NlZqZS16MWxLRE9ZTDRlVmdSbEwzWUkxbzVFMkRsTjQ5TmR4dVB0ZWtmN19pTHBKSlBweVIzbE5VLUg3X0ZjdE9sZVdudjBqeDNuTUx6aXR0dWpvQ1VhMHQ0aTFIY0NiZmVXVEIyVTM1dDdEUXhYdV85b1VUcjIwOFdKYm9ocGtqVHVqVzNadThVcWZlRndNUUlROUFyeXg2VUU5bUs2S2FyM0lDZ0ZXeEdENXZ4VVFzUzA1ajZrWWRPNEJ1Y0REcmkyNm5XX3ZOREFqY0ZmWlVIS0RrUjBrdkdFcjZoak9DRE9KdTBPZkUyU25rVW5KX28?oc=5",
-      "date": "2026-12-20T05:00:00+00:00",
-      "source": "france3-regions.franceinfo.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -1820,6 +2243,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Air France: un vol qui reliait Paris à Miami dérouté vers l’Islande après le déclenchement de l'alarme incendie par le pilote - BFM",
+      "summary": "Air France: un vol qui reliait Paris à Miami dérouté vers l’Islande après le déclenchement de l'alarme incendie par le pilote BFM",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOaktJRXRGTUhHNGhZR3J3VnZMeVlWQjhlRnNBOUx1WTRxUW5LZnpsTXF0T2NTS1k0dHpoOGtiUk01WXBzS1dCSk5qbmVwTi1ELTVESUM4UGlXQUhiSnloQlJIVmw5VDNUV3pfNUpHaXhBb2dsZm9FV1NpOFdVeGtKbmI4UkllQzJyWkFIV295MlptcmhWN1gxdE1yY2NKdUtKaUUyZ2VsajI5Ynhja0Y5YWY1ckpaaTNsd1ZsNjBicHd2OXJFVHlmcW5sWWtpaXA0X3NaRmd3M0poYWJOaWJVWlRPRDF3UVRRYk1EU3o1YnVadEZ5b2Y5M3FNekVCa3pOVEFfb0hBOEtxNVR3N1Z2U1pVb0U2QQ?oc=5",
+      "date": "2026-12-19T05:06:18+00:00",
+      "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "Présidentielle 2027 : David Lisnard, une vision du monde à géométrie variable - Le Monde.fr",
       "summary": "Présidentielle 2027 : David Lisnard, une vision du monde à géométrie variable Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaWlqd0YyeG1QYXY0dkxIQm1TRWN3ZHd0eERacG1OVjB1TVZvZFJSdnBPbkJManhkWnZReWltVnktcXdjaVJ3YkN4V1JFeWxGWTgtcm9yY1NOZS1yX21NMloyX0w2dkZuRGROTktQX3YwQVBoRjE3ckxlc3BHUDN0WWphQkZmaXptcFFNSkZSc1RrY0Y1dlI1Q1RHanZmaG4tRkt6SnFFMjZXaThIM0xyUDJPN1NJS2RjdmJJMTRfS2hPN2lLczVaeVhnMEViaTdPMUhTSTRPdDBxWlQwdUlj?oc=5",
@@ -1973,6 +2405,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "\"Le Hamas à Paris ?\" : la future Maison de la Palestine visée par le RN, l’association se défend - Actu.fr",
+      "summary": "\"Le Hamas à Paris ?\" : la future Maison de la Palestine visée par le RN, l’association se défend Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYUpoWkZybHdEM0RvVEtKS2tWTGRfZk1sa1RUa1dBOVg0YjZqZlZfWmxGSU5INVNia2N5UjllZ2t1akhHemVGU3NYYnlwSkxUX2s4TVMxRW5QQXFRY3U5MURvV1hPTUlRM0EtMm1nWkdtRUFJMXotTXFQVVZqX2tvbmhXaFRjWDJMWjB5a2xLM2U5azlVT2MyRS1qR2NTMjk2TElGME54XzhPYmQ2ZzJkZFhfYUNtM2stWlQwdVZfUkhyenV4clB0SXpLNHg2YW1PZnBZSU1naURoZkQ0NWc?oc=5",
+      "date": "2026-12-18T18:32:02+00:00",
+      "source": "actu.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
       "summary": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
       "url": "https://therecord.media/italy-social-media-ban-children",
@@ -2069,6 +2510,15 @@
       "date": "2026-12-18T17:11:24+00:00",
       "source": "franceinfo.fr (Google Actualités)",
       "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Les tâches invisibles liées à Noël retombent parfois injustement sur les femmes. Voici comment se répartir équitablement la charge de ces préparatifs magiques - BBC",
+      "summary": "Les tâches invisibles liées à Noël retombent parfois injustement sur les femmes. Voici comment se répartir équitablement la charge de ces préparatifs magiques BBC",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpa1BaM1Q5cE5xbHA0akdnRWd0T0lOLTN4QlFuNUh4WDZSTHdKaHBaS0RXMmVubDA3SmdENHVxdC00WTlyZDh3eFB4SkxJRTlrTFl2eTlNX2tWcXhkNm5N0gFkQVVfeXFMT3dpaFRLTlpkOWJzY3hITlFKYnNGRzdrM2cyRjFaRUxjd0o4VWxxbmVjYWhKTldCNGZ3ZHpFbkdORTYzX1lORjRXaE5pRmYtSTVrN2k2TjdLNVRseXZ1RmpaajBSdA?oc=5",
+      "date": "2026-12-18T17:05:01+00:00",
+      "source": "bbc.com (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -2220,7 +2670,7 @@
       "summary": "Périscolaire à Paris : \"Certains enfants attendent depuis 10 mois d'être auditionnés\" dénoncent des parents d’élèves rassemblés à Place d'Italie France 3 Régions",
       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPT1prRC16U2hJN1Y0Mm1MN1pLX01DejJrS243SkdwWE1aaVNIOFVETjZzVEhqSVJjMmVPSkhYek05R3RQd2Z4dndLTVVMYW4zNzdnTjdJY2NhV0RLUkVrU3lKSjd5VnRSemk3VjdSRXY2WHNRaVo2Ty14dnpIYlRYRjhZN0hRdFR4UEd0NEVrak5iOGs2a0I2ak9Na09Ja3B0eGQ4S2tER2o3b1JhTFFZcG5zMjFUZ3Q5VUp6d2phZEFHU1B1WWpCVDFXdmU1ZjV2YnROcTVKb0FrV2kwakJDS2NSOUhqbEp6aTFPVTZLaGpIVHNWWGlOM3QwelZZTzBzYVFjNjFSZlRGVXBmLUZ1Xy02MUs5NkYtc2YxRXRLbG9IejlTRUwwRU5JOUphSjRRWFdLY1JIY0RScG1UM1E?oc=5",
       "date": "2026-12-18T15:11:59+00:00",
-      "source": "franceinfo.fr (Google Actualités)",
+      "source": "france3-regions.franceinfo.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -2231,6 +2681,15 @@
       "date": "2026-12-18T15:10:38+00:00",
       "source": "ZATAZ",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Ukraine: les trêves de Noël représentent une «bonne chance» pour un cessez-le-feu permanent, estime Zelensky - RFI",
+      "summary": "Ukraine: les trêves de Noël représentent une «bonne chance» pour un cessez-le-feu permanent, estime Zelensky RFI",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeHkzU01PcnhVaTNpX3RYMm1SSlNhOWZmU21uUVpWUEV0TnVyVnBPWWNWYmtKZVRRVVpXUV9wanRkNnZBb01SUXpqRjd5UmREQU1zakRXRTRfMlVBU09UVlBvNURxelBQMHhfNkkwOGJBbGVYVjRkUXhoWHMxWHNTTUVuallSR01QaHNwQUdYYUZIb3ZDX0tXR0V4X251RXMwM1A0REJzR25NTGF5c2ZCcjJWMUZzSUZlMDFjRlJXVjQ2WlFoQW1ramFJYW5YNkg4eVBHNDk3MWtfUlNPTHczWVVERlJsRTBJUGQwTVo0bw?oc=5",
+      "date": "2026-12-18T15:08:03+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -2382,7 +2841,7 @@
       "summary": "\"On est scandalisés\" : le Conseil d’Etat rétablit l’interdiction de rassemblement devant 16 lycées parisiens France 3 Régions",
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNaXdQOXhMR21pZjAwZFgtOV9wY0V0VlhJQmJVVEJFZjZTc1hNLUtOMW1LazVWYnVhZzRFSnlIX0p3MkRkUnNqeUkxQm5YbWhCNUhlaVpTd2w2ZVFTY1V1NERoWVRLZGxlaWtPdGl5ZEZtZ1JZeVdPdXRHQ0Z0Q3ZMZlBtOGNFRWZPZ2hJT2RIbUNkUjJvSGMwTHBNdHdUWVptUk1IdVVYSlN5eWtSMWRjR3FOUUh4M2lqa0h6UFdKSG5EaEtJNkRsSklPMXlSM3BEcGhNWmhIcUpGMHN4UGNUZFdNRllEeGdCUkNlV2VVeVNvc0haOU1RYy01bG45cVMtbk9raTVDRnB3TDgtZEE?oc=5",
       "date": "2026-12-18T12:02:27+00:00",
-      "source": "franceinfo.fr (Google Actualités)",
+      "source": "france3-regions.franceinfo.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -2846,15 +3305,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Gemini 3.8 Flash Cyber | Gemini platform - Google Cloud Documentation",
-      "summary": "Gemini 3.8 Flash Cyber | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV1kzb0lZQ1hySlRzR0d4MGtMT3liOGw5Mjgycy12aFVhMlFwd29BR2pzQ3I1VkJhSFJlTXRiZkpOQ0RTblNOaDFBcVRqSy1GTTVFTWJuWkp2OGxNOHZ2YTBReG1IWkVja01DNC1WMDZCSjljZ1dwMDkwVzEtNDBnSVhNSE5mV0lM?oc=5",
-      "date": "2026-12-18T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Exécution de code | Gemini platform - Google Cloud Documentation",
       "summary": "Exécution de code | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOFNlWk1OZEZEWkRZRU5nMG9lbGxJR0dCcTNpd3dlenpiNkZTSzZQRGViWmdjazhyVjFyY0djM3l1TzB6UDIwRnZ1Y2RaU3p0N0hNSDdVaFNQNHVMaHFDeE5tTjVnSE0yUjl1OXZQOWMzQTBzdlpFMnRoY3hkS2NGUmtvMVBEdw?oc=5",
@@ -2923,6 +3373,33 @@
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtVXVQQXI0eHdJb0F6VzlybzhraUVPTnA1anhmZTI0dk9mTzNSb1hUUUdYMVFxTFFsaGVpVTl3OXh1Sk9QTS1kdEVGWHZLMmV0bkJ2d1lBM2VVZlR1UjdVWGhDc0l5T3BrNU5oSjl3bWcwaVF4LW5hNHZPTDRzQQ?oc=5",
       "date": "2026-12-18T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Cybersécurité - Le Mag IT",
+      "summary": "Cybersécurité Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oODN4S2VCN0JObFRwbmtFYVpBbEhtMGstaUQ4QjdkMDctcFZocTA5NGxIaExIM1NxMlJkdTFxVE9TRDg5RVh0WkQ4UXdhdzZLN0pzTA?oc=5",
+      "date": "2026-12-18T08:00:00+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "IA appliquée, GenAI, IA infusée - Le Mag IT",
+      "summary": "IA appliquée, GenAI, IA infusée Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OemFQb0dKOW16UF9fQ2JsNk55YkgwM3NHN2FnZmZiZmFjNGVPTEdzQ1JJNVlMZUR2eWRFQlFHN0pUdkVfR0xKcTNCQUdoWEkycW1ETVNDa3lBcFRrVTFxeXJSOElHY3JWbHhEUmFuaw?oc=5",
+      "date": "2026-12-18T08:00:00+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "SAN et NAS - Le Mag IT",
+      "summary": "SAN et NAS Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPNXpHRnJ4VUtoV1JiVjhnaWV3MFFqckxMa0w4Q2ZTOHlNM242WFRkVzJzM2htbUxISTdyaEI4a3ZiMlJqRFBIVDNZWEcyRmZKWm9PS3NpTQ?oc=5",
+      "date": "2026-12-18T08:00:00+00:00",
+      "source": "lemagit.fr (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
     },
@@ -3419,6 +3896,15 @@
       "date": "2026-12-17T15:37:15+00:00",
       "source": "franceinfo.fr (Google Actualités)",
       "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Nicosie, la dernière capitale au monde à rester divisée et séparée par des barbelés et des tours de surveillance - BBC",
+      "summary": "Nicosie, la dernière capitale au monde à rester divisée et séparée par des barbelés et des tours de surveillance BBC",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Dc041UUlKYmE3ak1wUXoxbXNaVW1SMGpNcEdkcXJiRmxHdWhwa3RZVHNubEhKVHk3RS1QNTdCa0JqOVhyN3VGSDJqdjZNcnFFYmwyUXNFNTladXItdkln0gFkQVVfeXFMTUllMUZYbVF1NjFod2lyTjByRFBpTHE2WXBNRXZFanZ3eHE3Yi1vbEFSS04tOG9kSUh2T19vWnduSzZybGNSVm1RcWRRV2hFWkJZNjNMb0QtcnpQLW9OWWpBQ0I3Qw?oc=5",
+      "date": "2026-12-17T15:34:43+00:00",
+      "source": "bbc.com (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -3980,6 +4466,24 @@
       "priority": "À examiner"
     },
     {
+      "title": "ERP (PGI) - Le Mag IT",
+      "summary": "ERP (PGI) Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mVmIwaVh1Z0VpbjlQTUQzZy13SG5ETEN4WHpYYUZMZlpMYnpmOEpSeTdac2dhYmpCTXpBUEItRm1GRlk2bWVyX2VvVHROQy1VRW85LU4wQUwzTTNaOUdlU1RwN2poUHNVQ1V0OTFaMkNFUTNNaXhR?oc=5",
+      "date": "2026-12-17T08:00:00+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Gestion de la sécurité (SIEM, SOAR, SOC) - Le Mag IT",
+      "summary": "Gestion de la sécurité (SIEM, SOAR, SOC) Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nYjJVQUZtZzd6dEJ0cGNwT1lMRVQzZ0YxQVl0MG15X2xpRmhhU3dSSFZJUWRsQ1hGRkJrN1dBUTBZTlhLQU02RWExTGJtQlVPQW90Q0lBSDhXSWpCXzBENklNMXVURk0?oc=5",
+      "date": "2026-12-17T08:00:00+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Technologie - BBC",
       "summary": "Technologie BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pUFdhNUxoUDh1bnQ0b3dYVDZTeGxDOUJDU2FQRndlbjhSYXVwcWlRTlIxbXY4M2JTUDh1TkJTNVNQeDhPUC1pd09ZWXIydEpyYU9qRWVNd25DQUU?oc=5",
@@ -4286,8 +4790,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Russie-Ukraine: échange de prisonniers / UE: combien coûte la guerre hybride? / Cinéma: sortie d'Avengers: Doomsday... - Le français facile avec RFI",
-      "summary": "Russie-Ukraine: échange de prisonniers / UE: combien coûte la guerre hybride? / Cinéma: sortie d'Avengers: Doomsday... Le français facile avec RFI",
+      "title": "Journal en français facile - Russie-Ukraine: échange de prisonniers / UE: combien coûte la guerre hybride? / Cinéma: sortie d'Avengers: Doomsday... - Le français facile avec RFI",
+      "summary": "Journal en français facile - Russie-Ukraine: échange de prisonniers / UE: combien coûte la guerre hybride? / Cinéma: sortie d'Avengers: Doomsday... Le français facile avec RFI",
       "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQLXYyTUVQanhWMEYwYjlqY09obE96b3dnN3k4VnBlYnFWeUNkSGI4VnRTM2x5ZkYzVHJzMWxmSmpNYkVvU0VPekMtZW5Fd1k1ckk5OVRSdXpJRDEwT0Q1SC12QVJTbDBDOC05V0xpTllpTHp3aDNrNk45NE9uR0RhZnNPXzhORjg2T3pJUmdpYkYzbzJvdXhMUzFnanVEWHQ4VWVueGN4ZGk4NGJORl9FMjJzYzA0d0VueDg1dVVMVmdCT3pzU1IwcElldDJSdm5LcktCLXdDVFg0cmxPVnpENEtyMHBlY2ZfQU54MXpTbTFLNm91ZEdXanZiWkVFTVhST0tmMHpTeW1Ed2lDZWcwQ2VGUTBEYTJ5cjd2Ymw4V0VpOUI0NDhKaVVpN0Y?oc=5",
       "date": "2026-12-16T18:13:40+00:00",
       "source": "rfi.fr (Google Actualités)",
@@ -5123,6 +5627,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Economie et Régulation - Le Mag IT",
+      "summary": "Economie et Régulation Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rUS1EMDdlQkcyMmIwSDZESDdqamFTZDJGdThCTmFmZFpwUlpNSnVTckZnd3R2UURGemNmdnVHWlcwcnlqUzBGOEk4WUQwVGdIem1ZMQ?oc=5",
+      "date": "2026-12-16T08:00:00+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Ukraine: face aux frappes russes, l’industrie fait appel à la défense antiaérienne privée - RFI",
       "summary": "Ukraine: face aux frappes russes, l’industrie fait appel à la défense antiaérienne privée RFI",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQWVOTnBYZURGODgtQUQ1TUZfSGx2dmhEcjVReE5LMVNLbUxMRENpbXRwU0dHRWJ0Sm5heXktTGlHT29neGNka2dVVkdnZjZzcWYtd3dYWFROWTJ4bC0zbEVhYWh4TVlkY0xoRFJ0LU9ROFNLaFdVTUgzdG5PMXFpY2dQdUdoZU5Sa2I3d0ZKRlRRTXpZUGxRY0c1Sk9ZMTE2WjBIQzIzeFVienVVWDlVSEl0NFJyZEF2Y2s3bXJudG4yWDN5LXc4QzhDcW9sd3A4SUZYcHdMT0pmc2NZTXc?oc=5",
@@ -5317,6 +5830,24 @@
       "url": "https://isc.sans.edu/diary/rss/33628",
       "date": "2026-12-16T00:11:40+00:00",
       "source": "SANS ISC",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans Oracle Database Server (Oracle24Shell). Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/",
+      "date": "2026-12-16T00:00:00+00:00",
+      "source": "CERT-FR Avis",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Compromission de l'environnement de développement Redis (16 décembre 2026)",
+      "summary": "Le 14 décembre 2026, un attaquant a compromis les comptes de deux développeurs Redis et a poussé des flux de travaux malveillants dans plusieurs dépôts de l'éditeur, dont RediSearch, RedisJSON, RedisTimeSeries et le fournisseur Redis Cloud Terraform. Aikido a publié un billet de blogue (cf....",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1740/",
+      "date": "2026-12-16T00:00:00+00:00",
+      "source": "CERT-FR Avis",
       "category": "Menaces",
       "priority": "À examiner"
     },
@@ -6149,15 +6680,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Recherche sur le Web avec les modèles Anthropic Claude - Google Cloud Documentation",
-      "summary": "Recherche sur le Web avec les modèles Anthropic Claude Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdFJHT0YycU1HU2haTDN5d2U1YTJDMmlPbkhDYlVTYXZqTThhZlIzNlBCVzRNdWN0R2pvbVJaMTBtaWJNTTg5ZEFhTE1VLWRaQ25YRXRhWnhaV3RSTy1QbVc0dU03MDRRMjNuZzdMcXBMZXhvZlNwVHNkbmpPdzdKX2hycWl0RDROOHRxVkZuNGNtSGJ3UUE?oc=5",
-      "date": "2026-12-15T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Base de données - Le Mag IT",
       "summary": "Base de données Le Mag IT",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yNFBqNXJnY2VOdzJOLUNhX2NDQTEybzFZVVhaajNMcjdfZnZuVzljZ2t5dENhZVcxeXoxenYzOGF6X2R1TzgtS0ptWU41MEFpdHItUHpnTE9VdmF5bkE?oc=5",
@@ -6362,6 +6884,15 @@
       "date": "2026-12-15T02:00:03+00:00",
       "source": "SANS ISC",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Vulnérabilité dans GitLab (15 décembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
+      "date": "2026-12-15T00:00:00+00:00",
+      "source": "CERT-FR Avis",
+      "category": "Vulnérabilités",
       "priority": "À examiner"
     },
     {
@@ -7082,6 +7613,15 @@
       "date": "2026-12-14T00:35:40+00:00",
       "source": "france24.com (Google Actualités)",
       "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Multiples vulnérabilités dans Xen (14 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer un déni de service à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/",
+      "date": "2026-12-14T00:00:00+00:00",
+      "source": "CERT-FR Avis",
+      "category": "Vulnérabilités",
       "priority": "À examiner"
     },
     {
@@ -7913,15 +8453,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Cybersécurité - Le Mag IT",
-      "summary": "Cybersécurité Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oODN4S2VCN0JObFRwbmtFYVpBbEhtMGstaUQ4QjdkMDctcFZocTA5NGxIaExIM1NxMlJkdTFxVE9TRDg5RVh0WkQ4UXdhdzZLN0pzTA?oc=5",
-      "date": "2026-12-11T08:00:00+00:00",
-      "source": "lemagit.fr (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Sécurité réseau (IDS, XDR, etc.) - LeMagIT",
       "summary": "Sécurité réseau (IDS, XDR, etc.) LeMagIT",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnajU3bWpzVlUtYnVGNVZSazdUNW1FUkVoLW1zVHhweEpjRF9VcHRvZVdxRnlveE9EcjRXNUN2YzVmaHo0OC1TUXBkT1dZOUdueldFcHlJMUg0S0FkQmc?oc=5",
@@ -8620,6 +9151,15 @@
       "url": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/",
       "date": "2026-12-09T17:40:58+00:00",
       "source": "Unit 42",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Recherche sur le Web avec les modèles Anthropic Claude - Google Cloud Documentation",
+      "summary": "Recherche sur le Web avec les modèles Anthropic Claude Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdFJHT0YycU1HU2haTDN5d2U1YTJDMmlPbkhDYlVTYXZqTThhZlIzNlBCVzRNdWN0R2pvbVJaMTBtaWJNTTg5ZEFhTE1VLWRaQ25YRXRhWnhaV3RSTy1QbVc0dU03MDRRMjNuZzdMcXBMZXhvZlNwVHNkbmpPdzdKX2hycWl0RDROOHRxVkZuNGNtSGJ3UUE?oc=5",
+      "date": "2026-12-09T16:05:49+00:00",
+      "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
     },
@@ -9560,27 +10100,9 @@
       "priority": "À examiner"
     },
     {
-      "title": "IA appliquée, GenAI, IA infusée - Le Mag IT",
-      "summary": "IA appliquée, GenAI, IA infusée Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OemFQb0dKOW16UF9fQ2JsNk55YkgwM3NHN2FnZmZiZmFjNGVPTEdzQ1JJNVlMZUR2eWRFQlFHN0pUdkVfR0xKcTNCQUdoWEkycW1ETVNDa3lBcFRrVTFxeXJSOElHY3JWbHhEUmFuaw?oc=5",
-      "date": "1970-01-01T00:00:00+00:00",
-      "source": "lemagit.fr (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Gestion des données - Le Mag IT",
       "summary": "Gestion des données Le Mag IT",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAyN0t5ei1iX1oxMVlBSFVsWUJEcFpUWnlfSzhYSU5mTG5EWkxIQTlkb2RFeXNGN0xfMGJhRlBVR2t4RFdkUE92VnhiVE5rNWpQUW9HT3psY1lzcnVnNjU1N0J3aw?oc=5",
-      "date": "1970-01-01T00:00:00+00:00",
-      "source": "lemagit.fr (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "ERP (PGI) - Le Mag IT",
-      "summary": "ERP (PGI) Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mVmIwaVh1Z0VpbjlQTUQzZy13SG5ETEN4WHpYYUZMZlpMYnpmOEpSeTdac2dhYmpCTXpBUEItRm1GRlk2bWVyX2VvVHROQy1VRW85LU4wQUwzTTNaOUdlU1RwN2poUHNVQ1V0OTFaMkNFUTNNaXhR?oc=5",
       "date": "1970-01-01T00:00:00+00:00",
       "source": "lemagit.fr (Google Actualités)",
       "category": "Menaces",
@@ -9594,17 +10116,8 @@
       "source": "lemagit.fr (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
-    },
-    {
-      "title": "Economie et Régulation - Le Mag IT",
-      "summary": "Economie et Régulation Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rUS1EMDdlQkcyMmIwSDZESDdqamFTZDJGdThCTmFmZFpwUlpNSnVTckZnd3R2UURGemNmdnVHWlcwcnlqUzBGOEk4WUQwVGdIem1ZMQ?oc=5",
-      "date": "1970-01-01T00:00:00+00:00",
-      "source": "lemagit.fr (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
     }
   ],
-  "sources_ok": 40,
+  "sources_ok": 42,
   "sources_total": 43
 }
