@@ -1,6 +1,105 @@
 {
-  "updated": "2026-12-21T22:39:32.267894+00:00",
+  "updated": "2026-12-22T03:44:02.584520+00:00",
   "articles": [
+    {
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "date": "2026-12-22T02:39:40+00:00",
+      "source": "The Hacker News",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. \"The activity involved unauthorized access and use of application credentials used to access",
+      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "date": "2026-12-22T02:28:11+00:00",
+      "source": "The Hacker News",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert. \"We are treating this matter as a high priority and are working",
+      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "date": "2026-12-22T02:26:28+00:00",
+      "source": "The Hacker News",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+      "summary": "",
+      "url": "https://isc.sans.edu/diary/rss/33646",
+      "date": "2026-12-22T02:00:02+00:00",
+      "source": "SANS ISC",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Ivanti ITSM : le Cloud suspendu après un vol d’identifiants, des tenants Microsoft 365 visés",
+      "summary": "Ivanti a suspendu son service ITSM dans le Cloud. Suite à une cyberattaque, des identifiants de clients ont été dérobés et utilisés contre Microsoft 365. Le post Ivanti ITSM : le Cloud suspendu après un vol d’identifiants, des tenants Microsoft 365 visés a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/ivanti-itsm-cyberattaque-microsoft-365/",
+      "date": "2026-12-22T00:39:00+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Le jeudi où la Pologne a frôlé la panne sèche - Le Mag IT",
+      "summary": "Le jeudi où la Pologne a frôlé la panne sèche Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRnJoQ0txN0dGemg4czZta2tOSUlQRVRjNzZvV2x6d2FmRl93YW9DTjF6OVV6dGs0Szc4dlZpNE9xd3lCc3BHN0Rxc1JRMFVQNUF6djVnV3cwYTFDX3pUdThuMFVEUER5aXl1cF8wdTJtRFVLUUVlcGl1TFRyZ2VhSnJrZkhqaGNDSG5EUFZOVTRmelU?oc=5",
+      "date": "2026-12-22T00:20:57+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Le Monde - Toute l’actualité en continu - Le Monde.fr",
+      "summary": "Le Monde - Toute l’actualité en continu Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KZ2NHX1NUMWRsT0NSb2JFWVBDODRHQW1UYnJ2MkxmQ3NMaHlFTDE0T0NXYk1taElPU2hfOUctNGs1QTMtX21EVmpvX2FqZ25tME1obUNSSFREOXpiM2hlSlRR?oc=5",
+      "date": "2026-12-22T00:08:54+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Rattle : Anthropic dévoile un langage inspiré de Rust, mais pour quoi faire ?",
+      "summary": "Anthropic a publié Rattle, un langage open source inspiré de Rust, conçu pour prouver mathématiquement que le code respecte son contrat. Le post Rattle : Anthropic dévoile un langage inspiré de Rust, mais pour quoi faire ? a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/anthropic-rattle-langage-programmation-rust/",
+      "date": "2026-12-21T23:32:52+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "date": "2026-12-21T23:05:56+00:00",
+      "source": "KrebsOnSecurity",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "date": "2026-12-21T23:00:16+00:00",
+      "source": "BleepingComputer",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Pologne: quatre hommes soupçonnés d'actes de sabotage pour le compte de la Russie arrêtés - RFI",
+      "summary": "Pologne: quatre hommes soupçonnés d'actes de sabotage pour le compte de la Russie arrêtés RFI",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdk1Xa1pvTll1X3pjbnNLWUdmUnZKQjVWSDV0SU11UHZXc0I2ZTlnbEdza1VRSnV6R294eDhrOGVJc3N2WjJJQ1lQakJXWWhqU0hXdG5tOHZnVE84aWt3dGxGOXBEYXN2cjJmb0x6ZXFBcWIzU210bDFfanRjdU14MWtFMEhrcVlMVFBHaFItY1lEY09lZldSOXh4RnBmQVk4a3RSWEYyOVhoN015SlJ3LWhPNW5jdzAwai00VEhOb1gtVUxyMllrWDFlOVhkM1ZPcEhSSl8wZ0E3LVlMcThv?oc=5",
+      "date": "2026-12-21T22:57:52+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
     {
       "title": "GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source",
       "summary": "GPT-6.2 Cyber, la nouvelle IA d'OpenAI spécialisée en cybersécurité, trouve des failles dans des firmwares et les corrige sans le code source. Le post GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source a été publié sur IT-Connect .",
@@ -38,7 +137,7 @@
       "priority": "À examiner"
     },
     {
-      "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
       "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
       "date": "2026-12-21T21:02:55+00:00",
@@ -62,15 +161,6 @@
       "date": "2026-12-21T19:07:00+00:00",
       "source": "IT-Connect",
       "category": "Vulnérabilités",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Le jeudi où la Pologne a frôlé la panne sèche - Le Mag IT",
-      "summary": "Le jeudi où la Pologne a frôlé la panne sèche Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRnJoQ0txN0dGemg4czZta2tOSUlQRVRjNzZvV2x6d2FmRl93YW9DTjF6OVV6dGs0Szc4dlZpNE9xd3lCc3BHN0Rxc1JRMFVQNUF6djVnV3cwYTFDX3pUdThuMFVEUER5aXl1cF8wdTJtRFVLUUVlcGl1TFRyZ2VhSnJrZkhqaGNDSG5EUFZOVTRmelU?oc=5",
-      "date": "2026-12-21T19:06:13+00:00",
-      "source": "lemagit.fr (Google Actualités)",
-      "category": "Menaces",
       "priority": "À examiner"
     },
     {
@@ -140,7 +230,7 @@
       "title": "Top 10 des personnes les plus riches du monde en 2026, selon Bloomberg - BBC",
       "summary": "Top 10 des personnes les plus riches du monde en 2026, selon Bloomberg BBC",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RbkVMWDF3a042cGxwUndpYVlLU1p3cnhlbDVRTDAxeEg0R3pmODRuWkI3dkNOa05WV1gzWnRka2dBekFmcU9fVWJQeFVqbTVhWGpsb1RTRUZRWS1nNzdJ0gFkQVVfeXFMUFBTZEFyTnh6UllFMEp2WkVHN0hyV3FwVHlNU1RaLUxRcDNuT1hoaThHd1YzaTBxbGFyd01kRHdlOFljeGVLQzZLbHMybTlpcVNIc1prNnJVNk9OOXhtZHdlanlLcg?oc=5",
-      "date": "2026-12-21T17:33:02+00:00",
+      "date": "2026-12-21T17:42:19+00:00",
       "source": "bbc.com (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
@@ -161,15 +251,6 @@
       "date": "2026-12-21T17:01:35+00:00",
       "source": "IT-Connect",
       "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "En vidéo : une nuit dans le métro ukrainien lors d’une alerte aérienne - Le Monde.fr",
-      "summary": "En vidéo : une nuit dans le métro ukrainien lors d’une alerte aérienne Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSFZSTmptQjhtOEhhMXpSSXJxaWctM21mSHJCamY1SlhxLXFmZnFSdjRxUE90NnBrUDdraFg0MkRBY192Njc1cEpKZjFMb2szWTlkSmxETXJZNXl1LVJ2djI4WDFxb0JaWF9GX3cxdnVNT1VSajdRNzhNbG5GbldRNThSXzhkYjNSd2ZNNHg0eURydzNxazFTMS1Bd0NwcXJBU09sQUNrRlhiZG1fQkw1MWY0ZWxsODFnSG95UklyaUdxMm40djZ6WUNsSGs1VFpHM2c?oc=5",
-      "date": "2026-12-21T17:00:11+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -254,6 +335,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Conseil de sécurité : au Soudan, la guerre gagne du terrain, entre frappes de drones et déplacements de population - UN News",
+      "summary": "Conseil de sécurité : au Soudan, la guerre gagne du terrain, entre frappes de drones et déplacements de population UN News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mQXVoVVlrZXhrQnhGME9HQ3dVSXBKZEx1VEUxRUZ0X0hJQnJ4ZmNzNFFQOEVySXNFWDFxWEREa0NTYnVLZDhmbzQyVHpnNkVHM1VjbGEtVQ?oc=5",
+      "date": "2026-12-21T15:17:08+00:00",
+      "source": "news.un.org (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Des agents IA poètes, philosophes, parents et mariés : OpenAI décrit un incident ubuesque - Le Mag IT",
       "summary": "Des agents IA poètes, philosophes, parents et mariés : OpenAI décrit un incident ubuesque Le Mag IT",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUldKbGdBUC0taTEzVWhnWXZFR1U5QnhUVGkxWlRhV0JFUXc3WG1pOU1XQVo2dU9Zby1kbjA4aWRfd3lVSHRLTTFyWGVVMUFaNGZMaEY4ZzVjMkFwMTJXWE9oZ1IyYnpCVk1IWTNLYWktenpOdkdOOW14enhPR212bUNvdGNMZnBvdnNzcDBsX0ZsN0c3b0FHTVpTMThjUnFYS3Q0SVpETERsQ0JGQ2F0aVcwMzEyd3V1cnJlaHROS0Z6M2c1LXhOeQ?oc=5",
@@ -317,15 +407,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Staline, modèle de vertu et de clairvoyance d’une série télévisée à succès en Russie - Le Monde.fr",
-      "summary": "Staline, modèle de vertu et de clairvoyance d’une série télévisée à succès en Russie Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObVp4bUVNcHlWeWVBMnQ0ZW9nQ0tJSFBrVUsxMXE0MjBiUElTbVZpM3BESmMwUVlhcWRsdE9kU0ROdU16Z0ltUVhEU0l5aU1Za3dWZjkzMFg3d1NNd05hMHhMcHlyMzNFZWNldld6T20xaG5oa3A3X2lJSWE3SlFORzdCZmFoejZpS25ManFIRHpiSWZxU21lckxTelBoR1NWN1ZheTlQVURnWU5jVEtOdk9pYTdmX05VVkRLR2luRUlZRElWWW5qaWtHdFRJTmpEd2pManlLMDBvUUlaVlpETVMyUzVOb1JqaFRwQnZ3?oc=5",
-      "date": "2026-12-21T14:00:00+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
-      "priority": "À examiner"
-    },
-    {
       "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
       "summary": "Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest Diagnostics Data Breach Impacts 2.45 Million People appeared first on SecurityWeek .",
       "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
@@ -359,6 +440,15 @@
       "date": "2026-12-21T12:56:24+00:00",
       "source": "BleepingComputer",
       "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Pologne : quatre hommes arrêtés pour des actes de sabotage présumés pour le compte de la Russie - France 24",
+      "summary": "Pologne : quatre hommes arrêtés pour des actes de sabotage présumés pour le compte de la Russie France 24",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdnpsMW55UnkyeEFlNXBCMnEzSG9NdVlRWS1vQ1pYMEdGdG13bEtBOW9jX3NoRHVER1VYbDQ1TnI2RGVrbHZCYVFySkxsUG91R2tQN09EQktoMTRpSGJMUjhOdHoxSUhKb3hKWm5zVWNzaGJVSUtJb3Fyc2R5NmdYdjBBLXhfYk82S0VLakxSRkJEUGZVbWViNGV6RGEwcThLUE5MSHJzUkJ0OXdxd3ZOaXNhc3Itdklld3FIRkN1bGY0cFM1?oc=5",
+      "date": "2026-12-21T12:52:54+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -575,6 +665,24 @@
       "date": "2026-12-21T03:53:54+00:00",
       "source": "BleepingComputer",
       "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "En vidéo : une nuit dans le métro ukrainien lors d’une alerte aérienne - Le Monde.fr",
+      "summary": "En vidéo : une nuit dans le métro ukrainien lors d’une alerte aérienne Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSFZSTmptQjhtOEhhMXpSSXJxaWctM21mSHJCamY1SlhxLXFmZnFSdjRxUE90NnBrUDdraFg0MkRBY192Njc1cEpKZjFMb2szWTlkSmxETXJZNXl1LVJ2djI4WDFxb0JaWF9GX3cxdnVNT1VSajdRNzhNbG5GbldRNThSXzhkYjNSd2ZNNHg0eURydzNxazFTMS1Bd0NwcXJBU09sQUNrRlhiZG1fQkw1MWY0ZWxsODFnSG95UklyaUdxMm40djZ6WUNsSGs1VFpHM2c?oc=5",
+      "date": "2026-12-21T03:31:18+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Staline, modèle de vertu et de clairvoyance d’une série télévisée à succès en Russie - Le Monde.fr",
+      "summary": "Staline, modèle de vertu et de clairvoyance d’une série télévisée à succès en Russie Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObVp4bUVNcHlWeWVBMnQ0ZW9nQ0tJSFBrVUsxMXE0MjBiUElTbVZpM3BESmMwUVlhcWRsdE9kU0ROdU16Z0ltUVhEU0l5aU1Za3dWZjkzMFg3d1NNd05hMHhMcHlyMzNFZWNldld6T20xaG5oa3A3X2lJSWE3SlFORzdCZmFoejZpS25ManFIRHpiSWZxU21lckxTelBoR1NWN1ZheTlQVURnWU5jVEtOdk9pYTdmX05VVkRLR2luRUlZRElWWW5qaWtHdFRJTmpEd2pManlLMDBvUUlaVlpETVMyUzVOb1JqaFRwQnZ3?oc=5",
+      "date": "2026-12-21T03:30:57+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -1181,6 +1289,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "« Nous pensions qu’elle allait mourir » : Le bébé sauvé par de minuscules poumons de donneur - BBC",
+      "summary": "« Nous pensions qu’elle allait mourir » : Le bébé sauvé par de minuscules poumons de donneur BBC",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RS2pRRU9leGxYcEtGYkJTTGRqSGZ6YmQxUUIzVW9LTGsxWGwyQ1oyYldDTzJYU0xRUnhMbUVncHN5WHpWZDAzZUczc0xCX0NsSFlCZVJuUWFfQlNRUTNB0gFkQVVfeXFMTWpFczV1M0h6TlZFNk9vM0d0RzBDbUFpTVUzNTZoR2taZVp1WEx1aTE5OFBGM1JqS1VjY2pCelB0Sllfd2dxT2Q2WHV5TXotaHpzR0RKZ2ZXWmk3d0QwVno0RFEwTQ?oc=5",
+      "date": "2026-12-19T13:37:04+00:00",
+      "source": "bbc.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Jacquie et Michel : deux fuites affichées !",
       "summary": "Jacquie et Michel : deux fuites revendiquées, avec des risques de sextorsion. Cet article Jacquie et Michel : deux fuites affichées ! est apparu en premier sur ZATAZ.COM .",
       "url": "https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/",
@@ -1298,6 +1415,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Créer une voix personnalisée avec la conception vocale | Gemini platform - Google Cloud Documentation",
+      "summary": "Créer une voix personnalisée avec la conception vocale | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYVpkRHBNWWdCdWtSOVA3YUR2NjVqSUpVQlF5dmJMaDFpd2s0azdWckFwX3BabmhESDRqUlh2QzFoZWpvUERtVk5YeXE2SWJ4VnN2dnloc3g1bF9ybGF3TGk3R293a2praEJFa29DX3MtRUt5dDRaQkx0MW94MUhFRDRqYXlaeWwyQnNWdmlxdw?oc=5",
+      "date": "2026-12-19T09:41:48+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Les pays du Golfe sont en colère contre Donald Trump et les démocrates - BBC",
       "summary": "Les pays du Golfe sont en colère contre Donald Trump et les démocrates BBC",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45c2g2ZTM0eEs5R202dm5uZ3JMRy1SOEJpdks1Vl9kY25PU1dicUx1QzNOZC03VHBGTk4yQjMzZ1RKSzlrdlREckRZOFQtRkNWUUtYLWhjNFFnejJjTGNn0gFkQVVfeXFMTUVwSGlaX0oxNU1RMDhNaDl6QXBwVFR2YmJHZ1dXYjgtbEJJYWpheU1sVDcycWM3dk1QOWdJcUJwalFGOW9HZnpxR05pX3h0Mm5QSXI0dWZ5N2RVZW1VLTd5VkQwZg?oc=5",
@@ -1367,6 +1493,15 @@
       "date": "2026-12-19T07:00:15+00:00",
       "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Air France: un vol Paris-Miami dérouté en Islande après le signalement d'un incendie à bord - BFM",
+      "summary": "Air France: un vol Paris-Miami dérouté en Islande après le signalement d'un incendie à bord BFM",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUXhzSkpGRFFpTmlKMkNyalhXd2ZHRGtWN0NxN3BCSDhfY01BZEpjSEMxYVVMd3l1R0NWRHJBZUo0anhhTUhMVTJSTTduWFc1RkFaa0ozM3Q2R2J6dWNZdzVOUUJBM2hMeGZVWmRrM3p2cFdIVkhLTC15Z2U3V2NYZTJfNFJIdDhhT3E3VHhrVnkwTF96SDJueGRKRVpGbWNfTHhESkZ4anllRVpaWDhJSW9fcENEZmk1MUpxSmdQNUZ2ZkRvZ3BOSVJVcDliRlFoekM5R2VlTHhSVVVSUkVMU1RFQjhmTHRM?oc=5",
+      "date": "2026-12-19T06:57:27+00:00",
+      "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -1865,6 +2000,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "\"Une façon de célébrer la présence\" : ce que les réinterprétations aux formes arrondies des chefs-d'œuvre classiques par Botero nous apprennent sur l'histoire de l'art - BBC",
+      "summary": "\"Une façon de célébrer la présence\" : ce que les réinterprétations aux formes arrondies des chefs-d'œuvre classiques par Botero nous apprennent sur l'histoire de l'art BBC",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByUm5KUGNIZG1IRlpobkRnbnplQkE4QVZfclJRUHhjNnE3MUFvNk9TUWRGVWR2WDFlZUdtRXM2N2lrNF9vcUhUZTUtbVdnOWVPcFJLdERsSXVpc1duWnpv0gFkQVVfeXFMUE1qT3RPZlZBam5jckJPUEFxbENzT0xWWFdrMk52YnBSWEpxN0tDOU5odDRJalplYmtvcHR2RjJJdU9RZ0M3R0JHR0NBcDVldi13Y2ZtV1NDN0E3cGlybzYxSTV4SA?oc=5",
+      "date": "2026-12-18T14:30:40+00:00",
+      "source": "bbc.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Le Japon dévoile une refonte de sa politique sécuritaire, qu’il présente comme « défensive » - Le Monde.fr",
       "summary": "Le Japon dévoile une refonte de sa politique sécuritaire, qu’il présente comme « défensive » Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOckhOckl2ZnIzckVrNEdaSTUzLUJVWFhZdFVFMVRLYzBLdXZhLURva1RUd2xfMDhUX3VPLTVzOFRPbWhnM3RHV2pzRW1zdUowQlRvQjNRX2pyRDUyUWtBUXREUG1jaFlzV0c5ZjlCUTBmaF9kRFBQYmVjdDFjTlpYMzJwdXpqaFZUUHo4WmVnWVlEazJTNEhYN2RKZ2xlMVFWdnpNckhXdnhQVWtHZnlEc0psb0pfRnNHSnFNb0pTQlcwdEZ4S0tlQXpkMkQtM09pZlZCLTV2ZjlHXy1rYlg2WDYtcWoxUHI3ajRFb1VHYUl2dE0?oc=5",
@@ -2171,6 +2315,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "\"Cent euros pour quatre heures, c'est énorme\" : le Conseil de Paris vote de nouveaux tarifs de stationnement pour les visiteurs ce vendredi - franceinfo",
+      "summary": "\"Cent euros pour quatre heures, c'est énorme\" : le Conseil de Paris vote de nouveaux tarifs de stationnement pour les visiteurs ce vendredi franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOVEN0NV9hRDNzT29hUFNkdUhKM3lpQjJlLVV2R2xxOXZINFpTOEt2NkhOMGh2MXNEZXk2dkRLSlFfRFVya2xhOTg0UWtWQi1GVUZHWFV3dWNlMFR1T2R0M08ySmJPb2kxSHBCWWtiX1NmNk8xejdRUEVvbm0zVklpTUJTTDlnRUdXNGUxc0xSd1VHc2pPdjEtUEFYcDdtcWJVR3VQdjNTWHFvZmtmZjFEbHlNcGx5MnVRMDFydF80V1k2QjdKc1pKdm9ub3h2RVdydUJBa2ttQnVJTF82WFVoalJGcWxSYXVoY0FleTA5YWFyaWdFNG4xSllSNWRqZXBTRTJBY2RzanNyT21yZC1TRnAwZkN3QktldUVsRExR?oc=5",
+      "date": "2026-12-18T09:28:48+00:00",
+      "source": "franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "Reporters - Ukraine : la techno pour résister à la guerre - France 24",
       "summary": "Reporters - Ukraine : la techno pour résister à la guerre France 24",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMFNHQ2FnUzkxd2xQRG9ZTl9iUTRfNDNqU0I5US1nZ1R5VmxjWHRhcGdKUXJ2WEd1NERYSzVOeDBaZlBlUFFwOGVGWFItVFpXZ29ZVktzbkxQVXRzTkRJQTBWUTZzSlhEWXdBQ1JGbE5mWE94RVo1Tjg0UE5zWTl0LVVoLS1XTjFoZ0hXQm5NSEZOTXJJVFFQLXlwNFVaYnZHMDR4TDg5NkdIeEZxd29majlB?oc=5",
@@ -2276,15 +2429,6 @@
       "date": "2026-12-18T08:13:51+00:00",
       "source": "BleepingComputer",
       "category": "Fuites de données",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Créer une voix personnalisée avec la conception vocale | Gemini platform - Google Cloud Documentation",
-      "summary": "Créer une voix personnalisée avec la conception vocale | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYVpkRHBNWWdCdWtSOVA3YUR2NjVqSUpVQlF5dmJMaDFpd2s0azdWckFwX3BabmhESDRqUlh2QzFoZWpvUERtVk5YeXE2SWJ4VnN2dnloc3g1bF9ybGF3TGk3R293a2praEJFa29DX3MtRUt5dDRaQkx0MW94MUhFRDRqYXlaeWwyQnNWdmlxdw?oc=5",
-      "date": "2026-12-18T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
       "priority": "À examiner"
     },
     {
@@ -2482,6 +2626,15 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OemFQb0dKOW16UF9fQ2JsNk55YkgwM3NHN2FnZmZiZmFjNGVPTEdzQ1JJNVlMZUR2eWRFQlFHN0pUdkVfR0xKcTNCQUdoWEkycW1ETVNDa3lBcFRrVTFxeXJSOElHY3JWbHhEUmFuaw?oc=5",
       "date": "2026-12-18T08:00:00+00:00",
       "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Modèles Grok xAI | Gemini platform - Google Cloud Documentation",
+      "summary": "Modèles Grok xAI | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNjVsb0dMaXNfQ0NqN0lWb3cya19Kc1RadlVsV1d1VzlYT0pXbVNXWDVRdG5VZ0l5NnVCRnJvMUE2SkJ3dV9Lb1AzUzJ6OEd1TkkycTF2V3IzRkN0LVBoazBoNHd3U0xOOUxyNVllRllyM1oyODZuYU53alUyZ1JrWFhPeFc?oc=5",
+      "date": "2026-12-18T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
     },
@@ -5798,6 +5951,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Claude Haiku 4.5 d'Anthropic sur Google Cloud | Gemini platform - Google Cloud Documentation",
+      "summary": "Claude Haiku 4.5 d'Anthropic sur Google Cloud | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRmQ2eXlaRWktV0o3aWlPbVlfMUVUYk5EWlptOXhsWThGUHU1MWtTNmdfV3RtNTNjZUJNYldqTTFYa1FhNENKbTZDTVBPcHpUdHZVRloweDBGU1QwYjk0MVQ3MGhmQ191ejgwX3owUDMyaS1xNm9oRTFrVjFjNUZxcEVkTmt0dFpremozdGZkTW9kd2FI?oc=5",
+      "date": "2026-12-15T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Tester les valeurs de paramètres - Google Cloud Documentation",
       "summary": "Tester les valeurs de paramètres Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdlFKZVpubVFGSTA3STFPV0htMld1eFljT3ZEVEhvaG9IYk4weUtkWFp4anV6TURDZW1NdFJ6NUN3Y0sxdWhDc1FVQWJERGV6STNHSXhiWDVUWmFaVUZRSUNFYlJXOUV2bUFaSUtCSGlvZWZ3QVY5aHZsMWlsZ3I0TE5HSTFmVFpfVl9vaWZyTU1pdkRI?oc=5",
@@ -7454,15 +7616,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Claude Haiku 4.5 d'Anthropic sur Google Cloud | Gemini platform - Google Cloud Documentation",
-      "summary": "Claude Haiku 4.5 d'Anthropic sur Google Cloud | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRmQ2eXlaRWktV0o3aWlPbVlfMUVUYk5EWlptOXhsWThGUHU1MWtTNmdfV3RtNTNjZUJNYldqTTFYa1FhNENKbTZDTVBPcHpUdHZVRloweDBGU1QwYjk0MVQ3MGhmQ191ejgwX3owUDMyaS1xNm9oRTFrVjFjNUZxcEVkTmt0dFpremozdGZkTW9kd2FI?oc=5",
-      "date": "2026-12-11T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Traduire du texte | Gemini platform - Google Cloud Documentation",
       "summary": "Traduire du texte | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdUNHdkhybk9KSDE0VnRjd2lnMnVYVDFLc0ZfNHB2aVE2cFkwcXliZ01nUzd2TjI5aDJZWFdIdG9DV3RwMktSbkhvR3NqWDdyVm82Wnc2M09uVUFfQnFZd2Q5eVZmbHdrVXgtWHZjNTQ1T1g4NFNwWnVJSjNFQkdXek9iMXFzQzJ4cVRV?oc=5",
@@ -7522,15 +7675,6 @@
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YZDJDbHBVYkJ4Sjc3LWtURV9YbTFGbG0tOEU4SU01eEU1VmVmdExlNDJEV005NUY1Rk1IM0pJLWdNUVh3YU5OMms1dldrYTRWNTRzbzdBZw?oc=5",
       "date": "2026-12-11T08:00:00+00:00",
       "source": "lemagit.fr (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Modèles Grok xAI | Gemini platform - Google Cloud Documentation",
-      "summary": "Modèles Grok xAI | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNjVsb0dMaXNfQ0NqN0lWb3cya19Kc1RadlVsV1d1VzlYT0pXbVNXWDVRdG5VZ0l5NnVCRnJvMUE2SkJ3dV9Lb1AzUzJ6OEd1TkkycTF2V3IzRkN0LVBoazBoNHd3U0xOOUxyNVllRllyM1oyODZuYU53alUyZ1JrWFhPeFc?oc=5",
-      "date": "2026-12-11T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
     },
