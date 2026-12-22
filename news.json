@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T03:44:02.584520+00:00",
+  "updated": "2026-12-22T03:56:06.175312+00:00",
   "articles": [
     {
       "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
@@ -38,6 +38,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+      "summary": "Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation. The post Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX appeared first on Microsoft Security Blog .",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+      "date": "2026-12-22T02:00:00+00:00",
+      "source": "Microsoft Security",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Ivanti ITSM : le Cloud suspendu après un vol d’identifiants, des tenants Microsoft 365 visés",
       "summary": "Ivanti a suspendu son service ITSM dans le Cloud. Suite à une cyberattaque, des identifiants de clients ont été dérobés et utilisés contre Microsoft 365. Le post Ivanti ITSM : le Cloud suspendu après un vol d’identifiants, des tenants Microsoft 365 visés a été publié sur IT-Connect .",
       "url": "https://www.it-connect.fr/ivanti-itsm-cyberattaque-microsoft-365/",
@@ -65,11 +74,38 @@
       "priority": "À examiner"
     },
     {
+      "title": "Telegram : 7,6 millions de données sur les cadeaux échangés",
+      "summary": "Telegram : 7,6 millions d'enregistrements exposent les échanges de cadeaux numériques entre utilisateurs. Cet article Telegram : 7,6 millions de données sur les cadeaux échangés est apparu en premier sur ZATAZ.COM .",
+      "url": "https://www.zataz.com/telegram-76-millions-de-donnees-sur-les-cadeaux-echanges/",
+      "date": "2026-12-22T00:07:00+00:00",
+      "source": "ZATAZ",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "ShinyHunters : les révélations de la justice néerlandaise",
+      "summary": "ShinyHunters : un \"chef\" soupçonné de cyberattaques, de projets d'assassinat et d'une guerre de pouvoir. Cet article ShinyHunters : les révélations de la justice néerlandaise est apparu en premier sur ZATAZ.COM .",
+      "url": "https://www.zataz.com/shinyhunters-les-revelations-de-la-justice-neerlandaise/",
+      "date": "2026-12-21T23:38:19+00:00",
+      "source": "ZATAZ",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Rattle : Anthropic dévoile un langage inspiré de Rust, mais pour quoi faire ?",
       "summary": "Anthropic a publié Rattle, un langage open source inspiré de Rust, conçu pour prouver mathématiquement que le code respecte son contrat. Le post Rattle : Anthropic dévoile un langage inspiré de Rust, mais pour quoi faire ? a été publié sur IT-Connect .",
       "url": "https://www.it-connect.fr/anthropic-rattle-langage-programmation-rust/",
       "date": "2026-12-21T23:32:52+00:00",
       "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Cyberattaque : les données d’AlphaTango dérobées",
+      "summary": "AlphaTango piraté : les données personnelles, techniques et géographiques des exploitants de drones exposées. Cet article Cyberattaque : les données d’AlphaTango dérobées est apparu en premier sur ZATAZ.COM .",
+      "url": "https://www.zataz.com/alphatango/",
+      "date": "2026-12-21T23:11:33+00:00",
+      "source": "ZATAZ",
       "category": "Menaces",
       "priority": "À examiner"
     },
@@ -116,6 +152,15 @@
       "date": "2026-12-21T22:15:05+00:00",
       "source": "Unit 42",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "ShinyHunters : deux Français inculpés aux États-Unis",
+      "summary": "ShinyHunters : deux Français inculpés aux États-Unis pour piratage, extorsion et exploitation de BreachForums. Cet article ShinyHunters : deux Français inculpés aux États-Unis est apparu en premier sur ZATAZ.COM .",
+      "url": "https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/",
+      "date": "2026-12-21T21:46:33+00:00",
+      "source": "ZATAZ",
+      "category": "Fuites de données",
       "priority": "À examiner"
     },
     {
@@ -231,6 +276,15 @@
       "summary": "Top 10 des personnes les plus riches du monde en 2026, selon Bloomberg BBC",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RbkVMWDF3a042cGxwUndpYVlLU1p3cnhlbDVRTDAxeEg0R3pmODRuWkI3dkNOa05WV1gzWnRka2dBekFmcU9fVWJQeFVqbTVhWGpsb1RTRUZRWS1nNzdJ0gFkQVVfeXFMUFBTZEFyTnh6UllFMEp2WkVHN0hyV3FwVHlNU1RaLUxRcDNuT1hoaThHd1YzaTBxbGFyd01kRHdlOFljeGVLQzZLbHMybTlpcVNIc1prNnJVNk9OOXhtZHdlanlLcg?oc=5",
       "date": "2026-12-21T17:42:19+00:00",
+      "source": "bbc.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Top 10 des personnes les plus riches du monde en 2026, selon Bloomberg - BBC",
+      "summary": "Top 10 des personnes les plus riches du monde en 2026, selon Bloomberg BBC",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQU2RBck54elJZRTBKdlpFRzdIcldxcFR5TVNUWi1MUXAzbk9YaGk4R3dWM2kwcWxhcndNZER3ZThZY3hlS0M2S2xzMm05aXFTSHNaazZyVTZPTjl4bWR3ZWp5S3LSAWRBVV95cUxQUFNkQXJOeHpSWUUwSnZaRUc3SHJXcXBUeU1TVFotTFFwM25PWGhpOEd3VjNpMHFsYXJ3TWREd2U4WWN4ZUtDNktsczJtOWlxU0hzWms2clU2T045eG1kd2VqeUty?oc=5",
+      "date": "2026-12-21T17:39:12+00:00",
       "source": "bbc.com (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
@@ -636,6 +690,15 @@
       "summary": "En Ukraine, le \"choix\" de Milena, mariée à 20 ans à un mutilé de guerre France 24",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOM3JTWTBZaGxfa0J5MVFYSnNoSkNpYzViamxWN3cyNXZCOFNfdTlZcm1lT2k3NlRBaTFzMUVjQ2NuanpqNTVtVDdTeUh5Y3p0STNqYmdGeXVfcWlucEJFUndjYlFfZXZXeXhzN3N5aUNsa2VSTVk4RzJldEIzRU9FMTdaYzRxdXFjQVo2VDZ4Z1N1NW5CNEEwNFZJemNtbU1mdDlqanN6aFZvSnlBaDl2eVJFTGp4NlJubnRveVhSOUZGTFIzYnN6eElkV3l2cTVzaExZNWJIQQ?oc=5",
       "date": "2026-12-21T07:19:45+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "\"Ici, tu vis l'instant présent\" : Oleh, officier blessé au combat, raconte ses raves à Kiev - France 24",
+      "summary": "\"Ici, tu vis l'instant présent\" : Oleh, officier blessé au combat, raconte ses raves à Kiev France 24",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcVh1MEh1cHh4RHJGNU9LOUY4TW5Ua2xMakd2b25nU2M3dDlaaFNJekxoOXFmZGRzNVVvQVQ5V1JVXy1pUXZhN2Z3bWw4RkF5cVFVNFI3ZmtpZ0k3d0c5TW94WEpoWG5nVW5IS2RONUVoa1NYNUZWMTVMSWdZanYya3BWd0JwOXBRWk4tMy1DOTY4ZGFEWUlVeXRRVERZMVh3YzI3ZkRUOTkybk42UVE?oc=5",
+      "date": "2026-12-21T06:12:38+00:00",
       "source": "france24.com (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
@@ -7697,15 +7760,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Mise en cache des requêtes - Google Cloud Documentation",
-      "summary": "Mise en cache des requêtes Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWjRpaW51emRJWlI3ZXZUSmJzcTI0UW9rRWVybUFGaGJUZTAwNEVua1Z0eEVaRTd5X2pDQmNsUWV5RG4xNXhqWGV5Rm9ycVB0RVZES0xHTFFnTE1Gc09DclBydDYyVE9PMmsxbGVRUTd6TWt0WXdoYzFQY2VMM2NxZkIwZ0dNdXNTcDAwcUdmRlhVRFVfb0RaNThTOA?oc=5",
-      "date": "2026-12-11T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Muse Wonder 1.0 | Gemini platform - Google Cloud Documentation",
       "summary": "Muse Wonder 1.0 | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb1lFX1hJeWNBck5FRFZNYnJrczU1MU5yeVV3MEJaOFJBdFMzUG9MT09CSFdhX2NjWWxhVE0xcVc4LVJjTC1CeUhWRWlEbDBBdEtSVERUOXlZMFBESkVaZ25qNE0yRE9YNzljWnlLSHktWmFHOHg5RGdBSEhQSXlFUmdHWG45RlUzdi11VWpudnlDMTdiNThBYzRR?oc=5",
@@ -8556,6 +8610,15 @@
       "summary": "Présentation de Model Garden Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FQ0llQVduNW84eDRPVmc0Q1hWVHRwR1pzZVAxcTlOd1AxUjhKSDdOZlJCWXo5OTVEcXFVenlPMGgySlBOaUV2c2RCNW5kZUVCNFpIWC1XWlBzSk9nVDJUeGRQQVZZc1cydXpSSnZqMUVEZWlDR3RNNTh2TQ?oc=5",
       "date": "2026-12-08T01:01:38+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Mise en cache des requêtes - Google Cloud Documentation",
+      "summary": "Mise en cache des requêtes Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWjRpaW51emRJWlI3ZXZUSmJzcTI0UW9rRWVybUFGaGJUZTAwNEVua1Z0eEVaRTd5X2pDQmNsUWV5RG4xNXhqWGV5Rm9ycVB0RVZES0xHTFFnTE1Gc09DclBydDYyVE9PMmsxbGVRUTd6TWt0WXdoYzFQY2VMM2NxZkIwZ0dNdXNTcDAwcUdmRlhVRFVfb0RaNThTOA?oc=5",
+      "date": "2026-12-07T23:55:46+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
