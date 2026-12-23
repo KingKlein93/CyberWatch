@@ -1,6 +1,105 @@
 {
-  "updated": "2026-12-22T19:19:11.339321+00:00",
+  "updated": "2026-12-23T00:29:17.967097+00:00",
   "articles": [
+    {
+      "title": "Le Monde - World news, culture and opinion from the unique perspective of the leading French newspaper - Le Monde.fr",
+      "summary": "Le Monde - World news, culture and opinion from the unique perspective of the leading French newspaper Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tYV9ld3VfLXZiWktNZHIxOHU3WllRMjcyRTZlYURfazlJR2RuOXlnRGRnTFZKSkVqdUJHa29NN2NodlVmSTlxRHNHbEhzUFJqTnhleXUxN1BEUFVmeVVoUTRZRHY1UQ?oc=5",
+      "date": "2026-12-23T00:09:29+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
+      "summary": "Des failles critiques dans Proxmox VE permettent de devenir root sur l'hyperviseur à partir d'une simple console, dont la CVE-2026-157312. Les patchs sont là. Le post Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312) a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/proxmox-ve-cve-2026-157312-console-acces-root/",
+      "date": "2026-12-22T23:15:02+00:00",
+      "source": "IT-Connect",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+      "summary": "Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers. The post A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127 appeared first on Unit 42 .",
+      "url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+      "date": "2026-12-22T23:00:48+00:00",
+      "source": "Unit 42",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "date": "2026-12-22T22:32:06+00:00",
+      "source": "BleepingComputer",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une cyberattaque",
+      "summary": "La CCIJP confirme une cyberattaque : adresses, photos et pseudonymes de journalistes ont été volés. 156 839 comptes sont touchés, voici ce que l'on sait. Le post CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une cyberattaque a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/ccijp-cyberattaque-fuite-donnees-journalistes/",
+      "date": "2026-12-22T21:59:00+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Cyclisme : Tadej Pogacar ignore les injonctions de la police espagnole, un procès-verbal dressé - Le Parisien",
+      "summary": "Cyclisme : Tadej Pogacar ignore les injonctions de la police espagnole, un procès-verbal dressé Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNeE1vaElsaFFrSFJxejFmYUtoemZvc05DaVdfektnaVZqUlZuNzRkSEtsa3JCQ0RacGFhMjZNVGhhcTlhQWdZbWFsVUNjNk9XYzlCNE4tRjdxQWI0TWNGa3lVNFhEclZwZllNMXdnUzhiYVB6ZDNfNXA1N2I0RHFhQ0J4ZHlwbnIzcmx6YjBkcXdOdm5aMGtRWlVIN3d6azZjYXdTQ1Y0bWpHdk02b0YydzJDQkJ0alVoMjJwMWc0UHc5YnZuSU5pOXFIVENhVXhsLUlMS2FRa1ZNc3JNX2pNTU1YZGtyOWhldVNGdXFoVGtDSk1VMUtTZkdUR0N5WEdoV2FKNFkxcw?oc=5",
+      "date": "2026-12-22T21:45:27+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Ukraine: une attaque de missiles balistiques russes est en cours sur Kiev - RFI",
+      "summary": "Ukraine: une attaque de missiles balistiques russes est en cours sur Kiev RFI",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQX0N3OGNtVVBrR25HTUJHRDQyZWwtN0paYkZ2WENYVVVfLWJ2YnpHX1JVbWRjRWQ0WDYtVzFoMVd4c0VPS3lxdThObXJRV3dqM3BCX0RiWEJoeWJFS04zUWs2RUJjSGFVVDBUWTloa29FYWhNUTd5N3JIOTRTVi1xWllDNFREZkROVTdEa1l6Ty1IREsxWkZhdEx2blRHN2w2OGVEU1Y2U3JvYzJYODViLQ?oc=5",
+      "date": "2026-12-22T21:31:04+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "date": "2026-12-22T21:25:12+00:00",
+      "source": "BleepingComputer",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Test VZMORE iX9 Max : un mini PC Intel Core Ultra 9 par une marque prometteuse",
+      "summary": "Test complet du VZMORE iX9 Max : Core Ultra 9 185H, 24 Go de LPDDR5, SSD 1 To PCIe 4.0, double 2,5 GbE et USB4. Performances, IA locale et avis. Le post Test VZMORE iX9 Max : un mini PC Intel Core Ultra 9 par une marque prometteuse a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/test-vzmore-ix9-max/",
+      "date": "2026-12-22T20:00:00+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "À Paris, elle gagnait 7 800 euros par mois : après un burn-out, cette mère de famille croule sous les dettes - Actu.fr",
+      "summary": "À Paris, elle gagnait 7 800 euros par mois : après un burn-out, cette mère de famille croule sous les dettes Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNekFfQmlPNnhnN25PREVJSjVxQURoaHJxelRUVk9kNjI4Ui1NVmh2bnRMMVhWdUh4SmVxUXJ1V2xIOUFPcjZsQXY2SGJPSGUxUEhOSW9GcE05b0tEMXBKdjhsZFhXREdFc3RSY2Q0RHJUTEc5akxoUmVMYzBCRjZUdEVSN3pCc0VZcEFzSzJYZ2tTRGFQS1EwSzh4U3BtZVJsWUFoZUxSM0RyYTNZM0NBM2cxVFpqQWVYNEd3Nk1BaHRLU2ltMG84UDBINENvdkVsd3phc0JkbU53S3lYaVJrWXZzX3V1aTFEeDdYVXdsX0lydw?oc=5",
+      "date": "2026-12-22T19:48:01+00:00",
+      "source": "actu.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "WhatsApp : Meta commence à déployer le chiffrement post-quantique pour vos messages",
+      "summary": "Meta commence à intégrer le chiffrement post-quantique aux messages WhatsApp. Messages concernés, calendrier et raisons : voici ce qu'il faut savoir. Le post WhatsApp : Meta commence à déployer le chiffrement post-quantique pour vos messages a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/whatsapp-chiffrement-post-quantique/",
+      "date": "2026-12-22T19:32:00+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
     {
       "title": "Licence Microsoft 365 Copilot : ce qui est inclus et ce qui est facturé en Copilot Credits",
       "summary": "Que comprend la licence Microsoft 365 Copilot et quels services sont facturés en Copilot Credits ? Tarifs, modes d'achat, suivi des coûts : on fait le point. Le post Licence Microsoft 365 Copilot : ce qui est inclus et ce qui est facturé en Copilot Credits a été publié sur IT-Connect .",
@@ -8,6 +107,15 @@
       "date": "2026-12-22T19:00:00+00:00",
       "source": "IT-Connect",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+      "summary": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications.",
+      "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+      "date": "2026-12-22T18:51:00+00:00",
+      "source": "The Record",
+      "category": "Fuites de données",
       "priority": "À examiner"
     },
     {
@@ -53,6 +161,15 @@
       "date": "2026-12-22T17:39:00+00:00",
       "source": "The Record",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "\"Il n'y a pas de clientèle du tout\" : à l'approche des fêtes, l'incertitude de commerçants à Paris - France 3 Régions",
+      "summary": "\"Il n'y a pas de clientèle du tout\" : à l'approche des fêtes, l'incertitude de commerçants à Paris France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZC1RTkVoVlBxaC04R3AwcmlYcFp1QjdjNGxHV1RUQy1qeHdVLVFjMmlyUHR3OTFKamY3Rk0zbWdWbzdBSWtkUXotbndYM1dCamVYMkl5RDJsc0lVMXlldTUxMjVob0tLOXJNcHRlVUN6dFJiN1dOWHlpNjJDd0FzXzJEdVY0RjhYeVBZZlhxMC1Eanp5NDB4NG42SWJZZFFORVd4M254NWtWNTg4TjZPa01keGdYZThFQUEzNWlHZVktb2JNTU5rbWF3VTZydGpZMHZENkhQSjIwWFBoNE4xNFRtcXRyak9QMzNPN250OWdkMlg0MndxMlo4Y1JBd1k?oc=5",
+      "date": "2026-12-22T17:36:12+00:00",
+      "source": "france3-regions.franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -128,6 +245,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Contrôle de l’IA : les USA adoptent une loi à la sévérité inédite - Le Mag IT",
+      "summary": "Contrôle de l’IA : les USA adoptent une loi à la sévérité inédite Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGdRaGdoWGlYQzJBOHZDN3UtWjZnMWtTR1p1MEZxdkJQMk42Vnp6RXFaVnk4MDFQOFo0eWZtZzBfZFA0S2pDbTBlZDgxeWcxNnY2bkdoQ0NQUjVxb3NYa0Vma0h0N05iQ1hBVGNfaWdZTlN6aklqMHBfajY4QlZnTm50ZzYtN1UyZUg0VVpuczNodVliU0NUd181RzVoWVFlOVZOTnpXc0Z2UQ?oc=5",
+      "date": "2026-12-22T15:55:57+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Offres de Noël chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows 11 Pro à 12.25€",
       "summary": "Notre partenaire GoDeal24 propose une nouvelle vente flash avec des prix très intéressants sur les licences Windows 11, Office 2024 et même Windows 10 LTSC. Le post Offres de Noël chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows 11 Pro à 12.25€ a été publié sur IT-Connect .",
       "url": "https://www.it-connect.fr/bon-plan-des-promos-sur-les-licences-office-2021-windows-10-et-windows-11/",
@@ -187,15 +313,6 @@
       "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
       "date": "2026-12-22T14:53:38+00:00",
       "source": "The Hacker News",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Contrôle de l’IA : les USA adoptent une loi à la sévérité inédite - Le Mag IT",
-      "summary": "Contrôle de l’IA : les USA adoptent une loi à la sévérité inédite Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGdRaGdoWGlYQzJBOHZDN3UtWjZnMWtTR1p1MEZxdkJQMk42Vnp6RXFaVnk4MDFQOFo0eWZtZzBfZFA0S2pDbTBlZDgxeWcxNnY2bkdoQ0NQUjVxb3NYa0Vma0h0N05iQ1hBVGNfaWdZTlN6aklqMHBfajY4QlZnTm50ZzYtN1UyZUg0VVpuczNodVliU0NUd181RzVoWVFlOVZOTnpXc0Z2UQ?oc=5",
-      "date": "2026-12-22T14:36:12+00:00",
-      "source": "lemagit.fr (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
     },
@@ -1136,8 +1253,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Vitraux de Notre-Dame de Paris : Stéphane Bern s’en prend à Emmanuel Macron - 20 Minutes",
-      "summary": "Vitraux de Notre-Dame de Paris : Stéphane Bern s’en prend à Emmanuel Macron 20 Minutes",
+      "title": "« L’État s’affranchit des règles » : la colère de Stéphane Bern contre les vitraux de Notre-Dame de Paris - 20 Minutes",
+      "summary": "« L’État s’affranchit des règles » : la colère de Stéphane Bern contre les vitraux de Notre-Dame de Paris 20 Minutes",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0o2c1lDVGNwU3psTXpybnc2VjVRR2tEeWZoUVFsYzY3S0dMNTNqenNjR3BFYXNxS3JFbXQxY3BfdHU1MjM4TkVJQ2pQNFJlVk9OZDdlcF9JSUlVUHhIRzA1T1lkTGNCdHE3VUE5YXlMNnpYa3FEWjdwYWZTVXFHUjBtbDNZTWVWelFCRV8wUTdFZUJRLW1IOXpsV0ZZQ0k2NUZHMzFiRzMwUnhVZWo3ODNoMmRtdlZqU19GVkl3Z0hZUkdIMFh2Yg?oc=5",
       "date": "2026-12-21T13:01:00+00:00",
       "source": "20minutes.fr (Google Actualités)",
@@ -3485,6 +3602,33 @@
       "priority": "À examiner"
     },
     {
+      "title": "Intelligence artificielle (IA,AI) - Le Mag IT",
+      "summary": "Intelligence artificielle (IA,AI) Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jazNqRkFvajhxdVVpUTFFQ21uVFhNbS05ZmItM1N5MEU4dU1ka3hkWlRfdEJJUDA1SS1LQzFtVk5PaTYyN2NhT09RTTVzUkdpUmxSOEowazlEVmlLYlZoZndtSkJRdE55NElnQnJRVjI?oc=5",
+      "date": "2026-12-18T08:00:00+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Compréhension des images | Gemini platform - Google Cloud Documentation",
+      "summary": "Compréhension des images | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ1lBYnpkTDlBWDNRZE5EZlVFTEFPeVV1SldNRVJOV2N6ZGNKVTl0Nk5tXzYwZzgtNVNtZW1WRHdBd1RFakVLNkp4bnNDNGlLa3FKcm50YkJ1TTAtaDg1bC1wbVppb0F0QmJBYXl3OHZWOURvNDdFdnZaRTd1NG16dnRTVFoydnk3OTJSX01OZXZxWGt6NEE?oc=5",
+      "date": "2026-12-18T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Gestion d’identités (IGA, PAM, Bastion, PASM, PEDM) - Le Mag IT",
+      "summary": "Gestion d’identités (IGA, PAM, Bastion, PASM, PEDM) Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNS09QRHVyOEJYY0tzUXY0bEsya3NGbTZMNlBJZ0lVdDJPb011N2dWWkZDQXliQ3YzcEZ1cUxDQTJHS3Y2SGNUVHRjeHdGQVJscGVQWjJnSHpBTGI5ZElHbDlB?oc=5",
+      "date": "2026-12-18T08:00:00+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Toute l’actualité en continu - Le Monde.fr",
       "summary": "Toute l’actualité en continu Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DZUp4OHZkQndfLUdidTZVaHJObGhTWGo1MGVwUmpKa1E2NTFnb3c1VjZJYmYtbFVJeUcxWHE2bzZNUFVlc1JxZFFtZ3A1dEszSXF0Ri1RR1dLVjgtSnV4WnlR?oc=5",
@@ -4696,6 +4840,15 @@
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZ2dsLVJ0UHpuWFNZbWJqb2lHbkJJUE9fd0RWbHdRQWlPSjJwLU9CeEFtR3VIZk16a0dpNVRoQWtfdVZ6OW1pZTlGejVfYWhXSHljYUVEZHNSSmpOSkxYUWhYbTRCVjhpY0I5ZDFGWjVTS2QxdUJUZlp5ajJmY29RSzlDcVhnV25DQVJOZlpUdHZWVFZOM2pNZkRsMEpiTjNBYk1KcnNpVk5EU2ZJbW8yYnJmZnJoQ3lRYWlJQmN4Q1hTbUlMU0tfbGxRZG9JSE9DMDFVMlE0SUViVHk3bmNIb3VuU081c2lrd0E?oc=5",
       "date": "2026-12-17T00:13:32+00:00",
       "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Le G20 à la gloire de Trump a déraillé sur l'Ukraine - France 24",
+      "summary": "Le G20 à la gloire de Trump a déraillé sur l'Ukraine France 24",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdm1kOHBGcDlqUlZCckNvdUhiMmxTbFJrTnB5bEdvaGxabE55cjE0UGk0NFA5X2RvLW9uMXpkV0JRY0o2S0ZBOUx6TmxsamtBaHNCZktWLTd3WDB0ckVrenUtREsxUHI1dFotS1ZJNGxZblVwMUp3bkdCS1FsMlQzZmtRQ2Y4SUJjRWVabXdUWE1FME1OeDBhTlBSS3BwS0FmcVliM0ZTMklnQ0FUR1Rxb2hQdVZWVGNNWjhMOA?oc=5",
+      "date": "2026-12-16T23:49:00+00:00",
+      "source": "france24.com (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
@@ -9047,15 +9200,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Intelligence artificielle (IA,AI) - LeMagIT",
-      "summary": "Intelligence artificielle (IA,AI) LeMagIT",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jazNqRkFvajhxdVVpUTFFQ21uVFhNbS05ZmItM1N5MEU4dU1ka3hkWlRfdEJJUDA1SS1LQzFtVk5PaTYyN2NhT09RTTVzUkdpUmxSOEowazlEVmlLYlZoZndtSkJRdE55NElnQnJRVjI?oc=5",
-      "date": "2026-12-10T08:00:00+00:00",
-      "source": "lemagit.fr (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "« En près de 5 ans de guerre, je n'ai jamais eu aussi peur » : le récit poignant d'une journaliste au cœur des combats en Ukraine. - BBC",
       "summary": "« En près de 5 ans de guerre, je n'ai jamais eu aussi peur » : le récit poignant d'une journaliste au cœur des combats en Ukraine. BBC",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fUEdjTnhiQU1uc1hUbE1yVkQ5UWZiTXpaWDdaUjVrcmhRYzhybWEzTDBjRWRrR21qRjM2V2hhYlRYMzlDTk1MZ2Y2SWJqamU3T2MwTi0yVDhwUFZ2Smxv0gFkQVVfeXFMTjY3SHNfN1l1dzBWLWVXb3VuRm4zUDlQWjNhR2xQQjBMdzJCZlN3TXRZQkR6SlZwZ1JrRzNnZTVnNEZCUnEtcG1vUXI3dy1IY1F1ZlBkeGx6T0NzMEZnX0xVQl9Zcw?oc=5",
@@ -9537,15 +9681,6 @@
       "summary": "Obtenir une clé API Google Cloud | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85c0xnYWpjaFBpU0JWeVF3cXcxS1dyRHg2YVZLdm52M1RHTzJocmRpMWVWcnZKSjR2TXRkelR3WFRkZXFZLXB0ZDVHNFJod0NBQUl0MWhBaGoxNlV4RlhzMjVPX1MyZ2dWQ2VhZHZOMi02MVlseFgzUUZCeXlyZw?oc=5",
       "date": "2026-12-07T18:34:59+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Compréhension des images | Gemini platform - Google Cloud Documentation",
-      "summary": "Compréhension des images | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ1lBYnpkTDlBWDNRZE5EZlVFTEFPeVV1SldNRVJOV2N6ZGNKVTl0Nk5tXzYwZzgtNVNtZW1WRHdBd1RFakVLNkp4bnNDNGlLa3FKcm50YkJ1TTAtaDg1bC1wbVppb0F0QmJBYXl3OHZWOURvNDdFdnZaRTd1NG16dnRTVFoydnk3OTJSX01OZXZxWGt6NEE?oc=5",
-      "date": "2026-12-07T18:33:02+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
