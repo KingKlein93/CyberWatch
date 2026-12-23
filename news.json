@@ -1,6 +1,96 @@
 {
-  "updated": "2026-12-23T17:47:30.716701+00:00",
+  "updated": "2026-12-23T20:41:01.720152+00:00",
   "articles": [
+    {
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "date": "2026-12-23T20:19:22+00:00",
+      "source": "BleepingComputer",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+      "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
+      "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+      "date": "2026-12-23T20:00:00+00:00",
+      "source": "The Record",
+      "category": "Ransomwares",
+      "priority": "À examiner"
+    },
+    {
+      "title": "La Ville de Paris obtient en justice l'expulsion d'une ex-directrice de crèche de son logement de fonction - Actu.fr",
+      "summary": "La Ville de Paris obtient en justice l'expulsion d'une ex-directrice de crèche de son logement de fonction Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQM2Y5ZTdVR0VDLU1SRjVXb05UdTV2NUxaM1ltajZ2N3ZGb3EzZEJrTGxvYXFzVzQ1SGRHUy1FWjZlSWFCMm84UGhBa3ZmVENkYVM5N3Y4MDVzaVFOMGxUak93MVIxQl83TEpMQktZUW5nbFlvZnIybEc5NXlqVWdwSUhQTXkzNzFWN0k3Z0hHRFJkLVlzZVg4NlRKRC0xOF90OEZ1QjA2REVJUHYwUWtPS2VXa1FjZnR0Q0FrQWg0bnZtTFloSEVSUk9DOTF0amUyMmtwcE92OWMxRzV0YzRJWHpMWWpSTVN5RUtnWDlrVW1lY3BR?oc=5",
+      "date": "2026-12-23T19:48:01+00:00",
+      "source": "actu.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
+      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "date": "2026-12-23T19:36:16+00:00",
+      "source": "The Hacker News",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Infrastructure IA : Corbenic AI lance Galahad pour accélérer le cache - Le Mag IT",
+      "summary": "Infrastructure IA : Corbenic AI lance Galahad pour accélérer le cache Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVmFaczAtR01fMDNDVl9tUnJzNmhaWGlXWGI0WUM5U2VXVUNnU1dqLWxwNFAzY3R2TFUxaW5NSG5KQ2NPM2JRWUdsNGdwR0NXRXNJcFdnVXR0amxnMU1fUTJuaHZWa00wSnEzejBKN1F5QnNYWEdnRmFYcU9GTmxzN1V6cXpxXzdOQVVPVWJma3VBdUZQdnc0aGZUb1U4Z1dqenBBSGsxZTFia0tub09pTQ?oc=5",
+      "date": "2026-12-23T19:06:16+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Deux bébés en urgence absolue après avoir été jetés du troisième étage d'un immeuble en Seine-Saint-Denis - BFM",
+      "summary": "Deux bébés en urgence absolue après avoir été jetés du troisième étage d'un immeuble en Seine-Saint-Denis BFM",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNZW5uX2lYXzJUM1A5em5odWlXLWE3d3FDdVBaRnJoQlI5NGFqemFKRWFleVFhdGpmbmhBWmtUZzB4Z1pPUGZvUERvMGc0dWEzeHIya1p1MFBnQjM3UWRBRXhFNXNvX2VPSXppZy1MNXNaLVRxMnlPUjZubThQMFpKclpfR1dnSXpvQ0FoeDZEdUJxaEYxTW9RTW96WEtqX1d1bmFGLXVpd05zSXd0UDh5MkZkZ1Uta3NsRTAwWVJ4R0FGdDllaTNjUEFLVE51dHd0R0ZKcnFpWmI1ZlhidFpyWHk5Uml6QkpnN1FOVlIzekFqVWRFR2d0ZUl1R2FDRWJCaXc?oc=5",
+      "date": "2026-12-23T18:56:19+00:00",
+      "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Comment Back Market analyse l’empreinte environnementale de l’IA - Le Mag IT",
+      "summary": "Comment Back Market analyse l’empreinte environnementale de l’IA Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPakE4cXhCYlRjRkRBZFFEYllRRUFtUnFnU1g1TTFLM3F6YWp6VTQyenRMQ2RJT0NFRGhqQ05OT0hlb2R3cnRPZTFPYXRfc2ZycHdEVW1RM0JQNGU1ZU5fZmtDM25vTWNQZzVZTmxuZUdEQ0JNTGxPckFabi1FYlVTSjJVcVg5WVQtaENMZDdEOVZldlJm?oc=5",
+      "date": "2026-12-23T18:36:00+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "date": "2026-12-23T18:33:14+00:00",
+      "source": "BleepingComputer",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
+      "summary": "548 CVE pour le noyau Linux en une seule journée, dont une faille vieille de 14 ans dans TUN et un bug iSCSI. Voici les versions à installer. Le post Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
+      "date": "2026-12-23T18:20:00+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Guerre en Ukraine : de nouvelles alertes retentissent à Kiev, frappée par la Russie - France 24",
+      "summary": "Guerre en Ukraine : de nouvelles alertes retentissent à Kiev, frappée par la Russie France 24",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3dWJnNTJJcElGVHRmblgyWk1HVnNYM2JXaXJZb0U4d3FHNEtjdmZRd0ludnM1Q0pYWTlYc0dSYmxpZjFjSjhSZlNjbFZjY1hBaEUwU25mTGc3SU5ZcktESkhhdXVKSThzNGEtZFVTYmNTMjZNVWhMUktqQ1g?oc=5",
+      "date": "2026-12-23T17:58:03+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
     {
       "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
       "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
@@ -14,7 +104,7 @@
       "title": "Le Ivanti Cloud ITSM reste à l'arrêt après un incident de sécurite - Le Mag IT",
       "summary": "Le Ivanti Cloud ITSM reste à l'arrêt après un incident de sécurite Le Mag IT",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdjdVVFpsT1JSUG4zMkFYanJkcS1RSU1WNm96QWVpd2Zka0lMTjBHb2VZaWx2ZmxtQ1J1MXpFMjg2MndYb2s0X3Nhcmw0VjNwMDRWWElCS3QySkJScF8zUmpwRGoyZnFpN0lqMktyR2txTmd6S2hkdmxSUmlzYlZLb3lrei1ZWGg1eWRCVHFEMXlrbXQ0NFRpbEJMM1NzS3N0TThXM2lUb20ybXVldVE?oc=5",
-      "date": "2026-12-23T17:16:10+00:00",
+      "date": "2026-12-23T17:15:59+00:00",
       "source": "lemagit.fr (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
@@ -35,6 +125,15 @@
       "date": "2026-12-23T16:50:51+00:00",
       "source": "The Hacker News",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Professeurs de la Ville de Paris : ce dispositif unique en France et spécifique au système scolaire parisien serait-il menacé ? - France 3 Régions",
+      "summary": "Professeurs de la Ville de Paris : ce dispositif unique en France et spécifique au système scolaire parisien serait-il menacé ? France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPNXZMOGhDRnVvek1vbmdTNmpXNC1XRFZ6MGlEWjBibDRKME5GaVozRWc3cFNvM2ZoUXdud2t4WWFSdUpYNGVLcUFWWk1aSXZfQ3ljR3o1ejV6NndXdk5rUkJWNGlEcXpiTU84R1JBNjMwMVBCaGRMbmRqdzlWZ0ZVWDhvdFU5VWJqVXFpRmtHY2dYblRKS21mNWUtUnJuX3JGVUhXS3ZwWWZJaDBXWi1XVk5oNVN6NWN0SEp3QXZTcUxDdGVnMkdUMWVXWjliZEQyQVpaMXNxV1R0aXRldkYyS3hGRUtyR0dRQVVTcUtqQVVHMHhCM29NbW5sdnAwWlgzS0ozOS1hREIzOFJRNGJ6bHdXRUlsMm5heTljVkRpbw?oc=5",
+      "date": "2026-12-23T16:41:35+00:00",
+      "source": "france3-regions.franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -62,6 +161,15 @@
       "date": "2026-12-23T16:09:00+00:00",
       "source": "The Hacker News",
       "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "« Les Etats-Unis et la Chine ne sont pas aussi puissants qu’ils en ont l’air, et les puissances moyennes, comme le Canada, ne sont pas aussi désarmées qu’elles le paraissent » - Le Monde.fr",
+      "summary": "« Les Etats-Unis et la Chine ne sont pas aussi puissants qu’ils en ont l’air, et les puissances moyennes, comme le Canada, ne sont pas aussi désarmées qu’elles le paraissent » Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPSVNob19mWnd3cng1YnAzTWFrMEk2WHpVYXFlQlZZNDVhUHJFTWR3bEpmVFdwVGZWWnFQZ0NpQzhfWXBEWVpnMlQyckY1bzUyMjlhcHlHX0hub2h4REJKQkdBcEVzRUxJM2Z6VnhfOXBTMHFiNGhhc1J6T0VWd3I2YWZUVFUxc2RCS2t2SGtwZFZIRmxVa203Z1ZOQ2VaQk4yUmVGa3N5djlVd29WcjRRdlRnbG1sOUVqdUxNbWRVOFNsWUw3cHRpSGRmUkpjZXh4RE0wOEJtalBoOW43TkViWU5LWmhoUllHdDVOOFNsZXBLZS1JbF9kVWtZMHE3cjQ0VkR6YlZqclY0NlhLMEh1Tk9waWhmd1UtZUE2ejRBNGE1ZjhLVnJ5OG94QWdxM05sS3hvOFYyZzlPUnVoS3hkV0F1WjB5OTR1aU5jb0FvMzhadGh4cjM5b0x6TEFkQXM?oc=5",
+      "date": "2026-12-23T16:00:22+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -272,8 +380,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Paris : L’incendie d’une chambre de bonne dans les beaux quartiers fait deux morts, 50 personnes évacuées - 20 Minutes",
-      "summary": "Paris : L’incendie d’une chambre de bonne dans les beaux quartiers fait deux morts, 50 personnes évacuées 20 Minutes",
+      "title": "Paris : L'incendie d'une chambre de bonne dans les beaux quartiers fait deu… - 20 Minutes",
+      "summary": "Paris : L'incendie d'une chambre de bonne dans les beaux quartiers fait deu… 20 Minutes",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVXNpd0RYZXpkUUVMZVhqNnRnLXh4YnZLRU4xU19TeHVYajdoRmx0UlpURHlicUZzbnhDMXdkVHhkQi1ObW83N1o5ZzNYOE9LMFFyM25FSTE4ZDNDUGpKR0JEVGJlWVRSQUpLUnJqLVQ0Zkp5VFRzT3dYN1JieDNxRzAybHBKX1JFalNHSERnbW1rTlF5bnVjOERVU3JyeDdvMlNQSkJYZjRGcF9LU0lWdzFFODlueTJIY3pnQWlmYVJsdVlkb2JRVXhfYm5BSi1HVlRN?oc=5",
       "date": "2026-12-23T12:01:00+00:00",
       "source": "20minutes.fr (Google Actualités)",
@@ -314,6 +422,15 @@
       "date": "2026-12-23T11:41:17+00:00",
       "source": "The Hacker News",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Deux morts dans l'incendie d'un immeuble du 16e arrondissement à Paris - franceinfo",
+      "summary": "Deux morts dans l'incendie d'un immeuble du 16e arrondissement à Paris franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVG5IX1hpWVowci1xYUJvRjRNREdfUVk1U2hMencydFVJdkhhS3NOZWZUUUxIMWlxY3hEeFdCWHpSY2U2MkFUM0xlSmRqRl9VQmxzV0ZQTjVycmZ1b1AtdnBPbDRoYmpPLTNnelF4YWVUbjZHRHhWN1NEazM0akRGblZjdDdUU3B0X0JsSUlER0pFb096Sk16anB6TUZ4SHBocEZBd0FwbmtlQWZXNzJ4VmJ3ck5OeEkyQV82LTVNWQ?oc=5",
+      "date": "2026-12-23T11:18:07+00:00",
+      "source": "franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -917,6 +1034,15 @@
       "date": "2026-12-22T15:30:00+00:00",
       "source": "The Record",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "La France privée de l’organisation de la Coupe du monde de fleuret pour avoir refusé la participation des Russes avec leur hymne et leur drapeau - Le Monde.fr",
+      "summary": "La France privée de l’organisation de la Coupe du monde de fleuret pour avoir refusé la participation des Russes avec leur hymne et leur drapeau Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQdi1FVEtNSHcyVGhZcHgyODgtTGpJMTZtX0dtVXBpd1VlR1ZKNTJmZV9TajBkSXR3X0lfZng0bE5oM190bG9jNEpBV0d2OEZvOXJXZFpYMmJHUUlxM2tCbkFxcHpYOTZDaHVub2RsRTlkaEhSN0VIY3dVeTI2RDByb2c1OWFhbTlIQVhncExsSFZNaXRCWXNFVFlhUzNwT2xta0dydXAzem9DTm56czVNUV83REcxRWhZZlA5M0xFYkk0Z1NIdnBRY29kYl92aDlTSkl4U1dfNUFCbHZTOWdOdUxwNTFOX0w3NjRLUUV5UXdFbGFZOWpBV2Q5SEl3dEU3YTdJNGNXVmh2ZFlVUFZPVDNqMXE2WS1RTGJCWnM0X1J1VGx3RV80bUxlbE1qWVQ4VmZvSQ?oc=5",
+      "date": "2026-12-22T15:20:38+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -1802,6 +1928,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "La section cybercriminalité du parquet de Paris ouvre une enquête après la cyberattaque contre la Commission de la carte de presse - franceinfo",
+      "summary": "La section cybercriminalité du parquet de Paris ouvre une enquête après la cyberattaque contre la Commission de la carte de presse franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPOC1sdXJ2RWJiWVZaSGVEWWdLQm9PN2g5OWg2eER6bHZGMmhrNmxLRVRLbTEyemIxb01KQ3Y0SkM0b0xiYkR1cmE0TXU0c0dnTmwzdEVFRWtBTWI1Uk1PR1J3VjRFUHpocXJ2RDN2dkktdVNOVUxlWFJnVHVGTG5VVFJPWWdKVzA4Z0FxMTNNdWl2aFJ3bFRXbzU0czh1V2I4UVZVWldBZzJHN2htTkcxR0ZyZHBDX0x1akQxQ1gwajR1M085UUdIR3pJaUJ6X3UxZzJSNGpMYUxNYWcxMy1SZHhudHRtQm5NNWJ0TGN6UEtqcl9tV2o0bjRTT2x2TnpaNmdnT1c4ZUs3VUFMQktiWWd1VW5HWmdpbWdaRVlUd2VtOUI1aVpOY0s3c2pMTlg1SDlpLUdqWE8yQQ?oc=5",
+      "date": "2026-12-21T15:21:58+00:00",
+      "source": "franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "Conseil de sécurité : au Soudan, la guerre gagne du terrain, entre frappes de drones et déplacements de population - UN News",
       "summary": "Conseil de sécurité : au Soudan, la guerre gagne du terrain, entre frappes de drones et déplacements de population UN News",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mQXVoVVlrZXhrQnhGME9HQ3dVSXBKZEx1VEUxRUZ0X0hJQnJ4ZmNzNFFQOEVySXNFWDFxWEREa0NTYnVLZDhmbzQyVHpnNkVHM1VjbGEtVQ?oc=5",
@@ -2207,6 +2342,33 @@
       "priority": "À examiner"
     },
     {
+      "title": "Cybersécurité - Le Mag IT",
+      "summary": "Cybersécurité Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oODN4S2VCN0JObFRwbmtFYVpBbEhtMGstaUQ4QjdkMDctcFZocTA5NGxIaExIM1NxMlJkdTFxVE9TRDg5RVh0WkQ4UXdhdzZLN0pzTA?oc=5",
+      "date": "2026-12-21T08:00:00+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Modèles ouverts de la plate-forme Gemini pour MaaS | Gemini platform - Google Cloud Documentation",
+      "summary": "Modèles ouverts de la plate-forme Gemini pour MaaS | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYTlOZDVpTnBhMkk3T1Nka2lMU3NTc09ySk9wUUloWmJHTkVXX0tDRjZOZzJyNVhMMUdSM1ItV1o5T09Ob3VrZDFVZldjdFBzN2JZdHJrcnViUkxkLTZZT1ZRWWVrNHRrYzl2dVRSMHpGY3NLUmxzLTh2azluNk5WT2ppUi1Fdw?oc=5",
+      "date": "2026-12-21T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Gemini 3 Pro Image (Nano Banana Pro) - Google Cloud Documentation",
+      "summary": "Gemini 3 Pro Image (Nano Banana Pro) Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPandudWFwRzc0VVBSWlAzOEM2MEVoME9kNHFwdm9GcWkxWHFCT1FRTWZiVDJmbC1sczN6QUtsSmhxUXU2RS1kR3BaTnNyQUlROENCdGdFNXJ0ODZNLWJTdGRVSEFfVmYxSFdKcUJtMjFSTEMzWmQybjBtZlQ4dENyZngzaw?oc=5",
+      "date": "2026-12-21T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Le Monde - Toute l’actualité en continu - Le Monde.fr",
       "summary": "Le Monde - Toute l’actualité en continu Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hYmlubm9RUEFmbEd4MWFxcndmQVRMYjQzZXB1TUxmT1puNW5tY01qaGNSVWdQR0lVU295WGx6UkhFc2p4cWlqaTFtX1d3QWZfY29Qd3lWbWtTYWVMaUpzUjlB?oc=5",
@@ -2248,6 +2410,15 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcVh1MEh1cHh4RHJGNU9LOUY4TW5Ua2xMakd2b25nU2M3dDlaaFNJekxoOXFmZGRzNVVvQVQ5V1JVXy1pUXZhN2Z3bWw4RkF5cVFVNFI3ZmtpZ0k3d0c5TW94WEpoWG5nVW5IS2RONUVoa1NYNUZWMTVMSWdZanYya3BWd0JwOXBRWk4tMy1DOTY4ZGFEWUlVeXRRVERZMVh3YzI3ZkRUOTkybk42UVE?oc=5",
       "date": "2026-12-21T06:12:38+00:00",
       "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "« Demandez à Mietchka », sensible premier roman de l’écrivaine ukrainienne Ievhenia Kouznetsova - Le Monde.fr",
+      "summary": "« Demandez à Mietchka », sensible premier roman de l’écrivaine ukrainienne Ievhenia Kouznetsova Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcUdQaEJKVk81bENtdFdadWtMbUZBUmVQZWplQzRaRzRrUlJwQXMxTlBGRlQ4ZVBTTndQM25JTm1RWmJuMHo3T0poQnVReHgzZEdsM1pOcU53S0RuZWlzOEN3RjlrRlJwdDVXN0hfWG9WXzM1ei1IU085WmQ3ZEw3VmFGRGVfUmNvcVl2d1RXSkVVajVUMTFScHlPck5DeVZtXzhBWnZZVlpMZ3I3ODlfTmpQcUJUUnhLNHpYT0I3WHNfQ2ZHNjRvU2d5VWpkVURLVU0zN0FXUndwYnp5bEpKZE5MMHNFVUdRZ1hyMTNB?oc=5",
+      "date": "2026-12-21T06:00:02+00:00",
+      "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
@@ -2582,6 +2753,15 @@
       "date": "2026-12-20T10:19:00+00:00",
       "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "INFO BFMTV. Colère sociale: la CRS 8 sera déployée ce dimanche aux Halles à Paris, pour prévenir les risques de pillages - BFM",
+      "summary": "INFO BFMTV. Colère sociale: la CRS 8 sera déployée ce dimanche aux Halles à Paris, pour prévenir les risques de pillages BFM",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPZkd2WjgzNGFwYi16VmwteVdMa3prVEtISE51eGtHZDNXRWFzc0ZObER3MnlmaEROdkpXeDJYa3BWZDR6QXpPRVVqWjVVR01xZXVwMlNoWDBDZWN6eE1VR2ZPenJ4RDFhN3FqdmkyNUhtT29uT1BKVEp1MnV0UEV0dk8tZ2RuZ0VPakotTGdrb0xwXzFsclU1eFI5WTExSldJcGt0LWZZWDlFZGcwMUJFZjR6UlMweWh1ZGdyWU1CNVlSRUxydXBjRkVIQlBNSVlNdEE0bFVfT0p1Wkg4VGNtVWRUd0FCUTVnZF9aSmxXWDZ4Y0RYS0hkNGY0MFRrZV9yUlBvanlDbGowNWc2N1E?oc=5",
+      "date": "2026-12-20T10:04:33+00:00",
+      "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -3098,8 +3278,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Un militaire américain reconnu coupable pour des paris sur la chute de Nicolas Maduro - Franceinfo",
-      "summary": "Un militaire américain reconnu coupable pour des paris sur la chute de Nicolas Maduro Franceinfo",
+      "title": "Un militaire américain reconnu coupable pour des paris sur la chute de Nicolas Maduro - franceinfo",
+      "summary": "Un militaire américain reconnu coupable pour des paris sur la chute de Nicolas Maduro franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVVRzdEpyVmxaUXZ4RE1KUU5jOTV0ZTlOUHMyRUlwV3EyQjNNN2IxdUNxV2VJd3JQdzdWV0lNbW44anhXV2hqWVFjbHd0SUpET1otMnAwNy1EcC1OOVhGaFBpUjlIdWhLUURMbVNPcWtPOUZfbzBWUUg3ZDZ3Ti1lSXF3b3ZLdkRBUGRvWWZPTEZPdGhKdm9EV3FrbHBhaHc3bVU2ZmlKYTBoUFBPeW4zRmZhTUNqQ1RfSkFjZ3hSRVNlWndfT2lEZDdhaWdxTVN2eTBsNDUzdw?oc=5",
       "date": "2026-12-19T10:42:38+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -3498,7 +3678,7 @@
       "summary": "Manifestation du 19 décembre à Paris : parcours, stations de métro et Vélib' fermées, dispositif de sécurité… À quoi s’attendre ce samedi ? France 3 Régions",
       "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQOUxlV1B1T3RrWmdzem1WVks3X1ZuS05DTGFTaFAwUVNRS0xGaUxfN0NsaGN6X25tOVJubVRmM29LQXFyOXVyaXlHRzZ2cUVSc3FMb0tJcF9VazBOclRKaklHbXUzVlNwOW11M2RyMlZHWVZEM3JUelE4U2J2Uk1fejNhcWlwYldHb0RoNEIyWjloMi1tNi1wWDFfa3dVc0x6OFRrXzdodVBNNWhpSWZHOWdVb2FJX25hSlJNeWU1WHREdFlaeUNmUWQ0UDJvX0h5NzBBdXBDemtwVlVFRkJYLXNsNVZkVXNFM1dHMUROZ2VFVWVjd19wVDZGMkF4SUh0ZGN5cVAxV2Q0OFlYa21vc19VUElQeW1jNWE1b21jVkFsT2MtMVIxYmVuUFBLcTBZNEE?oc=5",
       "date": "2026-12-18T17:11:24+00:00",
-      "source": "franceinfo.fr (Google Actualités)",
+      "source": "france3-regions.franceinfo.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -4372,15 +4552,6 @@
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtVXVQQXI0eHdJb0F6VzlybzhraUVPTnA1anhmZTI0dk9mTzNSb1hUUUdYMVFxTFFsaGVpVTl3OXh1Sk9QTS1kdEVGWHZLMmV0bkJ2d1lBM2VVZlR1UjdVWGhDc0l5T3BrNU5oSjl3bWcwaVF4LW5hNHZPTDRzQQ?oc=5",
       "date": "2026-12-18T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Cybersécurité - Le Mag IT",
-      "summary": "Cybersécurité Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oODN4S2VCN0JObFRwbmtFYVpBbEhtMGstaUQ4QjdkMDctcFZocTA5NGxIaExIM1NxMlJkdTFxVE9TRDg5RVh0WkQ4UXdhdzZLN0pzTA?oc=5",
-      "date": "2026-12-18T08:00:00+00:00",
-      "source": "lemagit.fr (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
     },
@@ -10410,15 +10581,6 @@
       "summary": "Présentation de Model Garden Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FQ0llQVduNW84eDRPVmc0Q1hWVHRwR1pzZVAxcTlOd1AxUjhKSDdOZlJCWXo5OTVEcXFVenlPMGgySlBOaUV2c2RCNW5kZUVCNFpIWC1XWlBzSk9nVDJUeGRQQVZZc1cydXpSSnZqMUVEZWlDR3RNNTh2TQ?oc=5",
       "date": "2026-12-08T01:01:38+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Modèles ouverts de la plate-forme Gemini pour MaaS | Gemini platform - Google Cloud Documentation",
-      "summary": "Modèles ouverts de la plate-forme Gemini pour MaaS | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYTlOZDVpTnBhMkk3T1Nka2lMU3NTc09ySk9wUUloWmJHTkVXX0tDRjZOZzJyNVhMMUdSM1ItV1o5T09Ob3VrZDFVZldjdFBzN2JZdHJrcnViUkxkLTZZT1ZRWWVrNHRrYzl2dVRSMHpGY3NLUmxzLTh2azluNk5WT2ppUi1Fdw?oc=5",
-      "date": "2026-12-08T00:05:41+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
