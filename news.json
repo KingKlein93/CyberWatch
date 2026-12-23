@@ -1,6 +1,78 @@
 {
-  "updated": "2026-12-23T03:11:20.034052+00:00",
+  "updated": "2026-12-23T07:14:23.028107+00:00",
   "articles": [
+    {
+      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+      "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+      "date": "2026-12-23T06:47:22+00:00",
+      "source": "SecurityWeek",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Windows 11 : Microsoft va supprimer le BIOS Legacy, plus moyen de se passer de l’UEFI",
+      "summary": "La prochaine version de Windows 11 et de Windows Server ne démarrera plus en BIOS Legacy. PC, VM Hyper-V de génération 1, PXE : ce changement est impactant. Le post Windows 11 : Microsoft va supprimer le BIOS Legacy, plus moyen de se passer de l’UEFI a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/windows-11-fin-bios-legacy-uefi/",
+      "date": "2026-12-23T06:00:00+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "La Russie a abattu dans la nuit 852 drones ukrainiens, avant la trêve de Noël, selon l'armée russe - RFI",
+      "summary": "La Russie a abattu dans la nuit 852 drones ukrainiens, avant la trêve de Noël, selon l'armée russe RFI",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQM1pNbVlLZHBaR2lua2E0Q2tyQll4RDdoZ20zZmVTSDRpRjZVdVRVOVhnTDhGMGdOXy1PLUVXZndBaEtOZHRRakhDbWgzdjJENjZDZzNZTHNBbDhaZnJRdW5yQlgza3dFZjhDU0MwNDVtaXA1d3ZVTm5JWVRORDhSbFZBWFlEQU5yN19OLXpEMHRiTUlQbkpPTVRuZENmQXpOWXFPaFgtMnJKR3NMRy1PdUY1MnU5QlhFUVF6bXdpV3V3c0xTSjV4eUxCaW5tTHRLcXZWandCNVlIdzU1Y0tCVERPeGo?oc=5",
+      "date": "2026-12-23T05:37:34+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "RCS2Shell : des messages RCS piégés permettaient de pirater Google Messages, sans aucun clic",
+      "summary": "RCS2Shell permettait d'exécuter du code dans Google Messages avec de simples messages RCS, sans aucun clic. Voici comment vous protéger de cette faille. Le post RCS2Shell : des messages RCS piégés permettaient de pirater Google Messages, sans aucun clic a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/rcs2shell-faille-google-messages-rcs/",
+      "date": "2026-12-23T05:00:00+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "DigiCert : un script voleur de cartes bancaires découvert sur la page de paiement du site officiel",
+      "summary": "Un script voleur de cartes bancaires a été découvert dans le panier d'achat de DigiCert, via un service de traduction piégé. Voici ce que l'on sait. Le post DigiCert : un script voleur de cartes bancaires découvert sur la page de paiement du site officiel a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/digicert-skimmer-cartes-bancaires-quickfetch/",
+      "date": "2026-12-23T04:25:00+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+      "summary": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover. The post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access appeared first on Microsoft Security Blog .",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+      "date": "2026-12-23T03:35:12+00:00",
+      "source": "Microsoft Security",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Ukraine: nouvelles frappes russes sur Kiev et Zaporijjia à quelques heures de la trêve de Noël - RFI",
+      "summary": "Ukraine: nouvelles frappes russes sur Kiev et Zaporijjia à quelques heures de la trêve de Noël RFI",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMW05ZFBCSE02VUtfMGxiRnhUMmdMbmNEckYwOHQtaTFNUWNlYm0yelZFQ0Z1M01QUHNNdHBhQU4zbXJ0SFM5S09Nd0EzSEUzM1FUc09xZHhBVXVWNVM3Nk1BYmZWRGs5RnlNelRmVzUtcHJ2XzhJR1oybzJSU1FqckQ2MlM3TWp0MzBEVkJDS2JYY0RiWjhVQ3ZGYl9wejVidjNhZGtOZkhOYkQ0cmtTbVU0ZnZtcDlUSG1CN2xyaS1TZENLa1JRckhtS09DRnNDQ09UNFdLV04ydW9kVjRF?oc=5",
+      "date": "2026-12-23T03:09:52+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+      "summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps. The post Defending against a critical JSON.parse vulnerability in Node.js appeared first on Microsoft Security Blog .",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+      "date": "2026-12-23T02:43:08+00:00",
+      "source": "Microsoft Security",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
     {
       "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
       "summary": "",
@@ -106,6 +178,15 @@
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPeGhUdjZYeFZfVFVBLWJpcTFwMFJEZjUzUzNpSWFLdFl6NXpVV2ZMb2l5V2Q0di1LNDZIWl9vZHU2Q2pVa2lXLV9uOVJxcmdENWh6SW1sdWhXMzVtbVB0R00yQWtIbE50aGZsY2RIZ3NKTURaRGdaYUp2dDBwZWJZaFFFRGFXMmN5UEczaXJWWFB2LXRONTFIRDNPTi1rSW5rbENHSVoyOWg1bVN3M011NVc5a0FSaFJDLWIxTnh4YVFENWcyd2dYVGVQUzc5WGluY2JaRTh5NUtsb1k1eV80WGZlUHlvN0tHLVgyTVN0QzFYNVJTa1JtcEVaUkJncjJsNHc1a3ExbG83N3p4?oc=5",
       "date": "2026-12-22T21:07:24+00:00",
       "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Seine-Saint-Denis : Des milliers de flacons de parfums découverts dans une « usine clandestine » - 20 Minutes",
+      "summary": "Seine-Saint-Denis : Des milliers de flacons de parfums découverts dans une « usine clandestine » 20 Minutes",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTEhQaFNUREUzMWRyLXlOODBOYUtDZmVSbk1QQU5OOWozWnhtSW8xZF84YkFyYWFGOFcwTVREQlQ1UDJWbDg5cUlyMUQtUFVJTlYxbHJRcXBreGFRS01EZy1KSjVuWjFvWW01Y0VxaXpDYnhSTC05cEI2OERoa05XclJ5Mk02NkNyeGZJYm4yWHRjR09KOHpXdmYwNnI5UHlsVElZaG9pOVpXZzMxNFFTdkNIeXV2N25mNGhmUXhYQU00MU5o?oc=5",
+      "date": "2026-12-22T21:02:00+00:00",
+      "source": "20minutes.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -345,7 +426,7 @@
     },
     {
       "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline. The",
+      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release",
       "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
       "date": "2026-12-22T14:53:38+00:00",
       "source": "The Hacker News",
@@ -1508,6 +1589,15 @@
       "title": "Gemini Nano Banana 3 - Google Cloud Documentation",
       "summary": "Gemini Nano Banana 3 Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM1E5SVo0aDZFeDJyVFBVbXY2VDE4OFdTRlIwdVFaZUhSWEZWX3NCMVlBQzJFY1ZodnpKeFZReEN6dDA2a0RhQV9nMTF4Ny1mT1kyekZHRXBXZWE2d0VyYkhZYnVyVHVfQjE1YldENW5pNl9xUWFhTFdJVXN4X3dBZjhMNU56UQ?oc=5",
+      "date": "2026-12-21T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Claude Fable 5.2 d'Anthropic sur Google Cloud | Gemini platform - Google Cloud Documentation",
+      "summary": "Claude Fable 5.2 d'Anthropic sur Google Cloud | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdWd1S1haOGdPaTR5bEhRdHFKREtOUS1tVzZmelpMcU5acEM1eUtRMW5hV1ZPVTUtbVV3NXlsbkNtVnBQTW14RTZncDMyS0F0ajRiZkVoeGFQcXh2My03WUg5bUp0R3ZxN011Y0hVS01hUnRUckdRdXlGOVgxSUJRbGxoQ1dDR2hCNFVvR0NkNmRWVHlq?oc=5",
       "date": "2026-12-21T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
@@ -7004,15 +7094,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Claude Fable 5.2 d'Anthropic sur Google Cloud | Gemini platform - Google Cloud Documentation",
-      "summary": "Claude Fable 5.2 d'Anthropic sur Google Cloud | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdWd1S1haOGdPaTR5bEhRdHFKREtOUS1tVzZmelpMcU5acEM1eUtRMW5hV1ZPVTUtbVV3NXlsbkNtVnBQTW14RTZncDMyS0F0ajRiZkVoeGFQcXh2My03WUg5bUp0R3ZxN011Y0hVS01hUnRUckdRdXlGOVgxSUJRbGxoQ1dDR2hCNFVvR0NkNmRWVHlq?oc=5",
-      "date": "2026-12-15T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "IaaS - Le Mag IT",
       "summary": "IaaS Le Mag IT",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XVnZ6REZCbE02N2JobHAtX052NDBIbUgwOVFsY1pEajY3ZWJxcHF1bURnZHRVNFJ3Yjg3ZUlPbUpSNWl2RFhxMENWaHM0QWs?oc=5",
@@ -10424,6 +10505,6 @@
       "priority": "À examiner"
     }
   ],
-  "sources_ok": 40,
+  "sources_ok": 41,
   "sources_total": 43
 }
