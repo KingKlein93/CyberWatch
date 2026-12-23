@@ -14,23 +14,18 @@ concurrency:
   cancel-in-progress: false
 jobs:
   update:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           fetch-depth: 0
           ref: ${{ github.ref }}
       - run: python3 -m pip install feedparser==6.0.11
       - run: python3 update.py
-      - run: mkdir -p public && cp index.html news.json manifest.webmanifest icon-*.png public/
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: public
-      - uses: actions/deploy-pages@v4
-        id: deployment
       - name: Sauvegarder la collecte
         run: |
           git config user.name cyberwatch-bot
@@ -51,3 +46,71 @@ jobs:
           done
           echo "::error::Échec de la sauvegarde après trois tentatives."
           exit 1
+      - name: Préparer le site
+        run: |
+          mkdir -p public
+          cp index.html news.json manifest.webmanifest icon-*.png public/
+          tar --dereference --hard-dereference -C public -cf "$RUNNER_TEMP/artifact.tar" .
+      - name: Envoyer l’archive Pages
+        id: archive
+        uses: actions/upload-artifact@v7
+        with:
+          name: github-pages
+          path: ${{ runner.temp }}/artifact.tar
+          if-no-files-found: error
+          retention-days: 1
+      - name: Publier sur GitHub Pages par identifiant
+        id: deployment
+        uses: actions/github-script@v8
+        timeout-minutes: 12
+        env:
+          ARCHIVE_ID: ${{ steps.archive.outputs.artifact-id }}
+        with:
+          script: |
+            const artifact = Number(process.env.ARCHIVE_ID)
+            if (!Number.isSafeInteger(artifact) || artifact < 1) {
+              throw Error("Identifiant d’archive absent ou invalide")
+            }
+            const pause = ms => new Promise(resolve => setTimeout(resolve, ms))
+            const route = '/repos/{owner}/{repo}/pages/deployments'
+            let deployment
+            for (let attempt = 1; attempt <= 3; attempt++) {
+              const token = await core.getIDToken()
+              core.setSecret(token)
+              try {
+                const result = await github.request('POST ' + route, {
+                  ...context.repo, artifact_id: artifact, environment: 'github-pages',
+                  pages_build_version: context.sha, oidc_token: token
+                })
+                deployment = result.data
+                break
+              } catch (e) {
+                const status = e.status
+                if (attempt === 3 || ![404, 409, 422, 429, 502, 503, 504].includes(status)) {
+                  throw Error('Création du déploiement impossible, HTTP ' + status + ', archive ' + artifact)
+                }
+                core.warning('Pages HTTP ' + status + ', nouvel essai dans ' + (20 * attempt) + ' s')
+                await pause(20000 * attempt)
+              }
+            }
+            if (!deployment?.id) throw Error('Identifiant de déploiement absent')
+            core.setOutput('page_url', deployment.page_url)
+            for (let n = 0; n < 60; n++) {
+              await pause(10000)
+              let state
+              try {
+                const result = await github.request('GET ' + route + '/{deployment_id}', {
+                  ...context.repo, deployment_id: deployment.id
+                })
+                state = result.data.status
+              } catch (e) {
+                if ([404, 429, 500, 502, 503, 504].includes(e.status)) continue
+                throw e
+              }
+              core.info('GitHub Pages : ' + state)
+              if (state === 'succeed') return
+              if (['failed','cancelled','canceled','deployment_failed','deployment_content_failed','deployment_cancelled','deployment_lost','deployment_failed_infra'].includes(state)) {
+                throw Error('Échec Pages : ' + state)
+              }
+            }
+            throw Error('Publication non confirmée après 10 minutes')
