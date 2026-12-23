@@ -1,6 +1,141 @@
 {
-  "updated": "2026-12-23T15:06:54.402707+00:00",
+  "updated": "2026-12-23T17:47:30.716701+00:00",
   "articles": [
+    {
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "date": "2026-12-23T17:40:49+00:00",
+      "source": "BleepingComputer",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Le Ivanti Cloud ITSM reste à l'arrêt après un incident de sécurite - Le Mag IT",
+      "summary": "Le Ivanti Cloud ITSM reste à l'arrêt après un incident de sécurite Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdjdVVFpsT1JSUG4zMkFYanJkcS1RSU1WNm96QWVpd2Zka0lMTjBHb2VZaWx2ZmxtQ1J1MXpFMjg2MndYb2s0X3Nhcmw0VjNwMDRWWElCS3QySkJScF8zUmpwRGoyZnFpN0lqMktyR2txTmd6S2hkdmxSUmlzYlZLb3lrei1ZWGg1eWRCVHFEMXlrbXQ0NFRpbEJMM1NzS3N0TThXM2lUb20ybXVldVE?oc=5",
+      "date": "2026-12-23T17:16:10+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Claude Code : comment connecter votre compte Canva via MCP ?",
+      "summary": "Envie de créer des designs Canva depuis votre terminal ? Suivez ce guide pour configurer le serveur MCP officiel avec Claude Code. Le post Claude Code : comment connecter votre compte Canva via MCP ? a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/claude-code-comment-connecter-votre-compte-canva-via-mcp/",
+      "date": "2026-12-23T17:00:00+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
+      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "date": "2026-12-23T16:50:51+00:00",
+      "source": "The Hacker News",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Fidelity becomes latest UK investment platform to report data breach",
+      "summary": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
+      "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+      "date": "2026-12-23T16:30:00+00:00",
+      "source": "The Record",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "OUTSCALE sur la marketplace AWS : les points de vigilance juridique pour les DSI - Le Mag IT",
+      "summary": "OUTSCALE sur la marketplace AWS : les points de vigilance juridique pour les DSI Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbFphM1pVazZKemZPdmlfVVF2SmJDLTBSOHRnYUhMbDViaW03OGdHQTN5MkI2TElfTU5UUWoyM2Voak82ZWdaS1VPVHAtUUJ1YnUwTnJtQnhwVVpKMEF2a2w0eDBFMDlKLVJVZm1ma1NOVEtUVGZJeEJRTmVKOFMxMURmeVMzVDVPWnJLRjlHQ2wxemhrblc5b0dZbjJrOTc2VWRmTEwxa3Q1bmlQTnc?oc=5",
+      "date": "2026-12-23T16:28:58+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. Ops Manager is",
+      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "date": "2026-12-23T16:09:00+00:00",
+      "source": "The Hacker News",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Finlande: l'armée de l'air annonce avoir abattu un «objet volant» en provenance de Russie - RFI",
+      "summary": "Finlande: l'armée de l'air annonce avoir abattu un «objet volant» en provenance de Russie RFI",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMTlZZzdvbUtyT2plTTVOUlByblBRY1d6YU1SWUV4SlJZVDBDTFFNcEFTdDdqNktqNzNfTHlxd3BKSWhJMTNIRjBNMVh1T0FGbmF6TDVrVE42czVhdmxqRmxHUHpiSEE3dm5fR2VTWDhiVmM4SHR6U0R0MEVud0lZT1pwaUhkdlNxelIxQWl6TmhrUm9rSGpybGxKWHotdFhlN2FhY0pxd1RZel91V0dUUmpIWFZJeUI4TUc3UEYyWlAwMXBJQzh4dA?oc=5",
+      "date": "2026-12-23T16:00:04+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on",
+      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "date": "2026-12-23T15:43:25+00:00",
+      "source": "The Hacker News",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "La Russie pilonne l'Ukraine juste avant la trêve de Noël - France 24",
+      "summary": "La Russie pilonne l'Ukraine juste avant la trêve de Noël France 24",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWVBMdzdvUmwzanhRazRMRC1Pak5Lck5JVERaNDVMbUV5bHpTdzY2M0ZFQlVHZnF2VTBCUGlIYUhJeTNKNHluR05yWTNrSXFGd3BCd0JxazBELUpQbWpWN3gxaXFmdGY1MkhHTzRkSnhFcFhETXNiZ09odWtYYzFCVG5TcWZ2YzV2UjJBVlVlX1ljSzZ4UVJfVUlkR1dnQ1FvMEhKWllaZlA3TUI3aVY2VERMelA?oc=5",
+      "date": "2026-12-23T15:43:23+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Plus de 200 jeunes migrants hébergés par la mairie de Paris - 20 Minutes",
+      "summary": "Plus de 200 jeunes migrants hébergés par la mairie de Paris 20 Minutes",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSHhrM09qVUdtS0xRRllFMm1vY2o2bUhmTEc0Q3Y1MDRydkxiM3Y5RlFMQ2hIbTdGRzdidWNHY3AwbWdwXzRQT1hSX3hxRV9IdXF0T25mUHVKcWtmdHFfTkxiTGFEMFMzSmxSTDRvcnBhMzdjNzN4X29zR29TTDdib1MzT3BOVmFmZ041YnlnSGxUcXVZTFhYNDYxRG03ZXhmT3M1LWprNkppMmVG?oc=5",
+      "date": "2026-12-23T15:40:00+00:00",
+      "source": "20minutes.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Kiev : des Ukrainiens se réfugient dans le métro à quelques heures de la trêve de Noël - France 24",
+      "summary": "Kiev : des Ukrainiens se réfugient dans le métro à quelques heures de la trêve de Noël France 24",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQVpUODNlQThvU25lcGlvMTljblI3N3h5WU5CbWxWa0E4U2F6V2YxaWRjeWFIRk5jLWtBamFaNGlkTk55N1hSVTUtanFTV2tKMEZsNHFPNS1OdXhrWV9kYUUxTC1mQjBMV3BwVFFzMkEyYkNrbks0U25ub3hnd1lMaEJYNVp4VXFoX2RiOFdXODM2Z1NtT3dESHQwZ0hPMXRuY0Y0VlRGM1pMeGhISGFiV213bFliX0U3RDRsMU1sU1lBOWttc2VXVXNQOVNtTzd6S05FWGRTU2ZDMTZJUXcxVlFkWXEza214Z3ZyR3dB?oc=5",
+      "date": "2026-12-23T15:39:44+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
+      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "date": "2026-12-23T15:29:06+00:00",
+      "source": "The Hacker News",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Ukraine : Guterres appelle à transformer la trêve en cessez-le-feu - UN News",
+      "summary": "Ukraine : Guterres appelle à transformer la trêve en cessez-le-feu UN News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yeE5UYmVXNUJKRTFYeG1UTmYyblQ0REYtSFcwMGRKMVFCSDhSQzBGaW01N3gxZzdxX004dmM0OVkxV3otOWpaM0RiR09mZGNyaTRmeU9jaw?oc=5",
+      "date": "2026-12-23T15:25:05+00:00",
+      "source": "news.un.org (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Suspected scam compound boss extradited to US from Japan",
+      "summary": "Chinese national Su Yuanmiao appeared in a U.S. federal court on Tuesday — the first time a suspected leader of the scamming industry in Southeast Asia has been brought to the U.S. to face charges.",
+      "url": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
+      "date": "2026-12-23T15:20:00+00:00",
+      "source": "The Record",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
     {
       "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
       "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
@@ -17,6 +152,15 @@
       "date": "2026-12-23T14:56:05+00:00",
       "source": "france24.com (Google Actualités)",
       "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Deux personnes décédées dans l'incendie \"d'une chambre de bonne\" à Paris - France 3 Régions",
+      "summary": "Deux personnes décédées dans l'incendie \"d'une chambre de bonne\" à Paris France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcXFLTDdJalJOUVFyOXNOMlAyQVdVTXFaUVRlVXZtdllYNDJ0Ym1nYnJobTdEOGVXWnNCWFhPZGJoZHR4c2sxbW51amRrWllfYS0yOEpKUWdMUHJVLUx2eFpLT29KVDlUTUw1LVdKY3JPeFlnUTNEMkM1VC14bkVIQTlMUkZIUGZJaHIwTktkNGQ2ZVo4dW5JR0tQVFZQa0h1emR0NzMxUW5tUUhHV1ozSWg0ajU4SUJmT09EZHROVjFBNFpmYUE1cERPMTZlZHRLYk1FMGc1R1FCR1pZVEcycA?oc=5",
+      "date": "2026-12-23T14:45:18+00:00",
+      "source": "france3-regions.franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -128,11 +272,20 @@
       "priority": "À examiner"
     },
     {
-      "title": "Paris : L'incendie d'une chambre de bonne dans les beaux quartiers fait deu… - 20 Minutes",
-      "summary": "Paris : L'incendie d'une chambre de bonne dans les beaux quartiers fait deu… 20 Minutes",
+      "title": "Paris : L’incendie d’une chambre de bonne dans les beaux quartiers fait deux morts, 50 personnes évacuées - 20 Minutes",
+      "summary": "Paris : L’incendie d’une chambre de bonne dans les beaux quartiers fait deux morts, 50 personnes évacuées 20 Minutes",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVXNpd0RYZXpkUUVMZVhqNnRnLXh4YnZLRU4xU19TeHVYajdoRmx0UlpURHlicUZzbnhDMXdkVHhkQi1ObW83N1o5ZzNYOE9LMFFyM25FSTE4ZDNDUGpKR0JEVGJlWVRSQUpLUnJqLVQ0Zkp5VFRzT3dYN1JieDNxRzAybHBKX1JFalNHSERnbW1rTlF5bnVjOERVU3JyeDdvMlNQSkJYZjRGcF9LU0lWdzFFODlueTJIY3pnQWlmYVJsdVlkb2JRVXhfYm5BSi1HVlRN?oc=5",
       "date": "2026-12-23T12:01:00+00:00",
       "source": "20minutes.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "« Une queue de malade » : une panne nationale a fortement ralenti les contrôles aux aéroports de Roissy et Orly - Le Parisien",
+      "summary": "« Une queue de malade » : une panne nationale a fortement ralenti les contrôles aux aéroports de Roissy et Orly Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQQ2UtTnZpSzRRWXB3NG1WSjNjYnhnMnFDa25GMlNPTDB2SEFYemxEVTN1VGFWLVM5bEIxUUt1UlVJS2JoUGZmQldnMy1TZlV6cmN6LW9oVXBIU3JWeU9JQTlJWDR6d280YVdZdlRlSHIyVU1id2dsVWJsNS1ha1daUkhMRGxPdWttVVZDcmFXa09kYzZ5dDNFT3FnRnV0UTV4MTlpMlNZLVlySDBma3FEdzIxZ1hnd3ppSXQxY2RjTXFFMTBUWkZubVdvRGRLQm9qS1NzWnVwRWE1SHJ3eFFCSk9oZTFwQXNXTWhMdUVaakxzbEw0NF9RT3VneENNRl9FXzI0dnAtaHlCcHdmZ2lfWVlDRUhtUktkRGIxRlA0SDNHd2NZOGJWekYxUEUweHVJTWxLQWVkMndvdw?oc=5",
+      "date": "2026-12-23T11:59:29+00:00",
+      "source": "leparisien.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -776,6 +929,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Ukraine: Volodymyr Zelensky et Donald Trump ont échangé au téléphone avant les trêves de fin d'année - RFI",
+      "summary": "Ukraine: Volodymyr Zelensky et Donald Trump ont échangé au téléphone avant les trêves de fin d'année RFI",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPWncyOFZONlM1c2tMS3Y0WUVmMFQ0TDRfTjdrd3BteTJRYTZMTzhUZzRJNWZydHExamNSc3pjU0JwNnJwcWJXSllwLXpjRVJ5QlRqMTFfbTBaVnQ4QU8wZDFCR1NJaEdMXzlNM3lYZGhkWVA5TnpPdmFKWmpmbkRJd2ZTOFlhMXJIcWJrRll6MXNYcElMM3ZWaE51TDZKNkJ6ZlF5RE9DOTJoeG9LUGdfa19VYUJfVkdYSkJuY2FBMnEwbXVHckRXcW0wSWMtcDYxcERVX0t5bkNCSGFSRlgtenA0LWs4NVlRUDlHYmdlWl9wdkxkVGlxQ21qZm0?oc=5",
+      "date": "2026-12-22T15:13:14+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Paris, le - Préfecture de Police",
       "summary": "Paris, le Préfecture de Police",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONnVadHNmM1NyU3ZkNXRGNmtLRlhwb1Y2SGhCTW5PdUtzRHR1bXNuNm9kNkNWNi0wbzI0Vm9HTU1zUUVNOUFxUk1pNUZRODh4M3dQbGgwXzQzcHloT0JfRUpad2RMelVfdTZ2T3IzRXFjSkZXXzFMazRzTjBfZ2dMTDNXT2tGbmZsdU5hUjNrXzlkT2dVcjBwOFFjaWY1UUlWR3c?oc=5",
@@ -935,6 +1097,15 @@
       "date": "2026-12-22T11:30:42+00:00",
       "source": "france3-regions.franceinfo.fr (Google Actualités)",
       "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "See all of Sarah Younan’s articles in Le Monde - Le Monde.fr",
+      "summary": "See all of Sarah Younan’s articles in Le Monde Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40VjRHaFpNcTU0bkJwUXR4RUZyTFV0bm5tQ0VNTHdfcE1IdG95dnUwelAxU2RCZ0c1MzJsYkcwbnZPUFpoRGJ4RDZBc2JxOVZZRkkwYlU1QXM4M3d4QklJZw?oc=5",
+      "date": "2026-12-22T11:30:39+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -2027,6 +2198,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Gemini 3.5 Transcribe | Gemini platform - Google Cloud Documentation",
+      "summary": "Gemini 3.5 Transcribe | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY1JpMXplQ00tZ1VWOE1EaHVvdEhuZEZscmt2NnhsYmtTSXNPNmxZR3RHUE1GYWtVV0hKVXhqQ0lnSGVVeExjTWtpR3I3TDBfQkRUZTJqVTlMbndoTV9kMGtpZFNScS03OWdIbnV4NGFKNVhnQzZGUlRVX1ZzTUt3TU1hTElrRm8?oc=5",
+      "date": "2026-12-21T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Le Monde - Toute l’actualité en continu - Le Monde.fr",
       "summary": "Le Monde - Toute l’actualité en continu Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hYmlubm9RUEFmbEd4MWFxcndmQVRMYjQzZXB1TUxmT1puNW5tY01qaGNSVWdQR0lVU295WGx6UkhFc2p4cWlqaTFtX1d3QWZfY29Qd3lWbWtTYWVMaUpzUjlB?oc=5",
@@ -2180,6 +2360,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "\"C'est un petit bout des Antilles à Paris\", la 4e édition de \"Couleurs d'Outremer\" ouvrait ses portes ce week-end dans la capitale parisienne - Outre-mer La 1ère",
+      "summary": "\"C'est un petit bout des Antilles à Paris\", la 4e édition de \"Couleurs d'Outremer\" ouvrait ses portes ce week-end dans la capitale parisienne Outre-mer La 1ère",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPMk10dnZJVmV2dlZCMmp2S2NUZGhyY2VySzRkSWtvdmNaU3pWUE10bkV3Ym9LNzhhbEc3bUlxWFFLYi1heWdVQU5qb3Bwbko0U0d1bGpvSjhUQWxXZkZzd01GTjNfZmNTX3RTMjRISmVVdUFxUkR0Vy0wOWU1a0Z4V05WSDVwQnZYeU80U2dpNm42Wi1NSjFRV0xuQzVYYmViWkhJUUlva21mQnJ0QW43QlVBVEdmVVctVjI3MTFLa0xiMWRLS21WMXVBMlpoZmRvYmN2ckhGMDdXLWxtLXoyOElYYWJnUGJwb2s1WGNBSUtGRmp3aUptRmdGV1dhY0hZOFIzRF9jOVVXdw?oc=5",
+      "date": "2026-12-20T16:13:11+00:00",
+      "source": "franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "REPLAY. Le FC Sochaux-Montbéliard crée l'exploit en éliminant le Paris FC en 32e de finale de la Coupe de France. - France 3 Régions",
       "summary": "REPLAY. Le FC Sochaux-Montbéliard crée l'exploit en éliminant le Paris FC en 32e de finale de la Coupe de France. France 3 Régions",
       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPelVXcnc1Y0VpTTlQUmxWNXBVRFZOa1BxTlR1NlZqZS16MWxLRE9ZTDRlVmdSbEwzWUkxbzVFMkRsTjQ5TmR4dVB0ZWtmN19pTHBKSlBweVIzbE5VLUg3X0ZjdE9sZVdudjBqeDNuTUx6aXR0dWpvQ1VhMHQ0aTFIY0NiZmVXVEIyVTM1dDdEUXhYdV85b1VUcjIwOFdKYm9ocGtqVHVqVzNadThVcWZlRndNUUlROUFyeXg2VUU5bUs2S2FyM0lDZ0ZXeEdENXZ4VVFzUzA1ajZrWWRPNEJ1Y0REcmkyNm5XX3ZOREFqY0ZmWlVIS0RrUjBrdkdFcjZoak9DRE9KdTBPZkUyU25rVW5KX28?oc=5",
@@ -2315,8 +2504,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "La CRS 8, spécialisée dans les violences urbaines, déployée à Paris au lendemain de la mobilisation sociale - Franceinfo",
-      "summary": "La CRS 8, spécialisée dans les violences urbaines, déployée à Paris au lendemain de la mobilisation sociale Franceinfo",
+      "title": "La CRS 8, spécialisée dans les violences urbaines, déployée à Paris au lendemain de la mobilisation sociale - franceinfo",
+      "summary": "La CRS 8, spécialisée dans les violences urbaines, déployée à Paris au lendemain de la mobilisation sociale franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcENHSTJiUktHcXhvSG0zeXZtZUZvYVVRUG9ZRDRpMzZoZXJlSTV5WThDS1JMRF9tZ1FHVjlIZVNHcE4wWTRGZWJ0cGp5M00zRHA5SlFrVVJYS0JvTEdNbHF0azdfeTVvM1B1YmtOLUJBRzZLNTVPcXRoODZoNFg0dFNXOTQxVnhBSEJlWHMwWnBpNWMtUmU2M2lxbXVZMENlczZKUERYQTF1bHVPSWYwUDBwZWY5MVhLbVFTa1ZqMGRmR1VOQ1B4OWFvaUpYYnJod2tvQlBlc1lJM2d0NmhEYkhwSHdUaUpCenBpSVRpYXBLcFUwMzlxWUJuMA?oc=5",
       "date": "2026-12-20T12:13:40+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -2747,8 +2936,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Le point sur les rassemblements à Paris et en régions pour la mobilisation du 19 décembre - Franceinfo",
-      "summary": "Le point sur les rassemblements à Paris et en régions pour la mobilisation du 19 décembre Franceinfo",
+      "title": "Le point sur les rassemblements à Paris et en régions pour la mobilisation du 19 décembre - franceinfo",
+      "summary": "Le point sur les rassemblements à Paris et en régions pour la mobilisation du 19 décembre franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSkNUTEtTdF9odFAtWVlTR2ZYMFRBUlhWX3FiQk81UFliNG9qZlVSZVliRkIzQjktQkZYX1VISEhJdmdXaXhLNlZuRWFiZW5yY1E2Y0dmcnZJWk1Na0d5Z0FPLWRFZ19xX1RCN2hYUEdldVNmQ3BYU1FtMmdXRFJ5SlVPZUhTSXI3Q1BLeEJwSm1TMDQ3X1hfZm1PQ3hHVEo2R25BbkJFbFF6Y1NsLUZndmVXMGNWNEJNSF9sejFJTDhGVFQ5aHJlUFBBc082NWZMX1ZSRUU1bVAzaktndFgyNmxWZXpsZw?oc=5",
       "date": "2026-12-19T14:46:04+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -5498,6 +5687,24 @@
       "date": "2026-12-17T00:13:32+00:00",
       "source": "rfi.fr (Google Actualités)",
       "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Vulnérabilité dans Drupal (17 décembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
+      "date": "2026-12-17T00:00:00+00:00",
+      "source": "CERT-FR Avis",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Multiples vulnérabilités dans les produits Cisco (17 décembre 2026)",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer un déni de service à distance et un contournement de la politique de sécurité.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1742/",
+      "date": "2026-12-17T00:00:00+00:00",
+      "source": "CERT-FR Avis",
+      "category": "Vulnérabilités",
       "priority": "À examiner"
     },
     {
@@ -8624,15 +8831,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Gemini 3.5 Transcribe | Gemini platform - Google Cloud Documentation",
-      "summary": "Gemini 3.5 Transcribe | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY1JpMXplQ00tZ1VWOE1EaHVvdEhuZEZscmt2NnhsYmtTSXNPNmxZR3RHUE1GYWtVV0hKVXhqQ0lnSGVVeExjTWtpR3I3TDBfQkRUZTJqVTlMbndoTV9kMGtpZFNScS03OWdIbnV4NGFKNVhnQzZGUlRVX1ZzTUt3TU1hTElrRm8?oc=5",
-      "date": "2026-12-13T10:08:49+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Des prisons du Burkina Faso à celles de Russie, l’intrigant itinéraire d’un combattant finlandais en Ukraine - Le Monde.fr",
       "summary": "Des prisons du Burkina Faso à celles de Russie, l’intrigant itinéraire d’un combattant finlandais en Ukraine Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOcDZiSXJjX2ZPYkF4WUJWQmdyWTVDUlNlRG5iZzVZVDJ0TFQtMGFNZFlsWUJrbjJOMmtoZkxCcXZVelRESGlFXy1qN2JpNExPaUlXVmhZVEFveXlLQzVKUVFmRG1MME1hbDN5c1A4Y2EybnFMSllGbXNJNVA0Znh2a3ZxbmxwUDN5VkxVM2hTRFBJMEtWTDhwS0pKaldWbUlpMTIxd1o2R2sxelE3Q3hKdkx2ODBtc1pPRjhkRDVRUktsWkdUVUpzdWxZR0xZLUtBcFhIbnlyZXZFM0dVS01fRXg5WXJuZ3F4S045ZkstcDYxWEhSNTJrZ0s4aTZPSzI5dmxBSjVR?oc=5",
@@ -9701,6 +9899,15 @@
       "date": "2026-12-10T16:00:19+00:00",
       "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Traiter les réponses bloquées | Gemini platform - Google Cloud Documentation",
+      "summary": "Traiter les réponses bloquées | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQakV6dTFTS3ZPbHhyNThTNy15dG5vWjVmc3kxaGtxcXE4SFpaVG5BZjRuaXpNY3prSE5JZEhrSkJaTm4tTjg3cFZmeVM4cnNpOGZJelZQUml3WGlrV2pTalFvTjI0Y1MxT2JTM3R5cUNneEszdkJVaGh4TENUMTZkV0ZKX0lMZUJEZnRwalZobWFQUjM1VzlWTEhwWExpZw?oc=5",
+      "date": "2026-12-10T15:38:03+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
       "priority": "À examiner"
     },
     {
