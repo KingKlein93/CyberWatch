@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-23T00:29:17.967097+00:00",
+  "updated": "2026-12-23T03:11:20.034052+00:00",
   "articles": [
+    {
+      "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
+      "summary": "",
+      "url": "https://isc.sans.edu/diary/rss/33652",
+      "date": "2026-12-23T02:00:02+00:00",
+      "source": "SANS ISC",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Bombardements russes meurtriers en Ukraine à quelques heures de la trêve de Noël - France 24",
+      "summary": "Bombardements russes meurtriers en Ukraine à quelques heures de la trêve de Noël France 24",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeVpzX0ZsSHd5dHlRQnVpNG9Pd2FVYzlIWk82VmQ5SVN1YmJicXBIdm1oeHdPcUdMa014QVNMWXdsYzlVN0hBaFdVMFhqTEVydkZvTnZXMFBkSmVCYmdTTEZUMnQtREtfSi12aWtlaTdGbWx1aTcwV3Fhb0pWcGhoaG4wM2pybUtvSWo3RzJnOFVseW00WFdFdm9hVVRLelJHQ0ctVHl6bndzdzVVMGpnc1ZCZGFieGJMN0hBaUlLcnFJakt4bklDbHViRjNaMm44em9pV1UzeHlaWW4xYWVFZmxn?oc=5",
+      "date": "2026-12-23T00:29:51+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
     {
       "title": "Le Monde - World news, culture and opinion from the unique perspective of the leading French newspaper - Le Monde.fr",
       "summary": "Le Monde - World news, culture and opinion from the unique perspective of the leading French newspaper Le Monde.fr",
@@ -26,6 +44,15 @@
       "date": "2026-12-22T23:00:48+00:00",
       "source": "Unit 42",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Ukraine : tirs de missiles balistiques russes sur Kiev, frappes meurtrières sur Zaporijjia - France 24",
+      "summary": "Ukraine : tirs de missiles balistiques russes sur Kiev, frappes meurtrières sur Zaporijjia France 24",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ0Q4UW9uQUN2cWpvaDJWZTdmVTdPZC1oUWVyTWVOZy1uS3dWNlc1SlNwZWpNSC1fTDVLVEZ3UjFibEFLUmNTMXZteGpyanU4c19mektOdHhjRkVkWVhMUVhFTmhOdDNmVzhxdVBsMEQwS2tQb1piMTl3RGQzZ0lwU2FIZ0ZfUVplbjZGLUdpOEh2bk9lc3p4NjFsWXBWSFRfNFhDRDRIc0tKa0gyOVZMWnhSbUdpdDJxakhCaHZndWU4OGhEOXYyZVlONmNwTmxPRVlkeUJkNmFSd3o1TUE?oc=5",
+      "date": "2026-12-22T22:51:49+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -71,6 +98,15 @@
       "date": "2026-12-22T21:25:12+00:00",
       "source": "BleepingComputer",
       "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "« Menace terroriste » : Laurent Nuñez requiert des mesures de sécurité renforcées pour les fêtes de fin d’année - Le Parisien",
+      "summary": "« Menace terroriste » : Laurent Nuñez requiert des mesures de sécurité renforcées pour les fêtes de fin d’année Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPeGhUdjZYeFZfVFVBLWJpcTFwMFJEZjUzUzNpSWFLdFl6NXpVV2ZMb2l5V2Q0di1LNDZIWl9vZHU2Q2pVa2lXLV9uOVJxcmdENWh6SW1sdWhXMzVtbVB0R00yQWtIbE50aGZsY2RIZ3NKTURaRGdaYUp2dDBwZWJZaFFFRGFXMmN5UEczaXJWWFB2LXRONTFIRDNPTi1rSW5rbENHSVoyOWg1bVN3M011NVc5a0FSaFJDLWIxTnh4YVFENWcyd2dYVGVQUzc5WGluY2JaRTh5NUtsb1k1eV80WGZlUHlvN0tHLVgyTVN0QzFYNVJTa1JtcEVaUkJncjJsNHc1a3ExbG83N3p4?oc=5",
+      "date": "2026-12-22T21:07:24+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -131,7 +167,7 @@
       "title": "En 2027, les offres SecNumCloud du Français OUTSCALE rejoindront la marketplace de l’Américain AWS - Le Mag IT",
       "summary": "En 2027, les offres SecNumCloud du Français OUTSCALE rejoindront la marketplace de l’Américain AWS Le Mag IT",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObW54U3BoVHM0Si1WMVoxXzg0d1ljS0Z6WjVMVEMyMXNsaEotSHZSeUhZcjFXZ3Z0T3p5dkJxSjFvdWlSeWpCZUZ0akJBLXZEZUNUcnlTdnlQaUxnWEJIUmJTOTZPNVhoazhqTmdhUnlteElHbzFuNFFyQXRfd2x0TTVySFN5RXhKNlh4TzBsc21lcnVQcDVNOTVPQ09CSXZsb014a1BSVklNR0RrS0hjRm84SzlXZHhwR25oNmRIQnVrT21WZVBheUxCcldVY3djdjA1czRINA?oc=5",
-      "date": "2026-12-22T18:46:05+00:00",
+      "date": "2026-12-22T18:45:59+00:00",
       "source": "lemagit.fr (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
@@ -1064,6 +1100,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Auvergne - Rhône-Alpes : la justice ordonne de communiquer certaines dépenses de la région sous la présidence de Laurent Wauquiez - Le Parisien",
+      "summary": "Auvergne - Rhône-Alpes : la justice ordonne de communiquer certaines dépenses de la région sous la présidence de Laurent Wauquiez Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNOV82T0MxeUlVSl93TGs4QXEzOG9XLXZza1JjM0JBcmQ2UTBxcVlPSlVnbzNHUk5wbl8xVWp3a0pRZkd6WlFzdV9mdzlrTXZXMFlZNVVNMjh3WWxPWjRZNXZlbV9yY2p3SnVORG1vLVpZRG5aTGxnbVpQX1UwdTY1VDJaZEZXdklHSGVyb2N4NkJydy13Vm1aTjRyazhMVXNMMmRjbGRGX1pSQzc2UkVCMDBHVkFGUktvQjdsbDJNRkx0Slh2TDlCb2RqR2lHRVFKV3RmQjI0WnBzVHNtYm5xYXFWdUVVTnlyVUNGa0h1S1J0bkFoT3lIbkRQNWUxSUtXRmhMd0t5LThCRXQ3TmRCX0Z3N0dtMDJ5c0RYc0R4M19pM3lRcFhBZGRrOA?oc=5",
+      "date": "2026-12-21T16:43:44+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa",
       "summary": "Piratage du Crédit Mutuel Arkéa : neuf mises en examen. Des pirates d'à peine 20 ans, spécialistes de la crypto. Cet article Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa est apparu en premier sur ZATAZ.COM .",
       "url": "https://www.zataz.com/piratage-du-credit-mutuel-arkea-neuf-mises-en-examen/",
@@ -1253,8 +1298,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "« L’État s’affranchit des règles » : la colère de Stéphane Bern contre les vitraux de Notre-Dame de Paris - 20 Minutes",
-      "summary": "« L’État s’affranchit des règles » : la colère de Stéphane Bern contre les vitraux de Notre-Dame de Paris 20 Minutes",
+      "title": "Vitraux de Notre-Dame de Paris : Stéphane Bern s’en prend à Emmanuel Macron - 20 Minutes",
+      "summary": "Vitraux de Notre-Dame de Paris : Stéphane Bern s’en prend à Emmanuel Macron 20 Minutes",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0o2c1lDVGNwU3psTXpybnc2VjVRR2tEeWZoUVFsYzY3S0dMNTNqenNjR3BFYXNxS3JFbXQxY3BfdHU1MjM4TkVJQ2pQNFJlVk9OZDdlcF9JSUlVUHhIRzA1T1lkTGNCdHE3VUE5YXlMNnpYa3FEWjdwYWZTVXFHUjBtbDNZTWVWelFCRV8wUTdFZUJRLW1IOXpsV0ZZQ0k2NUZHMzFiRzMwUnhVZWo3ODNoMmRtdlZqU19GVkl3Z0hZUkdIMFh2Yg?oc=5",
       "date": "2026-12-21T13:01:00+00:00",
       "source": "20minutes.fr (Google Actualités)",
@@ -1572,7 +1617,7 @@
       "summary": "\"17 lésions traumatiques, lynchage à caractère raciste\", que s'est-il passé dans un commissariat de Seine-Saint-Denis ? France 3 Régions",
       "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQT2FKRVdJcjNwejJkbVhYd3owd0hRbTdvTjFpd2dqanN2d0gyR18xVlpJZm1RYzVLbjlWNjFlME5ic1dvMXJsUnlQZ0cwMUx6RjBiMnRrYVIxT0VsS3I3N01kTUFKdnMzOW9INUJjZjNZMDFrNkVoQVFUNk01U0ctaWV4azJJeVQ5WWJBcVhDeHVuWlhWQ01jRG5wY2lyWnU5U2NFR0pUMlJ1SEQzR3lXM3FxT0ZUdmxIczI3dlUyRlhjamFwY04teFlIYlc5ejRaT05tNkVndnpIcDdkWjNUemd3TFl5VG0tMFl2MHNQUE1GNkhTLWwyUlFQTXJadjhaZ3RabU51ZklOTmt1eWRwWnB3?oc=5",
       "date": "2026-12-20T16:52:31+00:00",
-      "source": "france3-regions.franceinfo.fr (Google Actualités)",
+      "source": "franceinfo.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -4133,6 +4178,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Le Monde's cartoon of the day, by Amorim - Le Monde.fr",
+      "summary": "Le Monde's cartoon of the day, by Amorim Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWU9WWjNyamdobU05TDJMRWVQak9VajJXeGR2QlV6VXdVTkduN0dVRTZWbmJaRWktbWUwbFlBOGhRekxUUjNWeW0xZmtiS1ZEbXM2TTJ6XzROXy1aVkpYVFFEMnNlSGY0amVzYzg0M2lPVUNKenhFYzMzX3k2ekZCNlllaW1qOVhwQXpKNXREWUQ5UkRzb1c1ZHQ0U1RPdjF5VG5oWi1YQmU0cjJX?oc=5",
+      "date": "2026-12-17T15:31:09+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
       "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
@@ -4703,6 +4757,15 @@
       "title": "Gestion de la sécurité (SIEM, SOAR, SOC) - Le Mag IT",
       "summary": "Gestion de la sécurité (SIEM, SOAR, SOC) Le Mag IT",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nYjJVQUZtZzd6dEJ0cGNwT1lMRVQzZ0YxQVl0MG15X2xpRmhhU3dSSFZJUWRsQ1hGRkJrN1dBUTBZTlhLQU02RWExTGJtQlVPQW90Q0lBSDhXSWpCXzBENklNMXVURk0?oc=5",
+      "date": "2026-12-17T08:00:00+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Sécurité du Cloud, SASE - Le Mag IT",
+      "summary": "Sécurité du Cloud, SASE Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vWS1HaGpfemNsd2ROZzdjTml6c2Z0T0JKV3p2UGVNbHNZXzA1Q1Qxcl9KME5JX04waGZwcG5RVEZEM1o3dGhDV0NiUURZMXNtNmdqWXZMMjlVZGJ4QXZLRw?oc=5",
       "date": "2026-12-17T08:00:00+00:00",
       "source": "lemagit.fr (Google Actualités)",
       "category": "Menaces",
@@ -5819,15 +5882,6 @@
       "title": "PayGo prioritaire | Gemini platform - Google Cloud Documentation",
       "summary": "PayGo prioritaire | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNakZCUFl2VEtrdksxVFdNdGhEb0dncWRXSEk2NGZqMXU1NVhjWnptanJHaC0zbXFrNHZ4ZHJZMF9zM2g5c0tYcW5VODNRMW5ieS1STHVybHRoeFl4VW0xbnBnS3ZwM2ZJdW5IYUtPMEN1RlVWZnk5R2FILWxjS3ZIM01PeW1mQWlaa2lyWHRBNzVEeVRIQWFUNw?oc=5",
-      "date": "2026-12-16T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "PayGo standard | Gemini platform - Google Cloud Documentation",
-      "summary": "PayGo standard | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ080Mjh4Y1F5cHFqV1JuVUJTNFhscmtmQUNZaWN4NC03ZDlROWZNM2FZU2xmNk9BTzVPYldYMzZQaVlzRkZXZFUtZmU0dF8tMi1EVU5fYk1EWHdGUmRhdXdpblg2eUktYzQ3NEJpWnRad0MxWHhBSHhrRFg3VUpMR0xYdzhXdTd0THRSU0RDQVZDTE5qODA0eQ?oc=5",
       "date": "2026-12-16T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
@@ -9407,6 +9461,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "PayGo standard | Gemini platform - Google Cloud Documentation",
+      "summary": "PayGo standard | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ080Mjh4Y1F5cHFqV1JuVUJTNFhscmtmQUNZaWN4NC03ZDlROWZNM2FZU2xmNk9BTzVPYldYMzZQaVlzRkZXZFUtZmU0dF8tMi1EVU5fYk1EWHdGUmRhdXdpblg2eUktYzQ3NEJpWnRad0MxWHhBSHhrRFg3VUpMR0xYdzhXdTd0THRSU0RDQVZDTE5qODA0eQ?oc=5",
+      "date": "2026-12-09T06:03:39+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Modèles Claude d'Anthropic sur Google Cloud - Google Cloud Documentation",
       "summary": "Modèles Claude d'Anthropic sur Google Cloud Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZTd0VE1QVS1xN2dMM2o2a1Ffb25BR0F5VnludkljWTViYU9xdDJLN3lNb0c3RFFvNkRPY0piTHNBUUtqRDZodVlvVm9mU1JVX1F1RjlzOG9GZEpWNG9UMnhpX29ZdGtKMzZaVV93VkZkdE5pVnZzTGxhVnRRaThKM2JUdHpOeHc?oc=5",
@@ -9596,6 +9659,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Modèles ouverts de la plate-forme Gemini pour MaaS | Gemini platform - Google Cloud Documentation",
+      "summary": "Modèles ouverts de la plate-forme Gemini pour MaaS | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYTlOZDVpTnBhMkk3T1Nka2lMU3NTc09ySk9wUUloWmJHTkVXX0tDRjZOZzJyNVhMMUdSM1ItV1o5T09Ob3VrZDFVZldjdFBzN2JZdHJrcnViUkxkLTZZT1ZRWWVrNHRrYzl2dVRSMHpGY3NLUmxzLTh2azluNk5WT2ppUi1Fdw?oc=5",
+      "date": "2026-12-08T00:05:41+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Mise en cache des requêtes - Google Cloud Documentation",
       "summary": "Mise en cache des requêtes Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWjRpaW51emRJWlI3ZXZUSmJzcTI0UW9rRWVybUFGaGJUZTAwNEVua1Z0eEVaRTd5X2pDQmNsUWV5RG4xNXhqWGV5Rm9ycVB0RVZES0xHTFFnTE1Gc09DclBydDYyVE9PMmsxbGVRUTd6TWt0WXdoYzFQY2VMM2NxZkIwZ0dNdXNTcDAwcUdmRlhVRFVfb0RaNThTOA?oc=5",
@@ -9645,6 +9717,15 @@
       "summary": "Compréhension des documents Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcjJldVd4cnRQcExwWXp3MkN3OS04c1VhdDcxbjAzMjJTUVR0ZnFuYlhwV2xadndtcjg2UzRscWpvS0tqOUFnT3pTcDdSV19ZVHZSdVd0SVRrRkxLZ29BSWdUZENYQzF5NlFLOWxWME0zckZ5RGZNOVk4aHI1UzRBSVRYUlBmb2VkUmtLUEFEUFl6QWhxbFpsbjJB?oc=5",
       "date": "2026-12-07T21:04:13+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Déployer des modèles ouverts avec un conteneur vLLM personnalisé | Gemini platform - Google Cloud Documentation",
+      "summary": "Déployer des modèles ouverts avec un conteneur vLLM personnalisé | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWEZXNjB1aVUzMmMwRFg4d21PeVJ0UUNKaUMxY3Z4Mmc1YkdXc01FX3BuMGt3am1DUkVRVlZQRTg0Sm5Td1pIRllmWU1nQjBtTk9lWGlFazNneVY2aW1XcWZCM3puOE4xY3FaRmZFVnJybXZUUGZya2pRYXVOU0ZYOW5FaXdua2RYejlNcXVjM0pPVmM?oc=5",
+      "date": "2026-12-07T20:00:52+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
@@ -10343,6 +10424,6 @@
       "priority": "À examiner"
     }
   ],
-  "sources_ok": 42,
+  "sources_ok": 40,
   "sources_total": 43
 }
