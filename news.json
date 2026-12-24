@@ -1,6 +1,87 @@
 {
-  "updated": "2026-12-23T20:41:01.720152+00:00",
+  "updated": "2026-12-24T01:28:46.993196+00:00",
   "articles": [
+    {
+      "title": "Le Monde - World news, culture and opinion from the unique perspective of the leading French newspaper - Le Monde.fr",
+      "summary": "Le Monde - World news, culture and opinion from the unique perspective of the leading French newspaper Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsMG4tRVBfMkpUMGpzb3VDcWNua2dubG05Qy1kWGxFMDZnZU1NNC1fcUV0b2Q5M00ycThReks3WE1GZUNqa1lKajg2a3BQZEt4NlluWFpNcW1NQ1Y0N00za1haYkk4UQ?oc=5",
+      "date": "2026-12-24T00:18:26+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Guerre en Ukraine: Donald Trump dit s'attendre à ce que Kiev et Moscou «respectent pleinement» la trêve - RFI",
+      "summary": "Guerre en Ukraine: Donald Trump dit s'attendre à ce que Kiev et Moscou «respectent pleinement» la trêve RFI",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOHF4bExhbXFWTE9qTnVjR3JqZ2NRQ2RSaGJtN25uZEc4Ti1WbXozUzdOOGxYX1d4Y1BuclFjdFU5em9wLWo4a0dNbnpORGNGNkVGNmttbE05b2N1WExBelJZalk4QmpDYzhMQ1pGNV9Fa0xvQl9vVWVfSC1sbXp4Z2FiYlZwOFFrMHVBSTlqcUdLcVRncXpTODhVZ2hKTVY2cGNFNDJKMjdUc3hlVDloUmhjZ2wxVl93aTg5eVMtYTlIXzBsekt1SUQ0dlJGVVB4SVdIa1NkZmVBNWRqclo3ckdfUQ?oc=5",
+      "date": "2026-12-24T00:02:18+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "2026 Wrapped: Unit 42 Insights Edition",
+      "summary": "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027. The post 2026 Wrapped: Unit 42 Insights Edition appeared first on Unit 42 .",
+      "url": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
+      "date": "2026-12-23T23:00:36+00:00",
+      "source": "Unit 42",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Ukraine : après une journée de frappes russes massives, la trêve de Noël a commencé - France 24",
+      "summary": "Ukraine : après une journée de frappes russes massives, la trêve de Noël a commencé France 24",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMjFRS2JLMW9FU3ZGU3hmN0otTTlMSjBoeVRJOFJHOFRORFRfSWtLV0ZRNUJJTDdxX19vaEVSZWFDRGhvNHBsOGtNZUxxRjVsRTk3YkZIcWVuSXhtaTFuLWRPMkdwOVhGeDMzdlZZQWY5Rm9MbUR0QXRTdy04elBKODNLSkdIdlFfRXg5a01TcmQ5WnRzR29GQUpTMWZoVkwzUjJ6enhZU2FQTWJPOGNBck1pLUQ2Smc?oc=5",
+      "date": "2026-12-23T22:42:56+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+      "summary": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Behind the prompts: What agentic attackers’ own conversations reveal appeared first on Microsoft Security Blog .",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "date": "2026-12-23T22:22:29+00:00",
+      "source": "Microsoft Security",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+      "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
+      "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+      "date": "2026-12-23T21:25:00+00:00",
+      "source": "The Record",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Microsoft Edge pourra synchroniser vos mots de passe avec Copilot à partir de janvier 2027",
+      "summary": "Microsoft va proposer de synchroniser les mots de passe d'Edge avec l'application Copilot dès mi-janvier 2027. Voici les réglages à vérifier en entreprise. Le post Microsoft Edge pourra synchroniser vos mots de passe avec Copilot à partir de janvier 2027 a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/edge-copilot-synchronisation-mots-de-passe/",
+      "date": "2026-12-23T21:17:24+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "date": "2026-12-23T20:56:29+00:00",
+      "source": "BleepingComputer",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Modèles dans Gemini - Google Cloud Documentation",
+      "summary": "Modèles dans Gemini Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fUm5pMlJBQmlfOEdVLUJhTzhvY3BvSUQxd01jQjJ6SHMwZk9xNF9CNzd0Y2VrYlljb0E4NUhRSG14N1VFMHFBRmdvQXhXVUFYOWxhSlFZZUtFZXBSaGRncDNlWmNPWGxjZGxnalBGNHV4Z003U3c?oc=5",
+      "date": "2026-12-23T20:30:58+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
     {
       "title": "Australian agencies pause online services over holidays to thwart hackers",
       "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
@@ -41,7 +122,7 @@
       "title": "Infrastructure IA : Corbenic AI lance Galahad pour accélérer le cache - Le Mag IT",
       "summary": "Infrastructure IA : Corbenic AI lance Galahad pour accélérer le cache Le Mag IT",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVmFaczAtR01fMDNDVl9tUnJzNmhaWGlXWGI0WUM5U2VXVUNnU1dqLWxwNFAzY3R2TFUxaW5NSG5KQ2NPM2JRWUdsNGdwR0NXRXNJcFdnVXR0amxnMU1fUTJuaHZWa00wSnEzejBKN1F5QnNYWEdnRmFYcU9GTmxzN1V6cXpxXzdOQVVPVWJma3VBdUZQdnc0aGZUb1U4Z1dqenBBSGsxZTFia0tub09pTQ?oc=5",
-      "date": "2026-12-23T19:06:16+00:00",
+      "date": "2026-12-23T19:22:06+00:00",
       "source": "lemagit.fr (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
@@ -164,15 +245,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "« Les Etats-Unis et la Chine ne sont pas aussi puissants qu’ils en ont l’air, et les puissances moyennes, comme le Canada, ne sont pas aussi désarmées qu’elles le paraissent » - Le Monde.fr",
-      "summary": "« Les Etats-Unis et la Chine ne sont pas aussi puissants qu’ils en ont l’air, et les puissances moyennes, comme le Canada, ne sont pas aussi désarmées qu’elles le paraissent » Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPSVNob19mWnd3cng1YnAzTWFrMEk2WHpVYXFlQlZZNDVhUHJFTWR3bEpmVFdwVGZWWnFQZ0NpQzhfWXBEWVpnMlQyckY1bzUyMjlhcHlHX0hub2h4REJKQkdBcEVzRUxJM2Z6VnhfOXBTMHFiNGhhc1J6T0VWd3I2YWZUVFUxc2RCS2t2SGtwZFZIRmxVa203Z1ZOQ2VaQk4yUmVGa3N5djlVd29WcjRRdlRnbG1sOUVqdUxNbWRVOFNsWUw3cHRpSGRmUkpjZXh4RE0wOEJtalBoOW43TkViWU5LWmhoUllHdDVOOFNsZXBLZS1JbF9kVWtZMHE3cjQ0VkR6YlZqclY0NlhLMEh1Tk9waWhmd1UtZUE2ejRBNGE1ZjhLVnJ5OG94QWdxM05sS3hvOFYyZzlPUnVoS3hkV0F1WjB5OTR1aU5jb0FvMzhadGh4cjM5b0x6TEFkQXM?oc=5",
-      "date": "2026-12-23T16:00:22+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
-      "priority": "À examiner"
-    },
-    {
       "title": "Finlande: l'armée de l'air annonce avoir abattu un «objet volant» en provenance de Russie - RFI",
       "summary": "Finlande: l'armée de l'air annonce avoir abattu un «objet volant» en provenance de Russie RFI",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMTlZZzdvbUtyT2plTTVOUlByblBRY1d6YU1SWUV4SlJZVDBDTFFNcEFTdDdqNktqNzNfTHlxd3BKSWhJMTNIRjBNMVh1T0FGbmF6TDVrVE42czVhdmxqRmxHUHpiSEE3dm5fR2VTWDhiVmM4SHR6U0R0MEVud0lZT1pwaUhkdlNxelIxQWl6TmhrUm9rSGpybGxKWHotdFhlN2FhY0pxd1RZel91V0dUUmpIWFZJeUI4TUc3UEYyWlAwMXBJQzh4dA?oc=5",
@@ -227,8 +299,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Ukraine : Guterres appelle à transformer la trêve en cessez-le-feu - UN News",
-      "summary": "Ukraine : Guterres appelle à transformer la trêve en cessez-le-feu UN News",
+      "title": "Ukraine : Guterres appelle à transformer la trêve de Noël en cessez-le-feu - UN News",
+      "summary": "Ukraine : Guterres appelle à transformer la trêve de Noël en cessez-le-feu UN News",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yeE5UYmVXNUJKRTFYeG1UTmYyblQ0REYtSFcwMGRKMVFCSDhSQzBGaW01N3gxZzdxX004dmM0OVkxV3otOWpaM0RiR09mZGNyaTRmeU9jaw?oc=5",
       "date": "2026-12-23T15:25:05+00:00",
       "source": "news.un.org (Google Actualités)",
@@ -455,7 +527,7 @@
       "title": "14 des meilleures photos de 2026 - BBC",
       "summary": "14 des meilleures photos de 2026 BBC",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Qck9PN0RYRWhOS2s4OG01SFdDeHNkRmtTUzFtbHhTVjcyc2lQMlZNelFJVUYzeDhjZ0UxUHdhNWRtMVVIU25HTHNERHFFNk84dDJWT2NDcVJ3V1JVRWdN0gFkQVVfeXFMTmJqQlp3TTR0YkxDMFBQVEx0Q2R6b3JtejhzUHR6bkdGQkY5M0RWcWhRSDBBX2FDSG9rUllvbjhpLWxvOV9iQjhoTnJkSWNHZFpqV3BCWGF5bFVJcXlPTEpNU1FMaA?oc=5",
-      "date": "2026-12-23T10:04:41+00:00",
+      "date": "2026-12-23T10:08:11+00:00",
       "source": "bbc.com (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
@@ -488,6 +560,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Ukraine: à Kiev, des bombardements meurtriers avant l'entrée en vigueur de la trêve - RFI",
+      "summary": "Ukraine: à Kiev, des bombardements meurtriers avant l'entrée en vigueur de la trêve RFI",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcGlKV1VKa1ptOUxWbEdBQmhXS0dkV2lHemtTcnNtSzluc04tSlh0Yy1aMGJXS1VTLThEUWpUaXllUm5zRVRqb0pEcFRMRmUyaHlWcG5OS3liWldkeDRyNGN3dk91N0hIa1pSVWgwN0dCcUFtLXlWZ2ZiN3FrYnN5N2FkbkNHWEdvZFNUeEZxUElxS1M4ZUhBcnRfUl9RSFZ0ay1WWEtlYjVFelNZZlU3NmxydTB4Mk44QTNJTzdvZE5ReFJCZlk3Tm5GZDZyOUpiTFNvTnpUNXNFYmNNODRsMUhSNXVpQ1FXRWVsZjRGMVMzUXM?oc=5",
+      "date": "2026-12-23T09:22:56+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
       "summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
       "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
@@ -515,8 +596,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Dans les bras de qui « Emily in Paris » doit-elle terminer la série ? - 20 Minutes",
-      "summary": "Dans les bras de qui « Emily in Paris » doit-elle terminer la série ? 20 Minutes",
+      "title": "« Emily in Paris » : Avec qui doit-elle terminer la série ? On a imaginé plusieurs scénarios - 20 Minutes",
+      "summary": "« Emily in Paris » : Avec qui doit-elle terminer la série ? On a imaginé plusieurs scénarios 20 Minutes",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYmw4S0kxbXRka1VRaGtTZ3RqeEJpUXZBbTlpSTZseVdrY1VLZnBKNS1yanptWFo2b3NpVDhJT2FQRy1pVHM3ZzlvUUJ2MDJiNnBDQjNYRjZWR2xBQWg3dW1rdG5kNTJvTGFCQVF0a01faUlTbkJEdkc5M2VTVG5zOUlGc09iWGRDaExaUXFCVzVSMUp5bUtSTml6U2VVVUgwOUhmVm1nYjhIN0pfTEJkVC1FVlRxS3IyelMxcl9R?oc=5",
       "date": "2026-12-23T08:32:00+00:00",
       "source": "20minutes.fr (Google Actualités)",
@@ -614,6 +695,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Excès de vitesse : malgré les 146 radars du Grand Paris, les automobilistes parisiens déjouent les pronostics - Actu.fr",
+      "summary": "Excès de vitesse : malgré les 146 radars du Grand Paris, les automobilistes parisiens déjouent les pronostics Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTjNZbXFna1pqY1lTMThPRndvMWhkd3BkbUZJOEhodDQxa3djLUg0eVN6djdtdHMwZncyZ1R2d3VxRnN2SGhuV2NqVGpSSzl4LXBXQjFiNmNfTXA1bTZlY0hDUWpKT2NOd2txTUVZS3lpTmlUWms3N3NyOE5sMkQ4bjZJZDlnRTYtY1U2Nnh3OGtOYzNPSS1rSEZyeW9IcFFPOVBOT0JlLTFXb2VQZldRdTl2SHVqS3U4MVhlU3FjdThaSXNrUktzRzR5NGR1SlJMLW1EUmxpQXlZQXBrbElsMTJwMlFXVWRoam16RWZtVnZla0dC?oc=5",
+      "date": "2026-12-23T05:38:02+00:00",
+      "source": "actu.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "La Russie a abattu dans la nuit 852 drones ukrainiens, avant la trêve de Noël, selon l'armée russe - RFI",
       "summary": "La Russie a abattu dans la nuit 852 drones ukrainiens, avant la trêve de Noël, selon l'armée russe RFI",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQM1pNbVlLZHBaR2lua2E0Q2tyQll4RDdoZ20zZmVTSDRpRjZVdVRVOVhnTDhGMGdOXy1PLUVXZndBaEtOZHRRakhDbWgzdjJENjZDZzNZTHNBbDhaZnJRdW5yQlgza3dFZjhDU0MwNDVtaXA1d3ZVTm5JWVRORDhSbFZBWFlEQU5yN19OLXpEMHRiTUlQbkpPTVRuZENmQXpOWXFPaFgtMnJKR3NMRy1PdUY1MnU5QlhFUVF6bXdpV3V3c0xTSjV4eUxCaW5tTHRLcXZWandCNVlIdzU1Y0tCVERPeGo?oc=5",
@@ -692,6 +782,15 @@
       "date": "2026-12-23T02:00:02+00:00",
       "source": "SANS ISC",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "« Les Etats-Unis et la Chine ne sont pas aussi puissants qu’ils en ont l’air, et les puissances moyennes, comme le Canada, ne sont pas aussi désarmées qu’elles le paraissent » - Le Monde.fr",
+      "summary": "« Les Etats-Unis et la Chine ne sont pas aussi puissants qu’ils en ont l’air, et les puissances moyennes, comme le Canada, ne sont pas aussi désarmées qu’elles le paraissent » Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPSVNob19mWnd3cng1YnAzTWFrMEk2WHpVYXFlQlZZNDVhUHJFTWR3bEpmVFdwVGZWWnFQZ0NpQzhfWXBEWVpnMlQyckY1bzUyMjlhcHlHX0hub2h4REJKQkdBcEVzRUxJM2Z6VnhfOXBTMHFiNGhhc1J6T0VWd3I2YWZUVFUxc2RCS2t2SGtwZFZIRmxVa203Z1ZOQ2VaQk4yUmVGa3N5djlVd29WcjRRdlRnbG1sOUVqdUxNbWRVOFNsWUw3cHRpSGRmUkpjZXh4RE0wOEJtalBoOW43TkViWU5LWmhoUllHdDVOOFNsZXBLZS1JbF9kVWtZMHE3cjQ0VkR6YlZqclY0NlhLMEh1Tk9waWhmd1UtZUE2ejRBNGE1ZjhLVnJ5OG94QWdxM05sS3hvOFYyZzlPUnVoS3hkV0F1WjB5OTR1aU5jb0FvMzhadGh4cjM5b0x6TEFkQXM?oc=5",
+      "date": "2026-12-23T01:22:41+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -1109,6 +1208,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "\"Une double peine pour les travailleurs de l'ouest Parisien\", alerte Valérie Pécresse après l'appel à une \"grève massive\" le 4 janvier sur la ligne L - France 3 Régions",
+      "summary": "\"Une double peine pour les travailleurs de l'ouest Parisien\", alerte Valérie Pécresse après l'appel à une \"grève massive\" le 4 janvier sur la ligne L France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQZGRIS0NXZy1za3VtWmYtR3lmUGpObUxhRXM3M2ZPTmtwNWQ3bTR1N2lWTHYxWWwtX2ktVmljTDZCM0pZdjhSUHpyY0E4ZElKakUtS29WX29wZURKMkFFRjVQSWZuY25ieXI1dWdvZmdQVlp3cV83d2VuUGhNX3hDVFFmZ0kxblViYndHWmt3b0ZSWHp0bndyaHBkcjdtZk9tVEY2MDVrMlVvVzhuNzlsX1lTbTRSdzRMenhka3htQ2YwbUh5eW9PWUgyd3l0azM5OEs4YUhWMkJOX3NTelB6Zk0zTnZPaldESHNWTUdQN1F2emJIcVhWc2xJZkMwVWhoT1V0b2xXQzF0VTh1NDlEYVdjUThacmdubmI0LW5xU3Z5V0hEUWNxVVlGY2M2bXp0X3hLcFlJQmlKRDA?oc=5",
+      "date": "2026-12-22T14:00:38+00:00",
+      "source": "france3-regions.franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
       "summary": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek .",
       "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
@@ -1142,6 +1250,15 @@
       "date": "2026-12-22T12:26:58+00:00",
       "source": "SecurityWeek",
       "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Cisjordanie : les forces de sécurité israéliennes arrêtent huit colons, un avant-poste démantelé - Le Parisien",
+      "summary": "Cisjordanie : les forces de sécurité israéliennes arrêtent huit colons, un avant-poste démantelé Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPS3lCUjlyRldFdlJMeE9RVHhYdTQ1WnNtRmlXaGpjd0dzeWxxUVd3ZWdxYXhqWDNwM2NUZ2h0ZDkwZW9EbUVmOUxYaGhnQkQzb1M3WWsxMHBqejVRbzloSGtodWp6dngtVDNVWDZZNHZnanoxWjRINzJGQl9vOGpOTXhIc051c3dsSkJsQ2xUckoyc3ZmQWg1Q3p4Q0NpZ2ZtdkgxWWtVSkpEbVpwWjk5bjRBOWRHckpCcnp2SDMxWFM2dFplX3Y3QTY3UkxNUjlxeU9vaWJFRGxUYW4wek83Xy10NkNSeDlCNlZSczdjYjV0SWNDNTZjdEFmS2R3SzM0NkkyMTlMaTZDUlpiZnFz?oc=5",
+      "date": "2026-12-22T12:26:24+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -2369,6 +2486,42 @@
       "priority": "À examiner"
     },
     {
+      "title": "Premiers pas avec les derniers modèles Gemini - Google Cloud Documentation",
+      "summary": "Premiers pas avec les derniers modèles Gemini Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTmhhTGFneTB4Z1V4dzV3bWpNNXM1dnBUV1ZuU2hpUHZGZ2tkX0hoZmtEY3JSNFNSVUw4emNQN1YyTm9zZXRMY2VWblpzYXl3UmhwajhKcG9PT0o4WWJ6WFNiWGNqOVNwbm5DQjB4WXNra3dxbzhpRXZfQ2haUVJHRDZ4STktNGRkeHZ3TU9ydzhtOG1m?oc=5",
+      "date": "2026-12-21T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Gemini 3.1 Pro | Gemini platform - Google Cloud Documentation",
+      "summary": "Gemini 3.1 Pro | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA3RHo2cjRkV051bEQ0M0hMUVU5SHpoWnd0MEEzNHozdlYtLU9kdllMN0lhUzFkZnB5MmdKLTRFSTlWMF9OWTZoanozZTFrb2wzbGJ0Y0lqMkF2TVcyRUtXYzBNNzFxTHBFM1RqcVpHT3hGYk5JRkVIdm1QTjAzUQ?oc=5",
+      "date": "2026-12-21T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Gemini 3.5 Live Translate | Gemini platform - Google Cloud Documentation",
+      "summary": "Gemini 3.5 Live Translate | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWFpUUnVJdW9ES05rY1pCWjhzT2NYd2hHZW5idjFDV09QQVVJMTNKMWxSckstZjZfaWVPLTlXSnc4enc2d2YzUXdKTXVPc19RdmdMVjhPVWdqZEJRVi1WMXo2Y2IxTFB0aVhhTDBNZ1J6OWpyRFlkeTNBaXZDNDBOQ0lZSi1oR3FFMktlQQ?oc=5",
+      "date": "2026-12-21T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Programme de vérification de cybersécurité pour Claude | Gemini platform - Google Cloud Documentation",
+      "summary": "Programme de vérification de cybersécurité pour Claude | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam1pYU1rSkp4dm04dFUzX3lQNFVlcWhQbTZKTlhhWmh3cW96SVhvb1lZaXpRZ0k3Y1hVazZ5U0xUU1dDRFlwS2xWajdlVDFWdXRWYnJEMXVHTmhJUHBDWnNhUnZ1SVBNUVZ2akJScm5WNXBlN2xEdlctWFpmNW1ucERjSjBMT1gwZm1ST0RGTi1mMXREMzBubzlsYWRHeXFfODlJazRBR25HR0U?oc=5",
+      "date": "2026-12-21T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Le Monde - Toute l’actualité en continu - Le Monde.fr",
       "summary": "Le Monde - Toute l’actualité en continu Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hYmlubm9RUEFmbEd4MWFxcndmQVRMYjQzZXB1TUxmT1puNW5tY01qaGNSVWdQR0lVU295WGx6UkhFc2p4cWlqaTFtX1d3QWZfY29Qd3lWbWtTYWVMaUpzUjlB?oc=5",
@@ -2490,7 +2643,7 @@
       "summary": "\"17 lésions traumatiques, lynchage à caractère raciste\", que s'est-il passé dans un commissariat de Seine-Saint-Denis ? France 3 Régions",
       "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQT2FKRVdJcjNwejJkbVhYd3owd0hRbTdvTjFpd2dqanN2d0gyR18xVlpJZm1RYzVLbjlWNjFlME5ic1dvMXJsUnlQZ0cwMUx6RjBiMnRrYVIxT0VsS3I3N01kTUFKdnMzOW9INUJjZjNZMDFrNkVoQVFUNk01U0ctaWV4azJJeVQ5WWJBcVhDeHVuWlhWQ01jRG5wY2lyWnU5U2NFR0pUMlJ1SEQzR3lXM3FxT0ZUdmxIczI3dlUyRlhjamFwY04teFlIYlc5ejRaT05tNkVndnpIcDdkWjNUemd3TFl5VG0tMFl2MHNQUE1GNkhTLWwyUlFQTXJadjhaZ3RabU51ZklOTmt1eWRwWnB3?oc=5",
       "date": "2026-12-20T16:52:31+00:00",
-      "source": "france3-regions.franceinfo.fr (Google Actualités)",
+      "source": "franceinfo.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -3239,15 +3392,6 @@
       "date": "2026-12-19T12:01:07+00:00",
       "source": "actu.fr (Google Actualités)",
       "category": "Police Paris",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Premiers pas avec Gemini 4 - Google Cloud Documentation",
-      "summary": "Premiers pas avec Gemini 4 Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTmhhTGFneTB4Z1V4dzV3bWpNNXM1dnBUV1ZuU2hpUHZGZ2tkX0hoZmtEY3JSNFNSVUw4emNQN1YyTm9zZXRMY2VWblpzYXl3UmhwajhKcG9PT0o4WWJ6WFNiWGNqOVNwbm5DQjB4WXNra3dxbzhpRXZfQ2haUVJHRDZ4STktNGRkeHZ3TU9ydzhtOG1m?oc=5",
-      "date": "2026-12-19T11:53:11+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
       "priority": "À examiner"
     },
     {
@@ -4796,6 +4940,15 @@
       "date": "2026-12-18T01:04:20+00:00",
       "source": "SANS ISC",
       "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Reprise ou fermeture… À Paris, le BHV joue sa survie ce vendredi - 20 Minutes",
+      "summary": "Reprise ou fermeture… À Paris, le BHV joue sa survie ce vendredi 20 Minutes",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTTVSUk9XVm9LNGxHQ0tSMjY1djkzQ0hkeVhkdERIcHcyMXNaRkxGZXNIQ0hicmxJdGh5Z2lIYXhzM1dadVY0VFRPMFRWM0ltbjI1T3NfQjVTMWc5R05vTENkUV9wLUlvSmcxbnkwS0dhUHEwQXJ1cEwzX0ItaGRvR3QzcGdMbUNmOThhSC1rTXM3NURnQ1dSZE9PYkxCM3VG?oc=5",
+      "date": "2026-12-18T00:37:00+00:00",
+      "source": "20minutes.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -6806,15 +6959,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Gemini 3.1 Pro | Gemini platform - Google Cloud Documentation",
-      "summary": "Gemini 3.1 Pro | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA3RHo2cjRkV051bEQ0M0hMUVU5SHpoWnd0MEEzNHozdlYtLU9kdllMN0lhUzFkZnB5MmdKLTRFSTlWMF9OWTZoanozZTFrb2wzbGJ0Y0lqMkF2TVcyRUtXYzBNNzFxTHBFM1RqcVpHT3hGYk5JRkVIdm1QTjAzUQ?oc=5",
-      "date": "2026-12-16T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Guide du développeur pour Gemini 3.5 Flash | Gemini platform - Google Cloud Documentation",
       "summary": "Guide du développeur pour Gemini 3.5 Flash | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTzJKaTNXWmNtaE95YU5sVnYzNHJpQTBXYTZtZEYwOUUwVmpMZnhiWVE5MTRRX0szbVphVm1tSFc1MTJabS1uOWdkWUI4Y2RBaWZjcnNOZDEyUFhUSWU4M0ZQODh6NjY3MXZHTFJQMWpXWTU2UzJfRmQ1c1hzLWhUVlMtZVJ2VVZOMFE?oc=5",
@@ -6827,15 +6971,6 @@
       "title": "Gemini 3.8 Flash TTS | Gemini platform - Google Cloud Documentation",
       "summary": "Gemini 3.8 Flash TTS | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTUhGWlV4RFNMOXNLRVF2bjRoby1seUg1dnRPT1QzMUdkREZ1cmNzTnUtLTN1ZHo3Y2ZwUEpuU2JvUHdyMEJXZnpNNjRYYVNrRHN5c0tucnRWamdGV1NYakhqMUIwcXFKMGtRZmxsaFl3NDg0bzRIUWh0dFJzNlVpTFN6aFhBZw?oc=5",
-      "date": "2026-12-16T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Gemini 3.5 Live Translate | Gemini platform - Google Cloud Documentation",
-      "summary": "Gemini 3.5 Live Translate | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWFpUUnVJdW9ES05rY1pCWjhzT2NYd2hHZW5idjFDV09QQVVJMTNKMWxSckstZjZfaWVPLTlXSnc4enc2d2YzUXdKTXVPc19RdmdMVjhPVWdqZEJRVi1WMXo2Y2IxTFB0aVhhTDBNZ1J6OWpyRFlkeTNBaXZDNDBOQ0lZSi1oR3FFMktlQQ?oc=5",
       "date": "2026-12-16T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
