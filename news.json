@@ -1,6 +1,69 @@
 {
-  "updated": "2026-12-24T17:36:40.613879+00:00",
+  "updated": "2026-12-24T21:59:06.924599+00:00",
   "articles": [
+    {
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "date": "2026-12-24T20:35:45+00:00",
+      "source": "BleepingComputer",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Le cessez-le-feu de Noël entre la Russie et l'Ukraine globalement respecté, malgré des violations - France 24",
+      "summary": "Le cessez-le-feu de Noël entre la Russie et l'Ukraine globalement respecté, malgré des violations France 24",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeXBqc3Z5VWRGZWsyMk13VENha0ZRNXFZT2lKQWd2UlJOODE4STV3MmNfX0hHT1liWUNYcEp4eXVwZlBrclR2ME5jVUl3Y1d5WHZ4NG9iTlA1cV9JM0p3bTFSeDRXRTZUenZnWnlPUFJxNHlRMGlWX1VtQ1RYcE00TDlBd1lscGZ0WDNnSHBxbGU0ZXBtQnJtSHJUcGFVQTZSNDJOUlNvV0NvUVV2bG5oTmZPQ2FwRlRzcWFHck5mUHR4V1A4ZzJjeGZ5eFVTN2dpQ1dLYWppUVpFS0JIem1qOVp5YmtZcDhGcUs0OQ?oc=5",
+      "date": "2026-12-24T19:34:27+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir - franceinfo",
+      "summary": "Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOU2d6S1Z0eFEyY1N0OVVBVm5KcnVzWlJxdWtRVVRFOGh2WEI0dTMwYXdrZUplbF95M1dnSFZEUUNMNjU0NFlwTHprajVMdjl0eUVubDQtb2ZydUVjOHVYeFZ6VWlsenp6bkdBRDExbEFaUGs0R001NFZzMWtIay1pSUNKcElmUklyNGJka3gtckxBak9wRTlCQ3k3anhRRkowclMxMWxLX3FqWkRPTjFXa2JPYUppeEg2dUJtblE1aWVMMU9WY0F4ZVNtUXd2dTJFRG5KVEZUV21zR3RBX2RQYVZCRlhIU1cxa0VjYg?oc=5",
+      "date": "2026-12-24T19:16:12+00:00",
+      "source": "franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Cisjordanie: Noël à Bethléem / Pause dans la guerre entre la Russie et l'Ukraine / France: ne pas oublier Christophe Gleizes... - Le français facile avec RFI",
+      "summary": "Cisjordanie: Noël à Bethléem / Pause dans la guerre entre la Russie et l'Ukraine / France: ne pas oublier Christophe Gleizes... Le français facile avec RFI",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPWkVXY3JvSEdCN1AxQS0wanJUeV8wd05YaDRNYW8tWE94UTh2SlppTF9RUGFhYlZGN0ZJZDJHZ01xbFlvWXRpSENOUkRkMmVWWElfN3V0MDZWNk5TdWQwZXVLRVV1ZUVtdVZaQzF1eDBoeW84VmJHVVA0czUxdUlqM3FTa2JNMktPbUY1SkdhQjVmNjRId3NvemlQbk9oS0tzMXBSbXgtTmxkVGhITFN4MHkyYjI1aDVWLTE4RkU1T1hScmMwUV9Kd244dkRlWmNjb0VSUUxjTm1VemVqRVVmYmZsRzBudXdDQmN4VEFZNTB4d0dIRlZscFZzcWVOZDBwTE1NTW1XSVF5VWdaYjBYTlJ5Z2RHSUJZOWxjdHV0azhrTkpuYkE4RkRuTHdaNGIxeG4tc2Jnc2EzVUdr?oc=5",
+      "date": "2026-12-24T17:47:33+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "See all of Tiphaine Samoyault’s articles in Le Monde - Le Monde.fr",
+      "summary": "See all of Tiphaine Samoyault’s articles in Le Monde Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BMlhrb2dPMGRLLVgwS3NYRzZVQ1ZYRFBSbG8yVW1CdkNsdm5HUDRYTUppVU1RVHM0ckR5dFUzMm43aVhGYnJnc1drNnY3ZmI5dlJZSHI5RVdRcFF5bVNHUnpPNUpUdzlL?oc=5",
+      "date": "2026-12-24T17:39:32+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "\"Je me suis senti extrêmement seul et impuissant\" : Ivan, victime d'une \"violente agression homophobe\" à Paris - France 3 Régions",
+      "summary": "\"Je me suis senti extrêmement seul et impuissant\" : Ivan, victime d'une \"violente agression homophobe\" à Paris France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPdTVla3FETzgxMGRhUnpDVE1vYldmeVlJV3NrY0h0U3d1RktHQ0ZwUmNyVzVoMUI1Q0tCdGQ3TnJwUXh5dk14WmRVLVNmUVFjRl92bUFudlpyZjZQcEdxYmlXYlhaVGNIa0FCdlVtTG1ybWNSbHVKU29vRklqd0dZQ1pHQ2hucDJtTzJWRVZLNS1oUXU1VHVWRDVXRzJTVlhHNkpVdU1reGNxTUFMVTVDd0JxVlN5WXRlOE8tV1A2M0ZwWkwtSjlkVWtPVE1TMFRIUC1ySEU5SW1scHNnNFRjVEw3UFJCTC13RTNDTWJ0dV9DWWhDOEFQaXQ2enBpSXF2YjJGRDl1Z3F5UW0tX3VaVWZKaw?oc=5",
+      "date": "2026-12-24T17:22:27+00:00",
+      "source": "franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "La trêve de Noël est entrée en vigueur dans une Ukraine épuisée par la guerre - France 24",
+      "summary": "La trêve de Noël est entrée en vigueur dans une Ukraine épuisée par la guerre France 24",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0R25PSXJvSDRhUTYtOVF6WmxRRHhCd0pWSjJ6NURUcU5ONGpoMGRqZnVjc19EekQzX2IzVWF0Zmk2d2F2aWNMYkd2ak4wdU1VRjh1bmpOT0tJbFNRWlVXbmM2X0x6VndhNmtIQXNuZ2hiTnE1NkVVYjRxenQ?oc=5",
+      "date": "2026-12-24T17:17:57+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
     {
       "title": "DataEnclave : VAST Data met l’informatique confidentielle au service des fournisseurs de LLM - Le Mag IT",
       "summary": "DataEnclave : VAST Data met l’informatique confidentielle au service des fournisseurs de LLM Le Mag IT",
@@ -56,12 +119,12 @@
       "priority": "À examiner"
     },
     {
-      "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
-      "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being developed and used against NG/MF servers as part of \"targeted exploitation\" efforts, citing information",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
       "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
       "date": "2026-12-24T16:02:30+00:00",
       "source": "The Hacker News",
-      "category": "Menaces",
+      "category": "Vulnérabilités",
       "priority": "À examiner"
     },
     {
@@ -398,8 +461,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Sylvie Grateau est définitivement la vraie héroïne d' « Emily in Paris » - 20 Minutes",
-      "summary": "Sylvie Grateau est définitivement la vraie héroïne d' « Emily in Paris » 20 Minutes",
+      "title": "« Emily in Paris » : Le final nous prouve (encore une fois) que Sylvie est la véritable star de la série - 20 Minutes",
+      "summary": "« Emily in Paris » : Le final nous prouve (encore une fois) que Sylvie est la véritable star de la série 20 Minutes",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcGVBQ1djajNiNnBCRXotTVMzaXl2ZU1RQmhqT1hFRjF4Q1pwNWpwRHRYbU9VdnhUUERuMHBqZ2p6cWlvZnJTNmoxS3doOHhFNmxTT0VsZlFaelpBem9JZkpQaUF1a2l0LVJFd1RvRlhKS1lobllWMFpZbW5EZHdzelkycGxKVUduS2NDUGt2eDhPWVNRdUYtR19qMkRNb0xQaDlGTV9tcnEzcnI1SGk3TkpXUlBRLXN4cGI1UjRaZGx1Mlk4?oc=5",
       "date": "2026-12-24T08:02:00+00:00",
       "source": "20minutes.fr (Google Actualités)",
@@ -412,6 +475,33 @@
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQT0ljVy1FS1B1cngzQWktWjFhNjdiYnBFUzdCWWRQSDVpNHlHLTJYbHh5YW1vQVVUWGhvZFZPVS1FUkhHS1htUjNmUnpnczFTR2w3S1BJazJxVkdPbXhoaUlpRUJXSTBvMURUVF9BamRHZGxvVUtaMTJPRnhiRlU0OVBoMENKUkV3MndBb2J2WFplWFNHZXJHX0o3aVJ2N1lvSzlfVFUzZ3dhVU5GeHczU3RJblo2R1UwNldhUmN6QkNYa0VMWFpPVTdFSGh4MzZWYTRuREN2V01pQ3c0NF9Nb3dZWkNvcHcwT0RR?oc=5",
       "date": "2026-12-24T07:53:32+00:00",
       "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Toute l’actualité en continu - Le Monde.fr",
+      "summary": "Toute l’actualité en continu Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VV01VbmZFWmtLMGVQQUtTOVF5SmFzWUMwRU5vZERweC1nUXdzWW96dHFfWU56Y0FuRWFGUVIxSHRjSkJwd2FaOVZxdWp4eVJib19RTXJSS2lzTnhlc1ZCOXBR?oc=5",
+      "date": "2026-12-24T07:50:33+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Un chauffeur de bus sème la terreur avant d’être abattu, à l’issue d’une folle course-poursuite avec la police à Singapour - Le Parisien",
+      "summary": "Un chauffeur de bus sème la terreur avant d’être abattu, à l’issue d’une folle course-poursuite avec la police à Singapour Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQU2ttM3pTbUc1TzUtNjdiLWpyajhacU5lc0VrWWtjWFZjZ05haVVwRF8wcENhMUM2aHI2bm9WLXFaUnJqdEZiT0d0S0VkeC1QbGpfeGRaNHhaR2JVWDQ2YWlSXy1CX1ZETjM3Tm9LZkhzMGJzWDIxZXN6Sjh4SEVyWVQ0WFRVYlg0eDNWd05uaEFCdUEtZWlIcFotVEZNV24tZ1NmYzN1ZnhuUmJLdkRtYTY0cXJaUHRpNUJUcVRzWFk5Vjl6VWEyVHRKN3I5MzR6Qm1DNkNYX3NuUjVGbmJqWEcza2hxS0JXZ1A5VlV1RW1RWGhhYWtILTktNkh3VkttLUl0V1g2c1FXaWkwcUhjWXVUZC1WQ2RIdVlxSEVRWV9hY25HUGc?oc=5",
+      "date": "2026-12-24T07:24:09+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "La trêve de Noël en Ukraine offre une \"occasion unique\" pour une paix durable, selon l'UE et cinq pays - France 24",
+      "summary": "La trêve de Noël en Ukraine offre une \"occasion unique\" pour une paix durable, selon l'UE et cinq pays France 24",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdFd4aUNVQmNIN054VmI3QkFXMXVDNUlTalBWMmlUaUtORlgwMmZUTW5IUWQyYTNsbEh2SnU0QTlBWGdBMWdVdXpud3JqaGhXejl4N3N3VVo1bXZ5bXJHR2pHZlptQVN5WFhFYmMzV1l3VHBJYkJ4UDJ6TG5RdTAwV1hiYURuc3pJU25uRkUwNkpRMnRTZmVZalN3Q3N3VXQ5SEZvc3RBUm1oeWxkbFJLdjdVeVZWOXl1TjcxSzdqeHRRYjQxcy1BQ3NCRXVaOFUweGVTYURkTE8wS056c2ljS0tYdGJQYXhVZ2pOUl9YNE14dw?oc=5",
+      "date": "2026-12-24T06:46:15+00:00",
+      "source": "france24.com (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
@@ -843,7 +933,7 @@
       "summary": "Deux personnes décédées dans l'incendie \"d'une chambre de bonne\" à Paris France 3 Régions",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcXFLTDdJalJOUVFyOXNOMlAyQVdVTXFaUVRlVXZtdllYNDJ0Ym1nYnJobTdEOGVXWnNCWFhPZGJoZHR4c2sxbW51amRrWllfYS0yOEpKUWdMUHJVLUx2eFpLT29KVDlUTUw1LVdKY3JPeFlnUTNEMkM1VC14bkVIQTlMUkZIUGZJaHIwTktkNGQ2ZVo4dW5JR0tQVFZQa0h1emR0NzMxUW5tUUhHV1ozSWg0ajU4SUJmT09EZHROVjFBNFpmYUE1cERPMTZlZHRLYk1FMGc1R1FCR1pZVEcycA?oc=5",
       "date": "2026-12-23T14:45:18+00:00",
-      "source": "franceinfo.fr (Google Actualités)",
+      "source": "france3-regions.franceinfo.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -1307,8 +1397,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Le Monde - World news, culture and opinion from the unique perspective of the leading French newspaper - Le Monde.fr",
-      "summary": "Le Monde - World news, culture and opinion from the unique perspective of the leading French newspaper Le Monde.fr",
+      "title": "World news, culture and opinion from the unique perspective of the leading French newspaper - Le Monde.fr",
+      "summary": "World news, culture and opinion from the unique perspective of the leading French newspaper Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tYV9ld3VfLXZiWktNZHIxOHU3WllRMjcyRTZlYURfazlJR2RuOXlnRGRnTFZKSkVqdUJHa29NN2NodlVmSTlxRHNHbEhzUFJqTnhleXUxN1BEUFVmeVVoUTRZRHY1UQ?oc=5",
       "date": "2026-12-23T00:09:29+00:00",
       "source": "lemonde.fr (Google Actualités)",
@@ -2120,7 +2210,7 @@
       "title": "See all of Garry Kasparov’s articles in Le Monde - Le Monde.fr",
       "summary": "See all of Garry Kasparov’s articles in Le Monde Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95eHJPbHlIbXVtLU1uTVRPZkx0X00zaWxNRTFKbTRoWmstbW9VajFwbWdmVVNRSXV6dnFIbVRYWkl6dV9wQ1d6SHVtUkttLWVpOGhiT1E2OG5reDdrRFdGUFA5SQ?oc=5",
-      "date": "2026-12-22T05:36:02+00:00",
+      "date": "2026-12-22T05:31:00+00:00",
       "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
@@ -3125,6 +3215,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Paris (75) : Meilleures sorties et activités à faire du 21 décembre au 27 décembre 2026 - 20 Minutes",
+      "summary": "Paris (75) : Meilleures sorties et activités à faire du 21 décembre au 27 décembre 2026 20 Minutes",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUTIzVG5nSXRZWVFmNW5JRU9SMktCOHMyMlZyZHNveTRvV3loRG5TOG9rcDd5QWtNekdQSmo3SlY1anZFa0pVSFJfMFBtX1V4NmVkUUR2cHc2dnVuOUpzZXJaMkxsb2xydVdJSDhfaVJTXzZ0R29fUXNUYW16elVhZG5kMHF4eFdYa0lIOHg5ZWdOT2tGeVRqeU1naFEyRWRCeWQ1NHVhY0pNYlJxVjZvN0l6TV9LZzhhelZ0R20wM3FhR1hNUEpnODhBZV95Zw?oc=5",
+      "date": "2026-12-21T07:25:06+00:00",
+      "source": "20minutes.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "En Ukraine, le \"choix\" de Milena, mariée à 20 ans à un mutilé de guerre - France 24",
       "summary": "En Ukraine, le \"choix\" de Milena, mariée à 20 ans à un mutilé de guerre France 24",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOM3JTWTBZaGxfa0J5MVFYSnNoSkNpYzViamxWN3cyNXZCOFNfdTlZcm1lT2k3NlRBaTFzMUVjQ2NuanpqNTVtVDdTeUh5Y3p0STNqYmdGeXVfcWlucEJFUndjYlFfZXZXeXhzN3N5aUNsa2VSTVk4RzJldEIzRU9FMTdaYzRxdXFjQVo2VDZ4Z1N1NW5CNEEwNFZJemNtbU1mdDlqanN6aFZvSnlBaDl2eVJFTGp4NlJubnRveVhSOUZGTFIzYnN6eElkV3l2cTVzaExZNWJIQQ?oc=5",
@@ -4038,7 +4137,7 @@
       "summary": "Manifestation du 19 décembre à Paris : 5 500 personnes ont manifesté à Paris mais \"aucun incident majeur\", 44 interpellations et 7 000 contrôles France 3 Régions",
       "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPeDVyUWFEUG9GWFFfVGN2alZPb0lvY2dhT09oT1BUcHgxV3dSV1Z6NTY0MFNydms4XzQ5WGFTWC1EdTBMRjVHcFQ1WTNZTENPR041UklwaU5KLURtdlJpbHFBeldWT04yRHU5SEtaZmZROHJ3YzNFU0VwLW5VOVNjUTFDeWtUNVk4RE0yVk9XWWtzYTktaDJwTnVjcmVBaVFoTHNHR2lza1ZhcHNlMmZwM1pPWHF4bHV0LUVIZEZjZlVtM296LU9rNHczMjB5ZU10YjhQUzlKTzBBUFdTd05hYjhIMTBCeU5RTE9lckNrazF5VE81dWM5NENPN0dLam51OWtKRUdIT2kxb19UWXZyTTBkVDVQeWZRcHR5TFF3?oc=5",
       "date": "2026-12-19T09:52:27+00:00",
-      "source": "franceinfo.fr (Google Actualités)",
+      "source": "france3-regions.franceinfo.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -4148,6 +4247,15 @@
       "date": "2026-12-19T06:49:06+00:00",
       "source": "The Hacker News",
       "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "\"Une alerte au niveau du cargo\": un vol Air France Paris-Miami dérouté en Islande après le déclenchement de l'alarme incendie par le pilote - BFM",
+      "summary": "\"Une alerte au niveau du cargo\": un vol Air France Paris-Miami dérouté en Islande après le déclenchement de l'alarme incendie par le pilote BFM",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQbTV3WU9xbm01S05kTG03WnZYMXFGd3c3c2VwM0k2SzVHMEFZQ3ZBeFZqUFdCV0FTRjhZNlN5NzhxalJfX1l1T0NGTnNLY20xcXhMRlJCNU82X0p1ZmxfN0xGVzBydE1kZFpmc1lrMWFFWkw2Q01EYXBwVlpTeFV2SnQ4T1Zfc2p2YzZPeDE5aW5zbGs4SFFicVJLVHJZclhrRm0teHhjTzVuZm5iUV81a1p1ZzJJY29ZbWdSVXhCLXNhSjBpUVdhOTVBRGU0cEI3QmUxYU5nTHE4SHBNRGVycmZLbkI1YlBoTEVDckxJbnhDNGs1ckRnaGJmR0pOWFlSS3pwT09IZVNyT1NYTGZNQ2lQeUJuU0RxY01OejFkUUxjckdYaWNn?oc=5",
+      "date": "2026-12-19T06:07:15+00:00",
+      "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -5353,6 +5461,15 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MbVA3RWpoMS04ZkhGVnVHd1otWmIyMVM5UGRQcDh2Zi1ScUloYmN2azNycV9vcTdVOTNpaTBhUG1rekN5YlZzRGxua3hOcmhLcGJZU01NZ2tSYThHZ0wwNER2VmRiRUtE?oc=5",
       "date": "2026-12-18T08:00:00+00:00",
       "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Encoder des données d'image en Base64 - Google Cloud Documentation",
+      "summary": "Encoder des données d'image en Base64 Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWVlDSlhieGNqcng3ZDJxLTNTOUUtWThTTGFFNzVVSngtbmdwSG5xR19JbWNCWXRIWUYwNkg2c2Jjb2Y5WmZmM3lidDVaUDVvYXNWNy1JTlhTbjdWemlHTXNieTEzcW1sRlpDQW91aWQxNDhVVGE0elg5VTBnNnVqUUxWUE5Eb1pPdUpN?oc=5",
+      "date": "2026-12-18T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
     },
@@ -12071,6 +12188,6 @@
       "priority": "À examiner"
     }
   ],
-  "sources_ok": 39,
+  "sources_ok": 42,
   "sources_total": 43
 }
