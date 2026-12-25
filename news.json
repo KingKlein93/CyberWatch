@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T02:34:32.629148+00:00",
+  "updated": "2026-12-25T02:56:23.204681+00:00",
   "articles": [
     {
       "title": "Reportage international - Guerre en Ukraine: la nouvelle campagne façon GTA VI de la brigade Azov pour recruter - RFI",
@@ -3308,6 +3308,15 @@
       "title": "Compréhension des vidéos | Gemini platform - Google Cloud Documentation",
       "summary": "Compréhension des vidéos | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQVJYVjlLMWtwbEZ4UENfT3JIWDhPcHNaMXRLNC1BUHdYTWV2T3piT0t4blBSWnotU3g1TzZyeFk1UndoaVlXOG1JeHd4UVh6b3MtV2hhdFNFYzFQeDFlb1NzQThjYVVqMU90azZnblc5S0RmdF81VG5VSkVMbEpvTWN2ek5xN0cyZ0hqZ0ZpUXBLaU1mWnc?oc=5",
+      "date": "2026-12-21T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Connecter OpenAI Codex à Google Cloud | Gemini platform - Google Cloud Documentation",
+      "summary": "Connecter OpenAI Codex à Google Cloud | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONEdsZS1lMjBBODJMcU9IVmlSMjc2WDNRaXppWU9TcnJGYlppbFVibzdiR3VBd2pURmdlX1BGYUdScjhLQktNLXpBSzhNd05RZUxYa2RGaUFqSEZicGg5RXBnb2Zyd0gyanpPSjBnR0d3VlRIdmdEVXd0b2U5R0c3TGN0cDEtVVhtSmtiNzQ5TQ?oc=5",
       "date": "2026-12-21T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
@@ -10595,15 +10604,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Connecter OpenAI Codex à Google Cloud | Gemini platform - Google Cloud Documentation",
-      "summary": "Connecter OpenAI Codex à Google Cloud | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONEdsZS1lMjBBODJMcU9IVmlSMjc2WDNRaXppWU9TcnJGYlppbFVibzdiR3VBd2pURmdlX1BGYUdScjhLQktNLXpBSzhNd05RZUxYa2RGaUFqSEZicGg5RXBnb2Zyd0gyanpPSjBnR0d3VlRIdmdEVXd0b2U5R0c3TGN0cDEtVVhtSmtiNzQ5TQ?oc=5",
-      "date": "2026-12-11T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Quotas pour les modèles Anthropic Claude - Google Cloud Documentation",
       "summary": "Quotas pour les modèles Anthropic Claude Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbGx1M095OTNpT3FGVkVIT3phSnhqZ2h1RHFselNCSUtTb3N3WlozVGtNRkYzVThvRWJMSjJnRlJHU0RYMEJTR3ZwSTVVOERoQ2UwUmVwWG9zc29fYWg0Wm54TFYxOXkyZXV3LTlRRF9nU0VibmJFcWNnamd5RVhzZFFkeEgwOFN5SnVPdm9LQy0?oc=5",
@@ -12296,6 +12296,6 @@
       "priority": "À examiner"
     }
   ],
-  "sources_ok": 42,
+  "sources_ok": 37,
   "sources_total": 43
 }
