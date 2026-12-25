@@ -1,12 +1,156 @@
 {
-  "updated": "2026-12-25T10:29:00.254655+00:00",
+  "updated": "2026-12-25T17:32:09.230547+00:00",
   "articles": [
+    {
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "date": "2026-12-25T15:53:47+00:00",
+      "source": "The Hacker News",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "date": "2026-12-25T15:21:32+00:00",
+      "source": "BleepingComputer",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "« La position du CIO vis-à-vis de la Russie souffre d’un manque de crédibilité et de constance » - Le Monde.fr",
+      "summary": "« La position du CIO vis-à-vis de la Russie souffre d’un manque de crédibilité et de constance » Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMmprZFNoYW45OTN6blg5TmUwT1pSM0tjSkVwZXI3TjI4cDZtZ1FxQzlQRW12b1RyWXc0OW9HQ2V4NlRHOVZXa18ybFpickt4eGlkZTB5cUZlTk9YMFRZWVlEc0ZWNWl0eUZaRUVPZVhweHBpMmJ4Z1VhelVMUVliN05BTE9UN2MwalRtdENmVGdWaWpLMmo3LThYNUw2bUN1LXBlY18xcHdkSzVDbU5MN3ZNTzYxM1BYQ1o1bTAzamM3c196eGV3Ums5NGlreGl2TVlfRnR1YURPR2lFcEhyT3k4eGt4TTBQdFo5RzZ2OA?oc=5",
+      "date": "2026-12-25T15:00:05+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris - franceinfo",
+      "summary": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdEhJaXZCVnFaWkpwODVoOWVJeTlnVUVfQ0locjlWQ19Gd3JhUE5xdWxxY0pBR0xkWGNGWGNDcmwtTzRVblVvU3dianpGQkIwTW1CYWtlc2diOE5fbjEyNmIzN1dWMGNtRGR4YzlTQnRSWmZjVDJLRHVwOVNXeVhZaFBxc0tLLUdYb3l3czdnVzJZbmVQV3JWc3VSLV9kd1JVZmNmUHA3NF9sdURTV3psUXNGUXZyTXliSjFJNm5iUXVFM05BVkNJU3ZqNi1CcVJzZXljU19vakFyQi1oTnc?oc=5",
+      "date": "2026-12-25T14:34:38+00:00",
+      "source": "franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "En Ukraine, les 48 heures de trêve pour Noël touchent à leur fin - France 24",
+      "summary": "En Ukraine, les 48 heures de trêve pour Noël touchent à leur fin France 24",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeGhISEdsdnFZSWt1ZDJTOV84VGFqSlFMSHdfQktVNUVYcko5MGZrZTNFLWd1c3VvMFUzZnlWV3k2dGtyOTBhZzhaLVpsWlpBTWhRY0dCUGcyZ1pHNFo0d0lOcjlCNFNyZHl1QXJQVDhGZE1ONVhGZzVJaU9UMzB0NXNzQzFFckdqa0FubDVERng2NTZ4LVVyRWxmcWcxb3BNcVB6SGV3T3BsMjExTXV2MzFvX29oY2dXaG9VMkJ5UTlwQjgy?oc=5",
+      "date": "2026-12-25T14:21:59+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Val-de-Marne : une fusillade fait un mort et un blessé grave à Villejuif, le jour de Noël - BFM",
+      "summary": "Val-de-Marne : une fusillade fait un mort et un blessé grave à Villejuif, le jour de Noël BFM",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOanhqdmtvRjd3R0pLcE9ZVnJGaXpNampZUEZFaGNqSjhNUzNOZ1VlZ2duRWxGSG1iVmgyTGFIdjVCYjJMX0tpeGVwMWdZV182aDhwOGhVOUg0bXVzeDRkS3d3M0NrTzg3SjBmWjY0WHNkWmxIR2Z2V0lZNFhwY3I5Q2NScXpnbTkyejdUYlYyVGxSMllPOFc0ai10MXhGNlpiQ014M19rQVZsSnI2aVM3ZFlrWXNXM01oSTFIZE1tS1o4QTNEUkNBQ3VoQTctYXlhOEE4REtQdlp4LTRrZ1FfNFR2ZGw?oc=5",
+      "date": "2026-12-25T14:13:28+00:00",
+      "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Val-de-Marne : un mort et un blessé à Villejuif après une fusillade en pleine rue - Le Parisien",
+      "summary": "Val-de-Marne : un mort et un blessé à Villejuif après une fusillade en pleine rue Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTGJUOF9ja0VDNExjbHgxSXI2QWlRMUtSamRzNWhpb3RsUksyMWg3VEtLTy10YVRtVUpSQVpweXpVNXItYWlZWUx2TVBnVWlXdFk5QnpMS2VnUGNrMFB4ZzZDdWJJRjRrLUdKZFVpRTRwNlRGYk83YTl5QXdJT0VZa3NsakdBdGxmaUFkT09Fa0xVTHl6Si1CR1lfbk1uSjlVb0VVUm1adlAtVnNDZjVvemhlMUZEaTh1TlFKVzUzeld4djRKUEs5RTJ2MlgxdExIUmhPMGpVMjJKYzBpbjMtOW5GejNsVDRnZlRGdEJEYmN1Nnc1b1E?oc=5",
+      "date": "2026-12-25T13:32:44+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Le Pape Léon XIV appelle à la \"fin des ténèbres\" à Gaza, au Soudan et en Ukraine - France 24",
+      "summary": "Le Pape Léon XIV appelle à la \"fin des ténèbres\" à Gaza, au Soudan et en Ukraine France 24",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYUtCb0JNVmpMNWV4Q2hWT01taVdoYXVsQlRuRDkzUWdmYmZ5TjBqZnNrNnFncms2S1JOOV9BUlBYNDR3TXhDSGNENloxNjgxRTlJSHI3bUVXQnprVHNJUXVSYVdEZ3A5Z1N0TWpKRHd4ODBFd0Y4eWNjUEJlS3FaenQ4c2hCWUV4b0gtM3Z1N2VhWTE0a0dIRnRWUEF5ZURITTV2UmRoS2V5VDNaOGtXOG1YWEVkRFNpNUVYSmROYnNSY2w0MVFMYUptVUtfSkxKMTBnTGpqei1zazMwbWNRRHdrb1k?oc=5",
+      "date": "2026-12-25T13:15:02+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "OTAN : sur la base de Norfolk, aux Etats-Unis, les alliés ont les yeux rivés sur les pays nordiques et l’Arctique - Le Monde.fr",
+      "summary": "OTAN : sur la base de Norfolk, aux Etats-Unis, les alliés ont les yeux rivés sur les pays nordiques et l’Arctique Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNcHhxbV9wOXhkbm9DeTBDcXAwcHdQeS1hM1BTckREdjNTZkZBQUttell0VndvZ0g1d1Q3ZmpuZzEzYXpPQUgzanJQdV9FM0xuU0VORUJyMnhqRWVrTkpYMDNJZDR0UUF5NlNMeG5vaUtGSjR4S3M0YjRIVmk1TFlRcUZlcDExOTNYMV9Jci1YelMzbTJXOWFfWkx0TWR1NFplZUNVc2I1Ri1NaElia2hBWk1xV3dLT0hQaEtSLWUxeko1bTczSXo4Z25NYjN5WHFuUzZGNGZfNzVoWm80dWJ6S3FUU1g2OGhWelg1TDFQQVVJSmc0QXBQSWREX3NrVmREWmNpYnp1NlVNalZxS1ZVX3VrOEhoZTcwVFIw?oc=5",
+      "date": "2026-12-25T13:00:03+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Val-de-Marne: une fusillade en pleine rue fait un mort à Villejuif - BFM",
+      "summary": "Val-de-Marne: une fusillade en pleine rue fait un mort à Villejuif BFM",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ25uMFZ2Vi1ZZzZUdk5zT1VxVzlWdE9aWVB0RVhQa3V2cVFMcjZQd2hvZkIxS0lFS0QwX2ViWkYybkN2aURNamNXQk5tXy1hbE11MmNLOWxRZ2dIOTBNUzJsMU45LS1scXpSanNLZGliblBVYW94a2RoU19UMVFaMVRadVhDRDNWTzNuVGlxSENxR0o4TnV0NlJyM3lscXhWOFIycDRpSDROTjN0VjM4a2s0LUgyOXJjRVBRWk5xcTc?oc=5",
+      "date": "2026-12-25T12:37:11+00:00",
+      "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+      "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+      "date": "2026-12-25T12:33:46+00:00",
+      "source": "SecurityWeek",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Finlande : l’engin volant abattu mercredi était « probablement » un missile russe transportant des explosifs - Le Monde.fr",
+      "summary": "Finlande : l’engin volant abattu mercredi était « probablement » un missile russe transportant des explosifs Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQaHJrVVNRZWRTQ1hqVDFyZU9oX3FjdlJoSy1Fd2s2SkN0RGE0aThZdWkwVnV1Mml2bllybE5YNkdYTWxkLVpqOHpHVjhMXzRnbmFFY2VoeXFOU1AwbE5PTVdpMHhPbEFHck9lOU1rb1RPemlxTW9ZU1U2RXBqRFlmR1oydTFwTE81X25Gb0VTWEFTZXI4RmF1aS1HcTVqV09RMEdqdDhtcEkwUU84aUVQakxCZ2dKYTNqZTg1dUF2RDljRnpvMVV4MllqTmNCb0Z1TkttenFKLTlOOTJXTDQyVk9CbE5nSTFNQkJwTGNqbTlJX2FjMmpHa2Z6cVozc21INjBDOTBFcw?oc=5",
+      "date": "2026-12-25T12:04:39+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "L'Ukraine soutient les rebelles du nord du Mali pour combattre les forces russes, selon le «Washington Post - RFI",
+      "summary": "L'Ukraine soutient les rebelles du nord du Mali pour combattre les forces russes, selon le «Washington Post RFI",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX1dVWTFBNS1CLVhDMVA0Nl9CTmFjcENIZ2p2bjRkYW4tckRGYm9FMG1xLWVEMkVtekk0cElTaGVfTVBFTXN5UjgwbXMtNHp1S0MtN19HT2hsOGFRaUdIWkNtejkzb3BEYXFVSy1sU1NIUjdYZlJjR09tbXNEb3BRSlp3LXNFZVhGSHItR1JSRGNQNXBBcG0tVDg0OUtTOW1SRFJXNDRuUmxRNUI0ZlMydnJhbkpPTnZMck0waEwtSDBKVU1CUy1odm94UUlndW5JM3RkQ1E3MzhPN2s?oc=5",
+      "date": "2026-12-25T10:40:26+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Guerre en Ukraine : SpaceX reconnaît avoir bridé Starlink, privant Kiev d’une partie de ses capacités offensives et défensives - Le Monde.fr",
+      "summary": "Guerre en Ukraine : SpaceX reconnaît avoir bridé Starlink, privant Kiev d’une partie de ses capacités offensives et défensives Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNY192Z1N0QVZWcjJGdGJqMGplOVdnRVg3QUxiSElFbldvdkIyV292b3VjdzlqZS03bXR2U3JkR00xWkxCLUVlaERNM1FaX0wzQjZwdXdCbE1vU1o4dWtvWWtuR1Z3VEY3a2lkM0lyYWRUVHBzSF8yQ21rc3I0cXRRMUhHbTZWZS1MeHVaVkVJOS1XVWlTaHNRYmZpcXVPNlJKM2E0Y2FObGdSdFY2YzItXzBpZ2NuTEd0VmlhdndlUTVfdUI1UUZHSzh6UHhkTzhZSHh6X3ZoNGpEaldyTWViTGZxR2tzU0dhNk1xWjJGSVRLRlluUWdYWXpEeTc0eDFGRUU4VmF3aGIwV1Q2UE5aNFRRM3czdVJvOUhaX012dGZnSGs?oc=5",
+      "date": "2026-12-25T10:35:43+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Fermeture définitive et plus rapide que prévue des BHV à Paris et des Yvelines, on vous explique pourquoi - France 3 Régions",
+      "summary": "Fermeture définitive et plus rapide que prévue des BHV à Paris et des Yvelines, on vous explique pourquoi France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNT1dRVDJ2eHBGUVdtcm14Vzltb1U4MXRrQWNfQ2kwUDBPTm05YWx1U2oxUlZENnRrVi1GWmhIZmJVejBJSUYzb1ZRUHFaaUswbVZBVlBJbUI2NmtYMkpqRWdCNW9jUzFoZVgwSi1lREczQkh0S3o2TjFwRE1CQWI2THlENzJ5Wk5DNEdZUHRqQ2NOaGs3TnBVYjBSaHBac09XZ3Y5N1RmU0N2bXdydmtteDFjOW1kSXItckNQN3NvMHJFcFFIVHlhNDRRczF4SE5MRHZneXl4YnF1MGlEYjVIT1lfZVVHYUJLWW1oN003aWU5YVkwb2NyUGMtb01VTjF2UjRoY2lhMmVPajVLVmc?oc=5",
+      "date": "2026-12-25T10:15:32+00:00",
+      "source": "france3-regions.franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
     {
       "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
       "summary": "Wireshark has a new, nifty feature: distribution statistics.",
       "url": "https://isc.sans.edu/diary/rss/33654",
       "date": "2026-12-25T10:15:10+00:00",
       "source": "SANS ISC",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "date": "2026-12-25T10:01:01+00:00",
+      "source": "The Hacker News",
       "category": "Menaces",
       "priority": "À examiner"
     },
@@ -35,6 +179,24 @@
       "date": "2026-12-25T09:39:18+00:00",
       "source": "france24.com (Google Actualités)",
       "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "date": "2026-12-25T09:15:38+00:00",
+      "source": "The Hacker News",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "« De graves manquements à la sécurité » : le tribunal administratif confirme la fermeture de l’école musulmane de Creil - Le Parisien",
+      "summary": "« De graves manquements à la sécurité » : le tribunal administratif confirme la fermeture de l’école musulmane de Creil Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSXBjekpWcEcwM3E0RTRlUklZZ3M3a0lZb0c5a2lxUV9Qc1U1dzJISHNJTmJYenY1M3lBVVROa2xiWnpyMWhMeVBWcWQ3NFlXQXpxMXdqREZVd3JleFZRVjN6WmdkV3JocGtMTzVKRUdLNWNqcVFmZHpnOXg2RHVyTUtRazZ0eExhWmpDaDRNRHV2RnQtV2RfS3BXWnM0cnRnMGRlTTd5UWV0N3pIa1lFbUVybHpxTkUzUlh5OEstSnNrWnRpLXJFdkMzc04tWmJraWRrX1dvVXI?oc=5",
+      "date": "2026-12-25T08:20:00+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -101,8 +263,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Dernières heures de trêve pour Noël entre la Russie et l'Ukraine - France 24",
-      "summary": "Dernières heures de trêve pour Noël entre la Russie et l'Ukraine France 24",
+      "title": "Ukraine et Russie dénoncent des violations à l’approche de la fin de la trêve de Noël - France 24",
+      "summary": "Ukraine et Russie dénoncent des violations à l’approche de la fin de la trêve de Noël France 24",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMEYtN3Iwak1YdGswNUxCNWJQVllBeHcxbTFNdHNkMUdwS0RScExIMFFKbldMUi15eU9UZU8xUUNZcklWZnJ3QmYxYmpVOVhtWkMxR1JmVnRINERaTTJLaE9CYkZGQl9vbzVHUkE5TS16N0JTMnp0SGwzY1NkaGtBUjlTRDJSTjk5cUE1RkJuX0ZGckVMMjEzU245MG1YT2VCWk5WbHVHT3Q3dEQybHFoSENOa3BPTmN6NzJHdEtGbkREMU9CeUlHamI5VWY?oc=5",
       "date": "2026-12-25T05:11:53+00:00",
       "source": "france24.com (Google Actualités)",
@@ -233,6 +395,15 @@
       "date": "2026-12-24T17:17:57+00:00",
       "source": "france24.com (Google Actualités)",
       "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "\"Une gifle au pied du sapin\" : à Paris, un animateur du périscolaire mis en examen pour viol remis en liberté - Actu.fr",
+      "summary": "\"Une gifle au pied du sapin\" : à Paris, un animateur du périscolaire mis en examen pour viol remis en liberté Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOWVBXYTJQZ0N0cVNZSFVaaEw1X0h0VWxuSmxPV1RCTmpZczhER1EzR09KZXJrOHZPZVExdnllMi1CYjBHbGk0OFR3NHlDM3hqaGdWOVNFVk9IVEVKN0RlTGJzQWRRR3FlbzRCRTRmT2d3eTd0MmIzZFlHLTV4azhtc3BtZGNuTzJld3dXalJWVkhVSC1qZ0x0c2Z1Y28xN3RMVjliaVFUVFdLMENYSDA2TkNkQURNbG5BVUN3MDQ1d2xqR0ZvUDkwWWxkLW44VUxNNzFIeVZDLUFYUjd6Unh4NjhuUkVKaXVmbnpOWXBNQ3g5UQ?oc=5",
+      "date": "2026-12-24T16:56:54+00:00",
+      "source": "actu.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -736,6 +907,15 @@
       "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQa0EtWHZ5SkJQTlMzc3BXUFllZ2tGTUYxQTdORzh4LVliV2lGemtBZzVSZ05kQi1wSkRDa2hnRkF4XzVsTXdETFhLQ3BybWlUZkFZc0RpZGVfcFhXUWRBa1ozdXh4VlpKaXdrOWlIdWltMVV1NlpPM0ZJOEFuWmhfYnVXbUNZOGtyNVlVUk9iS0JSRjlwYlFUNFNyeFF0MmlMbHJmRlE1WF9JNzAzOXlRMkJrRVR2NG1BeE5BVVJIS185Znk5am1oR3BaUlRMdHIzcVVzQ19qOW9OT2gtR1p0Nm1fWFc4Y0U0NDl3aGt6X2VhbnkwaFpYWjI4RFN4bVVvOEhsTnVOLU5jZVg1aGhqcnFYSjczZw?oc=5",
       "date": "2026-12-24T06:14:43+00:00",
       "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Cagoule rose et gants de chantier orange, il fuit la police en traversant des jardins à Villenoy - Le Parisien",
+      "summary": "Cagoule rose et gants de chantier orange, il fuit la police en traversant des jardins à Villenoy Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQNHZzMWJwOW01NXpIUGlKNlRNVm82bWpDY0dwcllHQjhTZ0VMWkRLYVJMMWJtbTRGZDAwT3QyWTRmekxsU3RNXzhhWUt3VUZ3dmlrald1Z0JLOU0yUUQ0YU5haHpZNVVfS1cwODduMnBiQWFEZ0dFWUROSk5YZUpEdHM4a0gzME16RWRDYVJKU2NOTk5nVGtaUWJ5cHROamluSnlrT0RVZjg4M3QyM2NZUFdjSVE5Y3o1eU0ybkx4eDlvdEEzTzVQb0U1SmV4Y25qV2JJeHBhOU14ODJ2SnMxd3pNaFdJS1ZzYVdQcXRTSjlNeW5ya25hNnpkYThoWmJfenVVSnpVRlJTcDVHanc?oc=5",
+      "date": "2026-12-24T06:01:00+00:00",
+      "source": "leparisien.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -1484,6 +1664,24 @@
       "date": "2026-12-23T08:06:55+00:00",
       "source": "The Hacker News",
       "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Intelligence artificielle (IA,AI) - Le Mag IT",
+      "summary": "Intelligence artificielle (IA,AI) Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jazNqRkFvajhxdVVpUTFFQ21uVFhNbS05ZmItM1N5MEU4dU1ka3hkWlRfdEJJUDA1SS1LQzFtVk5PaTYyN2NhT09RTTVzUkdpUmxSOEowazlEVmlLYlZoZndtSkJRdE55NElnQnJRVjI?oc=5",
+      "date": "2026-12-23T08:00:00+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Services Cloud - Le Mag IT",
+      "summary": "Services Cloud Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PN2lfSzV2WEFIcmYzRWNxcWNSQVVRN0dXb0xFVk94UkJvMUV2TElWRnNjbFA4bWEzeUhUWnVSTUZZYW54N2ZSTmZHaFIyQXpBdjNZZDc4eTd1NnlL?oc=5",
+      "date": "2026-12-23T08:00:00+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
       "priority": "À examiner"
     },
     {
@@ -2387,15 +2585,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Intelligence artificielle (IA,AI) - Le Mag IT",
-      "summary": "Intelligence artificielle (IA,AI) Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jazNqRkFvajhxdVVpUTFFQ21uVFhNbS05ZmItM1N5MEU4dU1ka3hkWlRfdEJJUDA1SS1LQzFtVk5PaTYyN2NhT09RTTVzUkdpUmxSOEowazlEVmlLYlZoZndtSkJRdE55NElnQnJRVjI?oc=5",
-      "date": "2026-12-22T08:00:00+00:00",
-      "source": "lemagit.fr (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
       "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two",
       "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
@@ -2717,6 +2906,15 @@
       "date": "2026-12-21T18:53:31+00:00",
       "source": "The Hacker News",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Paris: un pan de plafond du cinéma MK2 Quai de Seine s'effondre en pleine projection, aucun blessé - BFM",
+      "summary": "Paris: un pan de plafond du cinéma MK2 Quai de Seine s'effondre en pleine projection, aucun blessé BFM",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQjctcWNkWHFvSTUxR0xsbVllYlNMV1pUR25nNUZKaTgySFRjUXlMMEQyYVZmZWxRbXRjU3ZLX1UybkNZUzdqMjhVdGpBWFhUbzVGaGNuUmk0Y1NCUlR2MFp6cEdReWcxb0IweDBtWkw0RS1JZnFFY2dTaGtwNm42NkJubVd2UGUxQ3Z5RGlORUw1M1Y0XzZGYUdLTEJzdkZsTjlJeGYwMXJGMTFpYk0yN1dkZHZJUDlTVjRsYjgxazNKc1FqUjFJV1VyendmcWhfaHNUT2FNdmsxaUVKUmJocUdEbFh6eFJw?oc=5",
+      "date": "2026-12-21T18:38:27+00:00",
+      "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -3515,6 +3713,15 @@
       "title": "Présentation des modèles de la plate-forme Gemini - Google Cloud Documentation",
       "summary": "Présentation des modèles de la plate-forme Gemini Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zNEVUS1ZlV2RBVFpZcElmY3RfQmNLX3dKLUxxdHMzU19meHBGREFJbUhaOFVYOVZtQVF1OEtTc2VITVBfS0x2d05JMjA0bnRZRjU5ZWZVbnVwVHJyQVBhLVNlXzlHRDJZQkE?oc=5",
+      "date": "2026-12-21T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Muse Ember 1.1 | Gemini platform - Google Cloud Documentation",
+      "summary": "Muse Ember 1.1 | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0VNb1VOQkRBYXNJdmpFcDc2VXVrNjJYTG44Q3lEUVg5MHl2VW5UNThBVjl2TXA2LTVINDJ3T1lramtWOXBaazlJWGM5dTdxWm5hWWhIX1AxdGpYeDV6MXFZMDBfaUlXTTMzenNfN1ZCbWxtX21qVDY4V1RDYkQtT0Y4RUNOX1g3c2daOXJWVGFLdmliMWx5Uw?oc=5",
       "date": "2026-12-21T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
@@ -4642,6 +4849,15 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUmZqVldzS0NodW40SUFoX1BGZXlxTTVXaW9xTDB2bjJMVmRMQkwzMWl2cUdjeF85QjlfNHdHYUV1T0RzWUE4ZHluNFV5ZmRQQmZXZEtkQ0c2bHVNd21NSjNfQ1lQc1lGMzhCNml4RTI1bWpHVTJtcFJ1UWFJMjRxOWk2dlJWbWlqQld2YkdKaERCaWc0YmFqckFOZmo4bWJYbHhPa19TMzl6VXFUN3lEVEl0OA?oc=5",
       "date": "2026-12-18T21:42:28+00:00",
       "source": "reuters.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Au G20 de Miami, Vladimir Poutine défend sa guerre en Ukraine - France 24",
+      "summary": "Au G20 de Miami, Vladimir Poutine défend sa guerre en Ukraine France 24",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQzhRYWFzNnVzYXYyRTdoX29mUlZCUGJTbGVqUld4SjdWZk5uYVVFRFFmVjJ4eE1ELXJBdHBrVDhXWGpvSURkZFpwLVJUMVQwQ3g4WDdmcUJseDc4cVFQeTdDN29TbjBzNjBXX0F5ejlabTg3TkRVRHIyT1lEbW1nSUU1TXN2Y0tGbzZxci1sTllqRHBPOE9GV2pPRE4xYjNsRVpKSVF2QXI2RzVlN01BaGNURQ?oc=5",
+      "date": "2026-12-18T21:22:08+00:00",
+      "source": "france24.com (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
@@ -10883,15 +11099,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Services Cloud - Le Mag IT",
-      "summary": "Services Cloud Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PN2lfSzV2WEFIcmYzRWNxcWNSQVVRN0dXb0xFVk94UkJvMUV2TElWRnNjbFA4bWEzeUhUWnVSTUZZYW54N2ZSTmZHaFIyQXpBdjNZZDc4eTd1NnlL?oc=5",
-      "date": "2026-12-11T08:00:00+00:00",
-      "source": "lemagit.fr (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Muse Wonder 1.0 | Gemini platform - Google Cloud Documentation",
       "summary": "Muse Wonder 1.0 | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb1lFX1hJeWNBck5FRFZNYnJrczU1MU5yeVV3MEJaOFJBdFMzUG9MT09CSFdhX2NjWWxhVE0xcVc4LVJjTC1CeUhWRWlEbDBBdEtSVERUOXlZMFBESkVaZ25qNE0yRE9YNzljWnlLSHktWmFHOHg5RGdBSEhQSXlFUmdHWG45RlUzdi11VWpudnlDMTdiNThBYzRR?oc=5",
@@ -12494,6 +12701,6 @@
       "priority": "À examiner"
     }
   ],
-  "sources_ok": 42,
+  "sources_ok": 39,
   "sources_total": 43
 }
