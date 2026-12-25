@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-25T17:32:09.230547+00:00",
+  "updated": "2026-12-25T17:44:53.539467+00:00",
   "articles": [
+    {
+      "title": "« Ça a commencé par une bagarre » : à Villejuif, l’effroi après la fusillade mortelle dans une laverie - Le Parisien",
+      "summary": "« Ça a commencé par une bagarre » : à Villejuif, l’effroi après la fusillade mortelle dans une laverie Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNejU0NjYzXzdRUjNjajFRZTluOGViWnBtX21BOTlFRE5EWUkyelU4eFREeF9pOEd5Rk9ENnh0TjhOWVg2T1pfVFNBeG9sMmRCd0x2OTFwWVlwUVk4NnF6NFZZdmxVb2hxbERpcTl1Qlo4VnhOZmltLUZXQkJQMWtTOXlZUDhvbnFfZ3d1QUdKV2pfUzg5Y0h0MU5ucVpZMFN3RUVFZkdyaVQ0RkV0T3JtbWZiQU45Nk1Zb2N1dkFaRFFWQjlidGdsME81Z1ptVnFOb0FwU3E0dWhhRFUycXFySVVPTFU5THNGaDlyNGFqV2FUUHN5T2RHUkR1S3hldGluYjU2Qlg5RVdZUQ?oc=5",
+      "date": "2026-12-25T16:28:04+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
     {
       "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
       "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
@@ -839,8 +848,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "« Emily in Paris » : Le final nous prouve (encore une fois) que Sylvie est la véritable star de la série - 20 Minutes",
-      "summary": "« Emily in Paris » : Le final nous prouve (encore une fois) que Sylvie est la véritable star de la série 20 Minutes",
+      "title": "Sylvie Grateau est définitivement la vraie héroïne d' « Emily in Paris » - 20 Minutes",
+      "summary": "Sylvie Grateau est définitivement la vraie héroïne d' « Emily in Paris » 20 Minutes",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcGVBQ1djajNiNnBCRXotTVMzaXl2ZU1RQmhqT1hFRjF4Q1pwNWpwRHRYbU9VdnhUUERuMHBqZ2p6cWlvZnJTNmoxS3doOHhFNmxTT0VsZlFaelpBem9JZkpQaUF1a2l0LVJFd1RvRlhKS1lobllWMFpZbW5EZHdzelkycGxKVUduS2NDUGt2eDhPWVNRdUYtR19qMkRNb0xQaDlGTV9tcnEzcnI1SGk3TkpXUlBRLXN4cGI1UjRaZGx1Mlk4?oc=5",
       "date": "2026-12-24T08:02:00+00:00",
       "source": "20minutes.fr (Google Actualités)",
@@ -1681,6 +1690,15 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PN2lfSzV2WEFIcmYzRWNxcWNSQVVRN0dXb0xFVk94UkJvMUV2TElWRnNjbFA4bWEzeUhUWnVSTUZZYW54N2ZSTmZHaFIyQXpBdjNZZDc4eTd1NnlL?oc=5",
       "date": "2026-12-23T08:00:00+00:00",
       "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Modèles dans Gemini | Gemini Team - Standard and Premium plans - Google Cloud Documentation",
+      "summary": "Modèles dans Gemini | Gemini Team - Standard and Premium plans Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBnNDB4Y3NwN3FGaVFSejZkYjdlVU52ejc4Rms5a0NmX3FvOTNhenhXbHREcHpYN1dzeVdhQmJfblJmWUFGZEJLb1BsMzRJYUxxeUtpOTVzTkNoREZ3aFVJUExNTzFISlBlbWJuZ05ZMDF6YmFmYzUzWXJlVlk?oc=5",
+      "date": "2026-12-23T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
     },
@@ -10649,15 +10667,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Modèles dans Gemini | Gemini Team - Standard and Premium plans - Google Cloud Documentation",
-      "summary": "Modèles dans Gemini | Gemini Team - Standard and Premium plans Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBnNDB4Y3NwN3FGaVFSejZkYjdlVU52ejc4Rms5a0NmX3FvOTNhenhXbHREcHpYN1dzeVdhQmJfblJmWUFGZEJLb1BsMzRJYUxxeUtpOTVzTkNoREZ3aFVJUExNTzFISlBlbWJuZ05ZMDF6YmFmYzUzWXJlVlk?oc=5",
-      "date": "2026-12-12T06:15:12+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Guerre en Ukraine : des trêves pour les fêtes et un échange de prisonniers en discussion - France 24",
       "summary": "Guerre en Ukraine : des trêves pour les fêtes et un échange de prisonniers en discussion France 24",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSGRmX0p4Ui1wOWc1VHBTRFNCR0NBVENwdWtOVlRzZ294MlhzclQwUTE1X2JGTTJxbERQdFZGQnFnQ3dnQ2ZGdmkzelVpOTRUUHpwcDRjOWZDVkt3RzV3b1hyREZRUnEtd3lJc2p4cVg4NU5DMHBlUU5hbDY3VWpGZDJRak1IQWtqZm9KdFJmMVcwd09aY0pfWW80S1NUS1JsN01JMlpZOU53UV85U3lXdHdCcmpXeHNNNFU3bFhKczF4eVRZQWNGQktyZ0hwMnZpSFRHV1Z1a1cyS25FMXJ3WE8tYw?oc=5",
@@ -12701,6 +12710,6 @@
       "priority": "À examiner"
     }
   ],
-  "sources_ok": 39,
+  "sources_ok": 42,
   "sources_total": 43
 }
