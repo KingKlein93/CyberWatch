@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T16:23:35.956814+00:00",
+  "updated": "2026-12-26T16:48:35.591655+00:00",
   "articles": [
     {
       "title": "En Ukraine, à bord du train de nuit Lviv-Krementchouk le soir de Noël : « Je ne souhaite qu’une chose, un ciel sans missiles russes, c’est tout » - Le Monde.fr",
@@ -440,6 +440,15 @@
       "date": "2026-12-25T12:04:39+00:00",
       "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "PODCAST : Emily In Paris: comment la série est-elle passée de pire cliché à meilleure pub de la capitale? - BFM",
+      "summary": "PODCAST : Emily In Paris: comment la série est-elle passée de pire cliché à meilleure pub de la capitale? BFM",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPY2hwZkxKckFZRm9RR0xzMlJvamFEdHh1U3hfNWxfWXFKYWtPSWhrN2o3NkcyVG9zZ1gtVUpJTHVNQkpNaEs4WDI3Yk5ldlVLbnI4Q3ZrNjR2bEszUmRwcXROT0RpdVdUQWxhZTk2dGZ1aUZVVWNSa29Xdjk5SWRLaG1YVzFoallnaGtYcTMyb2hDUEdmeG84SXJ5cTR4M0FCY0o5TWtXRUtpdm9FNGJGT2dnLWF2ZXdJSnRhUkJXYkVRN09NYkJXckxPMGc2TGFyczUxS1RZVzhtTnBoZjdYUlc3b3BUVURVQWJnN2Q0dWpZTU9o?oc=5",
+      "date": "2026-12-25T11:38:40+00:00",
+      "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -1797,7 +1806,7 @@
       "summary": "Deux personnes décédées dans l'incendie \"d'une chambre de bonne\" à Paris France 3 Régions",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcXFLTDdJalJOUVFyOXNOMlAyQVdVTXFaUVRlVXZtdllYNDJ0Ym1nYnJobTdEOGVXWnNCWFhPZGJoZHR4c2sxbW51amRrWllfYS0yOEpKUWdMUHJVLUx2eFpLT29KVDlUTUw1LVdKY3JPeFlnUTNEMkM1VC14bkVIQTlMUkZIUGZJaHIwTktkNGQ2ZVo4dW5JR0tQVFZQa0h1emR0NzMxUW5tUUhHV1ozSWg0ajU4SUJmT09EZHROVjFBNFpmYUE1cERPMTZlZHRLYk1FMGc1R1FCR1pZVEcycA?oc=5",
       "date": "2026-12-23T14:45:18+00:00",
-      "source": "franceinfo.fr (Google Actualités)",
+      "source": "france3-regions.franceinfo.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -3422,6 +3431,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Opéra de Paris: une partie du personnel encore en grève, des représentations perturbées - BFM",
+      "summary": "Opéra de Paris: une partie du personnel encore en grève, des représentations perturbées BFM",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQc2dJcjNpSl9YVnBTU2U4MzBvY3BxTUVvNGpPZm0ydjQ2c2RxNjhWZWZwVXhndmM1cmlBMVhCSGJNWW43Rm9aczhUU3lqdXdZdE1GQ05CQXd1NGRFTmZRRG1xWUtjUmdia1h1VHg5dzMyblROUWxmd3U4b25DR3RTRVcyUEo5Nkx6c2wyWjc5WEYtdFZzQUxaQklBZjBNYkFaZzNTSTNpS1Z3blpwSTBUVmh0MFFYU1V0QTY0LTZDeFZtQ3lVOTh6QmxfcDZiSXBKSTBfMnRlTHd2MnNEQUZQekFLcDJiMV9wdEV6ZjNQTWU?oc=5",
+      "date": "2026-12-21T18:24:10+00:00",
+      "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "Proton Translate : le traducteur gratuit et sans logs de Proton face à Google Traduction et DeepL",
       "summary": "Proton lance Proton Translate, un traducteur gratuit basé sur son IA Lumo, utilisable sans compte et sans logs. Découvrez cette alternative à DeepL et Google. Le post Proton Translate : le traducteur gratuit et sans logs de Proton face à Google Traduction et DeepL a été publié sur IT-Connect .",
       "url": "https://www.it-connect.fr/proton-translate-traducteur-ia-gratuit/",
@@ -4939,6 +4957,15 @@
       "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNRjRqZUtVbmUwRjBrTksySWdRRnlmQ0gwNXFkNlRGYkI5MkJmN0VpMzY5NDlGdGFVeURQT1RLaEt6TjZUYkVmekI0SGpaOEtObGhjbXNZdlh3NnpTR2E5M3FudGJJVm9zcmVwdFA5OG1rN01lUkFuYVJBM1BsODVqTkRGVzZXVWtLR0k1VzZxejBNWjNITmFDSFZXWnFLVDNCNE1xOGpxQWFuem1iNGd3YkFxM3FSZ2pKdngxd3hpWDJIdTBSRW1ldlRvRFJiVVd0UUk1UE9nUjBzMDg0by1RbU9Ud1BiQ1FmcU5FblAwYW1QVzRMdDFaQnNsS0NWWHZmVWo3QnQ4YWpXUjB3RjhaczJJMmJMaF9Hc0Fxc0J6LXdDVWZtWHBKVU9HMHlIRjhCRldZaUZ2emp0ZUJCcGNKSkRmWVNPWW1OcjBoNWxZelFSY0FvQW9V?oc=5",
       "date": "2026-12-19T18:31:01+00:00",
       "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Fondation Brigitte Bardot : l’ex-compagnon de la star saisit la justice pour récupérer ses affaires à la Madrague - Le Parisien",
+      "summary": "Fondation Brigitte Bardot : l’ex-compagnon de la star saisit la justice pour récupérer ses affaires à la Madrague Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPdUFoWkh0b0lDOTdXWWhvMnFHOGJvcG90bDN6UDVfNnZPLWlCMVM0VDBRUEJBampaSU9JWkFmWld1VXpWeGtRSElSOURlNFBNVjIwM1NHVFlfUWNPWS03bGotTGtWbzhXTjUwVHBpWWZ5REU5bDBUalQ5MXhhZEhQOUV3MVhmQ3hqeGF2cDg0Qmp5OWI4MDhwS2tRMlNiTHRldDVHU2IxeWJLbkZIOVRiRnU3MkE1cWpxbmlBVE14YVh1cVc0ak1XWGxhU1BqZXhacFBYSlFjWnQ1T2tlNFhEZ1lNR0ZVcjE2OXU3bC1pUlhGUkZHZHZRa25CcHV3cWtXME5FZ0xBbE9HMjBqeVQ5RzI3d1V5WGhwa3JMN3NDdw?oc=5",
+      "date": "2026-12-19T18:19:54+00:00",
+      "source": "leparisien.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
