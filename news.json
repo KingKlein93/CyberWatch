@@ -1,12 +1,111 @@
 {
-  "updated": "2026-12-26T09:55:56.425191+00:00",
+  "updated": "2026-12-26T16:23:35.956814+00:00",
   "articles": [
+    {
+      "title": "En Ukraine, à bord du train de nuit Lviv-Krementchouk le soir de Noël : « Je ne souhaite qu’une chose, un ciel sans missiles russes, c’est tout » - Le Monde.fr",
+      "summary": "En Ukraine, à bord du train de nuit Lviv-Krementchouk le soir de Noël : « Je ne souhaite qu’une chose, un ciel sans missiles russes, c’est tout » Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxORzhPLWJlTXVEUWlQdGExYUFUNHNuNmNjSjBRc0J0Rm9GNW1PdDVHWERlOFc0UFp1dWlsSUtCTUNWUXhFT1FMN3N4QldkZEU3ajVoY1FvZFB3S3ZBOHVZcGJvNG9YS0lpekpseEdQZTBGekh0V0MzaFhzOTEwTFc0SG9TaXREdHlXVDdXZkktQl84d2VlSUljNUp6NE8xUWlmUG95T0lON21QWDRYODZCb09nalVOMDZMVV85NXZJYXI5VzB1WXI0UFV0OE9raDR4QVc5VFFGc2xnd0o0NW10QzA0ekZvOTB0WmVpR3JMNGNpR3ZBbXpDRktSRjlQRGgtTHROSWYwVjByc0lZU09PNDl5a1RuY05OUzVmbXFsVmhCTnlQYXNoaHVSZGNNX2I5LVBneQ?oc=5",
+      "date": "2026-12-26T16:00:04+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "date": "2026-12-26T15:32:34+00:00",
+      "source": "BleepingComputer",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "date": "2026-12-26T14:31:40+00:00",
+      "source": "BleepingComputer",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "En Russie, Azat Miftakhov, un doctorant condamné par le régime de Poutine, résout des problèmes mathématiques depuis sa prison - Le Monde.fr",
+      "summary": "En Russie, Azat Miftakhov, un doctorant condamné par le régime de Poutine, résout des problèmes mathématiques depuis sa prison Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQdENYS3hRSXhvcVUxNkw1UjVxX2lMZ2U4b2twREotSGZrTXJpQllCZ2xpSDVmRVg1N2tnbS1LaXdVRjFxYlFEUnhNM1NMMUZ3ZzhQUW5KYzBBYmczQ3VCb0tvdHRIM3Byb0pqUTl6Z3I4QnN5N3EyYTh3Tzlub21GMEhzZXF6Q1RpVVBWanFrcDBOU3EwYmlXOGdlbzYzUEdvcHB2eXVJZENzcF9QVmprWGZCdkZJWUxxX1J0aTdoX2owczFYazd4c3ludlRXTE1XNmsxaksxU0tBNVd2dW9oTTdDZnprdXNTRUhRbmVRVzdqRWVBREp6aXd3VndKWlBvanczRWtqRW03N2otWmFkNXl3RzdYeDdZVFJDcWtEVjF4cU0?oc=5",
+      "date": "2026-12-26T14:30:10+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Fin de la trêve de Noël de 48 heures entre la Russie et l'Ukraine - France 24",
+      "summary": "Fin de la trêve de Noël de 48 heures entre la Russie et l'Ukraine France 24",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUEpKOEJhOHdXb2tfZWx3OUxSWkNwc3lxWkVZS1kydEdpb3JQOVV5Z0xwZ3BoWGV6T3JJQ0FtbnVoUFkySllXUWc1OTlpeTNkaHlTOVhLSW1iWDluckg4THhMc09FMVdnUnBkNTg3TENuR3RtTmdpb3pTci1WUHdDeUVkdmwwSTh0bVZ5SXFsdkNaZUF6b3FMbG95WDNsSXZ2MVM1WFAxaDFNZGV4Wl83bEZ4WDJLNnZCbm1fX2VjUlI?oc=5",
+      "date": "2026-12-26T13:55:34+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Le rappeur Maes arrêté au Maroc : il est soupçonné d’avoir commandité des assassinats en Seine-Saint-Denis - Actu.fr",
+      "summary": "Le rappeur Maes arrêté au Maroc : il est soupçonné d’avoir commandité des assassinats en Seine-Saint-Denis Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSHJPRUtxZ3FhLXB3Nm1oZC0yUWFmQkwyT2d1R2pabjQtUHZ2U0JVeV9qT3pfQUJIeGZxcGloMkR3QjhGQ1lTX1VhM3IyNlBFcDVnV3gyYVlEdnZQYUJPbjNxSE9KaWQ2bFREUFJHelF5UmdsLV9QZ2J3dFVOSFV2N3FzNVktcXQ4OVUtUDVlOGNzMzBGSDJHTFRRUzZyUjFkcXZfeFNlT3VjUE5IOVM3X3BxX0NOWHBoeTNqT0x3Ynpyc2RlNkNTLUZwQmNLNjNVaVU2cG1EMFR6dVQ1Uy1Tdg?oc=5",
+      "date": "2026-12-26T12:40:15+00:00",
+      "source": "actu.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Paris vote à l’unanimité pour encadrer les locations de voitures de luxe - 20 Minutes",
+      "summary": "Paris vote à l’unanimité pour encadrer les locations de voitures de luxe 20 Minutes",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMzhIN1lpUW9OZDI0dGFxVEJlRm1oY0ZRUEt1cFZub1lIVmV5aFFtRDhNZEg5b2cteVZiamw0amZKTGFzZC1OOUhWbXI2YnhBUlpSYnBGemtLUUktRHRnRGlkVlo4aVFRSzVPbkJvdWhWWDRtVFJWcnBfOHc2TDd4ei1aVHYxYnZKSGNCSzV3WGNxNlpPZFBXVEtWd19LNFh5cGl1Z3dGQzNTOEtFSGVDODVHTWdSeU54bncxbmJNRmhWOWhWNzVYZFR3czc?oc=5",
+      "date": "2026-12-26T12:24:00+00:00",
+      "source": "20minutes.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Le rappeur Maes, soupçonné d’avoir commandité des assassinats, interpellé au Maroc sur la base d’un mandat d’arrêt émis par la justice française - Le Parisien",
+      "summary": "Le rappeur Maes, soupçonné d’avoir commandité des assassinats, interpellé au Maroc sur la base d’un mandat d’arrêt émis par la justice française Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPamFVMVpJOFZFbTZTX3J3TU9zUy1zbk1FdUFpb3dyT3JYNkFxR1BtR2xiRWhqOVFiRkc5MUNLeFV6dzI4Z0MzMEFaWkJ0ZTdrY1A5bnNfRk42aHl5N1lvcTR5SkVIZkdwRUhzbGRzQnBhaFRoYUd5aDZfYTFNWDhwMy14WU9wTzFwUXFpcGRDWHZRNEdfZU5SNkdId1ZBakdNR0lYN3NPZmQwQ1g0T29zNEJ1ZGctYXNSNUw2ZFlkNnNrYjRieUhvaUdLZDJERjZuTXZINXdxU1ZwTXN4bDdDenNhQ0xrNXROdzFzXzZ3WWJTWUdYbzlfX3VWY2huSWtEUFdxVVQ2d1B6LUhBNHVTTEttajB0cEJoQVNkZzJsOGJibGFkRW1yR3R5ZGl4eG1XNHBPZGZjVmQtY2NCT2J3TENR?oc=5",
+      "date": "2026-12-26T11:55:40+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "\"Je mets 10/10 pour l'ambiance !\" : à Paris, l'association Les petites cantines proposait un repas de noël collaboratif pour les personnes seules - France 3 Régions",
+      "summary": "\"Je mets 10/10 pour l'ambiance !\" : à Paris, l'association Les petites cantines proposait un repas de noël collaboratif pour les personnes seules France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNWGtLMlkxaG42bzJOWGppQ2l4VktWXzM0emJHTFh0RjJXOXlLT19ZUUZzZUhibGpTNlBoOXNOYkVZT2lpVk4wcDctT2pIRlJ0UmNyM0N4dDVjcElTQkk0MW5weERlbTdIVzhkcHZ4bWVfbmlrVm5LQjE5dlpCQzRCTkdLMHZmRHNtTkNVNDFkSXFvOTB4NUpWMzhwRkEtYTFmaU4zUW9CeE1UdDBlTUlpVlBZRTNuSkF2SkdEVlBtZm5WNHRlMkhhRlItMnN0c0Joa2ZOX2FFczRVMDVlU205NUNKaE9wMENMelRuUTVUa2RpaFFlLVZHWVBES2daNXVxMFM2OG1OQUJOT2xBc2p0Rk1aaXNSZGJHY0xhMGdzOWx4LUNhTmlCQllzZDRsNWozZ0RlUUU3MVlSa00?oc=5",
+      "date": "2026-12-26T11:14:40+00:00",
+      "source": "france3-regions.franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Il affirmait avoir « oublié » 100 000 euros en liquide dans sa maison avant sa démolition : un Australien débouté par la justice - Le Parisien",
+      "summary": "Il affirmait avoir « oublié » 100 000 euros en liquide dans sa maison avant sa démolition : un Australien débouté par la justice Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOVUdIZnFtMklRQUtPMS1SbUdfUkpQZkZ0X1Z3M3g4UUJOdjl5TWhERGkyS2U4eVhXRkh6TUtOZXBCRUNnTGlSUXdLRmNDa0VuUVNZNVZlVUYzMFhaYmpkYmFDN1BGeFRBcUR1a2tmd1ZaQjlCRzNfVzF3VnpKcHptZVJoNV9BOHZPVlVTY01HUmJLOWZMSFNHcFVsRFRseVVqVDhRV296ME12aFV0SFpFZU5SVS1HRG5LazBqSzR0bUx2amdud0ZtV1lNd29vZk5VUWswY1hOMzE5eUF6YlBFelpRQlZHSjlYSjFyN2xrNlBvY3BqYV9VNlNyWG9fQ1A1N29RZGduVV9fMGlXbGVWWEZ1c01fX0JQeGJDMGVLQmVScUJFaWRic0c4bw?oc=5",
+      "date": "2026-12-26T10:30:32+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
     {
       "title": "À la Une: en Ukraine et en Finlande, ne pas céder à la panique face à la menace russe - RFI",
       "summary": "À la Une: en Ukraine et en Finlande, ne pas céder à la panique face à la menace russe RFI",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNT2d3a3B0UnU3YTFkQTMtOTBUQzgyYnZvU000RnZpLTBBS2lSVFl3Q1NIeUR3M2ZndHBEVGtiY0N2eFhOR1JWY2hVMl9pNTFEVVlkUnNSaW4zZzl3ZHZlWGZnM1A0Q3lZS2JaZTZzTkMtSE1PNXVfNkNzMDhTYjNqXzB1bnhfaXo0UDVpUllqblVid0Q3dW16eUFUZEx1NFVIOVpla0F2STlzSGdtdVVYQXdtR3kza0hORTA3dTNzTnQ3RGhqYmhDZHdYNXpyNzBXODY2V0xhWTRTMGZsdlFn?oc=5",
       "date": "2026-12-26T09:45:14+00:00",
       "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Guerre en Ukraine : \"La trêve n’a pas survécu aux deux jours convenus\" - France 24",
+      "summary": "Guerre en Ukraine : \"La trêve n’a pas survécu aux deux jours convenus\" France 24",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRUhMMmp1aUhVeVN2QjNid2Y5a1h3RzNUT19oVGZabGxzamhYaWJLZjZ0VUY1YWRoTGswWll6Y0ZiMmd1b3dLRFM5V0wzaTdTTzJTUW85c2RuSFdMMHFQNW84eGV5MlI2cG53d1M2TjRST2hwdHZqRk01aUJoQjd6VUtwYjFCaWwxNWY5OE11R2dQOTFHTjExZl9pMUJKWEJpTHl5Vmxsb0NjZG5XakhxbGRFZHhRcmpRUVZHQ3RCWFlhZw?oc=5",
+      "date": "2026-12-26T09:42:30+00:00",
+      "source": "france24.com (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
@@ -38,8 +137,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Nouvel An à Paris : feu d’artifice, concert, programme, alcool… Ce qu’il faut savoir sur les festivités du 31 décembre sur les Champs-Élysées - Le Parisien",
-      "summary": "Nouvel An à Paris : feu d’artifice, concert, programme, alcool… Ce qu’il faut savoir sur les festivités du 31 décembre sur les Champs-Élysées Le Parisien",
+      "title": "Nouvel An à Paris : feu d’artifice, programme, alcool… Ce qu’il faut savoir sur les festivités du 31 décembre sur les Champs-Élysées - Le Parisien",
+      "summary": "Nouvel An à Paris : feu d’artifice, programme, alcool… Ce qu’il faut savoir sur les festivités du 31 décembre sur les Champs-Élysées Le Parisien",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPX2lQYlVFUFdWTDRGWTl4ak9DUkFoSC1UNS1RamNfRTNSTmQ2UV9ldWowUHR1dGpVbEhlNkVaTzk1S3kzb1ZNYUd5MjllSzNrbjAtMERERWFjMlpBc2RINkhZc2cyVVdNSmVqVTBRTEx2eXFvU1dxNGotN3hMcGJxRjNWblJ1VjRoSTNIYml1OTV1TnBTemhKc2ZoblR5aHFiVEYxbTh4VjNyYkUxejVnU2ItV1gzMlhVYUUtUjVUSzBYaTF0cFdhMmtQdngtenpiNEhRWWJXbDlPdWFlc0VqUl9LbWUwZW9lMDBVcmNEQlI3WTJyY3NBbg?oc=5",
       "date": "2026-12-26T08:00:00+00:00",
       "source": "leparisien.fr (Google Actualités)",
@@ -98,6 +197,15 @@
       "date": "2026-12-26T05:47:25+00:00",
       "source": "rfi.fr (Google Actualités)",
       "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "\"On va encore être obligés d'aller à Paris\" : les habitants de Seine-Saint-Denis dépités par la fermeture du cinéma Pathé au stade de France - France 3 Régions",
+      "summary": "\"On va encore être obligés d'aller à Paris\" : les habitants de Seine-Saint-Denis dépités par la fermeture du cinéma Pathé au stade de France France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNdDdCSnhzUllqWFlsbmp4VnBvT2tjdG1uYmd0dGtuWVNqZGs2eHZwc2dfOHd0dWZOTG1GMUpOQVlHX2NzUjlMMkNMYWxNODRiaWVqX2hCdXdYTTdyUzZKYkJmWmJJZzN1dXAzaFNSWDUtZmVhUWY4X3BEZDFGYkFUQlQweGZvMEV3QldFRWQxUmVVanphcndfMTlNbXMzNENzcEIzX01QUmNVSXJFQjNkUWs4bVRJNFBHczZ2M0N1NDU0SEFmU3ZvbnZKa05udHZJUUNVNkN2NDdWOVpkNUFGam1RcG14WGdlWDYtZ2FCbEE4eFY2MWJjQ0hmLW1DOFQweXpkR0ljUzFsUWJtNkJ2aFpmRFltRnJ6b05qNEZtZHJYc2N5WW9XMndwaXNnRHNOd0EwdmtXaGxvVFhCTzRPbzZGemdjcDA?oc=5",
+      "date": "2026-12-26T05:15:02+00:00",
+      "source": "france3-regions.franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -164,8 +272,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Journal en français facile - RDC: inondations meurtrières à Kinshasa / Russie-Ukraine: la trêve peut-elle durer? / France: les candidats souhaitent Noël... - Le français facile avec RFI",
-      "summary": "Journal en français facile - RDC: inondations meurtrières à Kinshasa / Russie-Ukraine: la trêve peut-elle durer? / France: les candidats souhaitent Noël... Le français facile avec RFI",
+      "title": "RDC: inondations meurtrières à Kinshasa / Russie-Ukraine: la trêve peut-elle durer? / France: les candidats souhaitent Noël... - Le français facile avec RFI",
+      "summary": "RDC: inondations meurtrières à Kinshasa / Russie-Ukraine: la trêve peut-elle durer? / France: les candidats souhaitent Noël... Le français facile avec RFI",
       "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQUjJ6ZHRTbHZBSzBaM0U3X3FwSk9PazFFcVJsYUc3Q1BZTUhscGw5b011UDM3SnhsTG5nN0k3NzliZ21xSGpxVkk2Q1lnZW5uNEdOc1lfdDZyMGdYUmtRRnUyb3djU0wyR2x5TUhfcDZyVHZaWTFwWWREWElmeGZzaDNfOWh3QjM1Nm5iMVpmWFBpUE1kNHdTZHphbWtobGlzMTdzMTZBbkJkOGZvemZGS2hJQm9IZHVTUlZmZV91ZFlBaDFSNzdsbWktemlsVkJXcnJDbGVQa3FZM1BuMFp1RV9SU0o5UEtVd0gtb214RUFJVVBpT2RpWTVJekluMzFyZUR2TmVSUG1XMHE3X2Q5a2JrSVVMX18xLTMwanJUUlBxQ2lkTHQtZHppX0s3N3FqdW5xeklNTWY2RFRZdlhF?oc=5",
       "date": "2026-12-25T18:19:02+00:00",
       "source": "rfi.fr (Google Actualités)",
@@ -281,6 +389,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Toute l’actualité en continu - Le Monde.fr",
+      "summary": "Toute l’actualité en continu Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WTWYwdmNmUEZoWXhXeFFzZ0tJWFpWWVcxN1FLNlFiMmQ4MlQyMDVPRmZUQ3hjQkg1djFaQ2Rza2F3WEpKZEhNNXlOQmw1M1RxcmwxbnZtMA?oc=5",
+      "date": "2026-12-25T13:20:13+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Le Pape Léon XIV appelle à la \"fin des ténèbres\" à Gaza, au Soudan et en Ukraine - France 24",
       "summary": "Le Pape Léon XIV appelle à la \"fin des ténèbres\" à Gaza, au Soudan et en Ukraine France 24",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYUtCb0JNVmpMNWV4Q2hWT01taVdoYXVsQlRuRDkzUWdmYmZ5TjBqZnNrNnFncms2S1JOOV9BUlBYNDR3TXhDSGNENloxNjgxRTlJSHI3bUVXQnprVHNJUXVSYVdEZ3A5Z1N0TWpKRHd4ODBFd0Y4eWNjUEJlS3FaenQ4c2hCWUV4b0gtM3Z1N2VhWTE0a0dIRnRWUEF5ZURITTV2UmRoS2V5VDNaOGtXOG1YWEVkRFNpNUVYSmROYnNSY2w0MVFMYUptVUtfSkxKMTBnTGpqei1zazMwbWNRRHdrb1k?oc=5",
@@ -366,7 +483,7 @@
       "summary": "Fermeture définitive et plus rapide que prévue des BHV à Paris et des Yvelines, on vous explique pourquoi France 3 Régions",
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNT1dRVDJ2eHBGUVdtcm14Vzltb1U4MXRrQWNfQ2kwUDBPTm05YWx1U2oxUlZENnRrVi1GWmhIZmJVejBJSUYzb1ZRUHFaaUswbVZBVlBJbUI2NmtYMkpqRWdCNW9jUzFoZVgwSi1lREczQkh0S3o2TjFwRE1CQWI2THlENzJ5Wk5DNEdZUHRqQ2NOaGs3TnBVYjBSaHBac09XZ3Y5N1RmU0N2bXdydmtteDFjOW1kSXItckNQN3NvMHJFcFFIVHlhNDRRczF4SE5MRHZneXl4YnF1MGlEYjVIT1lfZVVHYUJLWW1oN003aWU5YVkwb2NyUGMtb01VTjF2UjRoY2lhMmVPajVLVmc?oc=5",
       "date": "2026-12-25T10:15:32+00:00",
-      "source": "france3-regions.franceinfo.fr (Google Actualités)",
+      "source": "franceinfo.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -434,10 +551,28 @@
       "priority": "À examiner"
     },
     {
+      "title": "Ancrage avec Elasticsearch - Google Cloud Documentation",
+      "summary": "Ancrage avec Elasticsearch Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSTUybWsyY0JndWFqelhfcjJSTkpvS2lLUGlscEcwVFo5VVpuVlJVU29jZndkQ3Q4cHlsbXpCS1IyVl96eWdqNk1SVXJEYnpocnp0VkhRdEs0c005Y3ZmSnQ3ejJuQ2tWUUNTRE5jaHJoU3BhNWlDblU5S0tkSlBMT3RvM2JTYVhxTE9xRXJrQnVjMy1BbS1qaUIwN0N6NXVZR1cxQmJR?oc=5",
+      "date": "2026-12-25T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Autorisation de survol, cabines du C1 réservées : ces mairies du Val-de-Marne se sont organisées pour aider le Père Noël - Actu.fr",
       "summary": "Autorisation de survol, cabines du C1 réservées : ces mairies du Val-de-Marne se sont organisées pour aider le Père Noël Actu.fr",
       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOR2xZNllLTkwwalZzczlUSlBHY0lHTllwOFU0YlZDU1AtaG1SY0pkR05fMzVEdElwbVNiWS0wQlc4N3JFdHdsSWpLSGREMmpPczF0Ty01T0FlR3M2ZV9sRi1jSy1MUWVoeWdVR3hEZmo3YjNXWWxtMkFuWjF1MWZPa2FZN1oyQ21QaDlOLTVZZE9xTlFMX1VUc1A5U1R0cEpzSlRHMEhRTWc2NXIzS0xUUGdGTm04bVBCR3l4MHlPWjZBLWRIY3ZndmU0ZDV1ZXhWdWJRM3QzN1NfX21RSU9YbUNJR1pVQU9xc1NEZDMzNjJnNG9jbVgtZEYzNTZhRUd1NVJDaDJ1cEIxX28?oc=5",
       "date": "2026-12-25T07:33:52+00:00",
+      "source": "actu.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "C'est la fin d'une institution à Paris : le BHV fermera définitivement ses portes dimanche 27 décembre - Actu.fr",
+      "summary": "C'est la fin d'une institution à Paris : le BHV fermera définitivement ses portes dimanche 27 décembre Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVy12TEI0WjBEcjcwMVhjRlQtYWtObXdwZVpVOXo4UXRlQ3RaWS1FT09iQjJXNG5nSFE3ZzBCQVZRZ1FMSndEbDVLSEVGSGxxMXc2eWJyd2JXaDN2SUl6QWtLWEpLTFUzSHc1TzUzVFNiUVdDeWxfQTFtU19FZnVjWDZDT0xKenJiTW40NWFXQjVvTGZKV0RXYS1TeXpFV3NVNXpvbTB1Sm51WTZ3c3dYMGZfSDVZbjlkLTFTUHBfMlRqakF1ZDZYTVZ4VmpwN213NjBNd29WWnEzQ2tYbERneDBrc083YUdHTTM0Qw?oc=5",
+      "date": "2026-12-25T07:18:40+00:00",
       "source": "actu.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
@@ -458,6 +593,15 @@
       "date": "2026-12-25T06:53:34+00:00",
       "source": "The Hacker News",
       "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "« J’ai le sentiment qu’on attend le drame » : le ras-le-bol d’Aurélie, qui accuse son ex-conjoint de violences, face à la lenteur de la justice - Le Parisien",
+      "summary": "« J’ai le sentiment qu’on attend le drame » : le ras-le-bol d’Aurélie, qui accuse son ex-conjoint de violences, face à la lenteur de la justice Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPdV8zcmZDa1hFYjVOTHgwZnR2U1ZtX3Z6TXEwbkYzbWFmZEt5d3hZRDhZNVp5RDNNcUJCWm1maEh2N185OEZpMms0M2V6OU43Y0RkZEJfRkljV2FyWkVvYlNqYlpkLW5hcEw1R2VpNWZsd1NrX3doS3Fha3NobERtNHdvcjFsX3luaXBlQy1KRHU4X0YwZzFOV0pxb2lTYkQydXFpckNtUWJNRW13STZvNE5heGN4QnRmVWItUEhyQU9Qdldadm5zNUR2NS1TRzlCQzlyMXJfeTl1NzZUcGpBV2I0a3oyblBkdDRiejd3UlZYQnlLZ1VsSmo5MHVvU2tSR3FVV1NzeXliWXBmZXJSSC0yOHBZaWpzcDc1SHZvNndCX2Q1dno3V1dCTHYtS0gxNGxSN3lQc2c?oc=5",
+      "date": "2026-12-25T06:30:00+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -1653,7 +1797,7 @@
       "summary": "Deux personnes décédées dans l'incendie \"d'une chambre de bonne\" à Paris France 3 Régions",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcXFLTDdJalJOUVFyOXNOMlAyQVdVTXFaUVRlVXZtdllYNDJ0Ym1nYnJobTdEOGVXWnNCWFhPZGJoZHR4c2sxbW51amRrWllfYS0yOEpKUWdMUHJVLUx2eFpLT29KVDlUTUw1LVdKY3JPeFlnUTNEMkM1VC14bkVIQTlMUkZIUGZJaHIwTktkNGQ2ZVo4dW5JR0tQVFZQa0h1emR0NzMxUW5tUUhHV1ozSWg0ajU4SUJmT09EZHROVjFBNFpmYUE1cERPMTZlZHRLYk1FMGc1R1FCR1pZVEcycA?oc=5",
       "date": "2026-12-23T14:45:18+00:00",
-      "source": "france3-regions.franceinfo.fr (Google Actualités)",
+      "source": "franceinfo.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -2789,15 +2933,6 @@
       "date": "2026-12-22T11:11:31+00:00",
       "source": "BleepingComputer",
       "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Le Monde - Toute l’actualité en continu - Le Monde.fr",
-      "summary": "Le Monde - Toute l’actualité en continu Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WTWYwdmNmUEZoWXhXeFFzZ0tJWFpWWVcxN1FLNlFiMmQ4MlQyMDVPRmZUQ3hjQkg1djFaQ2Rza2F3WEpKZEhNNXlOQmw1M1RxcmwxbnZtMA?oc=5",
-      "date": "2026-12-22T11:08:33+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -4154,6 +4289,15 @@
       "title": "Claude Opus 4.8 d'Anthropic sur Google Cloud | Gemini platform - Google Cloud Documentation",
       "summary": "Claude Opus 4.8 d'Anthropic sur Google Cloud | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd0pVdS1KUXVwYWlCM3JFaXhqRnQ3c2ljZjViRWtvZlA0WHFFUXp2elR0X2xjTF9aSk1VeXBLeG5fY00wX0xkZ1VPRVFGTmVmdUtrblJieXNwRm4tX1Z3NDh0di0xOFRTSDZsRmJpTWxTNGlMUHRQdmVCTFdYU1g5LXZFd2VhYXc3VzQ3bEJvM2ZoSUk?oc=5",
+      "date": "2026-12-21T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Interfaces pour la plate-forme Gemini - Google Cloud Documentation",
+      "summary": "Interfaces pour la plate-forme Gemini Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUmJfY2VJamlqeVdEY2ZpT3ExTWdqMUJGcHN0Tzdka2lwdUtaXzZSTEg2b0ZIYVoxLUNMNUdWR0l1QUF5Y19CeFBnWUVsZEhuZzZmNmtpajRRR2ZpM05WNlNyWDZaczBZbU4zU2NCZ3Nad0h5aGhSeEJzYTRScDJTOWUwWUNxbVA0cEVodmRhbTdpTnBFLU1TTnIwQThkZFE?oc=5",
       "date": "2026-12-21T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
@@ -12147,6 +12291,15 @@
       "summary": "Lister et compter les jetons | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOE5HekdYdFhWbmJvSjM0bTdxWW9YcWpNYkRxLVQzUDI5ZjFLdDUwRE5NekJRbWFHRnJXa2F6dEZGZW5tR0ZqOE0xNkwyWWo3WmdtbHhCUElWbTZmbVZLdlVGSmlsbUNSS05WVm0tNy1IdjBLSlhYb1dhTmJWMzEtNWxRN09ESUFyVEE?oc=5",
       "date": "2026-12-09T12:05:38+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Ancrage avec Google Maps dans la plate-forme Gemini - Google Cloud Documentation",
+      "summary": "Ancrage avec Google Maps dans la plate-forme Gemini Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS3BaUzJnMEdEdlBLS2EtOFdhX0tQVzdKN194QzdaOC1MMzc0MkRnaERWX0lHbUg2V2h5Z2NQcUZlWWpKUEFNemE1SWx6MEM0WjdGY1NLSnFNOTdQNFFudHBSeDl1akY0RWcwanBPOHNsMkxnVkF0c0Q2ZlVnaU5CZHB6Y2h4QXVGb3dNTFowY1h1RVlWOWoyVDR0Nm16OHhZczlz?oc=5",
+      "date": "2026-12-09T06:13:52+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
