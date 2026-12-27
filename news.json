@@ -1,6 +1,123 @@
 {
-  "updated": "2026-12-27T07:12:47.103492+00:00",
+  "updated": "2026-12-27T14:34:25.856765+00:00",
   "articles": [
+    {
+      "title": "MongoDB (CVE-2026-155101) : cette faille critique permet de changer le mot de passe de l’administrateur",
+      "summary": "Une faille critique dans MongoDB Ops Manager (CVE-2026-155101) permet de changer le mot de passe de l'administrateur. Voici les versions à installer. Le post MongoDB (CVE-2026-155101) : cette faille critique permet de changer le mot de passe de l’administrateur a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/faille-mongodb-ops-manager-cve-2026-155101/",
+      "date": "2026-12-27T13:28:00+00:00",
+      "source": "IT-Connect",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Pour un vide-ordures, deux copropriétaires du Val-de-Marne condamnés à payer 6 500 euros - Actu.fr",
+      "summary": "Pour un vide-ordures, deux copropriétaires du Val-de-Marne condamnés à payer 6 500 euros Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaWxtay13TVZnV05Xd3VpMXBqWVItU1ZsTzBnVTNEM05qbm45Q2tFSjkwRE13S1NRblJTd3hDeDB0cDN1OHhMNWZDX1BpR2p5RVRaZ2s1SnRLZG5MVlRpR1BMeWE4V2JBSENiQk9ielYyR09wOWdqUHRYNU82SGMxb3FuVjh2d2R5TUR6azhIYk9XVkxKOHdZRGFaNnl0SkR2S3NwenFlMmNnTG5ZeVFRU3N0SXF5WDRFdDd3ajFXT3pvX0gyUlNVRHBJLXBIWUwzX0M3dmZ2RGJ5U3V2NFJ1S2NZRUZiVHhCckNOSkt5VQ?oc=5",
+      "date": "2026-12-27T12:54:01+00:00",
+      "source": "actu.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Paris : le BHV baisse définitivement le rideau - BFM",
+      "summary": "Paris : le BHV baisse définitivement le rideau BFM",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT3ZGd3BxTTJiY0VoVjEzQVA3TkdiaFByTHBXbndyS0Z0TUVRa3dEV2lpejQwV0l2TXFDRFpLVzUzWDlsdFNieUZSZ0l2Wll3T09JRkZ0NmhvN3lTMHRlX1dUTTJuZ0xSeERhcldOV0dXWGs2ZzB3WnkyU2FZMk5xSWQ2NVp2Y2IzbHhIOUVOTmVSVVpJVGdhYzl2VE0zaFRGNUxn?oc=5",
+      "date": "2026-12-27T12:32:42+00:00",
+      "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Faille SMB dans Windows (CVE-2026-126983) : pas encore de correctif, voici comment vous protéger",
+      "summary": "La CVE-2026-126983 permet de falsifier la signature SMB sur Windows 11 et Windows Server. En attendant le correctif, voici comment vous protéger. Le post Faille SMB dans Windows (CVE-2026-126983) : pas encore de correctif, voici comment vous protéger a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/faille-smb-windows-cve-2026-126983/",
+      "date": "2026-12-27T12:00:00+00:00",
+      "source": "IT-Connect",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Grenoble : l’automobiliste blessé par des tirs de la police après un refus d’obtempérer sera jugé en février - Le Parisien",
+      "summary": "Grenoble : l’automobiliste blessé par des tirs de la police après un refus d’obtempérer sera jugé en février Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNZ1Y4Uk1ycGdVTndXNjRCTk5PUFJ1LU9yX3AxbHhIWUpKdEw0UWllRnl0VzBTbkM3SWNnNFVGaU9QYmFFb2hlRmdBYnJXaDM1YkU2WTJTWmxvbEx4bjZXai1pNWtPOXFnY1B3aDZFN3BjUUJhN3kwTWtHMDRfOUJoT1lEbjJ5aTJncDBlZzVfTURXZ3BuYUN3YTBmQmtjTC1yYU5PR0Y1dkFKNnExMVVqam81TndDM2NfdGVUdGlZa05iLTBBZ1hNV3JnUnFFMHRnNU41TlFSWG9jUUZ6ZFJ3ZWUtOHBlbkM1YkZ4TUQ1UEpvY0hURVVfd01zYkVSWUVlcEhKZGwxOW9hTy1IZUE?oc=5",
+      "date": "2026-12-27T11:06:12+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "« StravaLeaks » : les déplacements privés de Vladimir Poutine localisables grâce aux données sportives de ses gardes du corps - Le Monde.fr",
+      "summary": "« StravaLeaks » : les déplacements privés de Vladimir Poutine localisables grâce aux données sportives de ses gardes du corps Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOT0Q1MDZMRHcyX0x2Q2N1WVBiM0tKNEEwOXp3Ry1LdnpSRE9YU2lZRUJ5QzdEX3ZkYWpTVU1ORFVFb0J5ODhWT1d1YnhhWFlpV2d1VmJ0bWgwSHN6eXZIYlBXY01hMUZwYWRSY0hxRUQzQ0N4MlhuYy00NWwyVmc5U1RZb21KY0w5RXJsRXRHbXVKdlFXMENFeG5PV2I1MUw4YVVpV2ViVGpBY2FCekpmTFd3ZV9kUEYxbmFNZU83emFQczVLQ0tVSEotbXZIbnNLNUJQN01aeU5vZmk5b1l6Wll4TXVVd1VGMHdVSzRsd2U0SlB4ZDl3dHRNWDgyTEhxVUFnNVFLb1hoRXJkTXdULXAtTFN2ejV5VGFLSlJB?oc=5",
+      "date": "2026-12-27T11:00:13+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "« StravaLeaks » : comment « Le Monde » a enquêté sur les déplacements indiscrets d’agents de sécurité de Vladimir Poutine - Le Monde.fr",
+      "summary": "« StravaLeaks » : comment « Le Monde » a enquêté sur les déplacements indiscrets d’agents de sécurité de Vladimir Poutine Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNV090U1AxalpyRFFkRVFSYmhfdFRlR2hqbTQ1ajFRU2NqV0c0djlSSE9abFBVeW5VT3FSMmJ0R0UzOUdoendUSV82MXNLd0xrRVEyT3huM1pndnJrUE1sQ043MWdpSGJJZDNnUVhXMndmR05PbHV6bC1mTW8yZ1dkWFpfQUxzTVN2VHlrNFlyNzJueHJyTXJkNFJfYUZuTVUtN2ZYNFdKZzF2MzZnTUdEODVwaVE1RU5tMGxBNk1rWjQ1enE1ZjlOWHJyazNPcEhiM2lrWjc2Wks4NHhVNzdmYTJrTEczaExsTUVvc0JwRjBxM0xaZlRpcmxfQmtwVjI2TU1SM0JiV21IU0k?oc=5",
+      "date": "2026-12-27T11:00:08+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Avant le drame au Cameroun qui a fait plusieurs morts, Tiakola avait interrompu un concert en Seine-Saint-Denis - Actu.fr",
+      "summary": "Avant le drame au Cameroun qui a fait plusieurs morts, Tiakola avait interrompu un concert en Seine-Saint-Denis Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOcTJoSFVvS1ptT3JQQ0RYbFN0R1pyQThaSl81X1hHdk5kbEhLeTJyUzJNQV84blhRelJJb0g3MGJGcVY1M0ZIUDBQY0VGUXIyQmoxVmVzd2ZEcHc5QllEd1pUMlZHUTBSYkMwUl8xeWRGZU1JdWF0cGlENWlXUkx2bmVDemE4YndfLUU2azdKY1dwV29TSDNmZENyalE5YjYyN0Z0MkNhVVViRzVSUWthVXlSSGg1dTZGNndBNU96b0t6M0xCb0lubVRiTjUwRDNTX2xzUGpNdUw2VXhPRG11QW1xVHFTRkFObE5HT2xPekFsV2V3Z0ZaR3pUZ1oyMm9qaU1n?oc=5",
+      "date": "2026-12-27T10:20:11+00:00",
+      "source": "actu.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Du Baron Haussmann à la sécurité routière… Comment, avec ses presque 80 000 ronds-points, la France est devenue championne du monde - Le Parisien",
+      "summary": "Du Baron Haussmann à la sécurité routière… Comment, avec ses presque 80 000 ronds-points, la France est devenue championne du monde Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOWkJKeTRMTnR1VG9jclp2VWJha013WWswMFdydHVHelkwX3ZiM09rUkxjZk9BdU8zY0lLZktKeHFNZy1EWUxzb3Uwc0dobHdoQ09acS1sWklEZTJYSDZNUmhGLVBGNFpoTEh6Y01aY3ZtV0hMSWtwTXVXZW9ONHpjZ0hKeWk1UDV5MnM4UGZ4WG9GM21mbUVKbk1Eb0lvTWhscDZvRmdJQ1A3RWNHM0hia1VWOTk4WTh1cmFBQ05NUl9NY0RDM3UtZGp1RjJUb284MTRpbUlVQk1KRkJjWU81VnZCUWNqQ2NwRG84WWNFN0NOVmsydkN3dXVGSUlfaUdpSXg2V0xpMHNWVjZyaU1OWDBhb2NGX3htRHU4MGtzdkNJbXJJSVhLNzAtcVU?oc=5",
+      "date": "2026-12-27T10:15:00+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+      "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.",
+      "url": "https://isc.sans.edu/diary/rss/33656",
+      "date": "2026-12-27T09:37:43+00:00",
+      "source": "SANS ISC",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Guerre en Ukraine : le pont de Crimée, ou enjeu stratégique de la guerre - France 24",
+      "summary": "Guerre en Ukraine : le pont de Crimée, ou enjeu stratégique de la guerre France 24",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUlVIbFNZQlVIMDZhbm94T3JaeFVZV2l0WnNfdTBLNmJhUjUyc0lvSXdhaXpiSDZVdDFqWndyTEhOMXF5S0k0d25lM0RBMXZseWJJNUZWa2FlY0pmQjNtVVJHV1ZEVDY0RWMwOWhic0FHYWU3b2ptMFdqT3RHcTNxa3JKQ2NZOE1RU0lzTEFjZzJrektlMWpUeVFnVHFqcEhXNVl2bDNiejdtVkVZOG8xNmlEUExoWnlrQzk5bFhfdmM4eHIwX3c?oc=5",
+      "date": "2026-12-27T09:33:16+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Grippe, Covid-19... BFMTV suit une tournée de SOS Médecins à Paris - BFM",
+      "summary": "Grippe, Covid-19... BFMTV suit une tournée de SOS Médecins à Paris BFM",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQVJLalhiVlkyNUVBOGF6d25hNFA1anUxZm5lQVFNbUJELXM5bDlZMTZQUVJSQUppdmVUek8tQmRJcDdmWGFZcXpRc2pDR2RKdkF4QzlnQS1RVHJKSnY4U3dyZW9rVUhaQzh4STVWVjJjSEM5djJ5ZmdROVhRVVlRSFI2b2N2MzdkWVpNUS10dzF2dENlVHRxY3ItUXRSaG9VX1NHVjBtRFdvZjFpUlpmbEZmSkxNOEFf?oc=5",
+      "date": "2026-12-27T07:35:58+00:00",
+      "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Ils vivent et travaillent aux Frigos de Paris depuis des décennies : la justice confirme leur expulsion - Actu.fr",
+      "summary": "Ils vivent et travaillent aux Frigos de Paris depuis des décennies : la justice confirme leur expulsion Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcTNYU2Exaks0MlNzeTlvUGdMN1JWWjJubWpyZFB1V3ZnRXNvaUU2VlFvV3pXNU82QUFkM0ZxRGJfVUdyY0NvMDRCV0wxTzN2RXM1UzBGUTcwUXQ0blhmTDVhcVZkN08zSU5zMDdudktTdS04QXdVQW5aYkYtQXdhaVVJMDdYeF9BcEVCeEk3ZUlaTFBKSHlXMHFBRktWZjhGZDdmUmZJUFdqc2dNV0xtSUNVRFI2Q3UzaS1lelNKWlJaTDZqRTlIdHdRLWFaTlZSQnhfdlFFYTFkbk9menZvYmxRTU41US1TLVh6MnZn?oc=5",
+      "date": "2026-12-27T07:22:01+00:00",
+      "source": "actu.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
     {
       "title": "Fêtes de fin d'année: pourquoi les touristes préfèrent Londres à Paris cette année - BFM",
       "summary": "Fêtes de fin d'année: pourquoi les touristes préfèrent Londres à Paris cette année BFM",
@@ -20,10 +137,28 @@
       "priority": "À examiner"
     },
     {
+      "title": "Le militant anti-Kremlin Pavel Krisevitch poursuit ses performances politiques dans les rues de Paris - Le Monde.fr",
+      "summary": "Le militant anti-Kremlin Pavel Krisevitch poursuit ses performances politiques dans les rues de Paris Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQdzJNbXF6ZFh6WkRGWFF4MnRlSEFRYTd0TzBOQ2lLZEEwWHFhcG9JWDhTUXdyNmV5VWszSWNvV2paQ2FvOFEwQWl4cWlYdTRNUkdxQ2I2bHhKS2tQRzl2d1ZrR0pZQWRIOHFqLTJLMEpSdVBvMDhENnEycDNCNUJUdVN2UVNXTnFkVy1qcU9xWm9QT04tdnZCVjlZanoyMUFiNllMM3NZMWs3bnl6RnVpWmtRZEZxNWozUU9pakYzS2dVaW03YzIzSlB5U043TXRqckN1ajJ3V01KdzlGVXBoQTI1WVhkSFlYaXNyS3N2aGtOalI4Wm5HZUFjUlpWWnd0WWZj?oc=5",
+      "date": "2026-12-27T05:30:12+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Menace russe : visualisez comment l’Europe fortifie ses frontières à l’Est - Le Monde.fr",
       "summary": "Menace russe : visualisez comment l’Europe fortifie ses frontières à l’Est Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPN2xZX3F6VGtkNzlFRmwxTWlJdllJbWVUQ1JvX3U4dEt5d1k1YXRoLXVXVWpDa3FDaVJKUTVqcWlIa2c2N2VFNlE3YmpzU1VWcHNHbUZzajVkVmpjYTV3NXNWVjVsVVJnWUZKaFUzbjg2OFBWekU0dWFrNkN6Wl9tRzBEckcyZEdVd0s4eEJ1WDRTM1FzMWxIbkUwTDJfcG5IQVJiYkVXY21QeGtCQlFaXzdaaXF0Wm9YSTZrb0RlZ0lHck1Nb2dfT09lYjA4dDNtZ0Y4TGFEQlpzUWgzdkc2NWtjNA?oc=5",
-      "date": "2026-12-27T04:30:12+00:00",
+      "date": "2026-12-27T04:30:10+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "World news, culture and opinion from the unique perspective of the leading French newspaper - Le Monde.fr",
+      "summary": "World news, culture and opinion from the unique perspective of the leading French newspaper Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtSWFSYlpzVkNuTG5XWGlhNkJjUUlLM2FuVkxHRnRac1BMWEI2UVVwVWJPNUxfSGhVbDFRbDJYejNhT3llbXcwSEVyRHowMjBWR2l4cXIxSUZXbkpNdzJfWGNPVWZkUQ?oc=5",
+      "date": "2026-12-27T00:08:03+00:00",
       "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
@@ -110,6 +245,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "En Ukraine, à bord du train de nuit Lviv-Krementchouk le soir de Noël : « Je ne souhaite qu’une chose, un ciel sans missiles russes » - Le Monde.fr",
+      "summary": "En Ukraine, à bord du train de nuit Lviv-Krementchouk le soir de Noël : « Je ne souhaite qu’une chose, un ciel sans missiles russes » Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxORzhPLWJlTXVEUWlQdGExYUFUNHNuNmNjSjBRc0J0Rm9GNW1PdDVHWERlOFc0UFp1dWlsSUtCTUNWUXhFT1FMN3N4QldkZEU3ajVoY1FvZFB3S3ZBOHVZcGJvNG9YS0lpekpseEdQZTBGekh0V0MzaFhzOTEwTFc0SG9TaXREdHlXVDdXZkktQl84d2VlSUljNUp6NE8xUWlmUG95T0lON21QWDRYODZCb09nalVOMDZMVV85NXZJYXI5VzB1WXI0UFV0OE9raDR4QVc5VFFGc2xnd0o0NW10QzA0ekZvOTB0WmVpR3JMNGNpR3ZBbXpDRktSRjlQRGgtTHROSWYwVjByc0lZU09PNDl5a1RuY05OUzVmbXFsVmhCTnlQYXNoaHVSZGNNX2I5LVBneQ?oc=5",
+      "date": "2026-12-26T16:00:04+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
       "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
@@ -125,6 +269,15 @@
       "date": "2026-12-26T14:31:40+00:00",
       "source": "BleepingComputer",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "En Russie, Azat Miftakhov, un doctorant condamné par le régime de Poutine, résout, de sa prison, des problèmes mathématiques - Le Monde.fr",
+      "summary": "En Russie, Azat Miftakhov, un doctorant condamné par le régime de Poutine, résout, de sa prison, des problèmes mathématiques Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQdENYS3hRSXhvcVUxNkw1UjVxX2lMZ2U4b2twREotSGZrTXJpQllCZ2xpSDVmRVg1N2tnbS1LaXdVRjFxYlFEUnhNM1NMMUZ3ZzhQUW5KYzBBYmczQ3VCb0tvdHRIM3Byb0pqUTl6Z3I4QnN5N3EyYTh3Tzlub21GMEhzZXF6Q1RpVVBWanFrcDBOU3EwYmlXOGdlbzYzUEdvcHB2eXVJZENzcF9QVmprWGZCdkZJWUxxX1J0aTdoX2owczFYazd4c3ludlRXTE1XNmsxaksxU0tBNVd2dW9oTTdDZnprdXNTRUhRbmVRVzdqRWVBREp6aXd3VndKWlBvanczRWtqRW03N2otWmFkNXl3RzdYeDdZVFJDcWtEVjF4cU0?oc=5",
+      "date": "2026-12-26T14:30:09+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -269,24 +422,6 @@
       "date": "2026-12-26T07:14:35+00:00",
       "source": "bfmtv.com (Google Actualités)",
       "category": "Police Paris",
-      "priority": "À examiner"
-    },
-    {
-      "title": "En Russie, Azat Miftakhov, un doctorant condamné par le régime de Poutine, résout des problèmes mathématiques depuis sa prison - Le Monde.fr",
-      "summary": "En Russie, Azat Miftakhov, un doctorant condamné par le régime de Poutine, résout des problèmes mathématiques depuis sa prison Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQdENYS3hRSXhvcVUxNkw1UjVxX2lMZ2U4b2twREotSGZrTXJpQllCZ2xpSDVmRVg1N2tnbS1LaXdVRjFxYlFEUnhNM1NMMUZ3ZzhQUW5KYzBBYmczQ3VCb0tvdHRIM3Byb0pqUTl6Z3I4QnN5N3EyYTh3Tzlub21GMEhzZXF6Q1RpVVBWanFrcDBOU3EwYmlXOGdlbzYzUEdvcHB2eXVJZENzcF9QVmprWGZCdkZJWUxxX1J0aTdoX2owczFYazd4c3ludlRXTE1XNmsxaksxU0tBNVd2dW9oTTdDZnprdXNTRUhRbmVRVzdqRWVBREp6aXd3VndKWlBvanczRWtqRW03N2otWmFkNXl3RzdYeDdZVFJDcWtEVjF4cU0?oc=5",
-      "date": "2026-12-26T07:01:27+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
-      "priority": "À examiner"
-    },
-    {
-      "title": "En Ukraine, à bord du train de nuit Lviv-Krementchouk le soir de Noël : « Je ne souhaite qu’une chose, un ciel sans missiles russes » - Le Monde.fr",
-      "summary": "En Ukraine, à bord du train de nuit Lviv-Krementchouk le soir de Noël : « Je ne souhaite qu’une chose, un ciel sans missiles russes » Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxORzhPLWJlTXVEUWlQdGExYUFUNHNuNmNjSjBRc0J0Rm9GNW1PdDVHWERlOFc0UFp1dWlsSUtCTUNWUXhFT1FMN3N4QldkZEU3ajVoY1FvZFB3S3ZBOHVZcGJvNG9YS0lpekpseEdQZTBGekh0V0MzaFhzOTEwTFc0SG9TaXREdHlXVDdXZkktQl84d2VlSUljNUp6NE8xUWlmUG95T0lON21QWDRYODZCb09nalVOMDZMVV85NXZJYXI5VzB1WXI0UFV0OE9raDR4QVc5VFFGc2xnd0o0NW10QzA0ekZvOTB0WmVpR3JMNGNpR3ZBbXpDRktSRjlQRGgtTHROSWYwVjByc0lZU09PNDl5a1RuY05OUzVmbXFsVmhCTnlQYXNoaHVSZGNNX2I5LVBneQ?oc=5",
-      "date": "2026-12-26T07:00:51+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -479,8 +614,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris - franceinfo",
-      "summary": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris franceinfo",
+      "title": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris - Franceinfo",
+      "summary": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris Franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdEhJaXZCVnFaWkpwODVoOWVJeTlnVUVfQ0locjlWQ19Gd3JhUE5xdWxxY0pBR0xkWGNGWGNDcmwtTzRVblVvU3dianpGQkIwTW1CYWtlc2diOE5fbjEyNmIzN1dWMGNtRGR4YzlTQnRSWmZjVDJLRHVwOVNXeVhZaFBxc0tLLUdYb3l3czdnVzJZbmVQV3JWc3VSLV9kd1JVZmNmUHA3NF9sdURTV3psUXNGUXZyTXliSjFJNm5iUXVFM05BVkNJU3ZqNi1CcVJzZXljU19vakFyQi1oTnc?oc=5",
       "date": "2026-12-25T14:34:38+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -731,6 +866,24 @@
       "priority": "À examiner"
     },
     {
+      "title": "Gemini 3.8 Flash Cyber | Gemini platform - Google Cloud Documentation",
+      "summary": "Gemini 3.8 Flash Cyber | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV1kzb0lZQ1hySlRzR0d4MGtMT3liOGw5Mjgycy12aFVhMlFwd29BR2pzQ3I1VkJhSFJlTXRiZkpOQ0RTblNOaDFBcVRqSy1GTTVFTWJuWkp2OGxNOHZ2YTBReG1IWkVja01DNC1WMDZCSjljZ1dwMDkwVzEtNDBnSVhNSE5mV0lM?oc=5",
+      "date": "2026-12-25T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Gemini 3.5 Transcribe | Gemini platform - Google Cloud Documentation",
+      "summary": "Gemini 3.5 Transcribe | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY1JpMXplQ00tZ1VWOE1EaHVvdEhuZEZscmt2NnhsYmtTSXNPNmxZR3RHUE1GYWtVV0hKVXhqQ0lnSGVVeExjTWtpR3I3TDBfQkRUZTJqVTlMbndoTV9kMGtpZFNScS03OWdIbnV4NGFKNVhnQzZGUlRVX1ZzTUt3TU1hTElrRm8?oc=5",
+      "date": "2026-12-25T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Autorisation de survol, cabines du C1 réservées : ces mairies du Val-de-Marne se sont organisées pour aider le Père Noël - Actu.fr",
       "summary": "Autorisation de survol, cabines du C1 réservées : ces mairies du Val-de-Marne se sont organisées pour aider le Père Noël Actu.fr",
       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOR2xZNllLTkwwalZzczlUSlBHY0lHTllwOFU0YlZDU1AtaG1SY0pkR05fMzVEdElwbVNiWS0wQlc4N3JFdHdsSWpLSGREMmpPczF0Ty01T0FlR3M2ZV9sRi1jSy1MUWVoeWdVR3hEZmo3YjNXWWxtMkFuWjF1MWZPa2FZN1oyQ21QaDlOLTVZZE9xTlFMX1VUc1A5U1R0cEpzSlRHMEhRTWc2NXIzS0xUUGdGTm04bVBCR3l4MHlPWjZBLWRIY3ZndmU0ZDV1ZXhWdWJRM3QzN1NfX21RSU9YbUNJR1pVQU9xc1NEZDMzNjJnNG9jbVgtZEYzNTZhRUd1NVJDaDJ1cEIxX28?oc=5",
@@ -902,8 +1055,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir - franceinfo",
-      "summary": "Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir franceinfo",
+      "title": "Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir - Franceinfo",
+      "summary": "Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir Franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOU2d6S1Z0eFEyY1N0OVVBVm5KcnVzWlJxdWtRVVRFOGh2WEI0dTMwYXdrZUplbF95M1dnSFZEUUNMNjU0NFlwTHprajVMdjl0eUVubDQtb2ZydUVjOHVYeFZ6VWlsenp6bkdBRDExbEFaUGs0R001NFZzMWtIay1pSUNKcElmUklyNGJka3gtckxBak9wRTlCQ3k3anhRRkowclMxMWxLX3FqWkRPTjFXa2JPYUppeEg2dUJtblE1aWVMMU9WY0F4ZVNtUXd2dTJFRG5KVEZUV21zR3RBX2RQYVZCRlhIU1cxa0VjYg?oc=5",
       "date": "2026-12-24T19:16:12+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -1253,8 +1406,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Les avions les plus bruyants seront progressivement interdits à l'aéroport Paris-Charles-de-Gaulle d'ici à 2033 - franceinfo",
-      "summary": "Les avions les plus bruyants seront progressivement interdits à l'aéroport Paris-Charles-de-Gaulle d'ici à 2033 franceinfo",
+      "title": "Les avions les plus bruyants seront progressivement interdits à l'aéroport Paris-Charles-de-Gaulle d'ici à 2033 - Franceinfo",
+      "summary": "Les avions les plus bruyants seront progressivement interdits à l'aéroport Paris-Charles-de-Gaulle d'ici à 2033 Franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNVThOai1OWXRpRnB4eFlGaFNrcHRxWnM5Tkc4NnJpZTFySWs1a29wZ3ZjVzUwWF9uVm5xcDI3Sld6eFU2ZmV4bEp1OGEyVS1FNVFrY3B5N0NzSk84bWttUE5XRldDbUViaENibWNPaDhSSXktX0pKVUZvLVFVd2JDVmVXTTBETDBfTmZJbzM4Q21oS2VsclFpUC1RZE55bTFQcXo2TTQ5SjlYTFJhV2pmUmZMZmJqM21yR2JMTkZNN1hKbEdZV1hwTTJFQTNwWS1pMEFacGhYZEw5Vk1aVmJsdGZCdVNRcUFtbzlqU2w3U0c1X1hQVWxNZS01ZzI?oc=5",
       "date": "2026-12-24T11:50:24+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -1262,8 +1415,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "À cause d'une grève à l'Opéra de Paris, les représentations des 24 et 25 décembre annulées - franceinfo",
-      "summary": "À cause d'une grève à l'Opéra de Paris, les représentations des 24 et 25 décembre annulées franceinfo",
+      "title": "À cause d'une grève à l'Opéra de Paris, les représentations des 24 et 25 décembre annulées - Franceinfo",
+      "summary": "À cause d'une grève à l'Opéra de Paris, les représentations des 24 et 25 décembre annulées Franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRU84OXpka0Vtem56X1Q3U1NiT2tHYzZkeDc5UWtFSkRFOFA2SF9ZX1dOZEFXWS1jTEo4NVNYSFYwM0tmVUdyZHA4N2tJZTNUa0RfYkh0RmE0eXVfT05zSlpsMWJoOWFVRTA2M29XX3lXelBIZDZCajE5NDEweXI4OXFqN2ZRc1U2Y1BGanRzM3NBYXg5eVozVm1jZnpFa1FvM2FKUm04WGluZDFoOWUzd05qRzNvOUF5b1hVRWRaQXRKc2E0d3pOUWpKYnYyRGhWdUpnMmFTNWlPMWc?oc=5",
       "date": "2026-12-24T11:38:37+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -1496,6 +1649,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "IA appliquée, GenAI, IA infusée - Le Mag IT",
+      "summary": "IA appliquée, GenAI, IA infusée Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OemFQb0dKOW16UF9fQ2JsNk55YkgwM3NHN2FnZmZiZmFjNGVPTEdzQ1JJNVlMZUR2eWRFQlFHN0pUdkVfR0xKcTNCQUdoWEkycW1ETVNDa3lBcFRrVTFxeXJSOElHY3JWbHhEUmFuaw?oc=5",
+      "date": "2026-12-24T08:00:00+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "En Ukraine, les images de la première nuit de trêve respectée à l’occasion des fêtes - Le Monde.fr",
       "summary": "En Ukraine, les images de la première nuit de trêve respectée à l’occasion des fêtes Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQT0ljVy1FS1B1cngzQWktWjFhNjdiYnBFUzdCWWRQSDVpNHlHLTJYbHh5YW1vQVVUWGhvZFZPVS1FUkhHS1htUjNmUnpnczFTR2w3S1BJazJxVkdPbXhoaUlpRUJXSTBvMURUVF9BamRHZGxvVUtaMTJPRnhiRlU0OVBoMENKUkV3MndBb2J2WFplWFNHZXJHX0o3aVJ2N1lvSzlfVFUzZ3dhVU5GeHczU3RJblo2R1UwNldhUmN6QkNYa0VMWFpPVTdFSGh4MzZWYTRuREN2V01pQ3c0NF9Nb3dZWkNvcHcwT0RR?oc=5",
@@ -1721,8 +1883,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Plus de 46 000 faux parfums saisis : les douanes démantèlent une usine clandestine en Île-de-France - franceinfo",
-      "summary": "Plus de 46 000 faux parfums saisis : les douanes démantèlent une usine clandestine en Île-de-France franceinfo",
+      "title": "Plus de 46 000 faux parfums saisis : les douanes démantèlent une usine clandestine en Île-de-France - Franceinfo",
+      "summary": "Plus de 46 000 faux parfums saisis : les douanes démantèlent une usine clandestine en Île-de-France Franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMmpUbEx6d0o1Wi1NT0RmYjRfb0R4djBOQUpOR2xfcW5aQVFaRjNKTVNqMjlvSTNRaGpraUxPYWtKTTk3aDR0dVZ5YXpPWDljODJxa0FlMkg3SS16NWZoUkNSVjZMNnMtVV9EOUVaNHowRzY4eEhLZldPbHkwSHR4blc3WnF4MVdpdFlYMVRVVHNETmw3M29pOE9PTlg1YUY3c2RTM2tFNjNRZE1YWkRPQWdrdVhpTHloZ0tDai16ZUd0NWxvRGhkT3ZlU0lpVHQ0ZFBIbndWbnp2eTRzV2dMaENKT2JFZTJiRVpaMA?oc=5",
       "date": "2026-12-23T20:35:45+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -2383,6 +2545,15 @@
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YZDJDbHBVYkJ4Sjc3LWtURV9YbTFGbG0tOEU4SU01eEU1VmVmdExlNDJEV005NUY1Rk1IM0pJLWdNUVh3YU5OMms1dldrYTRWNTRzbzdBZw?oc=5",
       "date": "2026-12-23T08:00:00+00:00",
       "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Intégration et formation optimisées | Gemini Team - Standard and Premium plans - Google Cloud Documentation",
+      "summary": "Intégration et formation optimisées | Gemini Team - Standard and Premium plans Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYWdlWkpaOElOMUpySFhIWG8wTTNQM2lmSkwySkF6OFBHSTM4andobTVhWE91TGhOY3cxQXZ6bjZJTlVHVmpNYzI1RUxlX0FielB3Xy1CeXJCTmdraUxpVlRLZWRBSEVvclF1QWs3UV9FUWZsS285dXVMY09aUVpnTjd4eXl6eU9tQV9fZkZCRG5Wel9QeUNRaEdUNA?oc=5",
+      "date": "2026-12-23T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
     },
@@ -4160,15 +4331,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Gemini 3.8 Flash Cyber | Gemini platform - Google Cloud Documentation",
-      "summary": "Gemini 3.8 Flash Cyber | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV1kzb0lZQ1hySlRzR0d4MGtMT3liOGw5Mjgycy12aFVhMlFwd29BR2pzQ3I1VkJhSFJlTXRiZkpOQ0RTblNOaDFBcVRqSy1GTTVFTWJuWkp2OGxNOHZ2YTBReG1IWkVja01DNC1WMDZCSjljZ1dwMDkwVzEtNDBnSVhNSE5mV0lM?oc=5",
-      "date": "2026-12-21T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Gemini Nano Banana 3 - Google Cloud Documentation",
       "summary": "Gemini Nano Banana 3 Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM1E5SVo0aDZFeDJyVFBVbXY2VDE4OFdTRlIwdVFaZUhSWEZWX3NCMVlBQzJFY1ZodnpKeFZReEN6dDA2a0RhQV9nMTF4Ny1mT1kyekZHRXBXZWE2d0VyYkhZYnVyVHVfQjE1YldENW5pNl9xUWFhTFdJVXN4X3dBZjhMNU56UQ?oc=5",
@@ -4183,15 +4345,6 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdWd1S1haOGdPaTR5bEhRdHFKREtOUS1tVzZmelpMcU5acEM1eUtRMW5hV1ZPVTUtbVV3NXlsbkNtVnBQTW14RTZncDMyS0F0ajRiZkVoeGFQcXh2My03WUg5bUp0R3ZxN011Y0hVS01hUnRUckdRdXlGOVgxSUJRbGxoQ1dDR2hCNFVvR0NkNmRWVHlq?oc=5",
       "date": "2026-12-21T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "IA appliquée, GenAI, IA infusée - Le Mag IT",
-      "summary": "IA appliquée, GenAI, IA infusée Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OemFQb0dKOW16UF9fQ2JsNk55YkgwM3NHN2FnZmZiZmFjNGVPTEdzQ1JJNVlMZUR2eWRFQlFHN0pUdkVfR0xKcTNCQUdoWEkycW1ETVNDa3lBcFRrVTFxeXJSOElHY3JWbHhEUmFuaw?oc=5",
-      "date": "2026-12-21T08:00:00+00:00",
-      "source": "lemagit.fr (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
     },
@@ -4235,15 +4388,6 @@
       "title": "Obtenir une clé API Google Cloud | Gemini platform - Google Cloud Documentation",
       "summary": "Obtenir une clé API Google Cloud | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85c0xnYWpjaFBpU0JWeVF3cXcxS1dyRHg2YVZLdm52M1RHTzJocmRpMWVWcnZKSjR2TXRkelR3WFRkZXFZLXB0ZDVHNFJod0NBQUl0MWhBaGoxNlV4RlhzMjVPX1MyZ2dWQ2VhZHZOMi02MVlseFgzUUZCeXlyZw?oc=5",
-      "date": "2026-12-21T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Gemini 3.5 Transcribe | Gemini platform - Google Cloud Documentation",
-      "summary": "Gemini 3.5 Transcribe | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY1JpMXplQ00tZ1VWOE1EaHVvdEhuZEZscmt2NnhsYmtTSXNPNmxZR3RHUE1GYWtVV0hKVXhqQ0lnSGVVeExjTWtpR3I3TDBfQkRUZTJqVTlMbndoTV9kMGtpZFNScS03OWdIbnV4NGFKNVhnQzZGUlRVX1ZzTUt3TU1hTElrRm8?oc=5",
       "date": "2026-12-21T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
@@ -13466,6 +13610,6 @@
       "priority": "À examiner"
     }
   ],
-  "sources_ok": 42,
+  "sources_ok": 41,
   "sources_total": 43
 }
