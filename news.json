@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-27T17:18:12.773672+00:00",
+  "updated": "2026-12-27T19:45:29.442446+00:00",
   "articles": [
+    {
+      "title": "Les créateurs d’OpenCode lancent Blood, un langage de programmation à l’heure des agents IA",
+      "summary": "Anomaly, l'équipe derrière OpenCode, lance Blood, un langage système open source proche de Rust. Fonctionnement, outils et limites, voici ce que l'on sait. Le post Les créateurs d’OpenCode lancent Blood, un langage de programmation à l’heure des agents IA a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/blood-langage-programmation-opencode/",
+      "date": "2026-12-27T18:39:00+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
     {
       "title": "Mac M5 : Asahi Linux démarre, mais ne dites pas encore adieu à macOS",
       "summary": "Les Mac M5 arrivent dans le noyau Linux 7.5 grâce à Asahi Linux, et les Mac M3 profitent des VM accélérées. Voici l'essentiel à savoir sur ces nouveautés. Le post Mac M5 : Asahi Linux démarre, mais ne dites pas encore adieu à macOS a été publié sur IT-Connect .",
@@ -947,6 +956,24 @@
       "priority": "À examiner"
     },
     {
+      "title": "Déploiements et points de terminaison | Gemini platform - Google Cloud Documentation",
+      "summary": "Déploiements et points de terminaison | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyRUl4Tk1QeklJU1RwSk8wN0NMTWgwMzZkb1BMVFJvQ1FxTFpxWXRLZ0RlbWRtZDNOaXdxd3JtN3BwMWlVaktHTXI0azBqT2RhV3FtRkJoU3puOGtKeWlIczNnekZQV2lORDJfb0VCVUo5SDJXOUFIM0FySQ?oc=5",
+      "date": "2026-12-25T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Sortie structurée - Google Cloud Documentation",
+      "summary": "Sortie structurée Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQakVuQ0E4N01fWEZDZEVNblFOMkdMMnZqbVV0MndOU0lJOVIyREJEN1lBSnhaV0wwblJNZ3BfUi1kVEktRjBLQmUyaW9iLThmME1UQUFNcXZEWnhNN25SRGp6dmJCVVVTRU1xdUVQdFZXQ1hZcG9DeWp4ZFFYR3J4TjREaGFtT19Xa09SeDUya2NwZGZXOXJkSFBkVmk?oc=5",
+      "date": "2026-12-25T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Autorisation de survol, cabines du C1 réservées : ces mairies du Val-de-Marne se sont organisées pour aider le Père Noël - Actu.fr",
       "summary": "Autorisation de survol, cabines du C1 réservées : ces mairies du Val-de-Marne se sont organisées pour aider le Père Noël Actu.fr",
       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOR2xZNllLTkwwalZzczlUSlBHY0lHTllwOFU0YlZDU1AtaG1SY0pkR05fMzVEdElwbVNiWS0wQlc4N3JFdHdsSWpLSGREMmpPczF0Ty01T0FlR3M2ZV9sRi1jSy1MUWVoeWdVR3hEZmo3YjNXWWxtMkFuWjF1MWZPa2FZN1oyQ21QaDlOLTVZZE9xTlFMX1VUc1A5U1R0cEpzSlRHMEhRTWc2NXIzS0xUUGdGTm04bVBCR3l4MHlPWjZBLWRIY3ZndmU0ZDV1ZXhWdWJRM3QzN1NfX21RSU9YbUNJR1pVQU9xc1NEZDMzNjJnNG9jbVgtZEYzNTZhRUd1NVJDaDJ1cEIxX28?oc=5",
@@ -1024,6 +1051,15 @@
       "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNRTlya1YyRmpNV3VCcl9IZjNHRFhqcGpfdTFreWwxMXlYVjVYM3I0SmtiSi1oVzhUTF9Dak1GYklXWkczcDJtRTJGRnVDSFVGRHdrNjNZaE1TbXJwZFdhQURxcDVNbnloTjFMUWY2Y1JEUjhSa20yQWt5TXBGcjBWVF93N2tUZUN1dHBUVXUxcFdYcEIzdHJ3aDlHYmtWVkEtX1VDdlBNd2NSUjNUY3VlaVVfb0ZBcFZITXlFaDBySXg0TU1IVF9yUk5hWnIyaDRBeWEtOFo0RnVhc3p2LTBvb1BjVjBsZFlwZjN5dFNwVVJBV2NybHVneldLX0ZGVlRUWE1FSkkya1R6TUpjeEpRbUlubDhYZ25tZ3lYY1lxdGtqdWtHbmRBQ1pGOFI3eXM?oc=5",
       "date": "2026-12-25T06:06:35+00:00",
       "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Tour Eiffel, Samaritaine, musées, jardins et parc : que faire à Paris à Noël ce vendredi 25 décembre - Actu.fr",
+      "summary": "Tour Eiffel, Samaritaine, musées, jardins et parc : que faire à Paris à Noël ce vendredi 25 décembre Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYkZsQzlORVQxTlU3Ykw4N0xoVkdzcmI4dUdoMjlLaHVHVWhtQ2RXbUptZjk4dWM4ZS0xemVxVHZnOXdFUFNKWWN5cnNLQVQ1cExtODFTaVY0OWJVb3MwTjFHSEVRVk53TElTTG9EVTNZQktSZkpNQXNvSm1rb2NsUnIwT2YtVHZnS21MYjhnN0FsRGIwNmtlaWstRExRbWQxNldpcC03bHgyc3VVVUlGcHpWdVlpMTdRVkYxbmpIa0F4aWswVG43UFdxNXktaHVBUUpFREU0YmFSQnRiSFhxdEt3c3ZMUQ?oc=5",
+      "date": "2026-12-25T05:58:01+00:00",
+      "source": "actu.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -1469,8 +1505,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Les avions les plus bruyants seront progressivement interdits à l'aéroport Paris-Charles-de-Gaulle d'ici à 2033 - Franceinfo",
-      "summary": "Les avions les plus bruyants seront progressivement interdits à l'aéroport Paris-Charles-de-Gaulle d'ici à 2033 Franceinfo",
+      "title": "Les avions les plus bruyants seront progressivement interdits à l'aéroport Paris-Charles-de-Gaulle d'ici à 2033 - franceinfo",
+      "summary": "Les avions les plus bruyants seront progressivement interdits à l'aéroport Paris-Charles-de-Gaulle d'ici à 2033 franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNVThOai1OWXRpRnB4eFlGaFNrcHRxWnM5Tkc4NnJpZTFySWs1a29wZ3ZjVzUwWF9uVm5xcDI3Sld6eFU2ZmV4bEp1OGEyVS1FNVFrY3B5N0NzSk84bWttUE5XRldDbUViaENibWNPaDhSSXktX0pKVUZvLVFVd2JDVmVXTTBETDBfTmZJbzM4Q21oS2VsclFpUC1RZE55bTFQcXo2TTQ5SjlYTFJhV2pmUmZMZmJqM21yR2JMTkZNN1hKbEdZV1hwTTJFQTNwWS1pMEFacGhYZEw5Vk1aVmJsdGZCdVNRcUFtbzlqU2w3U0c1X1hQVWxNZS01ZzI?oc=5",
       "date": "2026-12-24T11:50:24+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -1478,8 +1514,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "À cause d'une grève à l'Opéra de Paris, les représentations des 24 et 25 décembre annulées - Franceinfo",
-      "summary": "À cause d'une grève à l'Opéra de Paris, les représentations des 24 et 25 décembre annulées Franceinfo",
+      "title": "À cause d'une grève à l'Opéra de Paris, les représentations des 24 et 25 décembre annulées - franceinfo",
+      "summary": "À cause d'une grève à l'Opéra de Paris, les représentations des 24 et 25 décembre annulées franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRU84OXpka0Vtem56X1Q3U1NiT2tHYzZkeDc5UWtFSkRFOFA2SF9ZX1dOZEFXWS1jTEo4NVNYSFYwM0tmVUdyZHA4N2tJZTNUa0RfYkh0RmE0eXVfT05zSlpsMWJoOWFVRTA2M29XX3lXelBIZDZCajE5NDEweXI4OXFqN2ZRc1U2Y1BGanRzM3NBYXg5eVozVm1jZnpFa1FvM2FKUm04WGluZDFoOWUzd05qRzNvOUF5b1hVRWRaQXRKc2E0d3pOUWpKYnYyRGhWdUpnMmFTNWlPMWc?oc=5",
       "date": "2026-12-24T11:38:37+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -2414,8 +2450,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Deux morts dans l'incendie d'un immeuble du 16e arrondissement à Paris - Franceinfo",
-      "summary": "Deux morts dans l'incendie d'un immeuble du 16e arrondissement à Paris Franceinfo",
+      "title": "Deux morts dans l'incendie d'un immeuble du 16e arrondissement à Paris - franceinfo",
+      "summary": "Deux morts dans l'incendie d'un immeuble du 16e arrondissement à Paris franceinfo",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVG5IX1hpWVowci1xYUJvRjRNREdfUVk1U2hMencydFVJdkhhS3NOZWZUUUxIMWlxY3hEeFdCWHpSY2U2MkFUM0xlSmRqRl9VQmxzV0ZQTjVycmZ1b1AtdnBPbDRoYmpPLTNnelF4YWVUbjZHRHhWN1NEazM0akRGblZjdDdUU3B0X0JsSUlER0pFb096Sk16anB6TUZ4SHBocEZBd0FwbmtlQWZXNzJ4VmJ3ck5OeEkyQV82LTVNWQ?oc=5",
       "date": "2026-12-23T11:18:07+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -3941,6 +3977,15 @@
       "date": "2026-12-21T17:39:12+00:00",
       "source": "bbc.com (Google Actualités)",
       "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Vacances en amoureux puis procès à Paris : François Hollande et Julie Gayet se seraient bien passés de ces intrus - Actu.fr",
+      "summary": "Vacances en amoureux puis procès à Paris : François Hollande et Julie Gayet se seraient bien passés de ces intrus Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTjllSXRXQ1lsanRIc1o5YnhhVmR6d3ltWEExRnJuX3JhNWUtWml0TWRTMWJvUDRaUUoyeTlOWndMWE5XWGhORTZfblBFaS04UDMzVzQ0dDFNSTVjSmFmU1ZmbTZ2bWFnNXJnakVtM3hVel9XWV9SYnlZcnV2VFBHQ0FpM3IwOHRqdGhEVWtscV9CNm5OamVOckdwR3cwZ2JsZ1lUQUtuSy1lVWVYM3h3UW55N0RrRHBmOXdFLV9YeUNUdGNXMGljNDhwVnVTTVBkcWszTkFud1loY0tJQWR6d0xuVGI1Zy1CMzBBdTliUm9wVF9sRksyVjRFVQ?oc=5",
+      "date": "2026-12-21T17:38:01+00:00",
+      "source": "actu.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -11744,15 +11789,6 @@
       "date": "2026-12-11T21:35:28+00:00",
       "source": "france24.com (Google Actualités)",
       "category": "Russie-Ukraine",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Déploiements et points de terminaison | Gemini platform - Google Cloud Documentation",
-      "summary": "Déploiements et points de terminaison | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyRUl4Tk1QeklJU1RwSk8wN0NMTWgwMzZkb1BMVFJvQ1FxTFpxWXRLZ0RlbWRtZDNOaXdxd3JtN3BwMWlVaktHTXI0azBqT2RhV3FtRkJoU3puOGtKeWlIczNnekZQV2lORDJfb0VCVUo5SDJXOUFIM0FySQ?oc=5",
-      "date": "2026-12-11T20:40:09+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
       "priority": "À examiner"
     },
     {
