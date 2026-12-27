@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-27T14:34:25.856765+00:00",
+  "updated": "2026-12-27T17:18:12.773672+00:00",
   "articles": [
+    {
+      "title": "Mac M5 : Asahi Linux démarre, mais ne dites pas encore adieu à macOS",
+      "summary": "Les Mac M5 arrivent dans le noyau Linux 7.5 grâce à Asahi Linux, et les Mac M3 profitent des VM accélérées. Voici l'essentiel à savoir sur ces nouveautés. Le post Mac M5 : Asahi Linux démarre, mais ne dites pas encore adieu à macOS a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/asahi-linux-mac-m5-noyau-linux-7-5/",
+      "date": "2026-12-27T17:16:50+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "date": "2026-12-27T16:40:59+00:00",
+      "source": "BleepingComputer",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Cette faille corrigée par iOS 27.3.1 permettait de pirater un iPhone via AirDrop",
+      "summary": "Un fichier tel qu'un PDF envoyé par AirDrop pouvait mener à la prise de contrôle d'un iPhone, sans aucun clic. iOS 27.3.1 corrige la faille : patchez. Le post Cette faille corrigée par iOS 27.3.1 permettait de pirater un iPhone via AirDrop a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/airdrop-faille-zero-click-iphone-cve-2026-114015/",
+      "date": "2026-12-27T16:00:00+00:00",
+      "source": "IT-Connect",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "date": "2026-12-27T15:37:46+00:00",
+      "source": "BleepingComputer",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
     {
       "title": "MongoDB (CVE-2026-155101) : cette faille critique permet de changer le mot de passe de l’administrateur",
       "summary": "Une faille critique dans MongoDB Ops Manager (CVE-2026-155101) permet de changer le mot de passe de l'administrateur. Voici les versions à installer. Le post MongoDB (CVE-2026-155101) : cette faille critique permet de changer le mot de passe de l’administrateur a été publié sur IT-Connect .",
@@ -16,6 +52,15 @@
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaWxtay13TVZnV05Xd3VpMXBqWVItU1ZsTzBnVTNEM05qbm45Q2tFSjkwRE13S1NRblJTd3hDeDB0cDN1OHhMNWZDX1BpR2p5RVRaZ2s1SnRLZG5MVlRpR1BMeWE4V2JBSENiQk9ielYyR09wOWdqUHRYNU82SGMxb3FuVjh2d2R5TUR6azhIYk9XVkxKOHdZRGFaNnl0SkR2S3NwenFlMmNnTG5ZeVFRU3N0SXF5WDRFdDd3ajFXT3pvX0gyUlNVRHBJLXBIWUwzX0M3dmZ2RGJ5U3V2NFJ1S2NZRUZiVHhCckNOSkt5VQ?oc=5",
       "date": "2026-12-27T12:54:01+00:00",
       "source": "actu.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Clap de fin pour le BHV de Paris après 170 ans d’existence - franceinfo",
+      "summary": "Clap de fin pour le BHV de Paris après 170 ans d’existence franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYm1Ial9uWDZzU0tROXprTlBfajExMnFKc1FGaU9McFZtZW5iczZMcUJKcFJtMWltMDVZeHNrVkNMWEo3eVhyTnpsNlo2c3hILWZPc3kyMW5oUkVMOEdfRVFnMm5CQWh1RC1RN0lyb1JsVnNMTzNZSDE5T19Ha3kwWm44TmQ0b0tPbk9ua2MtOW5kYlM4WHRZZUJYeWxpbnBwa0ExeGRJbDdoaHYtUWptRlB1dXFOU1lxU1JYbWtlc3BxRXRZ?oc=5",
+      "date": "2026-12-27T12:41:58+00:00",
+      "source": "franceinfo.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -50,7 +95,7 @@
       "title": "« StravaLeaks » : les déplacements privés de Vladimir Poutine localisables grâce aux données sportives de ses gardes du corps - Le Monde.fr",
       "summary": "« StravaLeaks » : les déplacements privés de Vladimir Poutine localisables grâce aux données sportives de ses gardes du corps Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOT0Q1MDZMRHcyX0x2Q2N1WVBiM0tKNEEwOXp3Ry1LdnpSRE9YU2lZRUJ5QzdEX3ZkYWpTVU1ORFVFb0J5ODhWT1d1YnhhWFlpV2d1VmJ0bWgwSHN6eXZIYlBXY01hMUZwYWRSY0hxRUQzQ0N4MlhuYy00NWwyVmc5U1RZb21KY0w5RXJsRXRHbXVKdlFXMENFeG5PV2I1MUw4YVVpV2ViVGpBY2FCekpmTFd3ZV9kUEYxbmFNZU83emFQczVLQ0tVSEotbXZIbnNLNUJQN01aeU5vZmk5b1l6Wll4TXVVd1VGMHdVSzRsd2U0SlB4ZDl3dHRNWDgyTEhxVUFnNVFLb1hoRXJkTXdULXAtTFN2ejV5VGFLSlJB?oc=5",
-      "date": "2026-12-27T11:00:13+00:00",
+      "date": "2026-12-27T11:00:08+00:00",
       "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
@@ -98,6 +143,15 @@
       "date": "2026-12-27T09:33:16+00:00",
       "source": "france24.com (Google Actualités)",
       "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Le BHV ferme définitivement ses portes à Paris ce dimanche - 20 Minutes",
+      "summary": "Le BHV ferme définitivement ses portes à Paris ce dimanche 20 Minutes",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSnZkZERFMHEzaXlLek1uc3FJRy00Y1UyQ0Z3V1lLdGlYOUhtaF9CeHhTVzFNaWlqU08zaG5La1kxbmxrMWNWa3Nud1g5VGhBVWlRNnRMaEZ5SkxxMTBsckNqQ2lZV0E2WXBxTEIzazloRnl1aUJEX0gyM0pUd1NWekVfQm5wSGp4WmpBZ2dlT2I3OHY4T2tiT2VwZGdObGM0VXl3?oc=5",
+      "date": "2026-12-27T09:22:00+00:00",
+      "source": "20minutes.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -614,8 +668,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris - Franceinfo",
-      "summary": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris Franceinfo",
+      "title": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris - franceinfo",
+      "summary": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdEhJaXZCVnFaWkpwODVoOWVJeTlnVUVfQ0locjlWQ19Gd3JhUE5xdWxxY0pBR0xkWGNGWGNDcmwtTzRVblVvU3dianpGQkIwTW1CYWtlc2diOE5fbjEyNmIzN1dWMGNtRGR4YzlTQnRSWmZjVDJLRHVwOVNXeVhZaFBxc0tLLUdYb3l3czdnVzJZbmVQV3JWc3VSLV9kd1JVZmNmUHA3NF9sdURTV3psUXNGUXZyTXliSjFJNm5iUXVFM05BVkNJU3ZqNi1CcVJzZXljU19vakFyQi1oTnc?oc=5",
       "date": "2026-12-25T14:34:38+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -884,6 +938,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Présentation de la mise en cache de contexte | Gemini platform - Google Cloud Documentation",
+      "summary": "Présentation de la mise en cache de contexte | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSmFWUEVUR2dfaF9EeXhRNzk3cEJIbjdQTXBKY2YxQjdjT0FpWXlSS09WTnhia0tMY2prNkhuQkxidUFIbGpIZXlPQzFKX3c1bkdaR19ydGZ3SnZxUWM0SFVwblppeF9LVkc4SU5jZWlKYjdNSGhzSjF4TTZQNkgweFFoaWk5bmo5bTgxVXBnNEU?oc=5",
+      "date": "2026-12-25T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Autorisation de survol, cabines du C1 réservées : ces mairies du Val-de-Marne se sont organisées pour aider le Père Noël - Actu.fr",
       "summary": "Autorisation de survol, cabines du C1 réservées : ces mairies du Val-de-Marne se sont organisées pour aider le Père Noël Actu.fr",
       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOR2xZNllLTkwwalZzczlUSlBHY0lHTllwOFU0YlZDU1AtaG1SY0pkR05fMzVEdElwbVNiWS0wQlc4N3JFdHdsSWpLSGREMmpPczF0Ty01T0FlR3M2ZV9sRi1jSy1MUWVoeWdVR3hEZmo3YjNXWWxtMkFuWjF1MWZPa2FZN1oyQ21QaDlOLTVZZE9xTlFMX1VUc1A5U1R0cEpzSlRHMEhRTWc2NXIzS0xUUGdGTm04bVBCR3l4MHlPWjZBLWRIY3ZndmU0ZDV1ZXhWdWJRM3QzN1NfX21RSU9YbUNJR1pVQU9xc1NEZDMzNjJnNG9jbVgtZEYzNTZhRUd1NVJDaDJ1cEIxX28?oc=5",
@@ -1055,8 +1118,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir - Franceinfo",
-      "summary": "Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir Franceinfo",
+      "title": "Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir - franceinfo",
+      "summary": "Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOU2d6S1Z0eFEyY1N0OVVBVm5KcnVzWlJxdWtRVVRFOGh2WEI0dTMwYXdrZUplbF95M1dnSFZEUUNMNjU0NFlwTHprajVMdjl0eUVubDQtb2ZydUVjOHVYeFZ6VWlsenp6bkdBRDExbEFaUGs0R001NFZzMWtIay1pSUNKcElmUklyNGJka3gtckxBak9wRTlCQ3k3anhRRkowclMxMWxLX3FqWkRPTjFXa2JPYUppeEg2dUJtblE1aWVMMU9WY0F4ZVNtUXd2dTJFRG5KVEZUV21zR3RBX2RQYVZCRlhIU1cxa0VjYg?oc=5",
       "date": "2026-12-24T19:16:12+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -1883,8 +1946,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Plus de 46 000 faux parfums saisis : les douanes démantèlent une usine clandestine en Île-de-France - Franceinfo",
-      "summary": "Plus de 46 000 faux parfums saisis : les douanes démantèlent une usine clandestine en Île-de-France Franceinfo",
+      "title": "Plus de 46 000 faux parfums saisis : les douanes démantèlent une usine clandestine en Île-de-France - franceinfo",
+      "summary": "Plus de 46 000 faux parfums saisis : les douanes démantèlent une usine clandestine en Île-de-France franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMmpUbEx6d0o1Wi1NT0RmYjRfb0R4djBOQUpOR2xfcW5aQVFaRjNKTVNqMjlvSTNRaGpraUxPYWtKTTk3aDR0dVZ5YXpPWDljODJxa0FlMkg3SS16NWZoUkNSVjZMNnMtVV9EOUVaNHowRzY4eEhLZldPbHkwSHR4blc3WnF4MVdpdFlYMVRVVHNETmw3M29pOE9PTlg1YUY3c2RTM2tFNjNRZE1YWkRPQWdrdVhpTHloZ0tDai16ZUd0NWxvRGhkT3ZlU0lpVHQ0ZFBIbndWbnp2eTRzV2dMaENKT2JFZTJiRVpaMA?oc=5",
       "date": "2026-12-23T20:35:45+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -2351,8 +2414,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Deux morts dans l'incendie d'un immeuble du 16e arrondissement à Paris - franceinfo",
-      "summary": "Deux morts dans l'incendie d'un immeuble du 16e arrondissement à Paris franceinfo",
+      "title": "Deux morts dans l'incendie d'un immeuble du 16e arrondissement à Paris - Franceinfo",
+      "summary": "Deux morts dans l'incendie d'un immeuble du 16e arrondissement à Paris Franceinfo",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVG5IX1hpWVowci1xYUJvRjRNREdfUVk1U2hMencydFVJdkhhS3NOZWZUUUxIMWlxY3hEeFdCWHpSY2U2MkFUM0xlSmRqRl9VQmxzV0ZQTjVycmZ1b1AtdnBPbDRoYmpPLTNnelF4YWVUbjZHRHhWN1NEazM0akRGblZjdDdUU3B0X0JsSUlER0pFb096Sk16anB6TUZ4SHBocEZBd0FwbmtlQWZXNzJ4VmJ3ck5OeEkyQV82LTVNWQ?oc=5",
       "date": "2026-12-23T11:18:07+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -3050,6 +3113,15 @@
       "date": "2026-12-22T15:30:00+00:00",
       "source": "The Record",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Un conducteur prend la fuite après avoir violemment percuté une mère et sa fille de 6 ans près de Lannion : la gendarmerie lance un appel à témoins - Le Parisien",
+      "summary": "Un conducteur prend la fuite après avoir violemment percuté une mère et sa fille de 6 ans près de Lannion : la gendarmerie lance un appel à témoins Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPTm9la01ORFZlZmZmblpMcTNpejhQdkNYRlpINGdUem52TVZjU2tiTWhSREFrQXg1eUJOR2xtWHlDVi1Eb05pcVgxQS1sa19zVzg0bTZHMFpZbG10YzdXZTBYeEZHNTdSSzF1WlUwZmdsejhLc3ZIMDJnaHlHMWhOWVdGNW5UYnBfOGdUVzlFcHpSSTNacmhEa05MSjVFN0RUeUtqaXhUWGRCOVJURFpJQkRIa1hiWWo2VkE2RmgtV3gzcHhYd3FLQ1MtZTRyclRlR1BSWWIwV2RGVXZsN0p0UzV0VDl2X0doYUR4X1YwUlZScThyWUdYaV8tSkllZEVicHhxOEZyZFdzMGdGUlZ1am1aVmZ6d1RVV3dhNFZnLXV2enBaTkNucDhIMlFMNENIdUQ3RW1rTDdscUNwUjk5X2gwRE5feFNhZU1FNTY3VQ?oc=5",
+      "date": "2026-12-22T15:26:36+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -4133,6 +4205,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Hamza « La Douane », l’ado star du canal Saint-Martin, doit comparaître pour des violences aggravées dans son collège - Le Parisien",
+      "summary": "Hamza « La Douane », l’ado star du canal Saint-Martin, doit comparaître pour des violences aggravées dans son collège Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPYUhLSTZKUEZFNnFtbTZuSnJWRUJCbzlsSzMtVmxzdk8wQ2RhcGtKdmVHRG9kbm0ycHhLcTZ6M0IzWnFsSUVkUEZIUFk3QThlVmRCYTBKODFpUGdkbkdSSDJzdjFERHo2RHh3cWtiNFhYVTNMVnhTS2ltQzZ4TFdFam1JdWZ2VGhEY0trYnl6M3VXSFNLYjNFRGFkN1dENTZTSXpLVU1NUWxpX2ptVHIydHlzTnlFczV6OXdva0hpNGMxeDJpVGZsNW1VcUVmOWV0aXhiT1hsdHhGVUZLRjFhWDJ0aFVjSjlrUTd1QWNpRUYxTnlrdWtHNjdFUmVMYld3SFVTZmRwWTNBZC1YN1VDQ3lwR3M1WERC?oc=5",
+      "date": "2026-12-21T13:01:43+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "Vitraux de Notre-Dame de Paris : Stéphane Bern s’en prend à Emmanuel Macron - 20 Minutes",
       "summary": "Vitraux de Notre-Dame de Paris : Stéphane Bern s’en prend à Emmanuel Macron 20 Minutes",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0o2c1lDVGNwU3psTXpybnc2VjVRR2tEeWZoUVFsYzY3S0dMNTNqenNjR3BFYXNxS3JFbXQxY3BfdHU1MjM4TkVJQ2pQNFJlVk9OZDdlcF9JSUlVUHhIRzA1T1lkTGNCdHE3VUE5YXlMNnpYa3FEWjdwYWZTVXFHUjBtbDNZTWVWelFCRV8wUTdFZUJRLW1IOXpsV0ZZQ0k2NUZHMzFiRzMwUnhVZWo3ODNoMmRtdlZqU19GVkl3Z0hZUkdIMFh2Yg?oc=5",
@@ -4703,6 +4784,15 @@
       "title": "Déployer des modèles ouverts avec un conteneur vLLM personnalisé | Gemini platform - Google Cloud Documentation",
       "summary": "Déployer des modèles ouverts avec un conteneur vLLM personnalisé | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWEZXNjB1aVUzMmMwRFg4d21PeVJ0UUNKaUMxY3Z4Mmc1YkdXc01FX3BuMGt3am1DUkVRVlZQRTg0Sm5Td1pIRllmWU1nQjBtTk9lWGlFazNneVY2aW1XcWZCM3puOE4xY3FaRmZFVnJybXZUUGZya2pRYXVOU0ZYOW5FaXdua2RYejlNcXVjM0pPVmM?oc=5",
+      "date": "2026-12-21T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Modèles Muse de Meta | Gemini platform - Google Cloud Documentation",
+      "summary": "Modèles Muse de Meta | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORDNQSDRFMFcwN2llZFpJTVlMUnBBc05xWm9MbDRQejhZWkFMdHg3TkdILXNheFZCaXFFQVFkSS12ekxsLU9JdlAxckZLdXBMVE16dXkzZWlLVDRfeHZNQmp0TjJWTXNYUGZFdnpMcTg3YVNwUURBR2YtWHVwZmRrTFBrRnI?oc=5",
       "date": "2026-12-21T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
@@ -12818,15 +12908,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Présentation de la mise en cache de contexte | Gemini platform - Google Cloud Documentation",
-      "summary": "Présentation de la mise en cache de contexte | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSmFWUEVUR2dfaF9EeXhRNzk3cEJIbjdQTXBKY2YxQjdjT0FpWXlSS09WTnhia0tMY2prNkhuQkxidUFIbGpIZXlPQzFKX3c1bkdaR19ydGZ3SnZxUWM0SFVwblppeF9LVkc4SU5jZWlKYjdNSGhzSjF4TTZQNkgweFFoaWk5bmo5bTgxVXBnNEU?oc=5",
-      "date": "2026-12-08T07:05:30+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Modifier des images avec Gemini - Google Cloud Documentation",
       "summary": "Modifier des images avec Gemini Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWTdybjk5dU9oeUZQbzRHaEY1X3B4MXRrV1BsOXRISldZZExhQlh2OVVpNzJpMlI4aWNmY0N3RjRNLWJudWV4MlprZFVIdTl6eHhMQUZ3YWFvSU9VbnBWLTBIVW5ZZy10RldmYUREQU5HcU5ZU1g5dnh1Nmd0dGZJMUxZb05KOXN5Q0xnYU5jZ1J0b3RB?oc=5",
@@ -12921,15 +13002,6 @@
       "summary": "Compréhension des vidéos Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYzZCTmZ4eU9uakR4bFh2aUpWS2N4WVBFdWtfblFDZHFDa2pNOUFiTDJCUXVILUxEb21WbWhxbzVxc3lMRzlHdlNYUWw4MzNhOGVKczVfeFo2dW9FX25JNXRIcTZfT2hRbGo1WGx4TmctNzdjTllvN21XNER4X29wRkk5YTdjRHBhdy1DZVI5S1ZGZzZYWHlHNnpYV3FJUGlDTWJXdHZ5VQ?oc=5",
       "date": "2026-12-07T20:00:25+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Modèles Muse de Meta | Gemini platform - Google Cloud Documentation",
-      "summary": "Modèles Muse de Meta | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORDNQSDRFMFcwN2llZFpJTVlMUnBBc05xWm9MbDRQejhZWkFMdHg3TkdILXNheFZCaXFFQVFkSS12ekxsLU9JdlAxckZLdXBMVE16dXkzZWlLVDRfeHZNQmp0TjJWTXNYUGZFdnpMcTg3YVNwUURBR2YtWHVwZmRrTFBrRnI?oc=5",
-      "date": "2026-12-07T19:48:25+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
@@ -13610,6 +13682,6 @@
       "priority": "À examiner"
     }
   ],
-  "sources_ok": 41,
+  "sources_ok": 42,
   "sources_total": 43
 }
