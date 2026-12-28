@@ -1,20 +1,65 @@
 {
-  "updated": "2026-12-28T17:47:02.354070+00:00",
+  "updated": "2026-12-28T21:24:57.517367+00:00",
   "articles": [
     {
-      "title": "Missile russe abattu en Finlande : Vladimir Poutine reconnaît la « responsabilité » de la Russie et évoque une erreur technique - Le Monde.fr",
-      "summary": "Missile russe abattu en Finlande : Vladimir Poutine reconnaît la « responsabilité » de la Russie et évoque une erreur technique Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNd2gzQzM4ZnpPbzBCN21NeTB4WkQ2clJCaTM2bWpqREgzVW12V3o2cFVDNWVxNnFCWXowUkRnR2ZZR1NtT0EzWmNJUHMxcWtkbGs0LVJkQUVhMUhfZHBfT1E3VThFMzNBNjNiaE9ha3lRbWNPV0taakNkRjM1V3E1b255clAxYlRBSlR3NEIzSHc2VlNfQWl1N01FTFRCVkZiSEV3MFh6QUVsektXcTNUdXVVc0RrV0h6TVRRVG1SalRheC1xalB2Qmc5RkUwRVB4NjJaZ21TV19BTnltQ1pidWNMUnlDUEN5QmxIeFNNYnA3U3ltM2s1VjdEMVROd3VzeTRrT0dHYUlqMzcyZUpjX285Q0NvVEJPbG1GWWo2cDY?oc=5",
-      "date": "2026-12-28T17:39:37+00:00",
-      "source": "lemonde.fr (Google Actualités)",
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "date": "2026-12-28T19:59:35+00:00",
+      "source": "BleepingComputer",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Missile abattu en Finlande: Vladimir Poutine reconnaît la responsabilité de la Russie - RFI",
+      "summary": "Missile abattu en Finlande: Vladimir Poutine reconnaît la responsabilité de la Russie RFI",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONnpkVUtPMVR0NUJMalpYMVduMXlWdUpZSE1CMDlDWUVSOHQtRkVmRUFkV1Fzb1RrbDVabnBWZEpKY29RVTBEMXlwUFI1M0NpdGRwTDMxREo5MzlyajlKUDFXSWdIbDZjSm5kbmNNV200YVF0WUdCMWQzRWFaUGxHajVyYVJ6WElGOE9KYkk2elI2SUNTMWZLMndGT3NGNjNKeExmc3pWbGg3aXJSRlNySkcxSGRweWYtTmVlT0VHM0h2aE8zRG5yTWdoM3k?oc=5",
+      "date": "2026-12-28T19:51:23+00:00",
+      "source": "rfi.fr (Google Actualités)",
       "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Ils renoncent à acheter un appartement à 1,63 million d'euros à Paris : la facture est très salée - Actu.fr",
+      "summary": "Ils renoncent à acheter un appartement à 1,63 million d'euros à Paris : la facture est très salée Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRzVBY2NwRXFRX24xZG9aSlFKTnpfU0ctT3FlNUNONHB3ZHRuclROQ3lvRUNCWUR6QXF2N05RNFF0VDVpYUFnWXVkM0ZxeWh6UElteURjaGYxZ0RLWXlpZTBCeVBEZm93T1gzUDFLSm5YYmIxYkV4czN6bkx1amt6ZGZnRXRRSURvM09PM3VzaDZCa1lBOVotQ3ZjLUFRQlg2RUlPRTlaZ0JITlU0eG9DT0g4b1ZZT2IyTjVrQTZYa3FKT3BqNjJrNlljeTRESm9pUmt0c2RGbExFdldtWWtydUlKZDY3dw?oc=5",
+      "date": "2026-12-28T19:46:01+00:00",
+      "source": "actu.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "University of Arizona delays classes after cyberattack",
+      "summary": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.",
+      "url": "https://therecord.media/arizona-cyberattack-university-ai",
+      "date": "2026-12-28T19:15:00+00:00",
+      "source": "The Record",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Cyberattack disrupts access to hundreds of scientific journals",
+      "summary": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.",
+      "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+      "date": "2026-12-28T18:59:00+00:00",
+      "source": "The Record",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Rassemblement pour Cuba à Paris: un drapeau américain brûlé place de la République - BFM",
+      "summary": "Rassemblement pour Cuba à Paris: un drapeau américain brûlé place de la République BFM",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVW9Td2dTQkVZWnh1aXQzdVhNVnlsd2tMamNzSktQWFNxcGpUU2syN09aT1BoUmdyTXVZLW1wNnZpSUJ5WHNDUTBrLTVBV2ZVbmpucjdWNDdiNTdFYTF4WWtnQU5lRlFBLS12cE5maktxbUJBNDhEcnhiSERYTGFWNnBMOUJRRlB6Um8yd1RqTkw1LW9RcTVMSGhKeWxVNm1xcDBqMnIzVTdOUkFrN0JHMHozUDg5NVd4V2kzV1UtLVE4eVUtTHg0aU9oeDlleGxWaXJ6b0JJLUJoclFk?oc=5",
+      "date": "2026-12-28T18:27:41+00:00",
+      "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
       "title": "Dans quelles conditions les Etats-Unis ont-ils le droit de mener une action militaire contre un autre pays ? - Le Monde.fr",
       "summary": "Dans quelles conditions les Etats-Unis ont-ils le droit de mener une action militaire contre un autre pays ? Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQS1ktTEtNNnR3cHZSS08yMTU4bG5SN0x3V3UwTjc0VDVmQmt0NnlFcmc5QmQ1am1VU0prdWJCdTN3ZldHWVpTcWNQbElsRW1PaG9XbVJXM3h2RHEzRk1TUUZnZHkyT1cxcFIwcUUyRUNSRmpCdGlQMFc3aU5ZYVczbjFvanBKQW5KWmhoSG9mTjFrcU5CM0IzWVVMV0VIMnNnR0llemFuTEQxSGIxZ3Rqc0JDU0M5amNDRzU2bXBBZUR5cnZPOWtsVGdtN3pUUUJXRXJqYUNBdXFjM1J5MWhLRnpNbVl2bUloRHIwZWRCUkpWci1WYmt6ckJQZ1hEU3U3TVk2VzZnNTlrT1pzVW5nSQ?oc=5",
-      "date": "2026-12-28T17:37:40+00:00",
+      "date": "2026-12-28T17:37:38+00:00",
       "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
@@ -56,6 +101,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
+      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "date": "2026-12-28T17:00:39+00:00",
+      "source": "The Hacker News",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
       "title": "Proxmox Backup Server (PBS) : le guide complet pour sauvegarder Proxmox VE",
       "summary": "Tutoriel complet Proxmox Backup Server : installez PBS en LXC ou sur Debian, connectez Proxmox VE, chiffrez vos sauvegardes et testez la restauration. Le post Proxmox Backup Server (PBS) : le guide complet pour sauvegarder Proxmox VE a été publié sur IT-Connect .",
       "url": "https://www.it-connect.fr/tuto-proxmox-backup-server/",
@@ -69,6 +123,15 @@
       "summary": "Missile russe abattu en Finlande : Vladimir Poutine a reconnu une « défaillance technique », affirme la présidence finlandaise Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNcEp2bTN5TGY1QkRTcmpmWVFWSGwxajNEMWgzQ2ZPWlVVanlCa1BLVTVCLTAxdS1iUmhJYmdkenpreG0zNUJia2RoOHpyb1BuTGV5TU9WWGJUSnVIUFJmNGVJTWlhd00yRzBCSzRFcnlGLTFHZ3hsSF9WUHRtcXJjMkZUUTQwNDNDZVVMdDBlMkZWNFA0LVQ5OWxXZzhZc0NxWEVYcHR6QjVZVlRjblI2bHllbjE2eWV1ZmQ2dE4yUUJSSnlwY2p4MV9BOFJJemNQaUhRRVBWZmxhNXQ5cnd0WmFaYUwyY0VQeG9HMUdtWlVhWmhSS1F6dlJwOWN3bnNoM0wtOU9kVnRDVFRHMDFjelBqY0g2VGhRaXhGWEFn?oc=5",
       "date": "2026-12-28T16:47:49+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Missile russe abattu en Finlande : Vladimir Poutine reconnaît la « responsabilité » de la Russie et évoque une erreur technique - Le Monde.fr",
+      "summary": "Missile russe abattu en Finlande : Vladimir Poutine reconnaît la « responsabilité » de la Russie et évoque une erreur technique Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNd2gzQzM4ZnpPbzBCN21NeTB4WkQ2clJCaTM2bWpqREgzVW12V3o2cFVDNWVxNnFCWXowUkRnR2ZZR1NtT0EzWmNJUHMxcWtkbGs0LVJkQUVhMUhfZHBfT1E3VThFMzNBNjNiaE9ha3lRbWNPV0taakNkRjM1V3E1b255clAxYlRBSlR3NEIzSHc2VlNfQWl1N01FTFRCVkZiSEV3MFh6QUVsektXcTNUdXVVc0RrV0h6TVRRVG1SalRheC1xalB2Qmc5RkUwRVB4NjJaZ21TV19BTnltQ1pidWNMUnlDUEN5QmxIeFNNYnA3U3ltM2s1VjdEMVROd3VzeTRrT0dHYUlqMzcyZUpjX285Q0NvVEJPbG1GWWo2cDY?oc=5",
+      "date": "2026-12-28T16:47:00+00:00",
       "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
@@ -92,6 +155,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Les personnalités réunies à Paris pour un dernier hommage à Serge Moati - 20 Minutes",
+      "summary": "Les personnalités réunies à Paris pour un dernier hommage à Serge Moati 20 Minutes",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOUhuMWNyX0NuVDRCa09hNENzWVNRQURmbnU1UWJzcWkycGJyVnlib1pwcF9ldFFrc2Ryc21hYS1NbFQzaEtnQVRvbmU5aFR1VzlHalNKQ3VKdWt6YUVwcTFfZ1A2OTg1N3djSXRpM1R2VWZBUjBNU2xZeGZUaTlVRk1sOW1MT3Y1SzA3eHVQUXRSb3BMaGlxS29fNnRDVjVQSGMzYW9CRmpOQ2o4cFA3TmkxaVIxSmpHZFR4OE41MDdTTWNTeWx6SU1zRTV4NFh0NW4ycThvblB3eDBNM1NkbWtISHAwS2pFVnc?oc=5",
+      "date": "2026-12-28T16:43:00+00:00",
+      "source": "20minutes.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
       "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (\"",
       "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
@@ -106,6 +178,15 @@
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMzRDSEZFbGRldnhGTmdJQlllSWk2dFNVWlBEQzVLSHBab2NkZW1pQzBYdm1IR29QeHFpNDdNbExIRVJneUNXWTVERU9DYW1lbjV0cmItNHNvUFlLME52SGpfT0tMeHNvOHZVLTdYbWJmQ1lubEFacnM2Vmt2SkttMzBrQkpjM2VZVUNGX0Z5T1lGLUpPVzU1aG1DdG9IQnlhQkNxcHpocVBVcC1KM3lMbC1SWDU3VmZ2UUZ3NUxmUjZsbDNyTURmNzVKc295UFlCMUZBeF93?oc=5",
       "date": "2026-12-28T16:23:00+00:00",
       "source": "20minutes.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Deux brocanteurs interpellés pour avoir volé 500 000 euros de grands crus dans une cave à Paris - Le Parisien",
+      "summary": "Deux brocanteurs interpellés pour avoir volé 500 000 euros de grands crus dans une cave à Paris Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPQ011T3R1eTBMdVJZU0IyUUo2VXZtbXQ1Y0pBQXdhVnpnT2pvWHY0THFSOU1oeWxzNldpSUFhNUMwM1cxOGVHSE9XUDU1OWZzbl9uQmpRTmc0SFZFYlQydF9GVFViWWVwWWpsd0s2dmhQUS05UTQ2bmFqWGZkVXVVR2hRVzM0ODNxZWNGMXQ1YmdCU2N0N3NsbHhwdkpBYWw0TG80MGhIVl9GeTB2eVJaX2diMTZkZG5tSzMyVWt2OWd2dVBUejBYUEdlMXFNNGdXcDV2b3hjdGI5N2xnT1dDZEV3N0pTSkVLSHFMU3dJS1JqUjZiQm83bUZ0VElmZ01lNVViMm96MA?oc=5",
+      "date": "2026-12-28T16:22:01+00:00",
+      "source": "leparisien.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -164,12 +245,30 @@
       "priority": "À examiner"
     },
     {
+      "title": "« Notre fille serait encore vivante » : sept mois après le décès de Maxyne, fauchée à Alfortville, la famille réclame toujours justice - Le Parisien",
+      "summary": "« Notre fille serait encore vivante » : sept mois après le décès de Maxyne, fauchée à Alfortville, la famille réclame toujours justice Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQMVVjOEQzV1pDQlBDSVQ4X1pHQldpb2pDOVA5NzFaQ0hybzZsak5BOGpvV1p6RTRjcGdlOER4cXJnRHh5R0ZJX05nMGEwaGl6SnIzZDJkZUpDVVNZcHNpTzhLYlNQMDN5dDlVeWI5dHFYMURpOFhzQ25wTF9WdEZ1MGZtbmtBTkhHNXRFaUFQWnRpZ1B2ekdyOWVuYWVVNUMwSnlaNnhmWjl1U2xOR3BwTjUzeWswUmw0SnFPdjJYcTFMQmFwUnBtVFQ4dkV6M2hyd1d5Nllyc0dwTG1JQVlGUGhkenJBR1BoWF9aX29nVDkydnNac3h0ZXJCV05WZ1pIT25PYkh5ajN5Q0VTQUdHQUNwTVJfQTBJSWFGX1Jaa2w0MFFqMGtJTGs1U3FKRkJKendRMw?oc=5",
+      "date": "2026-12-28T15:41:27+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "Microsoft Teams : vous pouvez enfin choisir les extensions de fichiers à bloquer",
       "summary": "Microsoft Teams laisse enfin les administrateurs choisir les extensions de fichiers à bloquer dans les messages. Voici ce qu'il faut savoir avant d'y toucher. Le post Microsoft Teams : vous pouvez enfin choisir les extensions de fichiers à bloquer a été publié sur IT-Connect .",
       "url": "https://www.it-connect.fr/microsoft-teams-extensions-fichiers-bloquees/",
       "date": "2026-12-28T15:36:00+00:00",
       "source": "IT-Connect",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "« La justice mémorielle nous protège » : les peintures inédites du camp d’internement des nomades en sursis - Le Parisien",
+      "summary": "« La justice mémorielle nous protège » : les peintures inédites du camp d’internement des nomades en sursis Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPME1RbmhWTGEyX2loSFpqLTROMnFTNTJrZnpmLWhlYjNZM0xjM1FmWXc2QldJMDQySnlFTmpSQ3daZHdBcnhhbFQ4V1RhYlJ3bUdCcFpoUU5GanJ0ZGJEWmprWncxckhnT0VoLUg0c2RZX2FGTF85VlNVMDNNUHNlaU9rZGpFOFp0ZzRweTJXZ1FoNk1ROERMUHhNUWRkd3F4blo4S1VvT2hiWll5VWYxRFJvWUZIVjk1UXZRV2pMWjJvWkF5bHNTOEJ2aTZhT3pJaUtFVzN3T1dHNUsyVC1waXFiVHprN0dHVXdtLTdfLWR5OXE0TVhKdkxOX19QbFRoSUVqLS1sLTJ2dw?oc=5",
+      "date": "2026-12-28T15:32:20+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -230,7 +329,7 @@
       "title": "SecNumCloud : France 2030 met 75 million€ pour développer les services d’IA « de confiance - Le Mag IT",
       "summary": "SecNumCloud : France 2030 met 75 million€ pour développer les services d’IA « de confiance Le Mag IT",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdkl1NGxLR21GMjJERnFZWmZzbUJSclgyX1p5TWUtTUpQVXFjdDdiUXR6dzcwN01LcldkT3ZTa1YweGw5ZDdnV0dJM0J1dVRFN3hFaW94OVVtNzJNcGl5a2d5ZDhtNTVNQUVlbkhUSHRFR3Y1a2p5Z2hkM21JZXN1VzFZOFJhNUVaUmgzVEdJTHp2YWNCRi1HVk1ULXZ3Z2VybUJ3ZkFta2N4N1kxenpUeEZJeU85UGM?oc=5",
-      "date": "2026-12-28T14:18:07+00:00",
+      "date": "2026-12-28T14:17:53+00:00",
       "source": "lemagit.fr (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
@@ -506,8 +605,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "\"Comment on a pu laisser faire une chose pareille ?\" : à Paris, les adieux amers au BHV qui ferme définitivement ses portes - franceinfo",
-      "summary": "\"Comment on a pu laisser faire une chose pareille ?\" : à Paris, les adieux amers au BHV qui ferme définitivement ses portes franceinfo",
+      "title": "\"Comment on a pu laisser faire une chose pareille ?\" : à Paris, les adieux amers au BHV qui ferme définitivement ses portes - Franceinfo",
+      "summary": "\"Comment on a pu laisser faire une chose pareille ?\" : à Paris, les adieux amers au BHV qui ferme définitivement ses portes Franceinfo",
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPektIOUJ1amFyY0V4VXdQc3BqS05YZ2R6aW0tU01NUTRlWDNXbkVTQmNJNlpDTmgwME5TNGdnSno2QmxBdzAzbVBUSC1mS3RfZWxYbUQ3cXZsNnJ0dUM0ZUxNS3VGT2tXRVNWckNUVC12WHY5bE1fNmlfWVVzSzRtaHBKZmpRdm5JTUJTSEpBOTgwdkkyNmd6azRLMUJtdGk3dGx3ZW1xejBzNGY2VG1uM3VpckJvT1Q3Sktuc0lhYTVkbFA1WVFQU3Y4eVlpUndzVjYzLVZ1SkpNbkhBZWVDRW1UTTZseG1DRWp4S3dMc2g1aHo1dldlMHZ1QXBydDhrdnhQZGo1WQ?oc=5",
       "date": "2026-12-27T20:19:55+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -605,8 +704,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Clap de fin pour le BHV de Paris après 170 ans d’existence - franceinfo",
-      "summary": "Clap de fin pour le BHV de Paris après 170 ans d’existence franceinfo",
+      "title": "Clap de fin pour le BHV de Paris après 170 ans d’existence - Franceinfo",
+      "summary": "Clap de fin pour le BHV de Paris après 170 ans d’existence Franceinfo",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYm1Ial9uWDZzU0tROXprTlBfajExMnFKc1FGaU9McFZtZW5iczZMcUJKcFJtMWltMDVZeHNrVkNMWEo3eVhyTnpsNlo2c3hILWZPc3kyMW5oUkVMOEdfRVFnMm5CQWh1RC1RN0lyb1JsVnNMTzNZSDE5T19Ha3kwWm44TmQ0b0tPbk9ua2MtOW5kYlM4WHRZZUJYeWxpbnBwa0ExeGRJbDdoaHYtUWptRlB1dXFOU1lxU1JYbWtlc3BxRXRZ?oc=5",
       "date": "2026-12-27T12:41:58+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -1658,6 +1757,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "PayGo standard | Gemini platform - Google Cloud Documentation",
+      "summary": "PayGo standard | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ080Mjh4Y1F5cHFqV1JuVUJTNFhscmtmQUNZaWN4NC03ZDlROWZNM2FZU2xmNk9BTzVPYldYMzZQaVlzRkZXZFUtZmU0dF8tMi1EVU5fYk1EWHdGUmRhdXdpblg2eUktYzQ3NEJpWnRad0MxWHhBSHhrRFg3VUpMR0xYdzhXdTd0THRSU0RDQVZDTE5qODA0eQ?oc=5",
+      "date": "2026-12-25T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Autorisation de survol, cabines du C1 réservées : ces mairies du Val-de-Marne se sont organisées pour aider le Père Noël - Actu.fr",
       "summary": "Autorisation de survol, cabines du C1 réservées : ces mairies du Val-de-Marne se sont organisées pour aider le Père Noël Actu.fr",
       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOR2xZNllLTkwwalZzczlUSlBHY0lHTllwOFU0YlZDU1AtaG1SY0pkR05fMzVEdElwbVNiWS0wQlc4N3JFdHdsSWpLSGREMmpPczF0Ty01T0FlR3M2ZV9sRi1jSy1MUWVoeWdVR3hEZmo3YjNXWWxtMkFuWjF1MWZPa2FZN1oyQ21QaDlOLTVZZE9xTlFMX1VUc1A5U1R0cEpzSlRHMEhRTWc2NXIzS0xUUGdGTm04bVBCR3l4MHlPWjZBLWRIY3ZndmU0ZDV1ZXhWdWJRM3QzN1NfX21RSU9YbUNJR1pVQU9xc1NEZDMzNjJnNG9jbVgtZEYzNTZhRUd1NVJDaDJ1cEIxX28?oc=5",
@@ -1847,8 +1955,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir - Franceinfo",
-      "summary": "Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir Franceinfo",
+      "title": "Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir - franceinfo",
+      "summary": "Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOU2d6S1Z0eFEyY1N0OVVBVm5KcnVzWlJxdWtRVVRFOGh2WEI0dTMwYXdrZUplbF95M1dnSFZEUUNMNjU0NFlwTHprajVMdjl0eUVubDQtb2ZydUVjOHVYeFZ6VWlsenp6bkdBRDExbEFaUGs0R001NFZzMWtIay1pSUNKcElmUklyNGJka3gtckxBak9wRTlCQ3k3anhRRkowclMxMWxLX3FqWkRPTjFXa2JPYUppeEg2dUJtblE1aWVMMU9WY0F4ZVNtUXd2dTJFRG5KVEZUV21zR3RBX2RQYVZCRlhIU1cxa0VjYg?oc=5",
       "date": "2026-12-24T19:16:12+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -2693,8 +2801,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Plus de 46 000 faux parfums saisis : les douanes démantèlent une usine clandestine en Île-de-France - Franceinfo",
-      "summary": "Plus de 46 000 faux parfums saisis : les douanes démantèlent une usine clandestine en Île-de-France Franceinfo",
+      "title": "Plus de 46 000 faux parfums saisis : les douanes démantèlent une usine clandestine en Île-de-France - franceinfo",
+      "summary": "Plus de 46 000 faux parfums saisis : les douanes démantèlent une usine clandestine en Île-de-France franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMmpUbEx6d0o1Wi1NT0RmYjRfb0R4djBOQUpOR2xfcW5aQVFaRjNKTVNqMjlvSTNRaGpraUxPYWtKTTk3aDR0dVZ5YXpPWDljODJxa0FlMkg3SS16NWZoUkNSVjZMNnMtVV9EOUVaNHowRzY4eEhLZldPbHkwSHR4blc3WnF4MVdpdFlYMVRVVHNETmw3M29pOE9PTlg1YUY3c2RTM2tFNjNRZE1YWkRPQWdrdVhpTHloZ0tDai16ZUd0NWxvRGhkT3ZlU0lpVHQ0ZFBIbndWbnp2eTRzV2dMaENKT2JFZTJiRVpaMA?oc=5",
       "date": "2026-12-23T20:35:45+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -5216,15 +5324,6 @@
       "title": "Guide du développeur pour Gemini 3.8 Live | Gemini platform - Google Cloud Documentation",
       "summary": "Guide du développeur pour Gemini 3.8 Live | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSXVLTm5feHAzSzBZWVh0a1cySU02ZGd5SEdLVlBwY3pfTFItYWNQeTVnTExkRm5RNHo4V1IzYl9qLWFpTU5TQ1JwcFpFNHNmdmhuRmJhejd5MkxHSnZkRGhuWmxWZWFfcmpDRjh1RWNPdFdFbVJSREc4TlZZSXFFWDBZQnMta2th?oc=5",
-      "date": "2026-12-21T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "PayGo standard | Gemini platform - Google Cloud Documentation",
-      "summary": "PayGo standard | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ080Mjh4Y1F5cHFqV1JuVUJTNFhscmtmQUNZaWN4NC03ZDlROWZNM2FZU2xmNk9BTzVPYldYMzZQaVlzRkZXZFUtZmU0dF8tMi1EVU5fYk1EWHdGUmRhdXdpblg2eUktYzQ3NEJpWnRad0MxWHhBSHhrRFg3VUpMR0xYdzhXdTd0THRSU0RDQVZDTE5qODA0eQ?oc=5",
       "date": "2026-12-21T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
@@ -13835,15 +13934,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense",
-      "summary": "Unit 42 examines the evolution of AI-driven cyberattacks and outlines proactive defense strategies for security teams. The post The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense appeared first on Unit 42 .",
-      "url": "https://unit42.paloaltonetworks.com/ai-threat-horizon/",
-      "date": "2026-11-25T15:00:09+00:00",
-      "source": "Unit 42",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Multiples vulnérabilités dans les produits VMware (25 novembre 2026)",
       "summary": "De multiples vulnérabilités ont été découvertes dans les produits VMware. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
@@ -14213,6 +14303,6 @@
       "priority": "Alerte officielle"
     }
   ],
-  "sources_ok": 40,
+  "sources_ok": 42,
   "sources_total": 43
 }
