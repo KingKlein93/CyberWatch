@@ -1,6 +1,96 @@
 {
-  "updated": "2026-12-28T02:44:12.058948+00:00",
+  "updated": "2026-12-28T06:27:32.131394+00:00",
   "articles": [
+    {
+      "title": "En Seine-Saint-Denis, les boulangeries peuvent ouvrir 7 jours sur 7 jusqu'au 9 janvier : pourquoi ça ne va pas durer - Actu.fr",
+      "summary": "En Seine-Saint-Denis, les boulangeries peuvent ouvrir 7 jours sur 7 jusqu'au 9 janvier : pourquoi ça ne va pas durer Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSW9xM2RMbktiLW1KendIS3U4dVppYWtPcHNhN0dwRVRWbHFJYWJYZ0tMR2lUZ3ZxMkJ4Z2hmaVRYSDRjakhfWFNSMmtqZm0xb0NMWG1MY3R2dUFZUkI5eW8tMjRVQ2dUMEo3VjctRGZiOFRiWVloU0Y3R2d4VVRTNVpTcmp4MDRmYkoyQl9RSUtJWDBab2w1UE1wMmNKRnhjekFYUjdKZUc5VWoyQmhZQ3lqR05ncEo4R0lfQ09pSFV1Mzd6QkMwc0twOTd6bGd2U1lTS3BhaVpFZDZKbGhwQmhpRmZFWG8?oc=5",
+      "date": "2026-12-28T06:20:01+00:00",
+      "source": "actu.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Home Assistant Installer : l’outil officiel pour créer votre serveur domotique",
+      "summary": "Home Assistant Installer 1.0 est disponible pour Windows, macOS et Linux. Raspberry Pi, mini PC, VM sur Proxmox VE : voici l'essentiel à savoir. Le post Home Assistant Installer : l’outil officiel pour créer votre serveur domotique a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/home-assistant-installer-application-officielle/",
+      "date": "2026-12-28T06:15:00+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
+      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "date": "2026-12-28T05:46:55+00:00",
+      "source": "The Hacker News",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+      "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+      "date": "2026-12-28T05:41:08+00:00",
+      "source": "SecurityWeek",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "L’UE s’apprête à bannir le GNL russe, un embargo aux enjeux conséquents pour l’Europe et la Russie - Le Monde.fr",
+      "summary": "L’UE s’apprête à bannir le GNL russe, un embargo aux enjeux conséquents pour l’Europe et la Russie Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVEUzWDlCNDdJRXRqWWN4NjRnQzh0TFAtR0tsclBxZVN3NV9VVXpjdC1BbTYxbGduVUVGaFJWcVhDa0dkcDdkRjVUeGNUZjAxSGVZc1pTMjY3VWtDTTdQNnpLZmU0eS1faWNuOXlMTnVyTG14VUc0V2E4ajVUS1MtZ3JtRzEzdGhBY0NaZC1pZ1ZhZjBIVWowSXIzaXlqd1JnZ2dLWURoWFBLVVZ0X21WbTM0NXlkUC05S2paSEhqb2ZGcFNQZEVQbVp2SXhEa1lmeDlkVVA0V1JYcUkySzNtazlnWmluQlIybUFoOUpCSmd4QWhWM3hwVjlB?oc=5",
+      "date": "2026-12-28T05:12:00+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif de novembre ?",
+      "summary": "Une faille critique dans authentik (CVE-2026-160086) permet d'accéder à une application protégée, sans compte. Voici les versions à installer. Le post authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif de novembre ? a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/faille-authentik-cve-2026-160086/",
+      "date": "2026-12-28T05:00:00+00:00",
+      "source": "IT-Connect",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "date": "2026-12-28T04:34:56+00:00",
+      "source": "The Hacker News",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as",
+      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "date": "2026-12-28T04:16:20+00:00",
+      "source": "The Hacker News",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
+      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "date": "2026-12-28T03:49:24+00:00",
+      "source": "The Hacker News",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
+      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "date": "2026-12-28T03:04:29+00:00",
+      "source": "The Hacker News",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
     {
       "title": "World news, culture and opinion from the unique perspective of the leading French newspaper - Le Monde.fr",
       "summary": "World news, culture and opinion from the unique perspective of the leading French newspaper Le Monde.fr",
@@ -35,6 +125,15 @@
       "date": "2026-12-27T21:16:33+00:00",
       "source": "france24.com (Google Actualités)",
       "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "\"Comment on a pu laisser faire une chose pareille ?\" : à Paris, les adieux amers au BHV qui ferme définitivement ses portes - franceinfo",
+      "summary": "\"Comment on a pu laisser faire une chose pareille ?\" : à Paris, les adieux amers au BHV qui ferme définitivement ses portes franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPektIOUJ1amFyY0V4VXdQc3BqS05YZ2R6aW0tU01NUTRlWDNXbkVTQmNJNlpDTmgwME5TNGdnSno2QmxBdzAzbVBUSC1mS3RfZWxYbUQ3cXZsNnJ0dUM0ZUxNS3VGT2tXRVNWckNUVC12WHY5bE1fNmlfWVVzSzRtaHBKZmpRdm5JTUJTSEpBOTgwdkkyNmd6azRLMUJtdGk3dGx3ZW1xejBzNGY2VG1uM3VpckJvT1Q3Sktuc0lhYTVkbFA1WVFQU3Y4eVlpUndzVjYzLVZ1SkpNbkhBZWVDRW1UTTZseG1DRWp4S3dMc2g1aHo1dldlMHZ1QXBydDhrdnhQZGo1WQ?oc=5",
+      "date": "2026-12-27T20:19:55+00:00",
+      "source": "franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -263,19 +362,19 @@
       "priority": "À examiner"
     },
     {
-      "title": "Menace russe : visualisez comment l’Europe fortifie ses frontières à l’Est - Le Monde.fr",
-      "summary": "Menace russe : visualisez comment l’Europe fortifie ses frontières à l’Est Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPN2xZX3F6VGtkNzlFRmwxTWlJdllJbWVUQ1JvX3U4dEt5d1k1YXRoLXVXVWpDa3FDaVJKUTVqcWlIa2c2N2VFNlE3YmpzU1VWcHNHbUZzajVkVmpjYTV3NXNWVjVsVVJnWUZKaFUzbjg2OFBWekU0dWFrNkN6Wl9tRzBEckcyZEdVd0s4eEJ1WDRTM1FzMWxIbkUwTDJfcG5IQVJiYkVXY21QeGtCQlFaXzdaaXF0Wm9YSTZrb0RlZ0lHck1Nb2dfT09lYjA4dDNtZ0Y4TGFEQlpzUWgzdkc2NWtjNA?oc=5",
-      "date": "2026-12-27T04:30:10+00:00",
+      "title": "Finlande : l’engin volant abattu était bien un « missile russe Kh-101 », confirme l’enquête technique - Le Monde.fr",
+      "summary": "Finlande : l’engin volant abattu était bien un « missile russe Kh-101 », confirme l’enquête technique Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWEJXM2dmQmhSWXFlVE05eGEyRjFjc0Z2OE5MZTFVUXRxc1h2NE45Z0hpMzZscHFWSkR3aGU1Q3REOWtBRlU1WGd3QTNfa3puS2l3a0s2X1RIbi1tZjd3YVgycm1iSU5jeU50dEo2RzQzTTdQNmR2Q3BmQzREdXctb3JzVmxFVHBOSnFyOWJrZzYwaXAxdkcyTDdLV21VSHdVZ2NpOGRiQnVqZ1d3SlFWdnlZNGFzdFU3Yl95M2pJdm9kQmZyWWFZS0pGbjRxVFBhamFyMnNRZzdlMVVfWXZaUWV2V190UGpTZ2YtVG1iRkNNYy1ydHA5cVFtbzM?oc=5",
+      "date": "2026-12-27T05:04:41+00:00",
       "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
-      "title": "Finlande : l’engin volant abattu était bien un « missile russe Kh-101 », confirme l’enquête technique - Le Monde.fr",
-      "summary": "Finlande : l’engin volant abattu était bien un « missile russe Kh-101 », confirme l’enquête technique Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWEJXM2dmQmhSWXFlVE05eGEyRjFjc0Z2OE5MZTFVUXRxc1h2NE45Z0hpMzZscHFWSkR3aGU1Q3REOWtBRlU1WGd3QTNfa3puS2l3a0s2X1RIbi1tZjd3YVgycm1iSU5jeU50dEo2RzQzTTdQNmR2Q3BmQzREdXctb3JzVmxFVHBOSnFyOWJrZzYwaXAxdkcyTDdLV21VSHdVZ2NpOGRiQnVqZ1d3SlFWdnlZNGFzdFU3Yl95M2pJdm9kQmZyWWFZS0pGbjRxVFBhamFyMnNRZzdlMVVfWXZaUWV2V190UGpTZ2YtVG1iRkNNYy1ydHA5cVFtbzM?oc=5",
-      "date": "2026-12-27T02:04:22+00:00",
+      "title": "Menace russe : visualisez comment l’Europe fortifie ses frontières à l’Est - Le Monde.fr",
+      "summary": "Menace russe : visualisez comment l’Europe fortifie ses frontières à l’Est Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPN2xZX3F6VGtkNzlFRmwxTWlJdllJbWVUQ1JvX3U4dEt5d1k1YXRoLXVXVWpDa3FDaVJKUTVqcWlIa2c2N2VFNlE3YmpzU1VWcHNHbUZzajVkVmpjYTV3NXNWVjVsVVJnWUZKaFUzbjg2OFBWekU0dWFrNkN6Wl9tRzBEckcyZEdVd0s4eEJ1WDRTM1FzMWxIbkUwTDJfcG5IQVJiYkVXY21QeGtCQlFaXzdaaXF0Wm9YSTZrb0RlZ0lHck1Nb2dfT09lYjA4dDNtZ0Y4TGFEQlpzUWgzdkc2NWtjNA?oc=5",
+      "date": "2026-12-27T04:30:10+00:00",
       "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
@@ -611,6 +710,15 @@
       "date": "2026-12-26T05:00:08+00:00",
       "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Quelle commune du Val-de-Marne abrite la confluence de la Seine et de la Marne ? - France 3 Régions",
+      "summary": "Quelle commune du Val-de-Marne abrite la confluence de la Seine et de la Marne ? France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUjRtNXFFUktMcmlCenpLUmVBekE5YmFFNW84ck50S2h6d2FqQWMycXp0bFdVLTZseTFPU3RLRXBWWEtCcnR6eDRkbTktZzc4dXZVUlMzM0I2Y0xuZ3E5eGtUQ2ZqTV9KdVNwUm5pZmo5TGVZS3F0R3dXNy13Z2xuRjFHNXk2UzBkQkFlWENOZWIxdEpvWTRjejFBZ0VTaHNsaGZwMjJyZGpacV8zYnFrRHVQd0R2d0hCNE1ZRUZ6eU9xWnFIVXlmSmZOcjhOa0VJdWF0MGpLWEVFLUFFU0syUi1Ubw?oc=5",
+      "date": "2026-12-26T05:00:01+00:00",
+      "source": "france3-regions.franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -1049,6 +1157,15 @@
       "title": "Modèles avec réflexion | Gemini platform - Google Cloud Documentation",
       "summary": "Modèles avec réflexion | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRnZRbHhCMzJHTWczM0FnRl9yVnVrUEx2S2RiVWttamVpQXpyOHI2blpvdURzZm1zMV9XODFLN3h0ZjUzZzJuVk9pbV9aZm1CT2JsRDVibkZWVFFqay1jaTNFcDNzNXUxRE9YNGFyek9yR25JSjlab3c1blhkNXI0RG5kMDliNEU?oc=5",
+      "date": "2026-12-25T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Contrôles de sécurité pour les modèles sur la plate-forme Gemini - Google Cloud Documentation",
+      "summary": "Contrôles de sécurité pour les modèles sur la plate-forme Gemini Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVE1JdGd5TUR2TWNkRm43dTRTN29BbUhYa3F0NkFWdnlPWFdia0s4ZEV5Q0V3bEx1M3RZd2F5SjlkM0Fpd3kyTVpYRzdqbTd1c0gyYXUzSG9Xb2QyMmtiMXdVQVp6cHZNVkgxQzJjdzlBTVdEQW9rQ1BuYUNDTTVRT29R?oc=5",
       "date": "2026-12-25T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
