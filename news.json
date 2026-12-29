@@ -1,6 +1,150 @@
 {
-  "updated": "2026-12-29T18:39:09.143898+00:00",
+  "updated": "2026-12-29T23:36:07.281309+00:00",
   "articles": [
+    {
+      "title": "PaperCut NG/MF : sept failles corrigées en urgence face à des attaques automatisées par IA",
+      "summary": "PaperCut NG et MF : les versions 26.0.8 et 25.0.15 corrigent sept failles, dont deux critiques, face à des attaques en cours. Voici ce qu'il faut savoir. Le post PaperCut NG/MF : sept failles corrigées en urgence face à des attaques automatisées par IA a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/papercut-ng-mf-failles-cve-2026-160619-160620/",
+      "date": "2026-12-29T23:32:53+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026. So thank you for your readership -- long-timers, newcomers and drive-by critics alike.",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "date": "2026-12-29T23:17:21+00:00",
+      "source": "KrebsOnSecurity",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Développer avec des agents d’IA : sept niveaux de maturité - Le Mag IT",
+      "summary": "Développer avec des agents d’IA : sept niveaux de maturité Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQjAxRmZBc3UxdncxRndEMkg1TWYzZjA3UThPMXlERUNOOVAyYzNDVXhrVnNhRzRHcVZHNHJyZVRSSXJyZVRPb2ZhaFJzOWZwWG5fa0RnYjNqZ3lxRFJEMWJPMkVuaE9TQ3FmelRPQ3FCYUZVSEUtMDdXLWMxX0RYa185dVB0aVhCWmVwUjlXSQ?oc=5",
+      "date": "2026-12-29T22:02:53+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués par le pare-feu",
+      "summary": "BunkerBuster (CVE-2026-157642), une faille du noyau Linux, donne accès à des services bloqués par le pare-feu en IPv6. La solution : le patch du noyau. Le post BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués par le pare-feu a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/bunkerbuster-cve-2026-157642-faille-noyau-linux/",
+      "date": "2026-12-29T22:00:00+00:00",
+      "source": "IT-Connect",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+      "summary": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”",
+      "url": "https://therecord.media/wyoming-state-government-cyberattacks",
+      "date": "2026-12-29T21:19:00+00:00",
+      "source": "The Record",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "GLPI : la CISA alerte sur deux failles exploitées, dont une corrigée en 2020",
+      "summary": "La CISA alerte sur deux failles GLPI exploitées par des pirates, dont une dans le plugin GenericObject. Versions à installer : voici ce qu'il faut savoir. Le post GLPI : la CISA alerte sur deux failles exploitées, dont une corrigée en 2020 a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/glpi-failles-exploitees-cisa-cve-2026-52728/",
+      "date": "2026-12-29T20:48:00+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "date": "2026-12-29T20:36:45+00:00",
+      "source": "BleepingComputer",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "PODCAST : Un drapeau américain brûlé en plein Paris – 29/12 - BFM",
+      "summary": "PODCAST : Un drapeau américain brûlé en plein Paris – 29/12 BFM",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNEFlVFNlV2lVR29RR0N0ZzJWRGQ2X0VBZG5nX0RaVWt5QUNCOGwtVVJxTzI4cmszU2NFYjBJYW9KMzh5Rl91UWZjSHBCWHd3MEh5anlzRHI5Ny1vYm9lWERuUEtxOEdYQ05qMmd5eUhNQ2hYcTN5MFpYcC1iQk8tOTB3RC1GcmJLUnliaV9XY1pvZUVyOXgzZHZjTlg4eXNzQTBsc0dCOS1pVzBkMFR5V1ZWdnUtXzdhMmVV?oc=5",
+      "date": "2026-12-29T20:18:14+00:00",
+      "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Un drapeau américain brûlé en plein Paris - 29/12 - BFM",
+      "summary": "Un drapeau américain brûlé en plein Paris - 29/12 BFM",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWmpfYjdmbFdjZ1ZkN0l3d0FaQ2lreGxaUlJVM2RLSng3RUJmTVd5MjhrVzZ3Zmo1cmEyVml1U2hTQklvcFplQ1pzVzBOOFVMckhjMEl1WDBZY0NOb05WNlVsS3JSVlZQWGhkQ240eFNOQ1FkV2tqQ1FzYXIwTUlIdUlrbGFQWTdMOEc3TkliQjhIU3doUUtVOHYzZ2hMRWx5d0RVV2hOUGpsM3h1R3g3RnZUYkRzaktSY29RUTBqbl9EMVk?oc=5",
+      "date": "2026-12-29T20:14:52+00:00",
+      "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Ukraine: la guerre brûle les livres et tue leurs auteurs - Accents d'Europe - RFI",
+      "summary": "Ukraine: la guerre brûle les livres et tue leurs auteurs - Accents d'Europe RFI",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZkt3ODVhMFRHYzVSTVNOeTVxcGRaUnh6QURpUHdSTnQxczBnYUlVLUdxaU1CT0FxX3hoaGR2dzZhSjRCbWFrZlc2NW1kNWFVLXVBWDN0Y2ZVN0VPcmN3ZkFHemJVcVlPNjlLVFNha25SeXBkUTAyRHk2NnlIQUgyVElhSTk4RlFwUldQSS1QSmVDaUc4cDhudmNfWlR0bzBkNV90cVRyLUtmU0hsYzBYTkp1LVQtcXE1?oc=5",
+      "date": "2026-12-29T20:10:54+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Google : du code des modèles d’IA Gemini 4 volé lors d’une intrusion à Noël",
+      "summary": "Un pirate a volé du code de Gemini 4 Hydrogen et Gemini 4 Carbon dans un environnement de test de Google, à Noël 2026. Voici ce que l'on sait. Le post Google : du code des modèles d’IA Gemini 4 volé lors d’une intrusion à Noël a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/google-vol-code-gemini-4/",
+      "date": "2026-12-29T20:06:00+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+      "summary": "Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.",
+      "url": "https://therecord.media/playstation-privacy-policy-ai",
+      "date": "2026-12-29T19:45:00+00:00",
+      "source": "The Record",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Windows 11 tourne sur un Athlon 64 de 2004 grâce à WinPOPBit, un outil open source",
+      "summary": "WinPOPBit 1.1 modifie le noyau de Windows 11 pour le faire démarrer sur un Athlon 64 ou un Core 2 Duo : fonctionnement, limites, voici l'essentiel à savoir. Le post Windows 11 tourne sur un Athlon 64 de 2004 grâce à WinPOPBit, un outil open source a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/winpopbit-windows-11-vieux-processeurs/",
+      "date": "2026-12-29T19:35:00+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "date": "2026-12-29T19:17:32+00:00",
+      "source": "BleepingComputer",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Quel iPad Air reconditionné pour vos usages professionnels ?",
+      "summary": "iPad Air 3 à 8 : quel modèle reconditionné choisir pour un usage pro ? Puces, compatibilité iPadOS, stockage et accessoires, voici ce qu'il faut vérifier. Le post Quel iPad Air reconditionné pour vos usages professionnels ? a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/ipad-air-reconditionne-usage-professionnel/",
+      "date": "2026-12-29T19:11:33+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Gemini : du code de Google dérobé lors d’une cyberattaque",
+      "summary": "Google révèle une cyberattaque ayant permis le vol de code de 2 modèles Gemini depuis un environnement tests. Cet article Gemini : du code de Google dérobé lors d’une cyberattaque est apparu en premier sur ZATAZ.COM .",
+      "url": "https://www.zataz.com/google-du-code-de-gemini-derobe-lors-dune-cyberattaque/",
+      "date": "2026-12-29T18:39:22+00:00",
+      "source": "ZATAZ",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
     {
       "title": "France Alumni victime d’un vol de données personnelles",
       "summary": "France Alumni victime d’une cyberattaque : des données personnelles et des mots de passe ont été compromis. Cet article France Alumni victime d’un vol de données personnelles est apparu en premier sur ZATAZ.COM .",
@@ -34,15 +178,6 @@
       "url": "https://www.zataz.com/akatsuki-cyber-team-dans-les-coulisses-dun-pirate/",
       "date": "2026-12-29T17:15:18+00:00",
       "source": "ZATAZ",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Développer avec des agents d’IA : sept niveaux de maturité - Le Mag IT",
-      "summary": "Développer avec des agents d’IA : sept niveaux de maturité Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQjAxRmZBc3UxdncxRndEMkg1TWYzZjA3UThPMXlERUNOOVAyYzNDVXhrVnNhRzRHcVZHNHJyZVRSSXJyZVRPb2ZhaFJzOWZwWG5fa0RnYjNqZ3lxRFJEMWJPMkVuaE9TQ3FmelRPQ3FCYUZVSEUtMDdXLWMxX0RYa185dVB0aVhCWmVwUjlXSQ?oc=5",
-      "date": "2026-12-29T17:08:07+00:00",
-      "source": "lemagit.fr (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
     },
@@ -107,6 +242,15 @@
       "date": "2026-12-29T16:07:53+00:00",
       "source": "The Hacker News",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Nouvel An 2027 à Paris : feu d’artifice, stations de métro fermées et périmètres de sécurité, tout ce qu’il faut savoir sur le réveillon des Champs-Élysées - France 3 Régions",
+      "summary": "Nouvel An 2027 à Paris : feu d’artifice, stations de métro fermées et périmètres de sécurité, tout ce qu’il faut savoir sur le réveillon des Champs-Élysées France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPMDdqUjl5UFNoSlAwQm5FdU9LLUpPX0NTbVhjem1rRmVPZEJMa1hTSEl5NWpIbktpakItWFFEZ1hVQlFoWHFwbDJYeEtnUWNtQnE5dzZSQ080WkRYRmlHR293Y1NRd0RtLWlOeERsdnFDOXU2WExUZ1BGamh6WmwyZEhqMHZjem81Yks4OUZ3ZkR6RGR4Z2N5d0RSSk5Bb1dxM3lNZ3QzUk1aa2NkejNNdElvczdvVXgwdWtRbmtNeG1hd1V2bmZIeDViNFprNmpJcFV1V00wVXBTeXJfUXlGVXNxM3RmQWM2V2Jocno1RGZtcXJ6QUhoVEp2MlRXME5SQnhZbGw1dWJwVVBsYnlCMTRYcDAtSGhrR2FmZE15dzF1UDhrX3Y0d1ZrRkVSeFY4Ry1mSkh6aFFfU2JseW5iTjFOc0Q?oc=5",
+      "date": "2026-12-29T16:00:04+00:00",
+      "source": "franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -191,20 +335,11 @@
       "priority": "À examiner"
     },
     {
-      "title": "Guerre en Ukraine : des frappes russes sur la ville de Zaporijjia font au moins trois morts - France 24",
-      "summary": "Guerre en Ukraine : des frappes russes sur la ville de Zaporijjia font au moins trois morts France 24",
+      "title": "Guerre en Ukraine : des frappes russes sur la ville de Zaporijjia font au moins cinq morts - France 24",
+      "summary": "Guerre en Ukraine : des frappes russes sur la ville de Zaporijjia font au moins cinq morts France 24",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWFdxWjdFTTNMSUZsRHZ5akpVMkRobnBDZFZwZ0ctbDcyNWxiN3hUZWlQR1BhWWVtaU1aaGdROGVVQTZ6VkFiTVIyQ3VWb3otc0RXLU44cjhJU2V0VTR4UGFPcDlBaUZJbUNiNlpldzlTVlVqVUU0NmlqblN1ZlhRenI0T2RkaUV3OWRLSkRjMkRqVktxVXdId0FGMDVnMGtfYjFZY0JQdkprY0xXRUJ1bGs5UnRIZll1LUlqY3VhTHU1RnVXeTlMV2hB?oc=5",
       "date": "2026-12-29T14:31:38+00:00",
       "source": "france24.com (Google Actualités)",
-      "category": "Russie-Ukraine",
-      "priority": "À examiner"
-    },
-    {
-      "title": "La guerre en Ukraine à travers les lettres d’Olga et de Sasha : « Pour 2027, j’ai souhaité à tous mes étudiants qu’on puisse enfin enlever le “t” du mot “trêve” et voir ce rêve se réaliser » - Le Monde.fr",
-      "summary": "La guerre en Ukraine à travers les lettres d’Olga et de Sasha : « Pour 2027, j’ai souhaité à tous mes étudiants qu’on puisse enfin enlever le “t” du mot “trêve” et voir ce rêve se réaliser » Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNbmJ5OEhDQVVhb2U3VVJaaTc5b2J1SkZVbENTQ3ZEdlhCUFlKT2Z0NEliWVZXV0N0TGtDV3JYQmN6cjZDYloteVQxZm5pV1Z5dl9lX2VMWHpzSExMcC1sb0NTTlNDUlBieldXdnVpZjJjMnRRSHMwb1labDAweGI5SjNpLWdueklzeEs1cVhYUE1NWTBaQ2FIa1loQm9lSVZ3N0EtTlNrSHdyR21xVVBfeFEwal9lNmpZNmotV0t2WkFNU282NnBRZ0R1VFpJcklWU202T3dOdW9SRG8ycFNYSmsyUHpLc2xObldaellQTDVVNFFVcDkwZHpHbEtzQ1EtWHFpcmgxNEJwdGZ1VWZmaUZEcjVTZ2hPdndIT3hJandObmtYcmE1NE54VkkwcEhjNVNZS0ZnMDFzVXB1bF9Sd0NIUDB5WWRXR0ZqQ3J4REFqZkx3V204WEJwTHhhQUJuYTRQXzJ6dmd6c3c?oc=5",
-      "date": "2026-12-29T14:00:11+00:00",
-      "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
@@ -332,6 +467,15 @@
       "date": "2026-12-29T12:02:00+00:00",
       "source": "ZATAZ",
       "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Evolution des tarifs dans les transports en 2027 : deux lignes au départ de Paris échappent aux augmentations, on vous dit tout - France 3 Régions",
+      "summary": "Evolution des tarifs dans les transports en 2027 : deux lignes au départ de Paris échappent aux augmentations, on vous dit tout France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPekdTRFRtS0ZpU1A2U1RsUFlxbl91Z2VZRFhzYW5Wb3pQLURtRVBnMDNxYUh4QnRSSUJ6ak1nUVBVcUJVdjM0UDdabTVZQjBBdTNCNmRKcjAxN3pIRS16ZHlpX3pnTFV4M2JWdDI5TXROR2FSd0pudjdaZzNnNTBHTnRjam54Sjdyd2VjNjhSX3lfOWpVN040NU5GOWo4WUVzM0JjZVdZRkdTaExkdGJQaFNvWEFlcDJfZFJIU0tOYWMxYkNSYlpqYVpGMWEzRDF1VnVLNWdjdkVtRnhRa0Jpa1RJM3FZREhFVU5Ydk81ZTJTNTgwdWxuc04zcjVnTVFrQ1hBSlZtWmN5aHk4QkhMS0JCb2Q4STFXRVQ2SGJwUUo?oc=5",
+      "date": "2026-12-29T11:41:43+00:00",
+      "source": "france3-regions.franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -659,10 +803,19 @@
       "priority": "À examiner"
     },
     {
-      "title": "World news, culture and opinion from the unique perspective of the leading French newspaper - Le Monde.fr",
-      "summary": "World news, culture and opinion from the unique perspective of the leading French newspaper Le Monde.fr",
+      "title": "Le Monde - World news, culture and opinion from the unique perspective of the leading French newspaper - Le Monde.fr",
+      "summary": "Le Monde - World news, culture and opinion from the unique perspective of the leading French newspaper Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIMUd4THE5aUNSTWV2MnEzalJRUkV3ekxXajMyZ09mNFkzVzdsZlBybkNWdGhRNjR5bUloS2djODhlb2RzVmxaUVZCcW8zU3pmYjBqSnFLUWNJbTRPQ3YyanVORk1wUQ?oc=5",
       "date": "2026-12-29T00:05:02+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "La guerre en Ukraine à travers les lettres d’Olga et de Sasha : « Pour 2027, j’ai souhaité à tous mes étudiants qu’on puisse enfin enlever le “t” du mot “trêve” et voir ce rêve se réaliser » - Le Monde.fr",
+      "summary": "La guerre en Ukraine à travers les lettres d’Olga et de Sasha : « Pour 2027, j’ai souhaité à tous mes étudiants qu’on puisse enfin enlever le “t” du mot “trêve” et voir ce rêve se réaliser » Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNbmJ5OEhDQVVhb2U3VVJaaTc5b2J1SkZVbENTQ3ZEdlhCUFlKT2Z0NEliWVZXV0N0TGtDV3JYQmN6cjZDYloteVQxZm5pV1Z5dl9lX2VMWHpzSExMcC1sb0NTTlNDUlBieldXdnVpZjJjMnRRSHMwb1labDAweGI5SjNpLWdueklzeEs1cVhYUE1NWTBaQ2FIa1loQm9lSVZ3N0EtTlNrSHdyR21xVVBfeFEwal9lNmpZNmotV0t2WkFNU282NnBRZ0R1VFpJcklWU202T3dOdW9SRG8ycFNYSmsyUHpLc2xObldaellQTDVVNFFVcDkwZHpHbEtzQ1EtWHFpcmgxNEJwdGZ1VWZmaUZEcjVTZ2hPdndIT3hJandObmtYcmE1NE54VkkwcEhjNVNZS0ZnMDFzVXB1bF9Sd0NIUDB5WWRXR0ZqQ3J4REFqZkx3V204WEJwTHhhQUJuYTRQXzJ6dmd6c3c?oc=5",
+      "date": "2026-12-28T23:00:50+00:00",
       "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
@@ -704,8 +857,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Un drapeau américain brûlé lors d'un rassemblement à Paris en soutien à Cuba - Franceinfo",
-      "summary": "Un drapeau américain brûlé lors d'un rassemblement à Paris en soutien à Cuba Franceinfo",
+      "title": "Un drapeau américain brûlé lors d'un rassemblement à Paris en soutien à Cuba - franceinfo",
+      "summary": "Un drapeau américain brûlé lors d'un rassemblement à Paris en soutien à Cuba franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUjB3MHpkLVVyaXA2dWJtdFU1eXJJQW4weENRaGFSRWNBZHd5REdyUUNrT1lyQ2djNlFFRW9WeFB4dGpfWHM2MkJqM1RVLWNHQllUNkJOV0kweXFjVFV5Z1pfR2lKMnlGQmF5eVd2emNGNU01emI5LXZ3emlYcmFiLS1ZSmJNVXFQSUI4Z1gzRUhQUTNFMHhWbXF3cjIzTWlEbmJ1a3lDTFZaSC00QmdkemhGeXRRS3o2ZzNTVVNIYl9RSGIzb29KamlkQ1NBOVJaUUNYZmF1WFFkT2dlOGR5ZFRDbnlyR3lndzZZ?oc=5",
       "date": "2026-12-28T22:01:14+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -2171,8 +2324,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris - franceinfo",
-      "summary": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris franceinfo",
+      "title": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris - Franceinfo",
+      "summary": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris Franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdEhJaXZCVnFaWkpwODVoOWVJeTlnVUVfQ0locjlWQ19Gd3JhUE5xdWxxY0pBR0xkWGNGWGNDcmwtTzRVblVvU3dianpGQkIwTW1CYWtlc2diOE5fbjEyNmIzN1dWMGNtRGR4YzlTQnRSWmZjVDJLRHVwOVNXeVhZaFBxc0tLLUdYb3l3czdnVzJZbmVQV3JWc3VSLV9kd1JVZmNmUHA3NF9sdURTV3psUXNGUXZyTXliSjFJNm5iUXVFM05BVkNJU3ZqNi1CcVJzZXljU19vakFyQi1oTnc?oc=5",
       "date": "2026-12-25T14:34:38+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -2693,6 +2846,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Présentation de l'appel de fonction - Google Cloud Documentation",
+      "summary": "Présentation de l'appel de fonction Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY3JYYUhVeG5zQWhDdEMzenVJYm9vV1hQMzdRNl9rX1ZKcnJBU1dBVDVjZmoxQm1PaFJDcEswX0ZjalZmXzNqM2NGc3RObFFVR3l6amp3UHNFaTRrQ05NTU1mdEx5MTZQSG0zZmJqRU9HbnZodGtyMEIybE82UDFZVWhBeTB2YzVm?oc=5",
+      "date": "2026-12-25T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Autorisation de survol, cabines du C1 réservées : ces mairies du Val-de-Marne se sont organisées pour aider le Père Noël - Actu.fr",
       "summary": "Autorisation de survol, cabines du C1 réservées : ces mairies du Val-de-Marne se sont organisées pour aider le Père Noël Actu.fr",
       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOR2xZNllLTkwwalZzczlUSlBHY0lHTllwOFU0YlZDU1AtaG1SY0pkR05fMzVEdElwbVNiWS0wQlc4N3JFdHdsSWpLSGREMmpPczF0Ty01T0FlR3M2ZV9sRi1jSy1MUWVoeWdVR3hEZmo3YjNXWWxtMkFuWjF1MWZPa2FZN1oyQ21QaDlOLTVZZE9xTlFMX1VUc1A5U1R0cEpzSlRHMEhRTWc2NXIzS0xUUGdGTm04bVBCR3l4MHlPWjZBLWRIY3ZndmU0ZDV1ZXhWdWJRM3QzN1NfX21RSU9YbUNJR1pVQU9xc1NEZDMzNjJnNG9jbVgtZEYzNTZhRUd1NVJDaDJ1cEIxX28?oc=5",
@@ -2882,8 +3044,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir - franceinfo",
-      "summary": "Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir franceinfo",
+      "title": "Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir - Franceinfo",
+      "summary": "Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir Franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOU2d6S1Z0eFEyY1N0OVVBVm5KcnVzWlJxdWtRVVRFOGh2WEI0dTMwYXdrZUplbF95M1dnSFZEUUNMNjU0NFlwTHprajVMdjl0eUVubDQtb2ZydUVjOHVYeFZ6VWlsenp6bkdBRDExbEFaUGs0R001NFZzMWtIay1pSUNKcElmUklyNGJka3gtckxBak9wRTlCQ3k3anhRRkowclMxMWxLX3FqWkRPTjFXa2JPYUppeEg2dUJtblE1aWVMMU9WY0F4ZVNtUXd2dTJFRG5KVEZUV21zR3RBX2RQYVZCRlhIU1cxa0VjYg?oc=5",
       "date": "2026-12-24T19:16:12+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -13772,69 +13934,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Étape 4 : Configurez Identity-Aware Proxy (IAP) - Google Cloud Documentation",
-      "summary": "Étape 4 : Configurez Identity-Aware Proxy (IAP) Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbWdjdDhkMFVzMjhYZnpUTWMwSFduaWxOM1VSdXpJUjJlMG96MW9TcF91bk5CeWRhcV9BbjdQLVhXN2t3VkpNMjgwRXEzdEhWR1lUbGk0b1p6akpGZnNzclhwX0JVTDBwazluSjRDUTlONEo3akJEbzJZWkZjR0htUVZBVWRDeC1HeUE?oc=5",
-      "date": "2026-12-11T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Modèles Mistral AI - Google Cloud Documentation",
-      "summary": "Modèles Mistral AI Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeVhrSHFuMWtrNWQ3NUtpRG9YZGc0X3NuWWNRSFdVdl9BeUR0SXZGazFZV2lUU1hfV05ZWEJ0ckhtMDktRnZkUVJXNG9Ebmt6TDRaNVppblVTTFpPbE5ud3Z5Y0huOVVuTmUySVhOUldycEdERWhWbWdMUkx3Vm1ORGt2N2FOUHpD?oc=5",
-      "date": "2026-12-11T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Sécurité réseau (IDS, XDR, etc.) - LeMagIT",
-      "summary": "Sécurité réseau (IDS, XDR, etc.) LeMagIT",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnajU3bWpzVlUtYnVGNVZSazdUNW1FUkVoLW1zVHhweEpjRF9VcHRvZVdxRnlveE9EcjRXNUN2YzVmaHo0OC1TUXBkT1dZOUdueldFcHlJMUg0S0FkQmc?oc=5",
-      "date": "2026-12-11T08:00:00+00:00",
-      "source": "lemagit.fr (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "IA générative sur la plate-forme Gemini : guide de recettes - Google Cloud Documentation",
-      "summary": "IA générative sur la plate-forme Gemini : guide de recettes Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BbldOY0VxQ3psSGp1OWNLaWg1T0tyQlZWcHR2U19IX2VxODZiSDgzall1QmhyMXBaam1FbWQ5aXJtQ3cwQ01sQVdYelhCTnNsZE5LbkJ2bm0tYjFaNm5GT2JPQnBCa2pJWWpIR0wxNkxYbzhTY3c?oc=5",
-      "date": "2026-12-11T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Muse Wonder 1.0 | Gemini platform - Google Cloud Documentation",
-      "summary": "Muse Wonder 1.0 | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb1lFX1hJeWNBck5FRFZNYnJrczU1MU5yeVV3MEJaOFJBdFMzUG9MT09CSFdhX2NjWWxhVE0xcVc4LVJjTC1CeUhWRWlEbDBBdEtSVERUOXlZMFBESkVaZ25qNE0yRE9YNzljWnlLSHktWmFHOHg5RGdBSEhQSXlFUmdHWG45RlUzdi11VWpudnlDMTdiNThBYzRR?oc=5",
-      "date": "2026-12-11T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Recommandations LoRA et QLoRA pour les LLM | Gemini platform - Google Cloud Documentation",
-      "summary": "Recommandations LoRA et QLoRA pour les LLM | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVkU5bGwxUFJtMzN0Q2VaMjFTRWg0MWhnREFuNkQwYzFTRDRWc2E1cmxCUzVnMVVOM0xhNXpnMDVDRTZYX0dhZWlTQ1E1ZGNqTDJEai1CaVNRMHhoLXAwWnFqTWp6dHVHRXd3MnJuTkFSNDM4QktucnNzZGJ2djZnMVpB?oc=5",
-      "date": "2026-12-11T05:47:09+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Bonnes pratiques pour générer des vidéos | Gemini platform - Google Cloud Documentation",
-      "summary": "Bonnes pratiques pour générer des vidéos | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON1JHbTkxbjZucEhXWk8yUG56WHZnZ2Nwank4S3dubDJ0WFE3ckFLUWROYV9zYUk4MHJKYng5bEtScHVIYk1VdUlnc1FOOWlLQzJiT3pMNHFYVEhqRTZaY09jMDNDYTFvYWd5WHJyZnA2R1V2ZUNkZmx4b1lrWjJwU2RjYV8?oc=5",
-      "date": "2026-12-11T03:53:37+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Ukraine : Zelensky promet une réponse après un attentat meurtrier à Kiev - France 24",
       "summary": "Ukraine : Zelensky promet une réponse après un attentat meurtrier à Kiev France 24",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcUhfVUxVS3RJcVVMQm5rWTFaSVJ1V0FhVWZZYVZGSmF0NkpTd2FCYWxNcEpnZG5ILUdfSEx6Wmd3dFBRa3NLd0lnVXpRX21zblNxVEg5ai13SE1qeUtxc3ctVUtqMHVEOEJUdDdXQTNzQ19oQl8xSzFiR3NhdWlaU1kzbWZiTmZWWlZiSVo1cFZWLUhIU29ZRzFRUzdMOXBI?oc=5",
@@ -13997,15 +14096,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Comment passer au SOC autonome - Le Mag IT",
-      "summary": "Comment passer au SOC autonome Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZWlczT2pkLXZmaV9sTkR0R2JyMmFmcFVZMWJZNzVGX1VsT19lU1lLempXNFVXdHZTLWdiZmx5OTd6RUxPaGgtbmU3SnZnNXF4eG9YRnRzQXhEQ1IyODRtNThhc3VhVmxON0NUQkN3?oc=5",
-      "date": "2026-12-10T23:53:23+00:00",
-      "source": "lemagit.fr (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Ukraine: le gouverneur de la Banque centrale démissionne en raison de divergences avec Zelensky - RFI",
       "summary": "Ukraine: le gouverneur de la Banque centrale démissionne en raison de divergences avec Zelensky RFI",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMk5LeVhJdGJPOGRtSGN2b0ttQ3ZuUHlTM21kMW1BMnlNa3hTWk1PUUlLQWJKRnkweG5Yd2RVSnZlZS12SFpibk5aZzlsNGVpa3duWFNTSy05QndnRzFpNEtOdkFKOWl4dkNpVjNoOG1fakdBQ3lwY244NjcwODZpVG5FZFBnZDh0dmdvajBwM0huVWxJOC13bkwwcC05Qkx0WnhDUHBlNkU2ZWtkZ1c2YjlBVHlndERPelIzM3BLNnVyWnRQS1JGNUNkVE4yNENZOVlzdg?oc=5",
@@ -14030,24 +14120,6 @@
       "date": "2026-12-10T20:37:41+00:00",
       "source": "leparisien.fr (Google Actualités)",
       "category": "Police Paris",
-      "priority": "À examiner"
-    },
-    {
-      "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
-      "summary": "How to operationalize Microsoft Perception in five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact. The post From first alert to verified outcome: How to operationalize Microsoft Perception appeared first on Microsoft Security Blog .",
-      "url": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
-      "date": "2026-12-10T20:37:18+00:00",
-      "source": "Microsoft Security",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "La réponse à incident face à l’IA : noyés entre adversaires augmentés et incidents auto-infligés - LeMagIT",
-      "summary": "La réponse à incident face à l’IA : noyés entre adversaires augmentés et incidents auto-infligés LeMagIT",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONDVQYXdsLW5qQ1A3VGdPNmdLNlNYNjR4VS1rbHppSXVVTFVyQlA2VjhRSko4Q3Y1ZzJneU1DZ3FlZHdZT2tYLW9PempPbHp1M016VHZPWXUySTB1V0hFN0JkaWJqaVA2WHp2bkppN1NLQkM1NmNJbEFUNEFBb09FdmpzQjVsdDZKMjI5ZHI4Y1JBbDFkMVpGTWF2c0R2dmVmWjZBMUtSblF5MzVVcDU5ZlAwZW1LMnlsQXdBS3BqR2pqSGJUejE0SGUyY3BUdWo2TmQw?oc=5",
-      "date": "2026-12-10T20:32:05+00:00",
-      "source": "lemagit.fr (Google Actualités)",
-      "category": "Menaces",
       "priority": "À examiner"
     },
     {
@@ -14874,6 +14946,15 @@
       "summary": "Plus d'infos | 5 ONU Info UN News",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaF90S0NoU2Rkdk92ZkZrcE9CY2NHNG5iOXpWVGZlZ2M4R3pfX29fQS1PT014cTJZMUt5bWY3UHBkVVN3X0dLaTZWVXJSa25TREtEazRrWlVTREE4RmhxaXF5WHdONkdPQzR3akZBT1E2SHpiUWFIaHItTnN3Q0VRMFN6d2ZNYjJyMXBGLVFkWWpBcWM5cHlSS1pQYTB3cHZwQmtQQVVUb1hfVDVwY3NnWXVxRkJ1c2pOakUyZ01id1ExRHViUWN2Y0Zncm1hQQ?oc=5",
       "date": "2022-03-31T09:24:27+00:00",
+      "source": "news.un.org (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Plus d'infos | 1 ONU Info - UN News",
+      "summary": "Plus d'infos | 1 ONU Info UN News",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE40c3otZk5WUExKeXdvZGwzS0FjTmYxb0NfODdoRUlMeEQ2YVo3LXlZNHBmTWxxaG9VNnVsa0duc0c?oc=5",
+      "date": "2017-11-08T07:16:52+00:00",
       "source": "news.un.org (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
