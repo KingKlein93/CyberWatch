@@ -1,6 +1,69 @@
 {
-  "updated": "2026-12-29T01:52:50.596233+00:00",
+  "updated": "2026-12-29T04:35:51.154127+00:00",
   "articles": [
+    {
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
+      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "date": "2026-12-29T04:18:04+00:00",
+      "source": "The Hacker News",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update. The developers left the key in place on",
+      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+      "date": "2026-12-29T04:07:44+00:00",
+      "source": "The Hacker News",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted. The service stores secrets that",
+      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "date": "2026-12-29T03:48:40+00:00",
+      "source": "The Hacker News",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+      "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not",
+      "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+      "date": "2026-12-29T03:36:54+00:00",
+      "source": "The Hacker News",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash",
+      "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+      "date": "2026-12-29T03:18:00+00:00",
+      "source": "The Hacker News",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+      "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.",
+      "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "date": "2026-12-29T03:17:05+00:00",
+      "source": "The Hacker News",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+      "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server. The only release with",
+      "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+      "date": "2026-12-29T03:01:25+00:00",
+      "source": "The Hacker News",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
     {
       "title": "Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire",
       "summary": "Umber Finch, un module chiffré de Claude Desktop, pouvait inspecter votre ordinateur. Anthropic l'a retiré de son application : voici ce que l'on sait. Le post Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire a été publié sur IT-Connect .",
@@ -614,12 +677,30 @@
       "priority": "À examiner"
     },
     {
+      "title": "Ales Bialiatski, opposant biélorusse : « En prison, j’ai pensé mettre à profit la notoriété de mon prix Nobel et mes décennies d’expérience dans la défense des droits humains » - Le Monde.fr",
+      "summary": "Ales Bialiatski, opposant biélorusse : « En prison, j’ai pensé mettre à profit la notoriété de mon prix Nobel et mes décennies d’expérience dans la défense des droits humains » Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPc2ZhelZBYVR2Ym1TeHhCQkpJcHczN1NtMWQzaVZhS05NVFd6XzY3TWY0WGlyYkc5dlJnWTVrSTBGejF6MzYxTENvbmRwdGJrWE5WYjRnTGVLd0lSZDV1c0JqNmVPUGNNSFdsWVFXVnlSRVZNdXZYSG1VUjBaZEE5R0ZqY1Fwd2FIVUJnRkZJUHpOMS1VVkxLQUEtZzZBU0lHY0NSN1lzaVJUVmZKRVVTTXMxMnFLeDZybFZKTlMwb2lsbWVHVVpoZ1k3QlJoa3Y5SWtLVXNJWVdNQ1NXWW9teVh5R1QyQ0tFRW5qckFxY0t1ck5WQ2FkSzNtWEJHNFQ1eWFIVXRaSUZWSGl0YVp0bU11Y3NyMklZYTVaM19jWEN4aFZ4b3ZzajFBenc0QXJ1T094Zkhvb2V6eWJ0WHRGZDFNNk5UaWdBdnFFRmJ5alNaNHZCN0lQQmNJOVRuYnM?oc=5",
+      "date": "2026-12-28T04:19:54+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
       "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as",
       "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
       "date": "2026-12-28T04:16:20+00:00",
       "source": "The Hacker News",
       "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Dans quelles conditions les Etats-Unis ont-ils le droit de mener une action militaire contre un autre pays ? - Le Monde.fr",
+      "summary": "Dans quelles conditions les Etats-Unis ont-ils le droit de mener une action militaire contre un autre pays ? Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQS1ktTEtNNnR3cHZSS08yMTU4bG5SN0x3V3UwTjc0VDVmQmt0NnlFcmc5QmQ1am1VU0prdWJCdTN3ZldHWVpTcWNQbElsRW1PaG9XbVJXM3h2RHEzRk1TUUZnZHkyT1cxcFIwcUUyRUNSRmpCdGlQMFc3aU5ZYVczbjFvanBKQW5KWmhoSG9mTjFrcU5CM0IzWVVMV0VIMnNnR0llemFuTEQxSGIxZ3Rqc0JDU0M5amNDRzU2bXBBZUR5cnZPOWtsVGdtN3pUUUJXRXJqYUNBdXFjM1J5MWhLRnpNbVl2bUloRHIwZWRCUkpWci1WYmt6ckJQZ1hEU3U3TVk2VzZnNTlrT1pzVW5nSQ?oc=5",
+      "date": "2026-12-28T04:08:40+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -638,24 +719,6 @@
       "date": "2026-12-28T03:04:29+00:00",
       "source": "The Hacker News",
       "category": "Vulnérabilités",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Ales Bialiatski, opposant biélorusse : « En prison, j’ai pensé mettre à profit la notoriété de mon prix Nobel et mes décennies d’expérience dans la défense des droits humains » - Le Monde.fr",
-      "summary": "Ales Bialiatski, opposant biélorusse : « En prison, j’ai pensé mettre à profit la notoriété de mon prix Nobel et mes décennies d’expérience dans la défense des droits humains » Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPc2ZhelZBYVR2Ym1TeHhCQkpJcHczN1NtMWQzaVZhS05NVFd6XzY3TWY0WGlyYkc5dlJnWTVrSTBGejF6MzYxTENvbmRwdGJrWE5WYjRnTGVLd0lSZDV1c0JqNmVPUGNNSFdsWVFXVnlSRVZNdXZYSG1VUjBaZEE5R0ZqY1Fwd2FIVUJnRkZJUHpOMS1VVkxLQUEtZzZBU0lHY0NSN1lzaVJUVmZKRVVTTXMxMnFLeDZybFZKTlMwb2lsbWVHVVpoZ1k3QlJoa3Y5SWtLVXNJWVdNQ1NXWW9teVh5R1QyQ0tFRW5qckFxY0t1ck5WQ2FkSzNtWEJHNFQ1eWFIVXRaSUZWSGl0YVp0bU11Y3NyMklZYTVaM19jWEN4aFZ4b3ZzajFBenc0QXJ1T094Zkhvb2V6eWJ0WHRGZDFNNk5UaWdBdnFFRmJ5alNaNHZCN0lQQmNJOVRuYnM?oc=5",
-      "date": "2026-12-28T01:17:31+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Dans quelles conditions les Etats-Unis ont-ils le droit de mener une action militaire contre un autre pays ? - Le Monde.fr",
-      "summary": "Dans quelles conditions les Etats-Unis ont-ils le droit de mener une action militaire contre un autre pays ? Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQS1ktTEtNNnR3cHZSS08yMTU4bG5SN0x3V3UwTjc0VDVmQmt0NnlFcmc5QmQ1am1VU0prdWJCdTN3ZldHWVpTcWNQbElsRW1PaG9XbVJXM3h2RHEzRk1TUUZnZHkyT1cxcFIwcUUyRUNSRmpCdGlQMFc3aU5ZYVczbjFvanBKQW5KWmhoSG9mTjFrcU5CM0IzWVVMV0VIMnNnR0llemFuTEQxSGIxZ3Rqc0JDU0M5amNDRzU2bXBBZUR5cnZPOWtsVGdtN3pUUUJXRXJqYUNBdXFjM1J5MWhLRnpNbVl2bUloRHIwZWRCUkpWci1WYmt6ckJQZ1hEU3U3TVk2VzZnNTlrT1pzVW5nSQ?oc=5",
-      "date": "2026-12-28T01:08:40+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -704,8 +767,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "\"Comment on a pu laisser faire une chose pareille ?\" : à Paris, les adieux amers au BHV qui ferme définitivement ses portes - Franceinfo",
-      "summary": "\"Comment on a pu laisser faire une chose pareille ?\" : à Paris, les adieux amers au BHV qui ferme définitivement ses portes Franceinfo",
+      "title": "\"Comment on a pu laisser faire une chose pareille ?\" : à Paris, les adieux amers au BHV qui ferme définitivement ses portes - franceinfo",
+      "summary": "\"Comment on a pu laisser faire une chose pareille ?\" : à Paris, les adieux amers au BHV qui ferme définitivement ses portes franceinfo",
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPektIOUJ1amFyY0V4VXdQc3BqS05YZ2R6aW0tU01NUTRlWDNXbkVTQmNJNlpDTmgwME5TNGdnSno2QmxBdzAzbVBUSC1mS3RfZWxYbUQ3cXZsNnJ0dUM0ZUxNS3VGT2tXRVNWckNUVC12WHY5bE1fNmlfWVVzSzRtaHBKZmpRdm5JTUJTSEpBOTgwdkkyNmd6azRLMUJtdGk3dGx3ZW1xejBzNGY2VG1uM3VpckJvT1Q3Sktuc0lhYTVkbFA1WVFQU3Y4eVlpUndzVjYzLVZ1SkpNbkhBZWVDRW1UTTZseG1DRWp4S3dMc2g1aHo1dldlMHZ1QXBydDhrdnhQZGo1WQ?oc=5",
       "date": "2026-12-27T20:19:55+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -1424,8 +1487,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris - Franceinfo",
-      "summary": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris Franceinfo",
+      "title": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris - franceinfo",
+      "summary": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdEhJaXZCVnFaWkpwODVoOWVJeTlnVUVfQ0locjlWQ19Gd3JhUE5xdWxxY0pBR0xkWGNGWGNDcmwtTzRVblVvU3dianpGQkIwTW1CYWtlc2diOE5fbjEyNmIzN1dWMGNtRGR4YzlTQnRSWmZjVDJLRHVwOVNXeVhZaFBxc0tLLUdYb3l3czdnVzJZbmVQV3JWc3VSLV9kd1JVZmNmUHA3NF9sdURTV3psUXNGUXZyTXliSjFJNm5iUXVFM05BVkNJU3ZqNi1CcVJzZXljU19vakFyQi1oTnc?oc=5",
       "date": "2026-12-25T14:34:38+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -1886,6 +1949,33 @@
       "title": "PayGo prioritaire | Gemini platform - Google Cloud Documentation",
       "summary": "PayGo prioritaire | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNakZCUFl2VEtrdksxVFdNdGhEb0dncWRXSEk2NGZqMXU1NVhjWnptanJHaC0zbXFrNHZ4ZHJZMF9zM2g5c0tYcW5VODNRMW5ieS1STHVybHRoeFl4VW0xbnBnS3ZwM2ZJdW5IYUtPMEN1RlVWZnk5R2FILWxjS3ZIM01PeW1mQWlaa2lyWHRBNzVEeVRIQWFUNw?oc=5",
+      "date": "2026-12-25T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Compréhension des vidéos | Gemini platform - Google Cloud Documentation",
+      "summary": "Compréhension des vidéos | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQVJYVjlLMWtwbEZ4UENfT3JIWDhPcHNaMXRLNC1BUHdYTWV2T3piT0t4blBSWnotU3g1TzZyeFk1UndoaVlXOG1JeHd4UVh6b3MtV2hhdFNFYzFQeDFlb1NzQThjYVVqMU90azZnblc5S0RmdF81VG5VSkVMbEpvTWN2ek5xN0cyZ0hqZ0ZpUXBLaU1mWnc?oc=5",
+      "date": "2026-12-25T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Compréhension audio (parole uniquement) | Gemini platform - Google Cloud Documentation",
+      "summary": "Compréhension audio (parole uniquement) | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZU5mcDNSdnFMdUE2OEVtaDVCVmx6MmJrYmZzdXZHQVdaMDNkc0pSLWk3by1NMkFWUGg0RWNNWTBKbWpQSTJwRVJsLUxwT05tVUo2bkhOVl91TTZ3N3pEdm0yMXlhWk85a0tHQUtjWGE5aUJiamtmN0l1X0lEa3pzY1oyNDQyQUhFS2R4M0tLVTY4ZnJGZnc?oc=5",
+      "date": "2026-12-25T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Guide du développeur pour Gemini 3.6 Flash | Gemini platform - Google Cloud Documentation",
+      "summary": "Guide du développeur pour Gemini 3.6 Flash | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNU9mbTNwZm9Ea1ZGNjdvYkdXSWZkeW5MY01oaUZZeUFGbUFDTnRfenlWekRSRG9RLUsxSmI1dmdINmYyd3VDeTZoRlg0VXFMWmZWUHE0UmFGWU1QUkpXbXhNWGNkMENkWEZHYWgwOEVEc3BtalU0S3Q1eG5nZTZTbkE2SG9iRjNvcFE?oc=5",
       "date": "2026-12-25T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
@@ -5585,15 +5675,6 @@
       "title": "Modèles Claude d'Anthropic sur Google Cloud - Google Cloud Documentation",
       "summary": "Modèles Claude d'Anthropic sur Google Cloud Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZTd0VE1QVS1xN2dMM2o2a1Ffb25BR0F5VnludkljWTViYU9xdDJLN3lNb0c3RFFvNkRPY0piTHNBUUtqRDZodVlvVm9mU1JVX1F1RjlzOG9GZEpWNG9UMnhpX29ZdGtKMzZaVV93VkZkdE5pVnZzTGxhVnRRaThKM2JUdHpOeHc?oc=5",
-      "date": "2026-12-21T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Compréhension des vidéos | Gemini platform - Google Cloud Documentation",
-      "summary": "Compréhension des vidéos | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQVJYVjlLMWtwbEZ4UENfT3JIWDhPcHNaMXRLNC1BUHdYTWV2T3piT0t4blBSWnotU3g1TzZyeFk1UndoaVlXOG1JeHd4UVh6b3MtV2hhdFNFYzFQeDFlb1NzQThjYVVqMU90azZnblc5S0RmdF81VG5VSkVMbEpvTWN2ek5xN0cyZ0hqZ0ZpUXBLaU1mWnc?oc=5",
       "date": "2026-12-21T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
@@ -13930,42 +14011,6 @@
       "url": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/",
       "date": "2026-12-03T23:00:13+00:00",
       "source": "Unit 42",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "The Good Chocolate",
-      "summary": "Who can resist skipping straight to the \"Good Chocolate\" in an advent calendar? Hazel and Nick Biasini show you how to do the same with agentic defense, finding the most practical guardrails and deception tactics that move the needle.",
-      "url": "https://blog.talosintelligence.com/the-good-chocolate/",
-      "date": "2026-12-03T19:00:00+00:00",
-      "source": "Cisco Talos",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "What’s new in Microsoft Security: December 2026",
-      "summary": "This month’s In the Loop focuses on their practical implications for security, endpoint, and identity teams. The post What’s new in Microsoft Security: December 2026 appeared first on Microsoft Security Blog .",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
-      "date": "2026-12-03T17:00:00+00:00",
-      "source": "Microsoft Security",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
-      "summary": "Talos reconstructed a UAT-10147 operation against a Vietnamese government server, tracing the actor’s reconnaissance, credential attacks, and attempts to exploit web applications and ArcGIS services.",
-      "url": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
-      "date": "2026-12-03T11:00:00+00:00",
-      "source": "Cisco Talos",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
-      "summary": "Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices. The post Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor appeared first on Microsoft Security Blog .",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
-      "date": "2026-12-03T02:34:26+00:00",
-      "source": "Microsoft Security",
       "category": "Menaces",
       "priority": "À examiner"
     },
