@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-29T17:59:21.388707+00:00",
+  "updated": "2026-12-29T18:39:09.143898+00:00",
   "articles": [
+    {
+      "title": "France Alumni victime d’un vol de données personnelles",
+      "summary": "France Alumni victime d’une cyberattaque : des données personnelles et des mots de passe ont été compromis. Cet article France Alumni victime d’un vol de données personnelles est apparu en premier sur ZATAZ.COM .",
+      "url": "https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/",
+      "date": "2026-12-29T18:29:52+00:00",
+      "source": "ZATAZ",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Lorsque la réponse à incident est débordée, il faut un plan B - Le Mag IT",
+      "summary": "Lorsque la réponse à incident est débordée, il faut un plan B Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOXIwSERqRWZmYmZBa0dwaHBLMTJIY2E3b1c1UG9OTnB2ZnRnX2hxc0kzR1lyNlE5OENMQlN4ZEFJNFB6Y1E0SHYtYkt5STdJZkptUzNuOW1RSTlhRWdBTDBhUlNSS216aFFycUxJWFJZRWExMnNoeGItQlVXdVVkNjVyMXU4YkZuMWxNRUZxSmRvWklMejAtcHlKUnhtVEhXX1daeHRiSQ?oc=5",
+      "date": "2026-12-29T18:23:00+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
     {
       "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
       "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek .",
@@ -407,6 +425,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Après 2 semaines de galère, le trafic a repris sur la ligne SNCF Toulouse-Limoges-Paris - France 3 Régions",
+      "summary": "Après 2 semaines de galère, le trafic a repris sur la ligne SNCF Toulouse-Limoges-Paris France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPYzRRNUhKX21OalhnaHR6YVZhSGY5ZVlBMjRTRXRjQ29rTWtWS3h3aVQ2Y2FPQS1XZ0VGNF8yRWJiVXEwWk1LeFFnSURrdWJnUWstODl3eUdzclFXNHlOVnJvYS1jYUZlR0RqV3U3Q1lRZGZ3TmZKMldscEwtR0w1NU9XaEtjOEd3S19nMF9IQjVqWEdKczBPNFctYWR2R3J0ckwzcVZnSnJJUWxManJWSEZ6RW5rLWUyVXphZVhzR1I0RXROS1lQc1VVS3Uwdk5GdzRjb3lwRUE4M0N5WkFkcE1QVEU4RV9yQmxCallUSnhXdU9yWi1iNGFSeS1Hb1E?oc=5",
+      "date": "2026-12-29T10:14:29+00:00",
+      "source": "france3-regions.franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "Un TGV Paris-Marseille arrive avec près de huit heures de retard - 20 Minutes",
       "summary": "Un TGV Paris-Marseille arrive avec près de huit heures de retard 20 Minutes",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZS1JVzg4Z2VHTWE4SUhTSlJYaGNNeXoyUXEwNVNQQmtpMEtRNTFXNy0yM0d3ZDgwaC1ISGtvTFhHZjU2Ymt3NUVOdEtBbmRsdGxwNmItNHYzZ0JpQTJpcDBnYXZsMkl1ZlRqcGR0MHdYNGdHcmlLbVZXZUN3OHRLMm4yTmpPU2ktRWdWYkc0YkVyTktQUXJVYURseld1M0xa?oc=5",
@@ -420,7 +447,7 @@
       "summary": "\"Aucun malaise signalé\" : des passagers d'un train Paris – Toulon bloqués 8 heures en pleine campagne, la rame est toujours en panne, des retards prévus ce mardi France 3 Régions",
       "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQUzZXRmwwcGQySEhNR19BLU4zQmdEUG1CeG50aUtFUXZNWi1QcElIa0dSUENOUC1KNUJaSFYzanlsVFh6aHA0SWl1RkhYZUxhdF9HbGpqTFY3anN3LTlLamZiTTNzcjNlSHB3MlRRLXdtUGwwMDdrRVVmN0tkeTNTYUtrNDR0N2dMTEdSWkhBdUlPZzZqS21yS21wMkNLTWZkSTY1WE9NcjI0UUxyZy1HSXBsUWs4TjNyNHpSWHRTRU9yWXBhdlFjVzl4RE5La3FNWGR2RFMxOERtT1EzeXEtVjFsQlBGOTJmZjAzUW5FVm9QaDdRQ0FGckVHc0hLMjBPR3o0al9UdlJpSTY2QXk1eldseFNZcnp2ZGlZUTkydlA1WEFHYmJobUJSUkJQSWdtamFjV2lSRU9PMHo1YjF6WXVLcXdOTmU4R2MtTnhvMThtVHlsRlpvUVh5b0Q?oc=5",
       "date": "2026-12-29T09:37:16+00:00",
-      "source": "france3-regions.franceinfo.fr (Google Actualités)",
+      "source": "franceinfo.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -672,6 +699,15 @@
       "summary": "Frappes américaines sur La Havane : de Sao Paulo à Paris, la solidarité internationale envers Cuba franceinfo",
       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQb2VLWkpkbmlUZEc3REZNdmh5UHl0WUVKLWhvcXNjSlJGeEZmOVNnbHBWcVVjSm0wNkVpTi1xcEFCeXMtcHF3RlI2ZHpUSDN6VTJVRHlWdnpPZkhoVWk2OFhrQk8tbkQtUGFYVV9Fc3pqZUpkUmZxWjhlWTRWS1E0dTItc0pLVmVCa1pjVjlNS3FWNV9NWGJUNWV1Vm9tQnR5WDNhMVpJYmRUbktDRzNXRDhUOVFwZm9MYjdwMTVFTDBLeVJaX1dnMDVWTVBHWVZubVliVFo5WjBhdXBfZ3hWNEpySkdPOTN2WVljQ1VtMVdRdmlqUTVfRjBoYmRrbVpFSG85Uw?oc=5",
       "date": "2026-12-28T22:17:23+00:00",
+      "source": "franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Un drapeau américain brûlé lors d'un rassemblement à Paris en soutien à Cuba - Franceinfo",
+      "summary": "Un drapeau américain brûlé lors d'un rassemblement à Paris en soutien à Cuba Franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUjB3MHpkLVVyaXA2dWJtdFU1eXJJQW4weENRaGFSRWNBZHd5REdyUUNrT1lyQ2djNlFFRW9WeFB4dGpfWHM2MkJqM1RVLWNHQllUNkJOV0kweXFjVFV5Z1pfR2lKMnlGQmF5eVd2emNGNU01emI5LXZ3emlYcmFiLS1ZSmJNVXFQSUI4Z1gzRUhQUTNFMHhWbXF3cjIzTWlEbmJ1a3lDTFZaSC00QmdkemhGeXRRS3o2ZzNTVVNIYl9RSGIzb29KamlkQ1NBOVJaUUNYZmF1WFFkT2dlOGR5ZFRDbnlyR3lndzZZ?oc=5",
+      "date": "2026-12-28T22:01:14+00:00",
       "source": "franceinfo.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
@@ -1187,6 +1223,15 @@
       "date": "2026-12-28T08:00:00+00:00",
       "source": "IT-Connect",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Le Monde - Toute l’actualité en continu - Le Monde.fr",
+      "summary": "Le Monde - Toute l’actualité en continu Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oWGNtSWpvblpUMDhpUU9EWGZ1UFFDZFlCQk1nUlJIWWpNYkpWU1pTNEdVdWFJZmJ5MVhXZU5Oa0ZBNFpnWmZvUE5hTWNuVVY0WTM0M2h2RjlkTXhxWV9NUnpn?oc=5",
+      "date": "2026-12-28T07:57:04+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -3692,8 +3737,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Plus de 46 000 faux parfums saisis : les douanes démantèlent une usine clandestine en Île-de-France - Franceinfo",
-      "summary": "Plus de 46 000 faux parfums saisis : les douanes démantèlent une usine clandestine en Île-de-France Franceinfo",
+      "title": "Plus de 46 000 faux parfums saisis : les douanes démantèlent une usine clandestine en Île-de-France - franceinfo",
+      "summary": "Plus de 46 000 faux parfums saisis : les douanes démantèlent une usine clandestine en Île-de-France franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMmpUbEx6d0o1Wi1NT0RmYjRfb0R4djBOQUpOR2xfcW5aQVFaRjNKTVNqMjlvSTNRaGpraUxPYWtKTTk3aDR0dVZ5YXpPWDljODJxa0FlMkg3SS16NWZoUkNSVjZMNnMtVV9EOUVaNHowRzY4eEhLZldPbHkwSHR4blc3WnF4MVdpdFlYMVRVVHNETmw3M29pOE9PTlg1YUY3c2RTM2tFNjNRZE1YWkRPQWdrdVhpTHloZ0tDai16ZUd0NWxvRGhkT3ZlU0lpVHQ0ZFBIbndWbnp2eTRzV2dMaENKT2JFZTJiRVpaMA?oc=5",
       "date": "2026-12-23T20:35:45+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -14033,15 +14078,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Planning for the holidays, and your next cybersecurity event",
-      "summary": "Pierre offers tips on staying ahead of new security threats while making sure to acknowledge your team's hard work during this busy season.",
-      "url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
-      "date": "2026-12-10T19:00:00+00:00",
-      "source": "Cisco Talos",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Questions directes - Cinq ans de guerre en Ukraine : quel cap pour Poutine ? - France 24",
       "summary": "Questions directes - Cinq ans de guerre en Ukraine : quel cap pour Poutine ? France 24",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ1BRYmNlOGhPc0txMC1KZkkzQWR3R1BaUzhWbkV2QTZaYkptYVl3SURFajFFN2ZnRGU0Y0dQTEc5eUlhSlpVUWxqZEkyRTV6S2VjODN5SWxjUzZaZjhVZ3drTF9TOTQxTWl4RXhiSEhtT2FlbFZCOU1ZbkN5cVZ6LVdBc1AtR0NuMmV1ZnZBQkdRTkc4N3otN1VXRWFkb05scFpuWGs3Sm8tVzNm?oc=5",
@@ -14120,15 +14156,6 @@
       "date": "2026-12-10T16:00:19+00:00",
       "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Traiter les réponses bloquées | Gemini platform - Google Cloud Documentation",
-      "summary": "Traiter les réponses bloquées | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQakV6dTFTS3ZPbHhyNThTNy15dG5vWjVmc3kxaGtxcXE4SFpaVG5BZjRuaXpNY3prSE5JZEhrSkJaTm4tTjg3cFZmeVM4cnNpOGZJelZQUml3WGlrV2pTalFvTjI0Y1MxT2JTM3R5cUNneEszdkJVaGh4TENUMTZkV0ZKX0lMZUJEZnRwalZobWFQUjM1VzlWTEhwWExpZw?oc=5",
-      "date": "2026-12-10T15:38:03+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
       "priority": "À examiner"
     },
     {
