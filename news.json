@@ -1,6 +1,78 @@
 {
-  "updated": "2026-12-28T21:24:57.517367+00:00",
+  "updated": "2026-12-29T01:52:50.596233+00:00",
   "articles": [
+    {
+      "title": "Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire",
+      "summary": "Umber Finch, un module chiffré de Claude Desktop, pouvait inspecter votre ordinateur. Anthropic l'a retiré de son application : voici ce que l'on sait. Le post Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/claude-desktop-umber-finch-module-cache/",
+      "date": "2026-12-28T22:54:00+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "date": "2026-12-28T22:51:08+00:00",
+      "source": "BleepingComputer",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591)",
+      "summary": "Une faille dans Vim (CVE-2026-160591) permet à un simple fichier texte d'exécuter des commandes. Debian, Ubuntu, RHEL : voici comment vous protéger. Le post Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591) a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/vim-faille-cve-2026-160591-fichier-texte/",
+      "date": "2026-12-28T22:18:00+00:00",
+      "source": "IT-Connect",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Dossier : comment l’IA a bouleversé l’offre infrastructure - Le Mag IT",
+      "summary": "Dossier : comment l’IA a bouleversé l’offre infrastructure Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWVZmRWw5ZU9yemJyaDVydk9wV1NGSGJRTjlRWXo3ckx2VGtQMWVpSDBjcWN1R1pNYzR0REFmUnpjTXl1c2xsZzBnbk5ESlFYUUhHTXhHa0kzWUF6M2pQZmdCX0RiTkNNU051X1lnb2RCMnhOeXlkMW5jZHVRbmQ4eFh0M1oyNEh6ZUxXOVZxM0RtZFVha2xj?oc=5",
+      "date": "2026-12-28T21:37:57+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "2026, l'année des véritables débuts de l'inférence locale - Le Mag IT",
+      "summary": "2026, l'année des véritables débuts de l'inférence locale Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRnVJNHRqY1hBYVlBOXhXM0NDbVZ3NFJsaG1DY19YSWMySFRiU3BHaG1zQ2VKRTY2Y2h2VGxYYVpPNWgxZEVfM19FZnU2bmF3cHR4UWItZGV6RTRGdF81X2tuUnlTWjFMODZLNVVYRmdJbGE0dW9hUExtSDVEaThNS3hNcFBkLVhDNDBRVUdR?oc=5",
+      "date": "2026-12-28T21:37:53+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "date": "2026-12-28T21:37:41+00:00",
+      "source": "BleepingComputer",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Cyberattaque chez Mistral AI : le code et les secrets d’utilisateurs de Vibe potentiellement exposés",
+      "summary": "Un pirate a accédé à des environnements de Mistral Vibe en novembre 2026. Code source, fichiers, clés API : voici ce que l'on sait et comment réagir. Le post Cyberattaque chez Mistral AI : le code et les secrets d’utilisateurs de Vibe potentiellement exposés a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/cyberattaque-mistral-ai-vibe/",
+      "date": "2026-12-28T21:35:52+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "La circulation du RER B reste toujours interrompue au sud de Paris - 20 Minutes",
+      "summary": "La circulation du RER B reste toujours interrompue au sud de Paris 20 Minutes",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ2JmV0hMbDRTV25rSUE3LXVERDFieVVuTml4c1lYOXNiUG10REs3bUtlNWdfSDZhUDhEUDVEbl90WVlwbmN4U0tfRGV2cjBtY2E2aGNrdUYxUDJpZHBuUFVIQi1yRlpSa3BnSExmXzB1UlprWXlKU0ZReEFOZTBsUUJfRGhpQlJpSlFPQ2hIM1VWUlhJbFhDY19NODFDRTNoLU1yNkY3TDNKYVgwUmFsZDl2NVE?oc=5",
+      "date": "2026-12-28T20:25:00+00:00",
+      "source": "20minutes.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
     {
       "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
       "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
@@ -53,15 +125,6 @@
       "date": "2026-12-28T18:27:41+00:00",
       "source": "bfmtv.com (Google Actualités)",
       "category": "Police Paris",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Dans quelles conditions les Etats-Unis ont-ils le droit de mener une action militaire contre un autre pays ? - Le Monde.fr",
-      "summary": "Dans quelles conditions les Etats-Unis ont-ils le droit de mener une action militaire contre un autre pays ? Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQS1ktTEtNNnR3cHZSS08yMTU4bG5SN0x3V3UwTjc0VDVmQmt0NnlFcmc5QmQ1am1VU0prdWJCdTN3ZldHWVpTcWNQbElsRW1PaG9XbVJXM3h2RHEzRk1TUUZnZHkyT1cxcFIwcUUyRUNSRmpCdGlQMFc3aU5ZYVczbjFvanBKQW5KWmhoSG9mTjFrcU5CM0IzWVVMV0VIMnNnR0llemFuTEQxSGIxZ3Rqc0JDU0M5amNDRzU2bXBBZUR5cnZPOWtsVGdtN3pUUUJXRXJqYUNBdXFjM1J5MWhLRnpNbVl2bUloRHIwZWRCUkpWci1WYmt6ckJQZ1hEU3U3TVk2VzZnNTlrT1pzVW5nSQ?oc=5",
-      "date": "2026-12-28T17:37:38+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -209,15 +272,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Ales Bialiatski, opposant biélorusse : « En prison, j’ai pensé mettre à profit la notoriété de mon prix Nobel et mes décennies d’expérience dans la défense des droits humains » - Le Monde.fr",
-      "summary": "Ales Bialiatski, opposant biélorusse : « En prison, j’ai pensé mettre à profit la notoriété de mon prix Nobel et mes décennies d’expérience dans la défense des droits humains » Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPc2ZhelZBYVR2Ym1TeHhCQkpJcHczN1NtMWQzaVZhS05NVFd6XzY3TWY0WGlyYkc5dlJnWTVrSTBGejF6MzYxTENvbmRwdGJrWE5WYjRnTGVLd0lSZDV1c0JqNmVPUGNNSFdsWVFXVnlSRVZNdXZYSG1VUjBaZEE5R0ZqY1Fwd2FIVUJnRkZJUHpOMS1VVkxLQUEtZzZBU0lHY0NSN1lzaVJUVmZKRVVTTXMxMnFLeDZybFZKTlMwb2lsbWVHVVpoZ1k3QlJoa3Y5SWtLVXNJWVdNQ1NXWW9teVh5R1QyQ0tFRW5qckFxY0t1ck5WQ2FkSzNtWEJHNFQ1eWFIVXRaSUZWSGl0YVp0bU11Y3NyMklZYTVaM19jWEN4aFZ4b3ZzajFBenc0QXJ1T094Zkhvb2V6eWJ0WHRGZDFNNk5UaWdBdnFFRmJ5alNaNHZCN0lQQmNJOVRuYnM?oc=5",
-      "date": "2026-12-28T16:00:05+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
-      "priority": "À examiner"
-    },
-    {
       "title": "Coinbase piraté, 45 millions de données à vendre",
       "summary": "Coinbase piraté à Noël. ZATAZ découvre la vente de 109 millions de données revendiquées de Coinbase et Binance. Cet article Coinbase piraté, 45 millions de données à vendre est apparu en premier sur ZATAZ.COM .",
       "url": "https://www.zataz.com/coinbase-pirate-45-millions-de-donnees-a-vendre/",
@@ -263,6 +317,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Après les frappes contre Cuba, la gauche appelle à des rassemblements de soutien ce lundi soir, notamment à Paris - Le Parisien",
+      "summary": "Après les frappes contre Cuba, la gauche appelle à des rassemblements de soutien ce lundi soir, notamment à Paris Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPclFCdzdEYzFETEdiYnRwQzhzbXpmZGJMUXNWWHR0TTh2LWFsX3pucFhaaENyZm41OTlfSUlxLWpjVnR3MXk2cWJKbEYzUlpfMVFRX0JUalZBUjBiYXNOVmJ3d0QzYVY5LUNRdFhvTFJCd2lQQnVkVnNOc3lQTnREUWg4Vk1JcGJheU1QNzYtT182Z2VCNVJRZE0xenY4dHNTRW9lQ2tjc2ZSVDdSRGJGZXhVTUxMMGphSHl6VXFZWXNjdnZTYUl3YnplSlBINzJqUWo3dXNzR0xya3d1VXVBSUEyVEczeTVHUHpBX05ZemhhNU8tZ0REV1pYbXlNTUhxdnNtUmlScFV3am5UQWpuaw?oc=5",
+      "date": "2026-12-28T15:34:10+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "« La justice mémorielle nous protège » : les peintures inédites du camp d’internement des nomades en sursis - Le Parisien",
       "summary": "« La justice mémorielle nous protège » : les peintures inédites du camp d’internement des nomades en sursis Le Parisien",
       "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPME1RbmhWTGEyX2loSFpqLTROMnFTNTJrZnpmLWhlYjNZM0xjM1FmWXc2QldJMDQySnlFTmpSQ3daZHdBcnhhbFQ4V1RhYlJ3bUdCcFpoUU5GanJ0ZGJEWmprWncxckhnT0VoLUg0c2RZX2FGTF85VlNVMDNNUHNlaU9rZGpFOFp0ZzRweTJXZ1FoNk1ROERMUHhNUWRkd3F4blo4S1VvT2hiWll5VWYxRFJvWUZIVjk1UXZRV2pMWjJvWkF5bHNTOEJ2aTZhT3pJaUtFVzN3T1dHNUsyVC1waXFiVHprN0dHVXdtLTdfLWR5OXE0TVhKdkxOX19QbFRoSUVqLS1sLTJ2dw?oc=5",
@@ -287,6 +350,15 @@
       "date": "2026-12-28T15:23:54+00:00",
       "source": "BleepingComputer",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Romainville : le président d’une association juive soupçonné de fraude fiscale et de blanchiment à hauteur de 6 millions d’euros - Le Parisien",
+      "summary": "Romainville : le président d’une association juive soupçonné de fraude fiscale et de blanchiment à hauteur de 6 millions d’euros Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPdFkzem9IUW5zYkVkTkJSUUNubmhFekdEOW1XT0tJU2NWM2s4OC10YjVyRUNoYW90X09lV3A2eUk3WVczQUtJaHp6am03MVUtTEtGSVZpalpFUGlSYVFSZHhoVkJXTFh1eThnSEVkcDBzRWRMVy1RbjlScjJIZjNVcGx5aTV5clVEV0F5bVI2ZXpONlZpWHhIS2pyNE0xMGpXX3pfZXI5WEFWVXVMRGJGZUVQbDRSV0JhLUEzOWdhU0NVWUZYVUFhVkl2MkQ0VHozZGN6dUxWVlRLTnl2dnpRZjIwWWdySFR5UnBybDFWVVpPYmdYbDlNQTlPbWV2THI5aERSTTFiV1FiQ1NTTi05aFVUOTZOU1pDc19hUjk5Y2VZM2laeFkyN0hKVXgtZw?oc=5",
+      "date": "2026-12-28T15:22:49+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -452,6 +524,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Paris (75) : Meilleures sorties et activités à faire du 28 décembre au 3 janvier 2027 - 20 Minutes",
+      "summary": "Paris (75) : Meilleures sorties et activités à faire du 28 décembre au 3 janvier 2027 20 Minutes",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWFg3emwySTRaaVU5UENHOVlwb002WkE0SDRweGg4NkhQbVBuLWt1SWFWMGJ4SWtYYWZscWo0cFU5c21rYTF1YV9lZlI5R3MwcG1aOGI1a3VRdWhlb2JIVnJyNVN6Rzk4SEhSeHhtZE1JY1FwaXN0cC1VemVjeml5eG4yeHNLOENNVjNMVWVQX19Wa3RwUmgwaHFlMkFYTUFaYUNFWXZXQXpIdTc1Sjd3bm1TQi1ja3Y0OUtrZEtsUlpQb1ZNbkZ3RTZ3NA?oc=5",
+      "date": "2026-12-28T07:05:06+00:00",
+      "source": "20minutes.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "En Seine-Saint-Denis, les boulangeries peuvent ouvrir 7 jours sur 7 jusqu'au 9 janvier : pourquoi ça ne va pas durer - Actu.fr",
       "summary": "En Seine-Saint-Denis, les boulangeries peuvent ouvrir 7 jours sur 7 jusqu'au 9 janvier : pourquoi ça ne va pas durer Actu.fr",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSW9xM2RMbktiLW1KendIS3U4dVppYWtPcHNhN0dwRVRWbHFJYWJYZ0tMR2lUZ3ZxMkJ4Z2hmaVRYSDRjakhfWFNSMmtqZm0xb0NMWG1MY3R2dUFZUkI5eW8tMjRVQ2dUMEo3VjctRGZiOFRiWVloU0Y3R2d4VVRTNVpTcmp4MDRmYkoyQl9RSUtJWDBab2w1UE1wMmNKRnhjekFYUjdKZUc5VWoyQmhZQ3lqR05ncEo4R0lfQ09pSFV1Mzd6QkMwc0twOTd6bGd2U1lTS3BhaVpFZDZKbGhwQmhpRmZFWG8?oc=5",
@@ -560,8 +641,26 @@
       "priority": "À examiner"
     },
     {
-      "title": "World news, culture and opinion from the unique perspective of the leading French newspaper - Le Monde.fr",
-      "summary": "World news, culture and opinion from the unique perspective of the leading French newspaper Le Monde.fr",
+      "title": "Ales Bialiatski, opposant biélorusse : « En prison, j’ai pensé mettre à profit la notoriété de mon prix Nobel et mes décennies d’expérience dans la défense des droits humains » - Le Monde.fr",
+      "summary": "Ales Bialiatski, opposant biélorusse : « En prison, j’ai pensé mettre à profit la notoriété de mon prix Nobel et mes décennies d’expérience dans la défense des droits humains » Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPc2ZhelZBYVR2Ym1TeHhCQkpJcHczN1NtMWQzaVZhS05NVFd6XzY3TWY0WGlyYkc5dlJnWTVrSTBGejF6MzYxTENvbmRwdGJrWE5WYjRnTGVLd0lSZDV1c0JqNmVPUGNNSFdsWVFXVnlSRVZNdXZYSG1VUjBaZEE5R0ZqY1Fwd2FIVUJnRkZJUHpOMS1VVkxLQUEtZzZBU0lHY0NSN1lzaVJUVmZKRVVTTXMxMnFLeDZybFZKTlMwb2lsbWVHVVpoZ1k3QlJoa3Y5SWtLVXNJWVdNQ1NXWW9teVh5R1QyQ0tFRW5qckFxY0t1ck5WQ2FkSzNtWEJHNFQ1eWFIVXRaSUZWSGl0YVp0bU11Y3NyMklZYTVaM19jWEN4aFZ4b3ZzajFBenc0QXJ1T094Zkhvb2V6eWJ0WHRGZDFNNk5UaWdBdnFFRmJ5alNaNHZCN0lQQmNJOVRuYnM?oc=5",
+      "date": "2026-12-28T01:17:31+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Dans quelles conditions les Etats-Unis ont-ils le droit de mener une action militaire contre un autre pays ? - Le Monde.fr",
+      "summary": "Dans quelles conditions les Etats-Unis ont-ils le droit de mener une action militaire contre un autre pays ? Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQS1ktTEtNNnR3cHZSS08yMTU4bG5SN0x3V3UwTjc0VDVmQmt0NnlFcmc5QmQ1am1VU0prdWJCdTN3ZldHWVpTcWNQbElsRW1PaG9XbVJXM3h2RHEzRk1TUUZnZHkyT1cxcFIwcUUyRUNSRmpCdGlQMFc3aU5ZYVczbjFvanBKQW5KWmhoSG9mTjFrcU5CM0IzWVVMV0VIMnNnR0llemFuTEQxSGIxZ3Rqc0JDU0M5amNDRzU2bXBBZUR5cnZPOWtsVGdtN3pUUUJXRXJqYUNBdXFjM1J5MWhLRnpNbVl2bUloRHIwZWRCUkpWci1WYmt6ckJQZ1hEU3U3TVk2VzZnNTlrT1pzVW5nSQ?oc=5",
+      "date": "2026-12-28T01:08:40+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Le Monde - World news, culture and opinion from the unique perspective of the leading French newspaper - Le Monde.fr",
+      "summary": "Le Monde - World news, culture and opinion from the unique perspective of the leading French newspaper Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93bXQ2NktTb3lhZC1KNm1tWkRDajJnVkZVWUJJaUpXMlpUUlNlZXlqdkVnQVpwa1dWbjIwZW9PcVdvTmxwbGxWQnZrTmFsVHQ3aFp6ZG84dExDUEJaUjFrR2NXMTNQZw?oc=5",
       "date": "2026-12-28T00:02:13+00:00",
       "source": "lemonde.fr (Google Actualités)",
@@ -704,8 +803,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Clap de fin pour le BHV de Paris après 170 ans d’existence - Franceinfo",
-      "summary": "Clap de fin pour le BHV de Paris après 170 ans d’existence Franceinfo",
+      "title": "Clap de fin pour le BHV de Paris après 170 ans d’existence - franceinfo",
+      "summary": "Clap de fin pour le BHV de Paris après 170 ans d’existence franceinfo",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYm1Ial9uWDZzU0tROXprTlBfajExMnFKc1FGaU9McFZtZW5iczZMcUJKcFJtMWltMDVZeHNrVkNMWEo3eVhyTnpsNlo2c3hILWZPc3kyMW5oUkVMOEdfRVFnMm5CQWh1RC1RN0lyb1JsVnNMTzNZSDE5T19Ha3kwWm44TmQ0b0tPbk9ua2MtOW5kYlM4WHRZZUJYeWxpbnBwa0ExeGRJbDdoaHYtUWptRlB1dXFOU1lxU1JYbWtlc3BxRXRZ?oc=5",
       "date": "2026-12-27T12:41:58+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -1397,6 +1496,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Utiliser des points de contrôle dans le réglage des modèles Gemini - Google Cloud Documentation",
+      "summary": "Utiliser des points de contrôle dans le réglage des modèles Gemini Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY25sekJ2VFhoQ09aX0xEX2Y5YTl4MUMtSTVoUEV0TktBdlJqd1R3ZW5uelE4NDFyd2lNV3hHQzFIRmFHaDAzV1FfY09kWUlCVE9sZEh3NEpCZHFTb1MxbEg2d0R4R1NwZXpaVlNmbElNeV95aVZkYU5NdGl1UnV5eDFyaVcxclZna2ViU2tBMFNhZmdU?oc=5",
+      "date": "2026-12-25T13:00:13+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "OTAN : sur la base de Norfolk, aux Etats-Unis, les alliés ont les yeux rivés sur les pays nordiques et l’Arctique - Le Monde.fr",
       "summary": "OTAN : sur la base de Norfolk, aux Etats-Unis, les alliés ont les yeux rivés sur les pays nordiques et l’Arctique Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNcHhxbV9wOXhkbm9DeTBDcXAwcHdQeS1hM1BTckREdjNTZkZBQUttell0VndvZ0g1d1Q3ZmpuZzEzYXpPQUgzanJQdV9FM0xuU0VORUJyMnhqRWVrTkpYMDNJZDR0UUF5NlNMeG5vaUtGSjR4S3M0YjRIVmk1TFlRcUZlcDExOTNYMV9Jci1YelMzbTJXOWFfWkx0TWR1NFplZUNVc2I1Ri1NaElia2hBWk1xV3dLT0hQaEtSLWUxeko1bTczSXo4Z25NYjN5WHFuUzZGNGZfNzVoWm80dWJ6S3FUU1g2OGhWelg1TDFQQVVJSmc0QXBQSWREX3NrVmREWmNpYnp1NlVNalZxS1ZVX3VrOEhoZTcwVFIw?oc=5",
@@ -1760,6 +1868,24 @@
       "title": "PayGo standard | Gemini platform - Google Cloud Documentation",
       "summary": "PayGo standard | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ080Mjh4Y1F5cHFqV1JuVUJTNFhscmtmQUNZaWN4NC03ZDlROWZNM2FZU2xmNk9BTzVPYldYMzZQaVlzRkZXZFUtZmU0dF8tMi1EVU5fYk1EWHdGUmRhdXdpblg2eUktYzQ3NEJpWnRad0MxWHhBSHhrRFg3VUpMR0xYdzhXdTd0THRSU0RDQVZDTE5qODA0eQ?oc=5",
+      "date": "2026-12-25T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Guide du développeur pour Gemini 3.8 Flash | Gemini platform - Google Cloud Documentation",
+      "summary": "Guide du développeur pour Gemini 3.8 Flash | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcVZaaTl5b1BHeG5MSDVwYk9hOXp6cjJtaEVURWtqUVpBZmZidnA2NHlpLXRXa1hKRmdwZ0M4U2dEWDV5TmpGcnFXSE5SWlpIaUNXTTZsdXVCWHE0RjI5czZIQ2JDbE12ajRoTmJyMS1DZDJMUXNJbXV3ZW5SMzdDV2MxRUZDSXVMRXc?oc=5",
+      "date": "2026-12-25T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "PayGo prioritaire | Gemini platform - Google Cloud Documentation",
+      "summary": "PayGo prioritaire | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNakZCUFl2VEtrdksxVFdNdGhEb0dncWRXSEk2NGZqMXU1NVhjWnptanJHaC0zbXFrNHZ4ZHJZMF9zM2g5c0tYcW5VODNRMW5ieS1STHVybHRoeFl4VW0xbnBnS3ZwM2ZJdW5IYUtPMEN1RlVWZnk5R2FILWxjS3ZIM01PeW1mQWlaa2lyWHRBNzVEeVRIQWFUNw?oc=5",
       "date": "2026-12-25T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
@@ -2572,6 +2698,15 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oODN4S2VCN0JObFRwbmtFYVpBbEhtMGstaUQ4QjdkMDctcFZocTA5NGxIaExIM1NxMlJkdTFxVE9TRDg5RVh0WkQ4UXdhdzZLN0pzTA?oc=5",
       "date": "2026-12-24T08:00:00+00:00",
       "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Exécuter un pipeline d'évaluation basé sur le calcul - Google Cloud Documentation",
+      "summary": "Exécuter un pipeline d'évaluation basé sur le calcul Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMGVxb2RTVWdudEgtSEh3bkFXWnVhNks3cnhKZXNJd0d2V3BOMzRBS1RZV1pqcUNLQlhORGxZZFVLZ3gtWUNCOEo4c2RsVUY0S1NjTUhqRWh1WTBCVEk1d0NSQUE5RVhlYTFzNEVFaHJYenFObkhQTDU2QVVjMHV0Z2djald0dDUxUHp6NW9vNnhnbEpuZXF6RjVQVjNWdzU3ZGR3?oc=5",
+      "date": "2026-12-24T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
     },
@@ -3470,6 +3605,15 @@
       "title": "Intégration et formation optimisées | Gemini Team - Standard and Premium plans - Google Cloud Documentation",
       "summary": "Intégration et formation optimisées | Gemini Team - Standard and Premium plans Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYWdlWkpaOElOMUpySFhIWG8wTTNQM2lmSkwySkF6OFBHSTM4andobTVhWE91TGhOY3cxQXZ6bjZJTlVHVmpNYzI1RUxlX0FielB3Xy1CeXJCTmdraUxpVlRLZWRBSEVvclF1QWs3UV9FUWZsS285dXVMY09aUVpnTjd4eXl6eU9tQV9fZkZCRG5Wel9QeUNRaEdUNA?oc=5",
+      "date": "2026-12-23T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Utiliser des modèles dans Model Garden - Google Cloud Documentation",
+      "summary": "Utiliser des modèles dans Model Garden Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNi1BRU5jMVU2a2RnNzdhNlNLN3pJdm4wSWtvVEEzSV9RaHVRVWUtTEZxOVMyTUlZR3NaWEJMaXdULTdWV2dEZ3R1WExqNDFnS21mX20zdnhtMjFHNkwtYnZFZlpJRE5uSmRxSTRPVUhhbmwxLWlGQ05sTjlrS2RRcHJuX0Y5T0VRLVE?oc=5",
       "date": "2026-12-23T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
@@ -7715,15 +7859,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Guide du développeur pour Gemini 3.8 Flash | Gemini platform - Google Cloud Documentation",
-      "summary": "Guide du développeur pour Gemini 3.8 Flash | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcVZaaTl5b1BHeG5MSDVwYk9hOXp6cjJtaEVURWtqUVpBZmZidnA2NHlpLXRXa1hKRmdwZ0M4U2dEWDV5TmpGcnFXSE5SWlpIaUNXTTZsdXVCWHE0RjI5czZIQ2JDbE12ajRoTmJyMS1DZDJMUXNJbXV3ZW5SMzdDV2MxRUZDSXVMRXc?oc=5",
-      "date": "2026-12-18T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Utiliser les modèles ouverts Gemma - Google Cloud Documentation",
       "summary": "Utiliser les modèles ouverts Gemma Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbEZ4SVRTVmtFZUlwVm1PWHM3SVEydWJCMWpVcHRmTTVkc29SQ3QzUmFKQ2RqSFlIc3c5M19nTW5sWHZEaGRSak1qQWhiZHVGMkxtRGItVmRSanJkcXNuTjZfNVUyRDg5Y1E2OUJfV1FiQ0t3T2pUVmJSM1liUFdFWGxrRWVjZXc?oc=5",
@@ -10103,15 +10238,6 @@
       "title": "Guide du développeur pour Gemini 3.5 Flash | Gemini platform - Google Cloud Documentation",
       "summary": "Guide du développeur pour Gemini 3.5 Flash | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTzJKaTNXWmNtaE95YU5sVnYzNHJpQTBXYTZtZEYwOUUwVmpMZnhiWVE5MTRRX0szbVphVm1tSFc1MTJabS1uOWdkWUI4Y2RBaWZjcnNOZDEyUFhUSWU4M0ZQODh6NjY3MXZHTFJQMWpXWTU2UzJfRmQ1c1hzLWhUVlMtZVJ2VVZOMFE?oc=5",
-      "date": "2026-12-16T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "PayGo prioritaire | Gemini platform - Google Cloud Documentation",
-      "summary": "PayGo prioritaire | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNakZCUFl2VEtrdksxVFdNdGhEb0dncWRXSEk2NGZqMXU1NVhjWnptanJHaC0zbXFrNHZ4ZHJZMF9zM2g5c0tYcW5VODNRMW5ieS1STHVybHRoeFl4VW0xbnBnS3ZwM2ZJdW5IYUtPMEN1RlVWZnk5R2FILWxjS3ZIM01PeW1mQWlaa2lyWHRBNzVEeVRIQWFUNw?oc=5",
       "date": "2026-12-16T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
@@ -13844,15 +13970,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Perspectives on the Cryptographic Threat Horizon",
-      "summary": "Quantum readiness requires moving past single-algorithm encryption. With threat actors already preparing, operationalizing crypto-agility is essential. The post Perspectives on the Cryptographic Threat Horizon appeared first on Unit 42 .",
-      "url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
-      "date": "2026-12-02T23:00:38+00:00",
-      "source": "Unit 42",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Lawmakers Probe Data Security at ID Verification Firms",
       "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.",
       "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
@@ -13871,66 +13988,12 @@
       "priority": "À examiner"
     },
     {
-      "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
-      "summary": "We made PPLhost as a PoC for BYOVSDLL and Custom Service Routine, allowing bypass of Windows Protected Process Light after admin compromise. The post Pushing the Boundaries of PPL: EDR Tampering via PPLhost appeared first on Unit 42 .",
-      "url": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
-      "date": "2026-12-01T23:00:43+00:00",
-      "source": "Unit 42",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Threat actors use AI-assisted framework to target Linux systems",
-      "summary": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity. The post Threat actors use AI-assisted framework to target Linux systems appeared first on Microsoft Security Blog .",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
-      "date": "2026-12-01T22:34:57+00:00",
-      "source": "Microsoft Security",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
-      "summary": "Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment. The post Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions appeared first on Unit 42 .",
-      "url": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
-      "date": "2026-12-01T21:45:59+00:00",
-      "source": "Unit 42",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
-      "summary": "Third-party security product testing matters now more than ever. As capabilities develop and exploitation windows shrink, Talos proposes a future model for continuous independent assurance.",
-      "url": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/",
-      "date": "2026-12-01T11:00:00+00:00",
-      "source": "Cisco Talos",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
-      "summary": "We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS). The post The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting appeared first on Unit 42 .",
-      "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
-      "date": "2026-11-30T22:00:04+00:00",
-      "source": "Unit 42",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Objet : Multiples vulnérabilités dans les produits VMware - cyber.gouv.fr",
       "summary": "Objet : Multiples vulnérabilités dans les produits VMware cyber.gouv.fr",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10VElYRmMyQ2FpZnNQdWZFTW5fdEFMd0FOVmpvYlEzUVVpcVhDakNaaTY0dko3Q3FPU1NjRkk1ZUFlZnNsT3c3czhlVE9hTnJ4bXJVemo2YURMWHJJalZneUtnYw?oc=5",
       "date": "2026-11-25T20:53:11+00:00",
       "source": "cyber.gouv.fr (Google Actualités)",
       "category": "Vulnérabilités",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Oh, is it Thanksgiving? I hadn’t noticed!",
-      "summary": "In true Thanksgiving fashion, David has a few thank-yous to give to the cybersecurity community (and a few choice words for threat actors).",
-      "url": "https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/",
-      "date": "2026-11-25T19:00:00+00:00",
-      "source": "Cisco Talos",
-      "category": "Menaces",
       "priority": "À examiner"
     },
     {
