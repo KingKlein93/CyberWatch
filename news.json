@@ -1,6 +1,114 @@
 {
-  "updated": "2026-12-29T04:35:51.154127+00:00",
+  "updated": "2026-12-29T09:33:10.197157+00:00",
   "articles": [
+    {
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "date": "2026-12-29T09:16:32+00:00",
+      "source": "BleepingComputer",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Guerre en Ukraine : près de cinq ans après le début de l’offensive russe, l’armée de Vladimir Poutine peine à recruter - Le Monde.fr",
+      "summary": "Guerre en Ukraine : près de cinq ans après le début de l’offensive russe, l’armée de Vladimir Poutine peine à recruter Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQTDd2NzhGWjJtTE11LVhLd0pPQUNEaVRYSTBaTUIwMk93MWp3MFhBeEFNX3pZQl80Rkc4OUI4UWNlc0VuRVNWMHZ6cHBFdWdaQjhwVDVSalhaaGZkN1RwY0l6RDlmU3FBNkhjSW9TV002TW5UdzZseUdjYW1mVmQ1UjZYTmNFWmozRkpBb2VfVEdDMXZ6NkZFSzY1MXV1VHpINTBNQWZTNmk3Nk9QdGFSRktwdTlVYWdTZTVOOThHaDBjUTQwVGxHQWxxYWhhMHBiZUlQZkF4c3VLX2prLVBqZjRQVy1RLWdLNFA1Rkw2UDZzcjFabzZleU5tZVhhZmt3WHlQUHJHYnExNm41c3g5RGZOekxNclVC?oc=5",
+      "date": "2026-12-29T09:01:25+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Appels sur l'actualité - Guerre en Ukraine : la Russie cherche-t-elle à renforcer son armée? - RFI",
+      "summary": "Appels sur l'actualité - Guerre en Ukraine : la Russie cherche-t-elle à renforcer son armée? RFI",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMkN5aVc1SUFYZDJ6clBEbGFTek81aUlMVWo2TXRYTndUc3VLeG1KUmdoSFhVMWRDRFEyc29MZDdHa1BkbWNPZVdwMWVQRVdxNm9oeU9NZk5oVlQxbDdGdWhtRUY5RW1rMzgwclJudllQdk01WUtVa1NmTUlqb0dsZGsyZFVoUU1TeHAyS0xfZEVYMGZVd1oydkVxN2dFTHQtRjJlT05xNGdpLTJiOFVCQWIwbUkzQ0RQdmM3b2llanR1WWxta3IzQ0FCeWNEZjZXR3pySkx3cGlpUQ?oc=5",
+      "date": "2026-12-29T09:00:55+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+      "summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+      "date": "2026-12-29T08:42:00+00:00",
+      "source": "SecurityWeek",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+      "summary": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+      "date": "2026-12-29T08:22:46+00:00",
+      "source": "SecurityWeek",
+      "category": "Ransomwares",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "date": "2026-12-29T08:14:58+00:00",
+      "source": "BleepingComputer",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Ubuntu : supprimer la pop-up « Problème logiciel détecté » et désactiver Apport",
+      "summary": "Comment faire disparaître la pop-up \"Un problème logiciel a été détecté\" qui s'affiche au démarrage d'Ubuntu ? Et quel est le rôle du programme Apport ? Le post Ubuntu : supprimer la pop-up « Problème logiciel détecté » et désactiver Apport a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/supprimer-pop-up-probleme-logiciel-a-ete-detecte-apport-ubuntu/",
+      "date": "2026-12-29T08:00:00+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Toute l’actualité en continu - Le Monde.fr",
+      "summary": "Toute l’actualité en continu Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0cjR0ZVpPdGFLdGZWSHZyMGFHMm93YWhhVWJUQmZWX05TMzdJaGZvd21EQTR6RjZjZHN1YmxmbnpjT2swVmU4Q1FqVUhLQnMtd1EwY04ybnRlcEVXYVZlZzd3?oc=5",
+      "date": "2026-12-29T07:52:30+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "date": "2026-12-29T07:50:25+00:00",
+      "source": "The Hacker News",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Les pays d’Asie du Sud-Est s’alarment du recrutement de leurs ressortissants dans l’armée russe - Le Monde.fr",
+      "summary": "Les pays d’Asie du Sud-Est s’alarment du recrutement de leurs ressortissants dans l’armée russe Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOenRWVmVpRTg2U0ZsS2lZU016Vklkei1ENWhGazhyZWw1Skh6SVhyZVItdVlza1JzQ3ZaM0JBbk9Ca0Vvd1RxWnVyMmdhUHRjUjNSaTlVblNWenpiMUwzV2JtRldqQTlyNEZndVh4bW05aWJwSl9kZ2xxd2pUQlo5SGUya2NiOW9qMFZxaG9fQXo3SFk2dGM3WjNFYXRrdURMaVdwcUxTZUVXcUVTUWN5MUNleTZNaVpWRFlSdnF6OUVkLTZMSnpaTDVSWFp1ZEkwTjFsRjVnNVhMVnQ3UVlYYllPTzAxSXdfUDJ3NGVCT01xR0xRaGFDUE1nSHVxUQ?oc=5",
+      "date": "2026-12-29T07:00:12+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "« Même en prison, nous avions plus de droits qu’ici… » : comment la Russie a envoyé des détenues au front - Le Monde.fr",
+      "summary": "« Même en prison, nous avions plus de droits qu’ici… » : comment la Russie a envoyé des détenues au front Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMzl6Q3ZfY1dXbGFQUzhsRW1MeUJWdjgxVHNhemJPZVlDSnpzSjZBV1J5elpNUk9UT2x0T0QzWEN6REV6QXUtdUI4ZmpRNk9kTXczVWRHUHJHZHZyR2FoYmh4eHpYMnAydXBIeWdnRU5ubFM5dDhtNmpuUkZVTDlDRnFGX1FpdlZoOFFNX2ZaR2c1eXd0UmNyOE9oSjhUQ3cyQVVCdTVNdGlVWW1GMWQ3bVJSWDF0MWFiN2NCSWpQblhxdGdCbnRxVlhmRTR4WTZnc2lKRVVoQVpnY1RpLXBGSVdrNkdzalBjbmh2RGd3UEZLeTRpaEl1MFpUYmRZV2dC?oc=5",
+      "date": "2026-12-29T06:00:02+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Ukraine: la Russie poursuit ses frappes avant la trêve du Nouvel An et fait plusieurs morts - RFI",
+      "summary": "Ukraine: la Russie poursuit ses frappes avant la trêve du Nouvel An et fait plusieurs morts RFI",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdWhlSzJxZW1vZWUydHNPOTQxcDZXTVlVZEVUakUyWUFQLU90aVd1YnY4ZS1Fa3hWTWVaa2R5XzNxRUVITW83TW1yYXpMNmlpb0ttOUlMVUF5MEdxVWxHWml5b1NnX2xwSXdzNFc5QnV6aWdZMldRTGd2WE13d3BOSDByaEY0Y296Qmdpd3VsR1FIVm94MklTQzBuMllIaXd4dnc1SElDNWRtVzNsOGlCdkJvN0cxQXY0SW14MU9QOWl1N1VMM3RFY0diMTFPQQ?oc=5",
+      "date": "2026-12-29T05:56:51+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
     {
       "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
       "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
@@ -17,6 +125,15 @@
       "date": "2026-12-29T04:07:44+00:00",
       "source": "The Hacker News",
       "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Ukraine: des frappes russes font trois morts dans le nord-est du pays - RFI",
+      "summary": "Ukraine: des frappes russes font trois morts dans le nord-est du pays RFI",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNEZhdVc4SjdqcnlpVHZJaXZLbWtOektHUTYzTjlHMU81Qk5lOHJLaW1LYUUybzlCOXVENUxrYXIyNFB1R21VWXBKaXpLRU15dDkzRWZoUVc4bWllQzJmbERRMEk4S09BRW1KbW5ycnpZWFQtd28zek5XQVFJTUo1LWwxUVdoT19fZThQakMtQ0tyQlNSLUtWaVRobE9jUmkybG5ENWwyZU1QbEE?oc=5",
+      "date": "2026-12-29T04:06:44+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -146,8 +263,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Missile abattu en Finlande: Vladimir Poutine reconnaît la responsabilité de la Russie - RFI",
-      "summary": "Missile abattu en Finlande: Vladimir Poutine reconnaît la responsabilité de la Russie RFI",
+      "title": "Missile abattu en Finlande: Vladimir Poutine reconnaît la responsabilité de la Russie et «présente ses excuses - RFI",
+      "summary": "Missile abattu en Finlande: Vladimir Poutine reconnaît la responsabilité de la Russie et «présente ses excuses RFI",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONnpkVUtPMVR0NUJMalpYMVduMXlWdUpZSE1CMDlDWUVSOHQtRkVmRUFkV1Fzb1RrbDVabnBWZEpKY29RVTBEMXlwUFI1M0NpdGRwTDMxREo5MzlyajlKUDFXSWdIbDZjSm5kbmNNV200YVF0WUdCMWQzRWFaUGxHajVyYVJ6WElGOE9KYkk2elI2SUNTMWZLMndGT3NGNjNKeExmc3pWbGg3aXJSRlNySkcxSGRweWYtTmVlT0VHM0h2aE8zRG5yTWdoM3k?oc=5",
       "date": "2026-12-28T19:51:23+00:00",
       "source": "rfi.fr (Google Actualités)",
@@ -191,6 +308,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Dans quelles conditions les Etats-Unis ont-ils le droit de mener une action militaire contre un autre pays ? - Le Monde.fr",
+      "summary": "Dans quelles conditions les Etats-Unis ont-ils le droit de mener une action militaire contre un autre pays ? Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQS1ktTEtNNnR3cHZSS08yMTU4bG5SN0x3V3UwTjc0VDVmQmt0NnlFcmc5QmQ1am1VU0prdWJCdTN3ZldHWVpTcWNQbElsRW1PaG9XbVJXM3h2RHEzRk1TUUZnZHkyT1cxcFIwcUUyRUNSRmpCdGlQMFc3aU5ZYVczbjFvanBKQW5KWmhoSG9mTjFrcU5CM0IzWVVMV0VIMnNnR0llemFuTEQxSGIxZ3Rqc0JDU0M5amNDRzU2bXBBZUR5cnZPOWtsVGdtN3pUUUJXRXJqYUNBdXFjM1J5MWhLRnpNbVl2bUloRHIwZWRCUkpWci1WYmt6ckJQZ1hEU3U3TVk2VzZnNTlrT1pzVW5nSQ?oc=5",
+      "date": "2026-12-28T17:37:38+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Guerre en Ukraine : au moins quatre morts dans une frappe russe dans la région de Kharkiv - France 24",
       "summary": "Guerre en Ukraine : au moins quatre morts dans une frappe russe dans la région de Kharkiv France 24",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV1diVEJKb2dnQ0dTUkllbzEtLURJT0w5X1M5QTE2WXZEQjRvbkF1SG1leThfN2FDbnBBMVN3T2NBZkE0SzJqUVJMYXY0bzBSeGUxRXljRk5sOVhJb09zYlF4U3VmY2FpTm5VZVBoQjRFUDlCUGlVbHpHVXFPOXQ3Vi0yZEZmR2JEcW9QRGprU0lidzVzcU9wZG5SWlhFXzhTS2F5eWVvRW9UTHpZRXdB?oc=5",
@@ -227,7 +353,7 @@
       "priority": "À examiner"
     },
     {
-      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
       "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
       "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
       "date": "2026-12-28T17:00:39+00:00",
@@ -291,7 +417,7 @@
     },
     {
       "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-      "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (\"",
+      "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry points, but targeted the same database table at the end of both routes. \"One reached a company's",
       "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
       "date": "2026-12-28T16:27:40+00:00",
       "source": "The Hacker News",
@@ -332,6 +458,15 @@
       "date": "2026-12-28T16:04:50+00:00",
       "source": "The Hacker News",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Ales Bialiatski, opposant biélorusse : « En prison, j’ai pensé mettre à profit la notoriété de mon prix Nobel et mes décennies d’expérience dans la défense des droits humains » - Le Monde.fr",
+      "summary": "Ales Bialiatski, opposant biélorusse : « En prison, j’ai pensé mettre à profit la notoriété de mon prix Nobel et mes décennies d’expérience dans la défense des droits humains » Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPc2ZhelZBYVR2Ym1TeHhCQkpJcHczN1NtMWQzaVZhS05NVFd6XzY3TWY0WGlyYkc5dlJnWTVrSTBGejF6MzYxTENvbmRwdGJrWE5WYjRnTGVLd0lSZDV1c0JqNmVPUGNNSFdsWVFXVnlSRVZNdXZYSG1VUjBaZEE5R0ZqY1Fwd2FIVUJnRkZJUHpOMS1VVkxLQUEtZzZBU0lHY0NSN1lzaVJUVmZKRVVTTXMxMnFLeDZybFZKTlMwb2lsbWVHVVpoZ1k3QlJoa3Y5SWtLVXNJWVdNQ1NXWW9teVh5R1QyQ0tFRW5qckFxY0t1ck5WQ2FkSzNtWEJHNFQ1eWFIVXRaSUZWSGl0YVp0bU11Y3NyMklZYTVaM19jWEN4aFZ4b3ZzajFBenc0QXJ1T094Zkhvb2V6eWJ0WHRGZDFNNk5UaWdBdnFFRmJ5alNaNHZCN0lQQmNJOVRuYnM?oc=5",
+      "date": "2026-12-28T16:00:05+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -659,6 +794,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "« La Bayadère (Opéra de Paris) »: synopsis - 20 Minutes",
+      "summary": "« La Bayadère (Opéra de Paris) »: synopsis 20 Minutes",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOano2Q1FveG1DWjF0THk4NjdHTGhqb01MVWRPR3Y1M2RYQjlsRm1hb01UZFpCMWo1U0IyeGc5MnJnMVhmQk9QTU12bE12dHJwOVo3SUZGdlIyeURmTmFlZU1Gb0ZLTlgyb1FnOWMzdG40MERVN1Y5U3VmWEIyZGZYc0E0VTl1VjJDZC1sZUJZd2s2YlpUOVE?oc=5",
+      "date": "2026-12-28T04:55:00+00:00",
+      "source": "20minutes.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "TotalEnergies continue de miser sur le GNL russe malgré l’interdiction européenne à venir - Le Monde.fr",
       "summary": "TotalEnergies continue de miser sur le GNL russe malgré l’interdiction européenne à venir Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZXk2VUl2Ti1pTjdpS0VVejRQX1JqVktFUEplYXR5bmVRMjFkUkdQLWJBWGNhRGtCQ2pCb1FPdjNGVDY4MlQ2Mk1uQkFLbEYtUlEtV1k1YjFUT0F0RXFtSjVlZTBUeWUwZnJhZ29McnpzR3NiM2F1VzB6bExudElfVHY2bU9rdk9JLU5BcWhZVDFESXlKWDJHY2ZrVHRFTXIxbzhQSjFZT3RubHE0V1hDcTZDcDllY1RBVXg4RTRGUXo4bHdQU0QzOWtDZXRUZXhqbkhxRUFJYnl1ZlphRUE3RzV4NmN2akxmZVgtTXFscw?oc=5",
@@ -677,30 +821,12 @@
       "priority": "À examiner"
     },
     {
-      "title": "Ales Bialiatski, opposant biélorusse : « En prison, j’ai pensé mettre à profit la notoriété de mon prix Nobel et mes décennies d’expérience dans la défense des droits humains » - Le Monde.fr",
-      "summary": "Ales Bialiatski, opposant biélorusse : « En prison, j’ai pensé mettre à profit la notoriété de mon prix Nobel et mes décennies d’expérience dans la défense des droits humains » Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPc2ZhelZBYVR2Ym1TeHhCQkpJcHczN1NtMWQzaVZhS05NVFd6XzY3TWY0WGlyYkc5dlJnWTVrSTBGejF6MzYxTENvbmRwdGJrWE5WYjRnTGVLd0lSZDV1c0JqNmVPUGNNSFdsWVFXVnlSRVZNdXZYSG1VUjBaZEE5R0ZqY1Fwd2FIVUJnRkZJUHpOMS1VVkxLQUEtZzZBU0lHY0NSN1lzaVJUVmZKRVVTTXMxMnFLeDZybFZKTlMwb2lsbWVHVVpoZ1k3QlJoa3Y5SWtLVXNJWVdNQ1NXWW9teVh5R1QyQ0tFRW5qckFxY0t1ck5WQ2FkSzNtWEJHNFQ1eWFIVXRaSUZWSGl0YVp0bU11Y3NyMklZYTVaM19jWEN4aFZ4b3ZzajFBenc0QXJ1T094Zkhvb2V6eWJ0WHRGZDFNNk5UaWdBdnFFRmJ5alNaNHZCN0lQQmNJOVRuYnM?oc=5",
-      "date": "2026-12-28T04:19:54+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
-      "priority": "À examiner"
-    },
-    {
       "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
       "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as",
       "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
       "date": "2026-12-28T04:16:20+00:00",
       "source": "The Hacker News",
       "category": "Vulnérabilités",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Dans quelles conditions les Etats-Unis ont-ils le droit de mener une action militaire contre un autre pays ? - Le Monde.fr",
-      "summary": "Dans quelles conditions les Etats-Unis ont-ils le droit de mener une action militaire contre un autre pays ? Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQS1ktTEtNNnR3cHZSS08yMTU4bG5SN0x3V3UwTjc0VDVmQmt0NnlFcmc5QmQ1am1VU0prdWJCdTN3ZldHWVpTcWNQbElsRW1PaG9XbVJXM3h2RHEzRk1TUUZnZHkyT1cxcFIwcUUyRUNSRmpCdGlQMFc3aU5ZYVczbjFvanBKQW5KWmhoSG9mTjFrcU5CM0IzWVVMV0VIMnNnR0llemFuTEQxSGIxZ3Rqc0JDU0M5amNDRzU2bXBBZUR5cnZPOWtsVGdtN3pUUUJXRXJqYUNBdXFjM1J5MWhLRnpNbVl2bUloRHIwZWRCUkpWci1WYmt6ckJQZ1hEU3U3TVk2VzZnNTlrT1pzVW5nSQ?oc=5",
-      "date": "2026-12-28T04:08:40+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -722,8 +848,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Le Monde - World news, culture and opinion from the unique perspective of the leading French newspaper - Le Monde.fr",
-      "summary": "Le Monde - World news, culture and opinion from the unique perspective of the leading French newspaper Le Monde.fr",
+      "title": "World news, culture and opinion from the unique perspective of the leading French newspaper - Le Monde.fr",
+      "summary": "World news, culture and opinion from the unique perspective of the leading French newspaper Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93bXQ2NktTb3lhZC1KNm1tWkRDajJnVkZVWUJJaUpXMlpUUlNlZXlqdkVnQVpwa1dWbjIwZW9PcVdvTmxwbGxWQnZrTmFsVHQ3aFp6ZG84dExDUEJaUjFrR2NXMTNQZw?oc=5",
       "date": "2026-12-28T00:02:13+00:00",
       "source": "lemonde.fr (Google Actualités)",
@@ -845,6 +971,15 @@
       "date": "2026-12-27T15:37:46+00:00",
       "source": "BleepingComputer",
       "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "« C’est une partie de nous qui s’en va » : souvenirs émus, dernières bonnes affaires… Paris dit adieu à son BHV - Le Parisien",
+      "summary": "« C’est une partie de nous qui s’en va » : souvenirs émus, dernières bonnes affaires… Paris dit adieu à son BHV Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQd25TN1ZuLVBVRF9LOGo5M2tYNGdITE4xbWNQdWhqc2NnSWVsa25QdkQzdzZiYmtwaFU3bEJ3cHFsdWZzTjZsTGNfYWJuWmhTVWQ5Y1l1YzRVcTF1YkhrcGQ4SWFwZnYtVWNIR0NNVUFCUWR1U3BFeDg1RHVjcmd2bnZMOFhoX3dQVlM5Q0s0djNVeTVwQks0RmR5RzFfT3BGRE1vVDRCTzlNcElKSExMaG82Q0ozZkxhUzl4Y1JuTnlwLUtKcXZydHNHTVRwX3RlUUNHNHhJRk5FV3FXczRyeHFBRF96b05qV0hGb29yeUNEV3ZhbDVGenJpZGJtbG5DOWZyX3F0YURRdw?oc=5",
+      "date": "2026-12-27T14:32:24+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -1976,6 +2111,15 @@
       "title": "Guide du développeur pour Gemini 3.6 Flash | Gemini platform - Google Cloud Documentation",
       "summary": "Guide du développeur pour Gemini 3.6 Flash | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNU9mbTNwZm9Ea1ZGNjdvYkdXSWZkeW5MY01oaUZZeUFGbUFDTnRfenlWekRSRG9RLUsxSmI1dmdINmYyd3VDeTZoRlg0VXFMWmZWUHE0UmFGWU1QUkpXbXhNWGNkMENkWEZHYWgwOEVEc3BtalU0S3Q1eG5nZTZTbkE2SG9iRjNvcFE?oc=5",
+      "date": "2026-12-25T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Informations Content Credentials - Google Cloud Documentation",
+      "summary": "Informations Content Credentials Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVjdKM0N1OExiRk9OZ3piRVNMRzkwVy1UTGNWYnlqOWtYNUlaNm5qbXRhR0NzZ2ZuY2xpYTlOWnBOOExwUW41akFIV2s2YmVOc2lqTk9WWHprSURncmNyQmluWG5mNVMxZVdBZV9oWUw0MW0zb2FUNG5sRy1RcXpRUEZMMFZ5MjJKRDRWTUx3?oc=5",
       "date": "2026-12-25T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
@@ -5684,15 +5828,6 @@
       "title": "Connecter OpenAI Codex à Google Cloud | Gemini platform - Google Cloud Documentation",
       "summary": "Connecter OpenAI Codex à Google Cloud | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONEdsZS1lMjBBODJMcU9IVmlSMjc2WDNRaXppWU9TcnJGYlppbFVibzdiR3VBd2pURmdlX1BGYUdScjhLQktNLXpBSzhNd05RZUxYa2RGaUFqSEZicGg5RXBnb2Zyd0gyanpPSjBnR0d3VlRIdmdEVXd0b2U5R0c3TGN0cDEtVVhtSmtiNzQ5TQ?oc=5",
-      "date": "2026-12-21T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Informations Content Credentials - Google Cloud Documentation",
-      "summary": "Informations Content Credentials Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVjdKM0N1OExiRk9OZ3piRVNMRzkwVy1UTGNWYnlqOWtYNUlaNm5qbXRhR0NzZ2ZuY2xpYTlOWnBOOExwUW41akFIV2s2YmVOc2lqTk9WWHprSURncmNyQmluWG5mNVMxZVdBZV9oWUw0MW0zb2FUNG5sRy1RcXpRUEZMMFZ5MjJKRDRWTUx3?oc=5",
       "date": "2026-12-21T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
@@ -14002,15 +14137,6 @@
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50YldLbE9heHdoblhmYXJHVE9LWjFfNnhLWGpCRGlOVHg2bzgwdEVIdmV1TVdMRmlVT251S1g5emhPaHZHWU15LTJvcTYxVlc5bVppYy04T1d5a0o3NDh1ZWk0bmthcURKS29kakZuQVpDbTFVdlJUaU9USQ?oc=5",
       "date": "2026-12-07T18:47:50+00:00",
       "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
-      "summary": "Automated rules re-sending personal email to corporate inboxes can allow phishing messages to bypass secure email gateways. The post The Risk of Consumer-to-Corporate Re-Sent Emails appeared first on Unit 42 .",
-      "url": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/",
-      "date": "2026-12-03T23:00:13+00:00",
-      "source": "Unit 42",
       "category": "Menaces",
       "priority": "À examiner"
     },
