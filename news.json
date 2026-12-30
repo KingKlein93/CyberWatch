@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-30T15:07:06.990492+00:00",
+  "updated": "2026-12-30T18:20:57.477410+00:00",
   "articles": [
+    {
+      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+      "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+      "date": "2026-12-30T17:34:33+00:00",
+      "source": "SecurityWeek",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "date": "2026-12-30T16:31:42+00:00",
+      "source": "BleepingComputer",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
+      "summary": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J!",
+      "url": "https://isc.sans.edu/diary/rss/33662",
+      "date": "2026-12-30T15:45:03+00:00",
+      "source": "SANS ISC",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "date": "2026-12-30T15:26:18+00:00",
+      "source": "BleepingComputer",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "date": "2026-12-30T15:18:58+00:00",
+      "source": "The Hacker News",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the",
+      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "date": "2026-12-30T15:07:26+00:00",
+      "source": "The Hacker News",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
     {
       "title": "Agents IA poètes : OpenAI ne veut pas froisser ses futurs modèles - Le Mag IT",
       "summary": "Agents IA poètes : OpenAI ne veut pas froisser ses futurs modèles Le Mag IT",
@@ -13601,33 +13655,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Cyberdélinquance - Le Mag IT",
-      "summary": "Cyberdélinquance Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14eWd0TVpCeElmZzRQZWo4V1BIT0pIUUZYdy10S016S0drUVZwTHJwR2RxZlYtemRfeUxyTnkxWjcxakM4SE1yNUxKN1ZwTWZjQ19LaTdqWHZtMVpjVG5Z?oc=5",
-      "date": "2026-12-14T08:00:00+00:00",
-      "source": "lemagit.fr (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Déclaration sur le renforcement des capacités en matière de cybersécurité des petites et moyennes entreprises - cyber.gouv.fr",
-      "summary": "Déclaration sur le renforcement des capacités en matière de cybersécurité des petites et moyennes entreprises cyber.gouv.fr",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN2NGSlluVnBNY05EUWRaMG53bUlMa3NtSVBiaTZpa09oQ25PVnB1aHBENEJzT1FvN0lLNFI3eGNXOXlpS0oyXzduMG41ZnJtaUp1VTJEdDJiVXNNQjZPN2h5eWU3QndUUlRnMjBkOWJNVUJzNnFiVmY5OEJnN21YOWlTdDJQZjNrSVg1bF9oaVdPdk5YdlM3SDFXdm1GNklrVjRtc0taYkJiY3FOWEI4d2RwcXQtVktSd0N4VGR4NS1vZGZ2?oc=5",
-      "date": "2026-12-14T08:00:00+00:00",
-      "source": "cyber.gouv.fr (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Protection du terminal et EDR - Le Mag IT",
-      "summary": "Protection du terminal et EDR Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBac0NtN1JheHJoSFZ4cEVsN0JKWWgtUjlMcGhmYmgwTXFTS0p0UklEM3ZmbG5taXNJTjlydmRuR3NuZmx1cXdHQlh0VVlvVk80eUhENFhmOTJBTGlOT25XRWYteDhHSFBUTG4zVkpMdXdrQQ?oc=5",
-      "date": "2026-12-14T08:00:00+00:00",
-      "source": "lemagit.fr (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
       "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability",
       "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
@@ -15338,6 +15365,6 @@
       "priority": "Alerte officielle"
     }
   ],
-  "sources_ok": 42,
+  "sources_ok": 13,
   "sources_total": 43
 }
