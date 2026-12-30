@@ -1,6 +1,78 @@
 {
-  "updated": "2026-12-29T23:36:07.281309+00:00",
+  "updated": "2026-12-30T03:20:17.597100+00:00",
   "articles": [
+    {
+      "title": "Guerre des forums pirates : DarkForums pris pour cible",
+      "summary": "Guerre des forums pirates : DarkForums piraté, 165 723 comptes volés, rivalités et menaces numériques. Cet article Guerre des forums pirates : DarkForums pris pour cible est apparu en premier sur ZATAZ.COM .",
+      "url": "https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/",
+      "date": "2026-12-30T01:04:29+00:00",
+      "source": "ZATAZ",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Ukraine : Kiev attaquée quelques heures avant la trêve du Nouvel An - France 24",
+      "summary": "Ukraine : Kiev attaquée quelques heures avant la trêve du Nouvel An France 24",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSEVkSkxpM1NxdjBWcmo4Z3AzdzlWb284X2s5SmJ6Nk5xR1U3dlRFYlpfby1qazJBYUVSaTVHdjRHeEFadkx1Q2RKa1VwMjh5dHJBRmhnY25vV3ExS3laVURVc3Y4UWMzWVBGVE91SUhvd2VNZ3NiN2tDNjZSMGwxSkhNTmRlSjNzWnhlS2RHdnBxMUZuM2l0X1pDaldxcmlaMUh3aW1CTmt2cDE4UHVsdEVoSXVoZU9TeTBfZ2Y2RFIyeVc0MzBF?oc=5",
+      "date": "2026-12-30T00:50:18+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "LEAKED.CX ferme après le vol de sa base de données",
+      "summary": "LEAKED.CX ferme après une cyberattaque. Son administrateur hl3 confirme le vol intégral de la base de données. Cet article LEAKED.CX ferme après le vol de sa base de données est apparu en premier sur ZATAZ.COM .",
+      "url": "https://www.zataz.com/leaked-cx-ferme-apres-le-vol-de-sa-base-de-donnees/",
+      "date": "2026-12-30T00:27:21+00:00",
+      "source": "ZATAZ",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "TikTok Hunter, l’étrange chasse aux dollars",
+      "summary": "TikTok Hunter promet des revenus grâce à l’IA et à l’automatisation. ZATAZ décrypte cette offre à 25€. Cet article TikTok Hunter, l’étrange chasse aux dollars est apparu en premier sur ZATAZ.COM .",
+      "url": "https://www.zataz.com/tiktok-hunter-letrange-chasse-aux-dollars/",
+      "date": "2026-12-30T00:19:01+00:00",
+      "source": "ZATAZ",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Crypto.com, 2,9 millions d’adresses électroniques à vendre",
+      "summary": "Une pirate propose 2,9 millions d’e-mails associés à Crypto.com pour alimenter des campagnes de phishing. Cet article Crypto.com, 2,9 millions d’adresses électroniques à vendre est apparu en premier sur ZATAZ.COM .",
+      "url": "https://www.zataz.com/crypto-com-29-millions-dadresses-electroniques-a-vendre/",
+      "date": "2026-12-30T00:06:24+00:00",
+      "source": "ZATAZ",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "World news, culture and opinion from the unique perspective of the leading French newspaper - Le Monde.fr",
+      "summary": "World news, culture and opinion from the unique perspective of the leading French newspaper Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBuYXBXQVFOYzJuczVoelM4eG5iaHowbTVhaV9RYm5sQ1c3cWZhbEVrS09YZnItT1QxZXYxRjE4VnNlYXdFU3RTdnJqRzFpOUtOc0ZQSC1XTXNUR1U1M29kelJXekhldw?oc=5",
+      "date": "2026-12-30T00:04:19+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "GTA 6 : un kit d’arnaque informatique vendu 200 dollars",
+      "summary": "GTA 6 attire les cybercriminels. Un pirate commercialise un kit de vol de comptes et de cryptos sur le dark web. Cet article GTA 6 : un kit d’arnaque informatique vendu 200 dollars est apparu en premier sur ZATAZ.COM .",
+      "url": "https://www.zataz.com/gta-6-un-kit-darnaque-informatique-vendu-200-dollars/",
+      "date": "2026-12-29T23:45:18+00:00",
+      "source": "ZATAZ",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Voided : un pirate pirate des pirates et vol 14 435 comptes",
+      "summary": "Voided : un pirate pirate des pirates et revendique la fuite de 14 435 comptes et 14 079 messages privés volé au site... pirate ! Cet article Voided : un pirate pirate des pirates et vol 14 435 comptes est apparu en premier sur ZATAZ.COM .",
+      "url": "https://www.zataz.com/voided/",
+      "date": "2026-12-29T23:35:51+00:00",
+      "source": "ZATAZ",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
     {
       "title": "PaperCut NG/MF : sept failles corrigées en urgence face à des attaques automatisées par IA",
       "summary": "PaperCut NG et MF : les versions 26.0.8 et 25.0.15 corrigent sept failles, dont deux critiques, face à des attaques en cours. Voici ce qu'il faut savoir. Le post PaperCut NG/MF : sept failles corrigées en urgence face à des attaques automatisées par IA a été publié sur IT-Connect .",
@@ -17,6 +89,15 @@
       "date": "2026-12-29T23:17:21+00:00",
       "source": "KrebsOnSecurity",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Paris, le - Préfecture de Police",
+      "summary": "Paris, le Préfecture de Police",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ1Y2UUdkQTRJWE8zTnNRdHdndVV6ejFuanI4aU40WDNuTTY0Z1MyQ1dyYUdlcW40WVdFMXl2ZGJ6REJ4V3F5c0t4M1pCZlJHbXhLUDBFME5Ld3dlbGN1YV83UXpFUVpoQkN4QmZ6N0FjVGxscWVvb3FMdFp4WFJDYU5DWmg2OXdBcWo2Tm9zR2U3bjF4TUhhVHlJaWdrdS1NMGQ0MllOOXVMVFpxc2c?oc=5",
+      "date": "2026-12-29T22:18:40+00:00",
+      "source": "interieur.gouv.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -83,8 +164,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Ukraine: la guerre brûle les livres et tue leurs auteurs - Accents d'Europe - RFI",
-      "summary": "Ukraine: la guerre brûle les livres et tue leurs auteurs - Accents d'Europe RFI",
+      "title": "Accents d'Europe - Ukraine: la guerre brûle les livres et tue leurs auteurs - RFI",
+      "summary": "Accents d'Europe - Ukraine: la guerre brûle les livres et tue leurs auteurs RFI",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZkt3ODVhMFRHYzVSTVNOeTVxcGRaUnh6QURpUHdSTnQxczBnYUlVLUdxaU1CT0FxX3hoaGR2dzZhSjRCbWFrZlc2NW1kNWFVLXVBWDN0Y2ZVN0VPcmN3ZkFHemJVcVlPNjlLVFNha25SeXBkUTAyRHk2NnlIQUgyVElhSTk4RlFwUldQSS1QSmVDaUc4cDhudmNfWlR0bzBkNV90cVRyLUtmU0hsYzBYTkp1LVQtcXE1?oc=5",
       "date": "2026-12-29T20:10:54+00:00",
       "source": "rfi.fr (Google Actualités)",
@@ -106,6 +187,15 @@
       "url": "https://therecord.media/playstation-privacy-policy-ai",
       "date": "2026-12-29T19:45:00+00:00",
       "source": "The Record",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Lorsque la réponse à incident est débordée, il faut un plan B - Le Mag IT",
+      "summary": "Lorsque la réponse à incident est débordée, il faut un plan B Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOXIwSERqRWZmYmZBa0dwaHBLMTJIY2E3b1c1UG9OTnB2ZnRnX2hxc0kzR1lyNlE5OENMQlN4ZEFJNFB6Y1E0SHYtYkt5STdJZkptUzNuOW1RSTlhRWdBTDBhUlNSS216aFFycUxJWFJZRWExMnNoeGItQlVXdVVkNjVyMXU4YkZuMWxNRUZxSmRvWklMejAtcHlKUnhtVEhXX1daeHRiSQ?oc=5",
+      "date": "2026-12-29T19:40:34+00:00",
+      "source": "lemagit.fr (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
     },
@@ -151,15 +241,6 @@
       "url": "https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/",
       "date": "2026-12-29T18:29:52+00:00",
       "source": "ZATAZ",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Lorsque la réponse à incident est débordée, il faut un plan B - Le Mag IT",
-      "summary": "Lorsque la réponse à incident est débordée, il faut un plan B Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOXIwSERqRWZmYmZBa0dwaHBLMTJIY2E3b1c1UG9OTnB2ZnRnX2hxc0kzR1lyNlE5OENMQlN4ZEFJNFB6Y1E0SHYtYkt5STdJZkptUzNuOW1RSTlhRWdBTDBhUlNSS216aFFycUxJWFJZRWExMnNoeGItQlVXdVVkNjVyMXU4YkZuMWxNRUZxSmRvWklMejAtcHlKUnhtVEhXX1daeHRiSQ?oc=5",
-      "date": "2026-12-29T18:23:00+00:00",
-      "source": "lemagit.fr (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
     },
@@ -803,19 +884,19 @@
       "priority": "À examiner"
     },
     {
-      "title": "Le Monde - World news, culture and opinion from the unique perspective of the leading French newspaper - Le Monde.fr",
-      "summary": "Le Monde - World news, culture and opinion from the unique perspective of the leading French newspaper Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIMUd4THE5aUNSTWV2MnEzalJRUkV3ekxXajMyZ09mNFkzVzdsZlBybkNWdGhRNjR5bUloS2djODhlb2RzVmxaUVZCcW8zU3pmYjBqSnFLUWNJbTRPQ3YyanVORk1wUQ?oc=5",
-      "date": "2026-12-29T00:05:02+00:00",
+      "title": "La guerre en Ukraine à travers les lettres d’Olga et de Sasha : « Pour 2027, j’ai souhaité à tous mes étudiants qu’on puisse enfin enlever le “t” du mot “trêve” et voir ce rêve se réaliser » - Le Monde.fr",
+      "summary": "La guerre en Ukraine à travers les lettres d’Olga et de Sasha : « Pour 2027, j’ai souhaité à tous mes étudiants qu’on puisse enfin enlever le “t” du mot “trêve” et voir ce rêve se réaliser » Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNbmJ5OEhDQVVhb2U3VVJaaTc5b2J1SkZVbENTQ3ZEdlhCUFlKT2Z0NEliWVZXV0N0TGtDV3JYQmN6cjZDYloteVQxZm5pV1Z5dl9lX2VMWHpzSExMcC1sb0NTTlNDUlBieldXdnVpZjJjMnRRSHMwb1labDAweGI5SjNpLWdueklzeEs1cVhYUE1NWTBaQ2FIa1loQm9lSVZ3N0EtTlNrSHdyR21xVVBfeFEwal9lNmpZNmotV0t2WkFNU282NnBRZ0R1VFpJcklWU202T3dOdW9SRG8ycFNYSmsyUHpLc2xObldaellQTDVVNFFVcDkwZHpHbEtzQ1EtWHFpcmgxNEJwdGZ1VWZmaUZEcjVTZ2hPdndIT3hJandObmtYcmE1NE54VkkwcEhjNVNZS0ZnMDFzVXB1bF9Sd0NIUDB5WWRXR0ZqQ3J4REFqZkx3V204WEJwTHhhQUJuYTRQXzJ6dmd6c3c?oc=5",
+      "date": "2026-12-29T02:00:50+00:00",
       "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
-      "title": "La guerre en Ukraine à travers les lettres d’Olga et de Sasha : « Pour 2027, j’ai souhaité à tous mes étudiants qu’on puisse enfin enlever le “t” du mot “trêve” et voir ce rêve se réaliser » - Le Monde.fr",
-      "summary": "La guerre en Ukraine à travers les lettres d’Olga et de Sasha : « Pour 2027, j’ai souhaité à tous mes étudiants qu’on puisse enfin enlever le “t” du mot “trêve” et voir ce rêve se réaliser » Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNbmJ5OEhDQVVhb2U3VVJaaTc5b2J1SkZVbENTQ3ZEdlhCUFlKT2Z0NEliWVZXV0N0TGtDV3JYQmN6cjZDYloteVQxZm5pV1Z5dl9lX2VMWHpzSExMcC1sb0NTTlNDUlBieldXdnVpZjJjMnRRSHMwb1labDAweGI5SjNpLWdueklzeEs1cVhYUE1NWTBaQ2FIa1loQm9lSVZ3N0EtTlNrSHdyR21xVVBfeFEwal9lNmpZNmotV0t2WkFNU282NnBRZ0R1VFpJcklWU202T3dOdW9SRG8ycFNYSmsyUHpLc2xObldaellQTDVVNFFVcDkwZHpHbEtzQ1EtWHFpcmgxNEJwdGZ1VWZmaUZEcjVTZ2hPdndIT3hJandObmtYcmE1NE54VkkwcEhjNVNZS0ZnMDFzVXB1bF9Sd0NIUDB5WWRXR0ZqQ3J4REFqZkx3V204WEJwTHhhQUJuYTRQXzJ6dmd6c3c?oc=5",
-      "date": "2026-12-28T23:00:50+00:00",
+      "title": "Le Monde - World news, culture and opinion from the unique perspective of the leading French newspaper - Le Monde.fr",
+      "summary": "Le Monde - World news, culture and opinion from the unique perspective of the leading French newspaper Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIMUd4THE5aUNSTWV2MnEzalJRUkV3ekxXajMyZ09mNFkzVzdsZlBybkNWdGhRNjR5bUloS2djODhlb2RzVmxaUVZCcW8zU3pmYjBqSnFLUWNJbTRPQ3YyanVORk1wUQ?oc=5",
+      "date": "2026-12-29T00:05:02+00:00",
       "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
@@ -965,6 +1046,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Missile russe abattu en Finlande : Vladimir Poutine reconnaît la « responsabilité » de la Russie et évoque une erreur technique - Le Monde.fr",
+      "summary": "Missile russe abattu en Finlande : Vladimir Poutine reconnaît la « responsabilité » de la Russie et évoque une erreur technique Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNd2gzQzM4ZnpPbzBCN21NeTB4WkQ2clJCaTM2bWpqREgzVW12V3o2cFVDNWVxNnFCWXowUkRnR2ZZR1NtT0EzWmNJUHMxcWtkbGs0LVJkQUVhMUhfZHBfT1E3VThFMzNBNjNiaE9ha3lRbWNPV0taakNkRjM1V3E1b255clAxYlRBSlR3NEIzSHc2VlNfQWl1N01FTFRCVkZiSEV3MFh6QUVsektXcTNUdXVVc0RrV0h6TVRRVG1SalRheC1xalB2Qmc5RkUwRVB4NjJaZ21TV19BTnltQ1pidWNMUnlDUEN5QmxIeFNNYnA3U3ltM2s1VjdEMVROd3VzeTRrT0dHYUlqMzcyZUpjX285Q0NvVEJPbG1GWWo2cDY?oc=5",
+      "date": "2026-12-28T17:39:00+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Dans quelles conditions les Etats-Unis ont-ils le droit de mener une action militaire contre un autre pays ? - Le Monde.fr",
       "summary": "Dans quelles conditions les Etats-Unis ont-ils le droit de mener une action militaire contre un autre pays ? Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQS1ktTEtNNnR3cHZSS08yMTU4bG5SN0x3V3UwTjc0VDVmQmt0NnlFcmc5QmQ1am1VU0prdWJCdTN3ZldHWVpTcWNQbElsRW1PaG9XbVJXM3h2RHEzRk1TUUZnZHkyT1cxcFIwcUUyRUNSRmpCdGlQMFc3aU5ZYVczbjFvanBKQW5KWmhoSG9mTjFrcU5CM0IzWVVMV0VIMnNnR0llemFuTEQxSGIxZ3Rqc0JDU0M5amNDRzU2bXBBZUR5cnZPOWtsVGdtN3pUUUJXRXJqYUNBdXFjM1J5MWhLRnpNbVl2bUloRHIwZWRCUkpWci1WYmt6ckJQZ1hEU3U3TVk2VzZnNTlrT1pzVW5nSQ?oc=5",
@@ -992,8 +1082,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Débat du jour - Faut-il interdire aux Russes de voyager en Europe? - RFI",
-      "summary": "Débat du jour - Faut-il interdire aux Russes de voyager en Europe? RFI",
+      "title": "Faut-il interdire aux Russes de voyager en Europe? - Débat du jour - RFI",
+      "summary": "Faut-il interdire aux Russes de voyager en Europe? - Débat du jour RFI",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZzNWdUxRb0VidEthVUxtU3hsWHJ0Tkc4VTZGekl4aTFxWlo5c05fODJ5czBDZkkweUx1b0hObnNJSlpXSlpRdFljS25jeFNVQ2g1S2ktUzhsU3FBc0lmdjd2YjBKR1RHcVlWd1RGbTY4c0JjNFNjTEQ2RktkNjNTM1lxemU5ODFwakJETW1JZUVtRXhFNG9JejM0d0dFVHlWV1hRV0VwMnNBRWYw?oc=5",
       "date": "2026-12-28T17:12:26+00:00",
       "source": "rfi.fr (Google Actualités)",
@@ -1032,15 +1122,6 @@
       "summary": "Missile russe abattu en Finlande : Vladimir Poutine a reconnu une « défaillance technique », affirme la présidence finlandaise Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNcEp2bTN5TGY1QkRTcmpmWVFWSGwxajNEMWgzQ2ZPWlVVanlCa1BLVTVCLTAxdS1iUmhJYmdkenpreG0zNUJia2RoOHpyb1BuTGV5TU9WWGJUSnVIUFJmNGVJTWlhd00yRzBCSzRFcnlGLTFHZ3hsSF9WUHRtcXJjMkZUUTQwNDNDZVVMdDBlMkZWNFA0LVQ5OWxXZzhZc0NxWEVYcHR6QjVZVlRjblI2bHllbjE2eWV1ZmQ2dE4yUUJSSnlwY2p4MV9BOFJJemNQaUhRRVBWZmxhNXQ5cnd0WmFaYUwyY0VQeG9HMUdtWlVhWmhSS1F6dlJwOWN3bnNoM0wtOU9kVnRDVFRHMDFjelBqY0g2VGhRaXhGWEFn?oc=5",
       "date": "2026-12-28T16:47:49+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Missile russe abattu en Finlande : Vladimir Poutine reconnaît la « responsabilité » de la Russie et évoque une erreur technique - Le Monde.fr",
-      "summary": "Missile russe abattu en Finlande : Vladimir Poutine reconnaît la « responsabilité » de la Russie et évoque une erreur technique Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNd2gzQzM4ZnpPbzBCN21NeTB4WkQ2clJCaTM2bWpqREgzVW12V3o2cFVDNWVxNnFCWXowUkRnR2ZZR1NtT0EzWmNJUHMxcWtkbGs0LVJkQUVhMUhfZHBfT1E3VThFMzNBNjNiaE9ha3lRbWNPV0taakNkRjM1V3E1b255clAxYlRBSlR3NEIzSHc2VlNfQWl1N01FTFRCVkZiSEV3MFh6QUVsektXcTNUdXVVc0RrV0h6TVRRVG1SalRheC1xalB2Qmc5RkUwRVB4NjJaZ21TV19BTnltQ1pidWNMUnlDUEN5QmxIeFNNYnA3U3ltM2s1VjdEMVROd3VzeTRrT0dHYUlqMzcyZUpjX285Q0NvVEJPbG1GWWo2cDY?oc=5",
-      "date": "2026-12-28T16:47:00+00:00",
       "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
@@ -1553,7 +1634,7 @@
       "title": "See all of Simon Lestang’s articles in Le Monde - Le Monde.fr",
       "summary": "See all of Simon Lestang’s articles in Le Monde Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRUm56bmFDMHUzZTExclpzTmRpaE5JYm1iS0dNdHE3enN4RlJyTWk2TzF6M2czbmN6Z2ZzY0xSX1Z0S1M2M2UwMVhEUElnN0d5MzNyTmxkYWhSenpQdUxHM0ZB?oc=5",
-      "date": "2026-12-27T22:52:07+00:00",
+      "date": "2026-12-27T22:46:00+00:00",
       "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
@@ -1577,8 +1658,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "\"Comment on a pu laisser faire une chose pareille ?\" : à Paris, les adieux amers au BHV qui ferme définitivement ses portes - franceinfo",
-      "summary": "\"Comment on a pu laisser faire une chose pareille ?\" : à Paris, les adieux amers au BHV qui ferme définitivement ses portes franceinfo",
+      "title": "\"Comment on a pu laisser faire une chose pareille ?\" : à Paris, les adieux amers au BHV qui ferme définitivement ses portes - Franceinfo",
+      "summary": "\"Comment on a pu laisser faire une chose pareille ?\" : à Paris, les adieux amers au BHV qui ferme définitivement ses portes Franceinfo",
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPektIOUJ1amFyY0V4VXdQc3BqS05YZ2R6aW0tU01NUTRlWDNXbkVTQmNJNlpDTmgwME5TNGdnSno2QmxBdzAzbVBUSC1mS3RfZWxYbUQ3cXZsNnJ0dUM0ZUxNS3VGT2tXRVNWckNUVC12WHY5bE1fNmlfWVVzSzRtaHBKZmpRdm5JTUJTSEpBOTgwdkkyNmd6azRLMUJtdGk3dGx3ZW1xejBzNGY2VG1uM3VpckJvT1Q3Sktuc0lhYTVkbFA1WVFQU3Y4eVlpUndzVjYzLVZ1SkpNbkhBZWVDRW1UTTZseG1DRWp4S3dMc2g1aHo1dldlMHZ1QXBydDhrdnhQZGo1WQ?oc=5",
       "date": "2026-12-27T20:19:55+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -2324,8 +2405,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris - Franceinfo",
-      "summary": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris Franceinfo",
+      "title": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris - franceinfo",
+      "summary": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdEhJaXZCVnFaWkpwODVoOWVJeTlnVUVfQ0locjlWQ19Gd3JhUE5xdWxxY0pBR0xkWGNGWGNDcmwtTzRVblVvU3dianpGQkIwTW1CYWtlc2diOE5fbjEyNmIzN1dWMGNtRGR4YzlTQnRSWmZjVDJLRHVwOVNXeVhZaFBxc0tLLUdYb3l3czdnVzJZbmVQV3JWc3VSLV9kd1JVZmNmUHA3NF9sdURTV3psUXNGUXZyTXliSjFJNm5iUXVFM05BVkNJU3ZqNi1CcVJzZXljU19vakFyQi1oTnc?oc=5",
       "date": "2026-12-25T14:34:38+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -2849,6 +2930,15 @@
       "title": "Présentation de l'appel de fonction - Google Cloud Documentation",
       "summary": "Présentation de l'appel de fonction Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY3JYYUhVeG5zQWhDdEMzenVJYm9vV1hQMzdRNl9rX1ZKcnJBU1dBVDVjZmoxQm1PaFJDcEswX0ZjalZmXzNqM2NGc3RObFFVR3l6amp3UHNFaTRrQ05NTU1mdEx5MTZQSG0zZmJqRU9HbnZodGtyMEIybE82UDFZVWhBeTB2YzVm?oc=5",
+      "date": "2026-12-25T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Gemini 3.5 Live Translate | Gemini platform - Google Cloud Documentation",
+      "summary": "Gemini 3.5 Live Translate | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWFpUUnVJdW9ES05rY1pCWjhzT2NYd2hHZW5idjFDV09QQVVJMTNKMWxSckstZjZfaWVPLTlXSnc4enc2d2YzUXdKTXVPc19RdmdMVjhPVWdqZEJRVi1WMXo2Y2IxTFB0aVhhTDBNZ1J6OWpyRFlkeTNBaXZDNDBOQ0lZSi1oR3FFMktlQQ?oc=5",
       "date": "2026-12-25T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
@@ -6476,15 +6566,6 @@
       "title": "Premiers pas avec les derniers modèles Gemini - Google Cloud Documentation",
       "summary": "Premiers pas avec les derniers modèles Gemini Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTmhhTGFneTB4Z1V4dzV3bWpNNXM1dnBUV1ZuU2hpUHZGZ2tkX0hoZmtEY3JSNFNSVUw4emNQN1YyTm9zZXRMY2VWblpzYXl3UmhwajhKcG9PT0o4WWJ6WFNiWGNqOVNwbm5DQjB4WXNra3dxbzhpRXZfQ2haUVJHRDZ4STktNGRkeHZ3TU9ydzhtOG1m?oc=5",
-      "date": "2026-12-21T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Gemini 3.5 Live Translate | Gemini platform - Google Cloud Documentation",
-      "summary": "Gemini 3.5 Live Translate | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWFpUUnVJdW9ES05rY1pCWjhzT2NYd2hHZW5idjFDV09QQVVJMTNKMWxSckstZjZfaWVPLTlXSnc4enc2d2YzUXdKTXVPc19RdmdMVjhPVWdqZEJRVi1WMXo2Y2IxTFB0aVhhTDBNZ1J6OWpyRFlkeTNBaXZDNDBOQ0lZSi1oR3FFMktlQQ?oc=5",
       "date": "2026-12-21T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
@@ -13898,42 +13979,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Ancrage avec la recherche Web parallèle - Google Cloud Documentation",
-      "summary": "Ancrage avec la recherche Web parallèle Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQai1KQkhSMkhHb241U0NPUUdDdVVxcEhlbnNRWWRKcjZMenJHTnFyS3JSYW1lM2xTdk5iWms4QjZBazgta0Y4MWdVUVBOeGFhNTM4SzAtc2tnR3l5OG9Oa0ZBRG1qUjl1bm5xRjAwcDg4b241blVwU1FFZ3k2S3ZmbWxEMkZTRWZNMmhKUExGSE1ZUTQwbl8waDhDTGVSRmM?oc=5",
-      "date": "2026-12-11T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Quotas pour les modèles Anthropic Claude - Google Cloud Documentation",
-      "summary": "Quotas pour les modèles Anthropic Claude Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbGx1M095OTNpT3FGVkVIT3phSnhqZ2h1RHFselNCSUtTb3N3WlozVGtNRkYzVThvRWJMSjJnRlJHU0RYMEJTR3ZwSTVVOERoQ2UwUmVwWG9zc29fYWg0Wm54TFYxOXkyZXV3LTlRRF9nU0VibmJFcWNnamd5RVhzZFFkeEgwOFN5SnVPdm9LQy0?oc=5",
-      "date": "2026-12-11T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Traduire du texte | Gemini platform - Google Cloud Documentation",
-      "summary": "Traduire du texte | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdUNHdkhybk9KSDE0VnRjd2lnMnVYVDFLc0ZfNHB2aVE2cFkwcXliZ01nUzd2TjI5aDJZWFdIdG9DV3RwMktSbkhvR3NqWDdyVm82Wnc2M09uVUFfQnFZd2Q5eVZmbHdrVXgtWHZjNTQ1T1g4NFNwWnVJSjNFQkdXek9iMXFzQzJ4cVRV?oc=5",
-      "date": "2026-12-11T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Premiers pas avec l'API Gemini Live à l'aide de WebSockets | Gemini platform - Google Cloud Documentation",
-      "summary": "Premiers pas avec l'API Gemini Live à l'aide de WebSockets | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbWNuNzdtMDJ6NVJReWtlT2laa1k5VWR0UEwtQkF6dzdfdkZBcmdrcXVwQ0JGak83NTFIZTY0SldjcHpNU2lMWkRnNmJNOHNYbDF3dDEza29ITUxUdDdnb193RWxVVnNZUHM4N2s1TXRYelpOQXhGS1VYVTEtcXZtLXMzUUVadFFZWDFFWmFQRTlWUGc?oc=5",
-      "date": "2026-12-11T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Ukraine : Zelensky promet une réponse après un attentat meurtrier à Kiev - France 24",
       "summary": "Ukraine : Zelensky promet une réponse après un attentat meurtrier à Kiev France 24",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcUhfVUxVS3RJcVVMQm5rWTFaSVJ1V0FhVWZZYVZGSmF0NkpTd2FCYWxNcEpnZG5ILUdfSEx6Wmd3dFBRa3NLd0lnVXpRX21zblNxVEg5ai13SE1qeUtxc3ctVUtqMHVEOEJUdDdXQTNzQ19oQl8xSzFiR3NhdWlaU1kzbWZiTmZWWlZiSVo1cFZWLUhIU29ZRzFRUzdMOXBI?oc=5",
@@ -14969,6 +15014,6 @@
       "priority": "Alerte officielle"
     }
   ],
-  "sources_ok": 42,
+  "sources_ok": 41,
   "sources_total": 43
 }
