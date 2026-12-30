@@ -1,6 +1,78 @@
 {
-  "updated": "2026-12-30T03:20:17.597100+00:00",
+  "updated": "2026-12-30T06:21:37.005308+00:00",
   "articles": [
+    {
+      "title": "« Pourquoi a-t-il fallu cinq mois ? » : la Ligue des droits de l’Homme demande des comptes à l’école des officiers après le scandale raciste - Le Parisien",
+      "summary": "« Pourquoi a-t-il fallu cinq mois ? » : la Ligue des droits de l’Homme demande des comptes à l’école des officiers après le scandale raciste Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQS09OUU5XN3lybm9XQVd5bFhkUld4anBoUzhQeW13czR3cXdaOW5EOEtvQUVzcTFGTW42ckViaklEX21NNlVLNmxXQkZxS011WktuY0Z4WnFDQUNnT2dWT3hvNDI1NzNtaWFTVHlQQm1QVGh0ZFBHXzdfSkZCaXk5cnVSSHNZUTlBenN2Sjg5ZllZNDFuVzdMeG96ZkZ2aW1PbUUwMzdieFd1T2J1ZW5OandvenJMWlJGTkdmeTI4LWFBWjlnWTBycElDZFczQlQ0R2psZVl4UHV6SEo0ZW1scjlTVkF2eUhGckZZbnZPRmFqd2tabkNKVDV1SWJYcWN1TEt3akd5LTZZbFpkbEdORFFRTXl3TlRXMmxlRkxBTlFMRDVYUjZhNXJhbkVkNjFV?oc=5",
+      "date": "2026-12-30T06:11:00+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "ARTEX : des agents IA testent en masse les mots de passe volés par des infostealers",
+      "summary": "Des agents IA ont reçu 181 899 identifiants à tester, en partie volés par des infostealers. Certains fonctionnaient encore : voici ce qu'il faut savoir. Le post ARTEX : des agents IA testent en masse les mots de passe volés par des infostealers a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/artex-infostealers-mots-de-passe-voles/",
+      "date": "2026-12-30T06:00:00+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below - CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "date": "2026-12-30T05:18:45+00:00",
+      "source": "The Hacker News",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "See all of Guy Sorman’s articles in Le Monde - Le Monde.fr",
+      "summary": "See all of Guy Sorman’s articles in Le Monde Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qVGhjX1lNc0ZFbFVUYkE0bWlFbHVsdzBINnAtR2NNUVZMMEdIbko4WWhodk8wMzZfSjZnU3hmQUwxaWVvS1VyTlZMc24tdE9OVGM2OTNwdjY0ZTQzN0E?oc=5",
+      "date": "2026-12-30T05:04:26+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Pourquoi la Russie lorgne la Lettonie, l’Estonie et la Lituanie : « Dans le narratif russe, quand vous lui avez appartenu une fois, vous devez encore lui appartenir » - Le Monde.fr",
+      "summary": "Pourquoi la Russie lorgne la Lettonie, l’Estonie et la Lituanie : « Dans le narratif russe, quand vous lui avez appartenu une fois, vous devez encore lui appartenir » Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOMkxBc3BJdllqN1diOW5YT1d0azF4V013eklsZ2lzSmNIaU0yZWZsbXJBSGtyVWwyRllma0xnaWRVaXNwV1ExM2pZMG5Yb18yNjZNRGdhY0o3OENsejRnS0xyeDNsV1hwUlNEbnFqR0tmWTFva0pvYy1zNE1sZXpJTGpyZEhLdWVPTEZjRzFJSDlXZnBXTTl0a2Z1eXl0MEtSNzk5RlRDMmczcjVGcEFlSUtBWjBvRk1GNHBHZGFtS1BBQ1ZTYWl1eHNtQlFjbm13M3lXRGFHUE1jYTA0aW5YeW1nWEpLeWhMSklrdENQSTZzdi1YcFhwZlZOWjFSWFg5cEtOd3VhUHotZmZzNVBwZHBSNkVWeW54R0t0clVtTTMybG53cGZVaVEtLVZueXpuUXROQU9zc19zX3MxdWNleWpoOC0yanhaUFVlcW41NWk?oc=5",
+      "date": "2026-12-30T05:00:11+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS (CVE-2026-137688)",
+      "summary": "Une faille dans QEMU (CVE-2026-137688) permet de sortir d'une VM pour viser l'hôte. Proxmox VE, serveurs KVM, VPS : voici ce qu'il faut savoir. Le post QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS (CVE-2026-137688) a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/qemu-cve-2026-137688-proxmox-evasion-vm/",
+      "date": "2026-12-30T05:00:00+00:00",
+      "source": "IT-Connect",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Nouvel An à Paris : circulation et stationnement interdits aux abords des Champs-Élysées, premières restrictions dès ce mercredi 30 décembre - Le Parisien",
+      "summary": "Nouvel An à Paris : circulation et stationnement interdits aux abords des Champs-Élysées, premières restrictions dès ce mercredi 30 décembre Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOSlBGS0N4bFBvcjZBclZibXpra2gyTzl6SnpwOFYzTEJmU1A5TElIVkNyaFI3S2hYQ0xnU0s0Y0lRS3VMTjZMUm5TMzdFLVhYRnAybkEybFNmaS1JOGdEbS1wcDNUS3RVcU5aTjZ0U2l6UURGWEVxYWVrQ3R2bGJXT1hWcUhiMjBVZWwtOENCWi13Qjd1Y0hYNG9CTGpQTHhnMTY0VGlHUzBwOUp2ZUViblptZTBPQkthZ2c1cFRLY0FGOWozMDFLVWtmWEJVdVk1bWVvS0RQY0Jza2UtMi12UHZyNy1oZkNfZk05NnU3OS1BZ2kyX1d1T2VqY1BXRGdSQXlxWTd1SExsVVY3d3N4YU9KLUx1S0xLdk5sRzdKeEhyaUZJelhPNW9ISEc0U1hnRm5BUkI2M1pNdw?oc=5",
+      "date": "2026-12-30T04:30:00+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8. The demo gave visitors administrator credentials for",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "date": "2026-12-30T02:38:42+00:00",
+      "source": "The Hacker News",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
     {
       "title": "Guerre des forums pirates : DarkForums pris pour cible",
       "summary": "Guerre des forums pirates : DarkForums piraté, 165 723 comptes volés, rivalités et menaces numériques. Cet article Guerre des forums pirates : DarkForums pris pour cible est apparu en premier sur ZATAZ.COM .",
@@ -672,7 +744,7 @@
       "summary": "\"Aucun malaise signalé\" : des passagers d'un train Paris – Toulon bloqués 8 heures en pleine campagne, la rame est toujours en panne, des retards prévus ce mardi France 3 Régions",
       "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQUzZXRmwwcGQySEhNR19BLU4zQmdEUG1CeG50aUtFUXZNWi1QcElIa0dSUENOUC1KNUJaSFYzanlsVFh6aHA0SWl1RkhYZUxhdF9HbGpqTFY3anN3LTlLamZiTTNzcjNlSHB3MlRRLXdtUGwwMDdrRVVmN0tkeTNTYUtrNDR0N2dMTEdSWkhBdUlPZzZqS21yS21wMkNLTWZkSTY1WE9NcjI0UUxyZy1HSXBsUWs4TjNyNHpSWHRTRU9yWXBhdlFjVzl4RE5La3FNWGR2RFMxOERtT1EzeXEtVjFsQlBGOTJmZjAzUW5FVm9QaDdRQ0FGckVHc0hLMjBPR3o0al9UdlJpSTY2QXk1eldseFNZcnp2ZGlZUTkydlA1WEFHYmJobUJSUkJQSWdtamFjV2lSRU9PMHo1YjF6WXVLcXdOTmU4R2MtTnhvMThtVHlsRlpvUVh5b0Q?oc=5",
       "date": "2026-12-29T09:37:16+00:00",
-      "source": "franceinfo.fr (Google Actualités)",
+      "source": "france3-regions.franceinfo.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -794,6 +866,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "La guerre en Ukraine à travers les lettres d’Olga et de Sasha : « Pour 2027, j’ai souhaité à tous mes étudiants qu’on puisse enfin enlever le “t” du mot “trêve” et voir ce rêve se réaliser » - Le Monde.fr",
+      "summary": "La guerre en Ukraine à travers les lettres d’Olga et de Sasha : « Pour 2027, j’ai souhaité à tous mes étudiants qu’on puisse enfin enlever le “t” du mot “trêve” et voir ce rêve se réaliser » Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNbmJ5OEhDQVVhb2U3VVJaaTc5b2J1SkZVbENTQ3ZEdlhCUFlKT2Z0NEliWVZXV0N0TGtDV3JYQmN6cjZDYloteVQxZm5pV1Z5dl9lX2VMWHpzSExMcC1sb0NTTlNDUlBieldXdnVpZjJjMnRRSHMwb1labDAweGI5SjNpLWdueklzeEs1cVhYUE1NWTBaQ2FIa1loQm9lSVZ3N0EtTlNrSHdyR21xVVBfeFEwal9lNmpZNmotV0t2WkFNU282NnBRZ0R1VFpJcklWU202T3dOdW9SRG8ycFNYSmsyUHpLc2xObldaellQTDVVNFFVcDkwZHpHbEtzQ1EtWHFpcmgxNEJwdGZ1VWZmaUZEcjVTZ2hPdndIT3hJandObmtYcmE1NE54VkkwcEhjNVNZS0ZnMDFzVXB1bF9Sd0NIUDB5WWRXR0ZqQ3J4REFqZkx3V204WEJwTHhhQUJuYTRQXzJ6dmd6c3c?oc=5",
+      "date": "2026-12-29T05:00:50+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Guerre en Ukraine : près de cinq ans après le début de l’offensive russe, l’armée de Vladimir Poutine peine à recruter - Le Monde.fr",
       "summary": "Guerre en Ukraine : près de cinq ans après le début de l’offensive russe, l’armée de Vladimir Poutine peine à recruter Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQTDd2NzhGWjJtTE11LVhLd0pPQUNEaVRYSTBaTUIwMk93MWp3MFhBeEFNX3pZQl80Rkc4OUI4UWNlc0VuRVNWMHZ6cHBFdWdaQjhwVDVSalhaaGZkN1RwY0l6RDlmU3FBNkhjSW9TV002TW5UdzZseUdjYW1mVmQ1UjZYTmNFWmozRkpBb2VfVEdDMXZ6NkZFSzY1MXV1VHpINTBNQWZTNmk3Nk9QdGFSRktwdTlVYWdTZTVOOThHaDBjUTQwVGxHQWxxYWhhMHBiZUlQZkF4c3VLX2prLVBqZjRQVy1RLWdLNFA1Rkw2UDZzcjFabzZleU5tZVhhZmt3WHlQUHJHYnExNm41c3g5RGZOekxNclVC?oc=5",
@@ -884,15 +965,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "La guerre en Ukraine à travers les lettres d’Olga et de Sasha : « Pour 2027, j’ai souhaité à tous mes étudiants qu’on puisse enfin enlever le “t” du mot “trêve” et voir ce rêve se réaliser » - Le Monde.fr",
-      "summary": "La guerre en Ukraine à travers les lettres d’Olga et de Sasha : « Pour 2027, j’ai souhaité à tous mes étudiants qu’on puisse enfin enlever le “t” du mot “trêve” et voir ce rêve se réaliser » Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNbmJ5OEhDQVVhb2U3VVJaaTc5b2J1SkZVbENTQ3ZEdlhCUFlKT2Z0NEliWVZXV0N0TGtDV3JYQmN6cjZDYloteVQxZm5pV1Z5dl9lX2VMWHpzSExMcC1sb0NTTlNDUlBieldXdnVpZjJjMnRRSHMwb1labDAweGI5SjNpLWdueklzeEs1cVhYUE1NWTBaQ2FIa1loQm9lSVZ3N0EtTlNrSHdyR21xVVBfeFEwal9lNmpZNmotV0t2WkFNU282NnBRZ0R1VFpJcklWU202T3dOdW9SRG8ycFNYSmsyUHpLc2xObldaellQTDVVNFFVcDkwZHpHbEtzQ1EtWHFpcmgxNEJwdGZ1VWZmaUZEcjVTZ2hPdndIT3hJandObmtYcmE1NE54VkkwcEhjNVNZS0ZnMDFzVXB1bF9Sd0NIUDB5WWRXR0ZqQ3J4REFqZkx3V204WEJwTHhhQUJuYTRQXzJ6dmd6c3c?oc=5",
-      "date": "2026-12-29T02:00:50+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
-      "priority": "À examiner"
-    },
-    {
       "title": "Le Monde - World news, culture and opinion from the unique perspective of the leading French newspaper - Le Monde.fr",
       "summary": "Le Monde - World news, culture and opinion from the unique perspective of the leading French newspaper Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIMUd4THE5aUNSTWV2MnEzalJRUkV3ekxXajMyZ09mNFkzVzdsZlBybkNWdGhRNjR5bUloS2djODhlb2RzVmxaUVZCcW8zU3pmYjBqSnFLUWNJbTRPQ3YyanVORk1wUQ?oc=5",
@@ -938,8 +1010,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Un drapeau américain brûlé lors d'un rassemblement à Paris en soutien à Cuba - franceinfo",
-      "summary": "Un drapeau américain brûlé lors d'un rassemblement à Paris en soutien à Cuba franceinfo",
+      "title": "Un drapeau américain brûlé lors d'un rassemblement à Paris en soutien à Cuba - Franceinfo",
+      "summary": "Un drapeau américain brûlé lors d'un rassemblement à Paris en soutien à Cuba Franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUjB3MHpkLVVyaXA2dWJtdFU1eXJJQW4weENRaGFSRWNBZHd5REdyUUNrT1lyQ2djNlFFRW9WeFB4dGpfWHM2MkJqM1RVLWNHQllUNkJOV0kweXFjVFV5Z1pfR2lKMnlGQmF5eVd2emNGNU01emI5LXZ3emlYcmFiLS1ZSmJNVXFQSUI4Z1gzRUhQUTNFMHhWbXF3cjIzTWlEbmJ1a3lDTFZaSC00QmdkemhGeXRRS3o2ZzNTVVNIYl9RSGIzb29KamlkQ1NBOVJaUUNYZmF1WFFkT2dlOGR5ZFRDbnlyR3lndzZZ?oc=5",
       "date": "2026-12-28T22:01:14+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -13952,15 +14024,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "L’avènement de la station de travail IA - Le Mag IT",
-      "summary": "L’avènement de la station de travail IA Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5DUTl5YnNwRUhhVkxZMGVocjRKcU1xcWJ2aXNFa3NZVTBuQkRHZlc5TU1ldGhDM2NtLUVxZUV4d1Y5VUtTYklGZzRXX2lYdy1fTGhGb3pydUFUbFRjYTNhcEl4bmRFRmJGbkRHYWw4SVFpLUNacDFn?oc=5",
-      "date": "2026-12-11T10:32:05+00:00",
-      "source": "lemagit.fr (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Appels sur l'actualité - Guerre en Ukraine : Trump veut-il vraiment une victoire de la Russie? - RFI",
       "summary": "Appels sur l'actualité - Guerre en Ukraine : Trump veut-il vraiment une victoire de la Russie? RFI",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPU3ZKUmtBUkJRM19TSjB3ajNNZEdBZDBCN0JOanJ0RFRTMEU3ME10QzRfUWdES1ljNGl5ZDIyMXlhQ3hfV0FQNDhjY01pc1VHbzVlOXpUbVQ0M1g5Smo3aXB4NG1HRkNWbnRrZm1kdWZJd1NtaGdnMDQtZG5ic0VEWjA1N25sSDVlSU1GNFpYc2psNEo1TGVzVDczTXZGZ3BWdXh1Rm5Ubnhtc1pmYlJEWjBwWGdLRGtPUkpTOUJxcUd4TXNzbGViMUI5eHhUaUE?oc=5",
@@ -15014,6 +15077,6 @@
       "priority": "Alerte officielle"
     }
   ],
-  "sources_ok": 41,
+  "sources_ok": 39,
   "sources_total": 43
 }
