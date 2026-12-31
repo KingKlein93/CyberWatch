@@ -1,6 +1,222 @@
 {
-  "updated": "2026-12-31T03:30:16.587386+00:00",
+  "updated": "2026-12-31T10:51:55.541195+00:00",
   "articles": [
+    {
+      "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+      "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+      "date": "2026-12-31T10:47:21+00:00",
+      "source": "SecurityWeek",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+      "summary": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+      "date": "2026-12-31T10:30:44+00:00",
+      "source": "SecurityWeek",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+      "summary": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+      "date": "2026-12-31T10:11:07+00:00",
+      "source": "SecurityWeek",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Périscolaire à Paris : son fils en maternelle accuse un animateur de l’avoir photographié aux toilettes, elle demande l’accès aux plannings - Le Parisien",
+      "summary": "Périscolaire à Paris : son fils en maternelle accuse un animateur de l’avoir photographié aux toilettes, elle demande l’accès aux plannings Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQTy04MHpuaktackxqeXhBNVpfYUZVZmw0cURUbWFiUHVISUFzMDZCa0JDMXdvb3hjdms3Q3RUYjV5UlNLUWkxWlJpdEJxWHlPZGIzUWR5WFRWcE5YMG9TVUtKUlhOaUJiU2M5dGs1bS10cERwaE4wcGVkM2J5MHpTdk9JdjdMTXRUOExIZllaTHR1d2dPTVJKOTh4WHBCVVNaTHM1Z0Ixb0gtYlB3aVNsb2ZoV3ZuTElpd0x4TUxsRXhSQ0VaMENZVWZrRVBxVEc0dE0tc2dHcUxkbjdIcFVXbHAzM2NiNHRDdUROUl9lNGJYeHF6clNaVUVhaTN3Ql92QmhMVzliLWZ4TU5YTGRzOEIzcXZaMDBqNnFOUE93ck9KVXF5WDhpRVlXLTVTbGRRcVdTS2xB?oc=5",
+      "date": "2026-12-31T09:41:45+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Guerre en Ukraine : début de la trêve sous médiation américaine - France 24",
+      "summary": "Guerre en Ukraine : début de la trêve sous médiation américaine France 24",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeW9Rd05COVJvb0UyTjN3NWY0RU51aTJRaHdhaEdMWXc3TVN5TVlmUXZsOVI5WGJXaHF5R25qMzAwYS1jT0RCZ0FYWGVWYVJuZnoxT1UxWmhFM0tZeDNrZHNVbWhuZUlITEE3TmtxSFdVZkJZYU1yTjdrRDdna1o0YXBZVTE3Ym1GR0IyVGlKbVNXcDJzRzRKNnJuYl9TMElsUnlwX2J5Nm5jUVdkTjAyc2tkN1ZWTEtzLTFyUEVYaXNYenFYckE3dQ?oc=5",
+      "date": "2026-12-31T09:39:03+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Tempête Eric : le trafic des trains très perturbé entre Caen et Paris en fin de semaine - Actu.fr",
+      "summary": "Tempête Eric : le trafic des trains très perturbé entre Caen et Paris en fin de semaine Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTU1nUzNWaHpyVGlPTmNIVWl3SUI5SWY1dXotZWUtMS1GdXZzNEswS0hMNEJZX094NlBJaUkyclFubzRXSnV0LWo1VlZSS2E0SDd2QUdHcXN2SmFyYzBRLVY2bnBjelJIYnJoOWpjMEFYaEhDbW9zOVNLRG1JRTlCampqVjhBVmZ4bzJ3dThsT0RoQW83aHZQeXFvaXVpZmpnb29VQWN5YjVmblQwVUNBMVV3MGd2QW1VX0Z4bjN4N20?oc=5",
+      "date": "2026-12-31T09:22:08+00:00",
+      "source": "actu.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "UniFi OS : cette faille critique permet de contourner l’authentification (CVE-2026-162357)",
+      "summary": "Ubiquiti corrige dix failles dans UniFi OS, dont la CVE-2026-162357, une faille critique exploitable sans compte. Voici les versions à installer. Le post UniFi OS : cette faille critique permet de contourner l’authentification (CVE-2026-162357) a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/unifi-os-faille-critique-cve-2026-162357/",
+      "date": "2026-12-31T09:00:00+00:00",
+      "source": "IT-Connect",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that the incident had any material impact, with no source code, customer or",
+      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "date": "2026-12-31T08:51:31+00:00",
+      "source": "The Hacker News",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the KEV catalog are listed below - CVE-2026-107101 (CVSS score: 9.2) - An",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "date": "2026-12-31T08:48:35+00:00",
+      "source": "The Hacker News",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Guerre en Ukraine : comment 2026 a déjoué les pronostics et quelles sont les perspectives d’avenir ? - BBC",
+      "summary": "Guerre en Ukraine : comment 2026 a déjoué les pronostics et quelles sont les perspectives d’avenir ? BBC",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zRDNpSHNsMGEzOHVsRHRlTzNrQnI1bDRXZHRyQ1VZTkpscWpVY1FTSnpPTGlZcFVLSG5pdmlHZUozRjJ1RmJZLUZBSlR2MlF1aFktcWZjWk9VY3I4dEJ30gFkQVVfeXFMTjctdlZxellBMzVmTlBBOGRIZS1JX2NuOFhPamdzYlMxajVZLVVNRFZpLVhrNkVUQVBrc0FGdm9YV1hWVUc2dlpzSElvWXpTWEl0dk9GTDRJYnNWSWV3aUIwY3ZtdA?oc=5",
+      "date": "2026-12-31T08:47:44+00:00",
+      "source": "bbc.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "La Russie et l'Ukraine échangent 350 prisonniers de guerre de chaque camp - France 24",
+      "summary": "La Russie et l'Ukraine échangent 350 prisonniers de guerre de chaque camp France 24",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE00SGRPdklMVWIyZmNuYTNDTG5XXzRDQk1ReFZfbWpaUGtBVkd3d1hfZEFGWlNUZVFmbnVDeHhwZDZlM3lxSFRQbXZPSzJtakswTjZydmRXTDNvVTRhdzF2MmQ3ZEdFSHRDOHdWLXpkcVUwNm0xX2UxaHFUYlo?oc=5",
+      "date": "2026-12-31T08:37:50+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher",
+      "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "date": "2026-12-31T08:34:19+00:00",
+      "source": "The Hacker News",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+      "summary": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+      "date": "2026-12-31T08:33:19+00:00",
+      "source": "SecurityWeek",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Le trafic des trains a été interrompu entre Le Havre et Paris ainsi qu'entre Rouen et Caen - France 3 Régions",
+      "summary": "Le trafic des trains a été interrompu entre Le Havre et Paris ainsi qu'entre Rouen et Caen France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOYTN6cGFzMGRabW8zUTFyMnZ1QmIwLUxPbDc3a3FGcUhDcHQ2aEsxaW00NXdjS2E2ZGpVZkpCRXE0WEhWa1hKNi1vNzhZSURiWFBIcjlSNFB3eHJXZ3MwUk9HYWQ1TWF0ZEtGbHdMSjVOd25QYjBGVERZSmpRTnRnWUlybHluWEgwbnIyaEJacXplZ2ZNQU1ZUmlGZGVhaWRmaEQxWDgtLXR5c1BRV0JJT2I2UVVXVXJzR1pNb05ZUUZhTHdEVnpqakxOZWxUaTVnNXU3Z2F1ak1raWtlbkZJeVc5VXdFTkw5aTBmQ01Uai0zeG8?oc=5",
+      "date": "2026-12-31T08:26:48+00:00",
+      "source": "france3-regions.franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Vim flaw lets a crafted text file run commands when opened",
+      "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "date": "2026-12-31T08:15:23+00:00",
+      "source": "BleepingComputer",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Début de la trêve du Nouvel An entre l'Ukraine et la Russie après des frappes meurtrières - France 24",
+      "summary": "Début de la trêve du Nouvel An entre l'Ukraine et la Russie après des frappes meurtrières France 24",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOR1N0UXU5YWpROUNPVWpvdm90R1RJSmVkUlNycTl5WG9ORDdpa2xmWXBiQlBuajk4ZzVlOFd0VEJqeWZJM2FtTUZPSG0weEd4N045WVVGMHFwWk9NNXpjZjRNODNERzlNMnJ1RnZnLXZWWXBfYjlrZkY4cmNGV01rYm9CNGJqeTBOVFFJMEVuREo1ZmhHM3dsOXFheW9JRnJ5dXZUcUU3OFRaRF9xQkJTRmNXc296V2VHeW1EV1VkNWlKQ1cwLXFwWmpnOHNEaHktZHUwbzlTaTJJQWZGVGVsN0dyaW1XOWhxbHNabzhR?oc=5",
+      "date": "2026-12-31T07:42:28+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Réveillon du Nouvel An : 93 000 policiers et gendarmes mobilisés en France ce jeudi soir, annonce Laurent Nuñez - Le Parisien",
+      "summary": "Réveillon du Nouvel An : 93 000 policiers et gendarmes mobilisés en France ce jeudi soir, annonce Laurent Nuñez Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRzZFbFZTWUFRRlM0dE1SZ214YnRvSWpJRFk4eTlmUEktenllY2J3dHFhVzRsTk4yUzR4RVhQNWVZV1RSR215LTRlRlhTOU5JME9FakdsckJGbmpySU5UbnRjTUVkRkVfVjEwVjRzYVR6YVVZQVhZb0tjRUJJNVVoR2xVWHZMYXZ5TzRqaERlTlJieVpGeFFtMDFaZkpsTG13ODhXX2o5SWRKbWloRUVVdkVseWtuS2hGQ0lDTmVyRUJzampEVXB0Y25CWlM1eWxyLXdkVmxwamJvMFBBaVNkV1R5ZV85bGxSX3huSG42UGRKZkd0?oc=5",
+      "date": "2026-12-31T07:40:59+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "La Russie et l'Ukraine échangent 350 prisonniers de guerre de chaque camp - France 24",
+      "summary": "La Russie et l'Ukraine échangent 350 prisonniers de guerre de chaque camp France 24",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQXzFhVkhyRVVzUFJ3YXZtWXloUWZ1dVpLRlZ2UkRoaXVLY0xHR3VveXNDSHRDb3hKVzU4Y3BmU0k2eVNpRmtneUZHRmd1YzI2VHFFWFV1VGUtcEZ3X0xUV19iMzlEYjNaR2tGRTRkbzh1YlZyTmNCU1FyWDU4elA1bDNWZ1g2NTZ2VWJIYnB0YXZmbHhEZ1phZGt3OVB4OWFsMFBnZ1VmNzY2alNlanZrX0FrN0M0RVRiV0hQVW82R0VrcnAx?oc=5",
+      "date": "2026-12-31T06:26:04+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Faille du touchpad ASUS : non, il ne faut pas abandonner 239 modèles de PC portables",
+      "summary": "Une faille sans correctif touche 239 modèles de PC portables ASUS. Faut-il les abandonner ? La consigne a changé : voici ce qu'il faut savoir. Le post Faille du touchpad ASUS : non, il ne faut pas abandonner 239 modèles de PC portables a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/asus-faille-touchpad-cve-2026-137719/",
+      "date": "2026-12-31T06:00:00+00:00",
+      "source": "IT-Connect",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Les Bulgares et les Roumains se voient comme des « citoyens européens de seconde zone », vingt ans après leur entrée dans l’UE - Le Monde.fr",
+      "summary": "Les Bulgares et les Roumains se voient comme des « citoyens européens de seconde zone », vingt ans après leur entrée dans l’UE Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOMEdjaTZwS2lZT0syUjZTdVJxYlE3cWIwYk9UOGF1UUNkb0pxeXJ2OHlUMFNLZXdKTS1vZG00ZlRZRUJzaEZ3SDBUZ19QNlpELWFhazJJaEROM0dKSkxJVkQwdzNORlJsMDhLaTdRN3VTWUwwa0NrUTVPVG9SejNteFVIQkJiam1rcTVKQnpjMDZIMUhTanVVMmRLVVJyX0FTcVc2b3JGb0pwRm1mejhXZVl1N19nUUEzMnRjUm9uTmdjRDV2cTNSWl9pSDNzTzVwOXplOVJaYTZYWkJaUjN3S2FzSVpvZ2I4bTZqanRaeDdIX0FISS1lS1BOZHY5RG1nSDNoa2owRVRWNWZyVGl2eEhWVnhtRy1GYW81Z2trQjY?oc=5",
+      "date": "2026-12-31T05:00:43+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "ConfusedTCP : 48 minutes suffisent pour faire planter un serveur Linux à distance",
+      "summary": "ConfusedTCP (CVE-2026-157840) permet de faire planter un serveur Linux à distance, sans authentification. Correctifs, contournement : voici l'essentiel. Le post ConfusedTCP : 48 minutes suffisent pour faire planter un serveur Linux à distance a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/confusedtcp-cve-2026-157840-faille-noyau-linux/",
+      "date": "2026-12-31T05:00:00+00:00",
+      "source": "IT-Connect",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "« L’attaque américaine contre Cuba est une parfaite illustration de l’effondrement de l’ordre international et de l’hypocrisie de ses acteurs » - Le Monde.fr",
+      "summary": "« L’attaque américaine contre Cuba est une parfaite illustration de l’effondrement de l’ordre international et de l’hypocrisie de ses acteurs » Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxONlBid1RIa05Ob191dy1Nb2FwMGJmY2ZmNGRhUGJNSDNvQXN4V2diVk5OeXE0ZjBUWmQtZHJUODlNNmd5b0t0V3A5V0xlU0t6ZHNlWEhVOXlyRlJoQTNndzJVUElUVFFRQUdMN0tQcTlXbEdxQThvWFhyNHZNMmtjYnF4X2Q5WWM1VVkxd1lYaVRYWi1STzVHdTN1SjVtT0VzejB4TDVhbnBMRGotb2h4dDc2bjk5NWNNLThLaDktME16ZGJIVG5RRnFiNUMtNXN3dkpocVB3c1BuWGVDaEdqZjFtb01hMkF0dGZxa1BjT1V5ZjZya2VJaWM4a1R0c1ctZVdTVlNrbk1aaUdxNE5BenVETlc0OFFYbUVtanZXM2lMREYyTm1VMjQydS1GUQ?oc=5",
+      "date": "2026-12-31T04:30:15+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Dans les Etats baltes, la menace russe soude de plus en plus les sociétés - Le Monde.fr",
+      "summary": "Dans les Etats baltes, la menace russe soude de plus en plus les sociétés Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNd0Q1Nkpob1Q2Z05DWHMwcUkzaG5YcEotT25QeGoweFJuekV1Sjdxa0RuS3dyaGpGQ0tlOE52NlVQRHIyR1pfT3NPazYzU3hPNVMxVmZPR0p3SHpLeElVdDlDQ0k4VVc2dkw4akRybFd1VDA1cnhkd3d0SDU5NHlUdlM5NENNUVFMSS0yaWR6Nk50RzFfNVV3NHYyQnVNV0M3c0d5WHViS1lsaEVzV1p4UHQwOGY0WHNlNWhCaE80VzhPVGtoWmFQTXFWZHRvd0tld3Fob0ZyNUJCcVkyVHlF?oc=5",
+      "date": "2026-12-31T04:30:11+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "« Notre sécurité doit devenir plus robuste » : même Anthropic a dû résister à une attaque, après le vol de code chez Google - Le Parisien",
+      "summary": "« Notre sécurité doit devenir plus robuste » : même Anthropic a dû résister à une attaque, après le vol de code chez Google Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNanlScHhlYmZybXA0eEhxcHVQYjA1cHRWTTZkNTF1cURVSW5JV2Itd2p0NkRxaU03LVB2c0VoZVpMeVV3elFTY3lhS0RNaUxhaExRYi05b3Z4WFhhbEpLODN0V1pqUXdnOWhDNVJrTFE0WDVnWmtKY2R4MUkyS3JvaEJBX2o5WE9xZ3QxcmJPZ0psa24wcVRGZ3dVYzRVNl9WelVsbG15ck93TGpqZkJyRmxlbDhnSHlhUUh0b3NHT0NBcVlqX09QVmtPdXJway1RQ1JIXzFsVHJSNW9QUnBqV2xiSzZNX1BFcUJHbTlqRTBTSFExa2dGSUg4M2hnNFZId20xS3FNeWxrbUJiY1Y3S1dtdmIweHFscUlZU0lJbw?oc=5",
+      "date": "2026-12-31T03:14:59+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
     {
       "title": "Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519",
       "summary": "La NSA publie la liste des algorithmes fragilisés par l'IA, dont P-256 et Ed25519. Le NIST fixe leur fin à 2027 : voici ce qu'il faut savoir. Le post Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519 a été publié sur IT-Connect .",
@@ -20,6 +236,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Évaluer des décisions structurées avec l'API Decisions - Google Cloud Documentation",
+      "summary": "Évaluer des décisions structurées avec l'API Decisions Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeGRua25tV1Fkc240VDQ5RXVkMGd2WVVPR0tCVGx0ckpha09iQjh3cjNpckNvSHltQUlNNWl4X0FrRVpUQjRPWktfMXhMNDVaU0VWUlNKWVZrNE5QbmNod1p0dkJlZUppUXRRNDROSUZ1WFJ5cVlYSTh4cWJ1YzJCdzhlT3htYUV3WkdEeENFMExlMGdwdmt4bXdJeXl1dw?oc=5",
+      "date": "2026-12-31T02:07:49+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
       "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications",
       "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
@@ -35,6 +260,15 @@
       "date": "2026-12-31T01:14:13+00:00",
       "source": "The Hacker News",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "European banks shut off online services as cyberattacks surge",
+      "summary": "At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches while others as a precaution — amid growing concerns that AI-enabled cyberattacks could cause widespread disruption to the financial sector.",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+      "date": "2026-12-31T00:00:00+00:00",
+      "source": "The Record",
+      "category": "Fuites de données",
       "priority": "À examiner"
     },
     {
@@ -170,6 +404,15 @@
       "date": "2026-12-30T19:18:57+00:00",
       "source": "leparisien.fr (Google Actualités)",
       "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "L’Italie suspend ses livraisons d’armes à l’Ukraine - Le Monde.fr",
+      "summary": "L’Italie suspend ses livraisons d’armes à l’Ukraine Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUm5BZTUwTDg4bFVmWVNLN1dYTW1mT2ZmNVJxcDU2eXc2T3lTYmFUblA4SXFIYUJkRGZaVWljcllQQVV5d2pkY25DQ1FtM1A4YkI0UlVzSGI5NjY5dHhDWkV2MTQzeWNzUFBjcHhJVGVzNXBsQ2t3eEpoakRZOE81bzVaRGxudWp0MXdpS1Y0SXpvSTdORjNyQ1JwLUo0WTVVLUg3b21DNEhVUEpvOXo4S0VyeS00bTRLNUkzUXJ6a3RUTEk?oc=5",
+      "date": "2026-12-30T18:58:35+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -344,8 +587,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "\"Il a le profil parfait pour cette fonction\" : l'ancien préfet de police de Paris, Didier Lallement, nommé à la commission de qualification des émeutes - Franceinfo",
-      "summary": "\"Il a le profil parfait pour cette fonction\" : l'ancien préfet de police de Paris, Didier Lallement, nommé à la commission de qualification des émeutes Franceinfo",
+      "title": "\"Il a le profil parfait pour cette fonction\" : l'ancien préfet de police de Paris, Didier Lallement, nommé à la commission de qualification des émeutes - franceinfo",
+      "summary": "\"Il a le profil parfait pour cette fonction\" : l'ancien préfet de police de Paris, Didier Lallement, nommé à la commission de qualification des émeutes franceinfo",
       "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNNHF0UTVyR3dFNWRjOWVidW5RaWVNem5KcUo4aE5BUnBfZG5TeUY4el9od3B3ZHRmYWJBdC01TGNjNi1DN3ZZMlVmRktrNGhoODF4RFUtajRrMmZtS0lKZUFDOTh0cno2cWV5LXJ5TTJNV1ZQZTBRZW4tWHVLNzY4RjRSZDdCN01CMlFDUm1KalREb2hJVnRlblJRWGNTX3Y3eldaaVd2R01YSGRPTmJZRThZVjNid0hkUWJHbnNLLVpFN1I5cVNacmhuTlVGREpOYjhOT3hRdVhLcG1ibEltSk9hNW5NR2cwdThBTTAtRkQyYk91MjZSbUxJRk0yaWl3U3VQaEw3ak5ZcEtZRGdaUzRqeV96TzJpN29WQ1pKa0wwZmU5WHBVbjRYcWM?oc=5",
       "date": "2026-12-30T15:13:50+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -569,6 +812,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "De président à prisonnier : comment vit Nicolás Maduro derrière les barreaux un an après sa capture au Venezuela ? - BBC",
+      "summary": "De président à prisonnier : comment vit Nicolás Maduro derrière les barreaux un an après sa capture au Venezuela ? BBC",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81S1IzUDBfOXZWaWNQNTlZREpCWVRyVklaZk9ILWNfOEZseHVnQ2IzRzJHVlZTZEZBbDZrTGFZR2lXM3V3Qy11M1pYMzFaSXNPNWhYR2NaSTZGZFhkRmpZ?oc=5",
+      "date": "2026-12-30T09:46:11+00:00",
+      "source": "bbc.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Coinbase says Christmas Day hack didn't affect customer funds",
       "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
@@ -776,15 +1028,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "L’Italie suspend ses livraisons d’armes à l’Ukraine - Le Monde.fr",
-      "summary": "L’Italie suspend ses livraisons d’armes à l’Ukraine Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUm5BZTUwTDg4bFVmWVNLN1dYTW1mT2ZmNVJxcDU2eXc2T3lTYmFUblA4SXFIYUJkRGZaVWljcllQQVV5d2pkY25DQ1FtM1A4YkI0UlVzSGI5NjY5dHhDWkV2MTQzeWNzUFBjcHhJVGVzNXBsQ2t3eEpoakRZOE81bzVaRGxudWp0MXdpS1Y0SXpvSTdORjNyQ1JwLUo0WTVVLUg3b21DNEhVUEpvOXo4S0VyeS00bTRLNUkzUXJ6a3RUTEk?oc=5",
-      "date": "2026-12-30T02:30:10+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
-      "priority": "À examiner"
-    },
-    {
       "title": "Guerre des forums pirates : DarkForums pris pour cible",
       "summary": "Guerre des forums pirates : DarkForums piraté, 165 723 comptes volés, rivalités et menaces numériques. Cet article Guerre des forums pirates : DarkForums pris pour cible est apparu en premier sur ZATAZ.COM .",
       "url": "https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/",
@@ -893,11 +1136,20 @@
       "priority": "À examiner"
     },
     {
+      "title": "Ukraine: après une nouvelle journée de frappes, début de la trêve du Nouvel An entre Kiev et Moscou - RFI",
+      "summary": "Ukraine: après une nouvelle journée de frappes, début de la trêve du Nouvel An entre Kiev et Moscou RFI",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQT2VRakZkZ3V3dzBYeHlQX1U4WW9QVXVCbEIyR1IyZy04MVk3UUxKcUV0ejVqZXZhS2Q3d21MTlBXRE1acV9ETUszZTdfek1WWmpUV1ZoTzlLamxvdm5DQUtJdmhOcjRod1hVTjZEQzVPQ1pPRVI1aGRUQ0tmdnJ2V3JYSXJRU0tUbUtRTTBkUUcwU0FSY3Jjd0p3Y3kzTVhwdUZzOTVDWk1mMkhFTl94RHZhSTMyWHRtbVBFZUFtYUdrOTJfODhGN1FqZmNmRXNucDUtMlFwUUVEbEFt?oc=5",
+      "date": "2026-12-29T22:46:36+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Paris, le - Préfecture de Police",
       "summary": "Paris, le Préfecture de Police",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ1Y2UUdkQTRJWE8zTnNRdHdndVV6ejFuanI4aU40WDNuTTY0Z1MyQ1dyYUdlcW40WVdFMXl2ZGJ6REJ4V3F5c0t4M1pCZlJHbXhLUDBFME5Ld3dlbGN1YV83UXpFUVpoQkN4QmZ6N0FjVGxscWVvb3FMdFp4WFJDYU5DWmg2OXdBcWo2Tm9zR2U3bjF4TUhhVHlJaWdrdS1NMGQ0MllOOXVMVFpxc2c?oc=5",
       "date": "2026-12-29T22:18:40+00:00",
-      "source": "interieur.gouv.fr (Google Actualités)",
+      "source": "prefecturedepolice.interieur.gouv.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -1406,6 +1658,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "11H00 - 11H10 TU - Journal 29/12/2026 11h00 GMT - RFI",
+      "summary": "11H00 - 11H10 TU - Journal 29/12/2026 11h00 GMT RFI",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRHRjZXBLb0lXVmhnNExFNDNJcFZaTjRncWUzYlQ5SHh6X19xY3M1anBRbi1Od3d1WmdGTHk2a00wMlQ5YnZVZ3pDbmdlYm5zcWRZOEJsOHpHX3Fpc0Y4UEltTWthakJoVm14b011VWdHMzZqcDN6QldLT2lZd0pwWElpNF9nRjY4a09CN2N0WFNUbXZvc2lOTV9R?oc=5",
+      "date": "2026-12-29T11:12:37+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Sécurité : Vigipirate, plan de défense… les niveaux d’alerte actuels « restent adaptés » et sont maintenus jusqu’à la prochaine présidentielle - Le Parisien",
       "summary": "Sécurité : Vigipirate, plan de défense… les niveaux d’alerte actuels « restent adaptés » et sont maintenus jusqu’à la prochaine présidentielle Le Parisien",
       "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPUlloeE56THF3OUFnZ3J5R0lhb2VhX2VhblZFRUZyUlhLeGtZZW9WZDQxREU1LVdyaVh0aXg5UXdwbFp3TzNVcUJ6U2hxMFhtRnB0Y183Z1BqdGVVZEQtcldvYmIxNElOVWxJMmhvQTkta2UtVWotc2loY2tyN0pITWdrc2pIZ1VYSktZcWlJOHRfUUxPMFB4TkZHQnZKR052X1pDWVk0NndCaGFjQ1VESUtubkdBNmNSdm00U0VNZXdWM21BZWkwR01KUW1ZS29uRU9oQTA4VjNjeHlGY3Z0Yi1GME5vOGVnUk1mQ0dtbDIxMWlWcHlRNm5uT1BBcEU0ZTF1cW1pWHBlWFBYRnFLWEhHcFNheWRsd0ZEWm9BdkpmcTFwRUtaMGxuQkcxUmNkaGc?oc=5",
@@ -1484,6 +1745,15 @@
       "date": "2026-12-29T10:23:17+00:00",
       "source": "ZATAZ",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Ligne Clermont-Paris : les tarifs des Intercités gelés en 2027 - France 3 Régions",
+      "summary": "Ligne Clermont-Paris : les tarifs des Intercités gelés en 2027 France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOMlpYYUluWG1BUVZEcERvU2Q3WTNFdThfbzhYWXFtLXBMekotamhvNEJpYVByOGNXYTlMQ1dsaU42UV9HYUZFR3dXVE9qZUN3Zkg0aFRmUE5CYXpzd1FBS0xmQWxmRDBKeDdkWU9ZaW9LZ25QOEFzcE9mSy03Y2RCWHQ5U2dURDlfT1VTTGpjOHZLQjRCLVUzQjFCb0VLQkhUTmxvMlJweDFNczFuby1YUC1PQW1BS3BqRi05RG5lWUpKbUhMaHZxZ3VYYk5HbG5LSmF2SjlSX2phbnUxbVNrb25fQWg0OW54U3ZsVjZ0RVFTQzg?oc=5",
+      "date": "2026-12-29T10:22:35+00:00",
+      "source": "france3-regions.franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -1928,6 +2198,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Missile russe abattu en Finlande : le président Stubb affirme que Poutine s'est excusé - RFI",
+      "summary": "Missile russe abattu en Finlande : le président Stubb affirme que Poutine s'est excusé RFI",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRWNkcGRBVWRBMFZsVWVkaVNRSHZjamN6cXdsY29aejM0WENwWFdyejk1am96ZHpldGVBdW1vdmxiTkhXa2RyNlBtbXRJZ2ZWOE1wTm1YNVhnMlFiSlp0SDdnaU9nZ0c5VE9PWnJSZVJ2dm5GbngzSGRtNDlpcTRZdnZkNU00NEpmVDhuXzBkenN2TDh0cHN4dV9FWlpQbVE0YXB6UHQzcnFSNkN5dVJyb0RYSTlwSi1LUDJtUjdjTVdhbU9pM1l6Y2Y1TFBpZw?oc=5",
+      "date": "2026-12-28T17:14:49+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Faut-il interdire aux Russes de voyager en Europe? - Débat du jour - RFI",
       "summary": "Faut-il interdire aux Russes de voyager en Europe? - Débat du jour RFI",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZzNWdUxRb0VidEthVUxtU3hsWHJ0Tkc4VTZGekl4aTFxWlo5c05fODJ5czBDZkkweUx1b0hObnNJSlpXSlpRdFljS25jeFNVQ2g1S2ktUzhsU3FBc0lmdjd2YjBKR1RHcVlWd1RGbTY4c0JjNFNjTEQ2RktkNjNTM1lxemU5ODFwakJETW1JZUVtRXhFNG9JejM0d0dFVHlWV1hRV0VwMnNBRWYw?oc=5",
@@ -2159,6 +2438,15 @@
       "date": "2026-12-28T14:57:16+00:00",
       "source": "IT-Connect",
       "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "« Il y avait des flammes partout » : un incendie se déclare dans le XVIIIe arrondissement de Paris, quatre personnes secourues à la grande échelle - Le Parisien",
+      "summary": "« Il y avait des flammes partout » : un incendie se déclare dans le XVIIIe arrondissement de Paris, quatre personnes secourues à la grande échelle Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQdkVObXVKSmZQek04LVJLT2t1a0V3aWU5VVZzMGh6a1RyOFZGblh5Q2ZSZ1AyMG5YMkJZOVEyRFNPXzNFTGwwUWhGdVFudFRpLXYxdWJFd0hpQ1NvY2I0ZVNQUHRlM0dRVGlzV3h6cmQ5UG10QVp5UnhvQTRwZWZ1VlRhOFA1T3pMd1hMN1dDeG5KY2p3MEliRE1acVNKaHBjbzZuY1JWU2R2MTlTRl9JYW02YmJhbUpQZ3JYb3MzZlBXX2o0Rk9sU0Q0VkNNWm5ELVROTTE0VUZUMVdhT2hfZWRXTHFMeC1veTBVRVVfek4wYWt0TmFDWWpYS0c5OXFDclViWWlobXJGUHQ0NkhCZ1dmemNrNERHOVh4VTd1ZlNhMTN5aXk4UA?oc=5",
+      "date": "2026-12-28T14:49:11+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -2690,6 +2978,15 @@
       "date": "2026-12-27T11:00:08+00:00",
       "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "\"Nous n'avons rien trouvé\" : en Seine-Saint-Denis, les parents d'élèves de la FCPE bientôt à la rue - Actu.fr",
+      "summary": "\"Nous n'avons rien trouvé\" : en Seine-Saint-Denis, les parents d'élèves de la FCPE bientôt à la rue Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYjlTUjEzeGtMUzg1V2FPbTRlM1o5QmdNQVFGR0M5b3owbkFmUXhuaVo3bVFQbHRVR2dadHZ6R1NXVFBuclZ5bTU2ZWM2eE5GWjF0Q0xGeExoNFlKVnYwbkpPLXhZZndFNTNJejczYTdndk4xXzNRTThBajZGbmJMaTFvTUFBbWxYaXNLZEx1ZFFRd190RFBnb0d3WDRTQklPLWpMemo2c0VfMWhpREhoWTFVXzRHYnIyb21UZkJVa2VXRGJIaGJjRHhRd253UkV4UUgwNDAxOGgxMmF2YVBSSW9MZjU?oc=5",
+      "date": "2026-12-27T10:55:45+00:00",
+      "source": "actu.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -13394,15 +13691,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Générer des vidéos avec la plate-forme Gemini - Google Cloud Documentation",
-      "summary": "Générer des vidéos avec la plate-forme Gemini Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40UW45UWdxbUZfcEk4ejNkUTVsRkNzbmVSZF9hX2w3QlBWazRuZ1NEVFBfQzhWS3pHNW1rc3ZsWTRiWkJ5UnM4QldKdExuQlZzVktNRmw0QUVLQ0NCT0ZHbG9zYU1OSnFrN1NybERMa1ZXdw?oc=5",
-      "date": "2026-12-15T04:24:47+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Ukraine: à Kiev, la promesse de gratuité des transports n'est pas encore tenue - RFI",
       "summary": "Ukraine: à Kiev, la promesse de gratuité des transports n'est pas encore tenue RFI",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOal9weW1EV0U2VG5BN3hRYXFub2lPNTR6d2dITHh3dTV6R0ZOQ2Itd2Z0eEd6NDVFMFpiZjFhM3pHUVB0anM4RHk0WnNFWmJDdnphYlpJSDJBbWVGUlhZc3lFNE1OTXJqeEZOVHFXeTY3WXJVQXpncmg1cnl6T2h3OHU3c2Z3M2MyOGVlX1pCNEJrRFNYUFd6X2k0S3hQTTB4b1VaU0NoMU1DOWdJajlzaWFvd1N6VmhwTWROVDRqa0RUZw?oc=5",
@@ -13421,30 +13709,12 @@
       "priority": "À examiner"
     },
     {
-      "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
-      "summary": "",
-      "url": "https://isc.sans.edu/diary/rss/33624",
-      "date": "2026-12-15T02:00:03+00:00",
-      "source": "SANS ISC",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Vulnérabilité dans GitLab (15 décembre 2026)",
       "summary": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
       "date": "2026-12-15T00:00:00+00:00",
       "source": "CERT-FR Avis",
       "category": "Vulnérabilités",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Ancrage Web pour les entreprises - Google Cloud Documentation",
-      "summary": "Ancrage Web pour les entreprises Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT0VZTzhuNW9yTTZpRFkxSmtHOFN3Z0RIbjdXM0hLdDdYMHc4dFdvYVlYbnZlNkg1Qkx1NmJjdU5lWEgzMkh4SGxpQmItNkNFQUxEVTNtYWo1d2tDUTVDX2hIcm1mXzZpRjNrZUxIc2M2emZyd3YyZWg5dXBHdUk5Wk9VZGhkNHRKUTFBLW15MG5aQ1R0T3FGT3I2T0NVblA4?oc=5",
-      "date": "2026-12-14T23:38:15+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
       "priority": "À examiner"
     },
     {
@@ -13463,15 +13733,6 @@
       "date": "2026-12-14T23:02:00+00:00",
       "source": "20minutes.fr (Google Actualités)",
       "category": "Police Paris",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Booba Project: A New Extortion Group Targeting Healthcare",
-      "summary": "Unit 42 analyzes a rising extortion threat hitting medical groups. Discover why reactive recovery fails and how to protect patient data. The post Booba Project: A New Extortion Group Targeting Healthcare appeared first on Unit 42 .",
-      "url": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
-      "date": "2026-12-14T23:00:26+00:00",
-      "source": "Unit 42",
-      "category": "Menaces",
       "priority": "À examiner"
     },
     {
@@ -13571,15 +13832,6 @@
       "date": "2026-12-14T19:55:53+00:00",
       "source": "news.un.org (Google Actualités)",
       "category": "Russie-Ukraine",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-      "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Security Blog .",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
-      "date": "2026-12-14T18:45:07+00:00",
-      "source": "Microsoft Security",
-      "category": "Menaces",
       "priority": "À examiner"
     },
     {
@@ -15572,6 +15824,6 @@
       "priority": "Alerte officielle"
     }
   ],
-  "sources_ok": 40,
+  "sources_ok": 38,
   "sources_total": 43
 }
