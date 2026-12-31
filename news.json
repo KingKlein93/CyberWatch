@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T18:30:52.380085+00:00",
+  "updated": "2026-12-31T18:44:25.935457+00:00",
   "articles": [
     {
       "title": "VIDÉO | Guerre en Ukraine : en pleine trêve, un adolescent tué par un drone russe à Kharkiv - Le Monde.fr",
@@ -233,6 +233,15 @@
       "date": "2026-12-31T11:10:56+00:00",
       "source": "leparisien.fr (Google Actualités)",
       "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat » - Le Monde.fr",
+      "summary": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat » Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOVURqYWNZdTdKUUJvclV1M21jdjM1RDdWR3hyUWppVWZiV0xLX2Q0S3F1eEZMekZmdUVlYXpOcWlrQ0prM2F3SnZhV0lKaUxxSHFMaEZoY2JaQ09IUmd1WmZGeWk4aWpVSWowdG9qOVZ2Ml9TamRCVjZxTERLeHlNSlFkWHQ4cXhGX2V4X1NUVVdzVkFzakE5eE9CcXZZVGRJLW1wV1ZHUUJkODM2N0VobWUwRU85c0phSURKbHpRbnE4aEFzY25PRVZ3UnNhMlZCbjJyZF9NdUZoVGE0aXVkVDN4NVQtTk9lWmp6YTJjMmc5eUVTQThoZHJiblVkRng1RElOY1FucGRxRnlOU3JIU2M2VzRpbENWdkQ3QV9qWURGcTVObTZENWlUcw?oc=5",
+      "date": "2026-12-31T11:00:20+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -8255,15 +8264,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Connecter OpenAI Codex à Google Cloud | Gemini platform - Google Cloud Documentation",
-      "summary": "Connecter OpenAI Codex à Google Cloud | Gemini platform Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONEdsZS1lMjBBODJMcU9IVmlSMjc2WDNRaXppWU9TcnJGYlppbFVibzdiR3VBd2pURmdlX1BGYUdScjhLQktNLXpBSzhNd05RZUxYa2RGaUFqSEZicGg5RXBnb2Zyd0gyanpPSjBnR0d3VlRIdmdEVXd0b2U5R0c3TGN0cDEtVVhtSmtiNzQ5TQ?oc=5",
-      "date": "2026-12-21T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Présentation de Model Garden - Google Cloud Documentation",
       "summary": "Présentation de Model Garden Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FQ0llQVduNW84eDRPVmc0Q1hWVHRwR1pzZVAxcTlOd1AxUjhKSDdOZlJCWXo5OTVEcXFVenlPMGgySlBOaUV2c2RCNW5kZUVCNFpIWC1XWlBzSk9nVDJUeGRQQVZZc1cydXpSSnZqMUVEZWlDR3RNNTh2TQ?oc=5",
@@ -13985,6 +13985,15 @@
       "date": "2026-12-15T00:00:00+00:00",
       "source": "CERT-FR Avis",
       "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Ancrage Web pour les entreprises - Google Cloud Documentation",
+      "summary": "Ancrage Web pour les entreprises Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT0VZTzhuNW9yTTZpRFkxSmtHOFN3Z0RIbjdXM0hLdDdYMHc4dFdvYVlYbnZlNkg1Qkx1NmJjdU5lWEgzMkh4SGxpQmItNkNFQUxEVTNtYWo1d2tDUTVDX2hIcm1mXzZpRjNrZUxIc2M2emZyd3YyZWg5dXBHdUk5Wk9VZGhkNHRKUTFBLW15MG5aQ1R0T3FGT3I2T0NVblA4?oc=5",
+      "date": "2026-12-14T23:38:15+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
       "priority": "À examiner"
     },
     {
