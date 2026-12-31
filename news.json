@@ -1,12 +1,93 @@
 {
-  "updated": "2026-12-30T21:22:26.904512+00:00",
+  "updated": "2026-12-31T02:40:54.071334+00:00",
   "articles": [
+    {
+      "title": "Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519",
+      "summary": "La NSA publie la liste des algorithmes fragilisés par l'IA, dont P-256 et Ed25519. Le NIST fixe leur fin à 2027 : voici ce qu'il faut savoir. Le post Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519 a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/nsa-algorithmes-fragilises-p-256-ed25519/",
+      "date": "2026-12-31T02:24:41+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27. Deprecation means the agency now advises moving off the two",
+      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "date": "2026-12-31T02:17:50+00:00",
+      "source": "The Hacker News",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications",
+      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "date": "2026-12-31T01:18:44+00:00",
+      "source": "The Hacker News",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "date": "2026-12-31T01:14:13+00:00",
+      "source": "The Hacker News",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "date": "2026-12-30T22:47:28+00:00",
+      "source": "BleepingComputer",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "VMware vCenter : une faille corrigée mi-décembre est désormais exploitée (CVE-2026-149566)",
+      "summary": "Corrigée à la mi-décembre 2026 par Broadcom, la CVE-2026-149566 de VMware vCenter est désormais exploitée, d'après la CISA. Êtes-vous déjà protégé ? Le post VMware vCenter : une faille corrigée mi-décembre est désormais exploitée (CVE-2026-149566) a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/vmware-vcenter-cve-2026-149566-faille-exploitee/",
+      "date": "2026-12-30T22:39:00+00:00",
+      "source": "IT-Connect",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+      "summary": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption.",
+      "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+      "date": "2026-12-30T22:00:00+00:00",
+      "source": "The Record",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Des milliers d’iPhone infectés : le malware P7 cache ses serveurs dans les logos de Nike et Facebook",
+      "summary": "Des milliers d'iPhone sont infectés, y compris en France. Le malware P7 cache ses serveurs dans les logos de Nike et Facebook : voici comment vous protéger. Le post Des milliers d’iPhone infectés : le malware P7 cache ses serveurs dans les logos de Nike et Facebook a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/malware-p7-iphone-logos-nike-facebook/",
+      "date": "2026-12-30T21:39:00+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
     {
       "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
       "summary": "Our fictional fintech test proves ARTEX ignores prompt-based guardrails. For AOFs, defenders must enforce hard, external limits. The post Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails appeared first on Unit 42 .",
       "url": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
       "date": "2026-12-30T21:00:43+00:00",
       "source": "Unit 42",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+      "summary": "Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence reported last week. The post Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks appeared first on Microsoft Security Blog .",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+      "date": "2026-12-30T21:00:00+00:00",
+      "source": "Microsoft Security",
       "category": "Menaces",
       "priority": "À examiner"
     },
@@ -26,15 +107,6 @@
       "date": "2026-12-30T20:52:00+00:00",
       "source": "The Record",
       "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "L’Italie suspend ses livraisons d’armes à l’Ukraine - Le Monde.fr",
-      "summary": "L’Italie suspend ses livraisons d’armes à l’Ukraine Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUm5BZTUwTDg4bFVmWVNLN1dYTW1mT2ZmNVJxcDU2eXc2T3lTYmFUblA4SXFIYUJkRGZaVWljcllQQVV5d2pkY25DQ1FtM1A4YkI0UlVzSGI5NjY5dHhDWkV2MTQzeWNzUFBjcHhJVGVzNXBsQ2t3eEpoakRZOE81bzVaRGxudWp0MXdpS1Y0SXpvSTdORjNyQ1JwLUo0WTVVLUg3b21DNEhVUEpvOXo4S0VyeS00bTRLNUkzUXJ6a3RUTEk?oc=5",
-      "date": "2026-12-30T20:21:26+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -113,7 +185,7 @@
       "title": "Intégration : Boomi tente de s’adapter à l’IA souveraine et locale - Le Mag IT",
       "summary": "Intégration : Boomi tente de s’adapter à l’IA souveraine et locale Le Mag IT",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX0dQMUktUUsyMTR6aWJIVzh6d202bjBIdVRuMkdSRzF6cGUtZzg2MWhZWENPLW1WMFlHeWc2OUJWQW9UOW1hcGl5c1ppbUlVX05GUDRDdE1halRGLTV4eUg3UVhJLWpxU0NUT3NzLXN2c2RnU3NhakxsS0xpV0xtN3pNdGM5U0xXMy1PV01tMTJiRVhMM3JLRVJHY094aUhaRjBnQnMzNWJFZw?oc=5",
-      "date": "2026-12-30T18:30:35+00:00",
+      "date": "2026-12-30T18:30:20+00:00",
       "source": "lemagit.fr (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
@@ -209,8 +281,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Storage 43 : Face à la pénurie de NAND, le secteur du stockage se réoriente vers les outils d’IA - Le Mag IT",
-      "summary": "Storage 43 : Face à la pénurie de NAND, le secteur du stockage se réoriente vers les outils d’IA Le Mag IT",
+      "title": "Storage 43 : face à la pénurie de NAND, le secteur du stockage se réoriente vers les outils d’IA - Le Mag IT",
+      "summary": "Storage 43 : face à la pénurie de NAND, le secteur du stockage se réoriente vers les outils d’IA Le Mag IT",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUUlTUHkyNFljV1l0MXUzeFY3QjJqQTcxdXRXeThGZE9GVUI0dUFLc3gtR0NGZUhjQVhrZ20tbW9oR3c5RmpMX1BLck9fSURvRTgxUkZSbnNjRTFjSllmLUtuanNOUmNjV2VkZnl1TElLQkFkVm1GdjFRVGxIYmVZNXc1YUZZemE1V0ZtWnF5ZFowdXVwVjZQTDMybkhzcDBaR0hfTUhOV1BLbTlWWWtockdnMVN3SVdILXJ6ckVGVGhZWWZSTlhlRjVUZ2Nva09zdUE?oc=5",
       "date": "2026-12-30T16:25:20+00:00",
       "source": "lemagit.fr (Google Actualités)",
@@ -461,6 +533,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Nouvel An à Paris : une « safe place » sur les Champs-Élysées pour accompagner les victimes de violences sexistes et sexuelles - Le Parisien",
+      "summary": "Nouvel An à Paris : une « safe place » sur les Champs-Élysées pour accompagner les victimes de violences sexistes et sexuelles Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOSldlaE5XOGhuc2lkcGZ1dFc0ZE14R2Zad2JnQlp5YmJhYlY5Q0ZBaThPQnpXaVlWXzBRSGhRZU40VlZHMVMtWDZiZnZMaUhlekhWX29zbmRxNE1yN3lFcVRHX3ZUZFBlS0tJQ2lvdGZjaUpEYzRxNmd4OGo2QXFnUm1yVTZDZjVKSW1DRTVhdFNvbmpfRjAxem1rMXRMSjFYVWNlZ0hPWWRIRERYdk9zSUFwM2xMd2tTcTdfTjN0OFRVNHU3ZXZEaW1TR3dVeXhRQmh0bFVFNVRNaHVLUUJjUHpDRHFhUTRxVUplVzRkcDVnTWZUbWVoR0NwaEplT3BERmpfb1RlX0M3bEpqX3hNVGl3cUYwMkdzVlh0c3A3XzZjaW8?oc=5",
+      "date": "2026-12-30T11:04:27+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "La fabrique du monde - L’Europe face à la multiplication des actes de malveillance de la Russie - RFI",
       "summary": "La fabrique du monde - L’Europe face à la multiplication des actes de malveillance de la Russie RFI",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObHFjNHQ2Y0s3SzhZTHd1dUZpVGpMWnVfNTBvSFNWRDU1d1RmQTdhbkFyWHRNTGpmZm5YOUN6UmpESHdYalZpUUNOYUdVVi1OWGF1d1FHbUhPOFFsWHFSR0pDN3pkSVdIb2MyU2FEOVczMGpIR3VyajU4OHptdjViUUFRV0dPVWtBMzl4MWlJLTBSUVdJVEJReG9oeGlIaFpkVU45djM2WFBUTnA1SWxxalJIdkFzSW9IYTJoeUNzd0RHQ3lsMG9fUldsdzgyOWlMOVU1bw?oc=5",
@@ -686,6 +767,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "L’Italie suspend ses livraisons d’armes à l’Ukraine - Le Monde.fr",
+      "summary": "L’Italie suspend ses livraisons d’armes à l’Ukraine Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUm5BZTUwTDg4bFVmWVNLN1dYTW1mT2ZmNVJxcDU2eXc2T3lTYmFUblA4SXFIYUJkRGZaVWljcllQQVV5d2pkY25DQ1FtM1A4YkI0UlVzSGI5NjY5dHhDWkV2MTQzeWNzUFBjcHhJVGVzNXBsQ2t3eEpoakRZOE81bzVaRGxudWp0MXdpS1Y0SXpvSTdORjNyQ1JwLUo0WTVVLUg3b21DNEhVUEpvOXo4S0VyeS00bTRLNUkzUXJ6a3RUTEk?oc=5",
+      "date": "2026-12-30T02:30:10+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Guerre des forums pirates : DarkForums pris pour cible",
       "summary": "Guerre des forums pirates : DarkForums piraté, 165 723 comptes volés, rivalités et menaces numériques. Cet article Guerre des forums pirates : DarkForums pris pour cible est apparu en premier sur ZATAZ.COM .",
       "url": "https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/",
@@ -698,6 +788,15 @@
       "title": "Frappes meurtrières entre l'Ukraine et la Russie avant la trêve du Nouvel An - France 24",
       "summary": "Frappes meurtrières entre l'Ukraine et la Russie avant la trêve du Nouvel An France 24",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSEVkSkxpM1NxdjBWcmo4Z3AzdzlWb284X2s5SmJ6Nk5xR1U3dlRFYlpfby1qazJBYUVSaTVHdjRHeEFadkx1Q2RKa1VwMjh5dHJBRmhnY25vV3ExS3laVURVc3Y4UWMzWVBGVE91SUhvd2VNZ3NiN2tDNjZSMGwxSkhNTmRlSjNzWnhlS2RHdnBxMUZuM2l0X1pDaldxcmlaMUh3aW1CTmt2cDE4UHVsdEVoSXVoZU9TeTBfZ2Y2RFIyeVc0MzBF?oc=5",
+      "date": "2026-12-30T00:50:18+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Début de la trêve du Nouvel An entre la Russie et l'Ukraine après de nouvelles frappes meurtrières - France 24",
+      "summary": "Début de la trêve du Nouvel An entre la Russie et l'Ukraine après de nouvelles frappes meurtrières France 24",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQbHBfRGZMSDFhRkV2T0V2amlnM1k2NXJaYUdYWmFfbzh1cVZqenZQY1gxdjlZTmRvQS02LUtfLU1iemJQNWJOWE5sdTd3WHBRRHFCZ0JRNjJVb1ZKRzBzaExDZTBlLXZDR0F1Ql81MngxMHQwcXhUczBtUllPVUt2MHZPSEEzNEd4TDh2R0E5U2hBN3hjNTdzTmZTY3Vib1Nibm1UbVlKN09yT2l5cmhSVjh0UEFNSlU0eV9UNjh6RUR5MDh2YWpmX2t6ZFNqSEdyQUh6U1JTM194cjB3OWkzVURYbzFhVVNVel9NM29IUjhwRXNv?oc=5",
       "date": "2026-12-30T00:50:18+00:00",
       "source": "france24.com (Google Actualités)",
       "category": "Russie-Ukraine",
@@ -1787,7 +1886,7 @@
       "title": "Missile russe abattu en Finlande : Vladimir Poutine reconnaît la « responsabilité » de la Russie et évoque une erreur technique - Le Monde.fr",
       "summary": "Missile russe abattu en Finlande : Vladimir Poutine reconnaît la « responsabilité » de la Russie et évoque une erreur technique Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNd2gzQzM4ZnpPbzBCN21NeTB4WkQ2clJCaTM2bWpqREgzVW12V3o2cFVDNWVxNnFCWXowUkRnR2ZZR1NtT0EzWmNJUHMxcWtkbGs0LVJkQUVhMUhfZHBfT1E3VThFMzNBNjNiaE9ha3lRbWNPV0taakNkRjM1V3E1b255clAxYlRBSlR3NEIzSHc2VlNfQWl1N01FTFRCVkZiSEV3MFh6QUVsektXcTNUdXVVc0RrV0h6TVRRVG1SalRheC1xalB2Qmc5RkUwRVB4NjJaZ21TV19BTnltQ1pidWNMUnlDUEN5QmxIeFNNYnA3U3ltM2s1VjdEMVROd3VzeTRrT0dHYUlqMzcyZUpjX285Q0NvVEJPbG1GWWo2cDY?oc=5",
-      "date": "2026-12-28T17:40:45+00:00",
+      "date": "2026-12-28T17:39:00+00:00",
       "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
@@ -2531,8 +2630,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Clap de fin pour le BHV de Paris après 170 ans d’existence - Franceinfo",
-      "summary": "Clap de fin pour le BHV de Paris après 170 ans d’existence Franceinfo",
+      "title": "Clap de fin pour le BHV de Paris après 170 ans d’existence - franceinfo",
+      "summary": "Clap de fin pour le BHV de Paris après 170 ans d’existence franceinfo",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYm1Ial9uWDZzU0tROXprTlBfajExMnFKc1FGaU9McFZtZW5iczZMcUJKcFJtMWltMDVZeHNrVkNMWEo3eVhyTnpsNlo2c3hILWZPc3kyMW5oUkVMOEdfRVFnMm5CQWh1RC1RN0lyb1JsVnNMTzNZSDE5T19Ha3kwWm44TmQ0b0tPbk9ua2MtOW5kYlM4WHRZZUJYeWxpbnBwa0ExeGRJbDdoaHYtUWptRlB1dXFOU1lxU1JYbWtlc3BxRXRZ?oc=5",
       "date": "2026-12-27T12:41:58+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -3161,8 +3260,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris - Franceinfo",
-      "summary": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris Franceinfo",
+      "title": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris - franceinfo",
+      "summary": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdEhJaXZCVnFaWkpwODVoOWVJeTlnVUVfQ0locjlWQ19Gd3JhUE5xdWxxY0pBR0xkWGNGWGNDcmwtTzRVblVvU3dianpGQkIwTW1CYWtlc2diOE5fbjEyNmIzN1dWMGNtRGR4YzlTQnRSWmZjVDJLRHVwOVNXeVhZaFBxc0tLLUdYb3l3czdnVzJZbmVQV3JWc3VSLV9kd1JVZmNmUHA3NF9sdURTV3psUXNGUXZyTXliSjFJNm5iUXVFM05BVkNJU3ZqNi1CcVJzZXljU19vakFyQi1oTnc?oc=5",
       "date": "2026-12-25T14:34:38+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -3713,6 +3812,24 @@
       "title": "Ancrage avec votre API de recherche | Gemini platform - Google Cloud Documentation",
       "summary": "Ancrage avec votre API de recherche | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcVVsbjl3ZTFqZWhjRGdEczhzVWJ6Z1R0dDdZeVZyTkx2enk3TGdUX09ERGRneUJZNWpIS1hYaUNXb3FtRHk1Skc3Q0FKbU1PSDdPMVh2MldsclJVZmxmaWdtcWRqaEZITElubHIyZEM4UGVjcHNZc2c2TXRuSWxTR3J3ZHh2MWZOYUp1aGlhalM1ZFZDWXRPVFRLa1NuaWx2QkpEdFFfNkg?oc=5",
+      "date": "2026-12-25T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Gemini 4 Traduction instantanée - Google Cloud Documentation",
+      "summary": "Gemini 4 Traduction instantanée Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa0ttckZCei1Nc2ZtVTg5ZjkwcVN6RHlVOV9DTFZFZVQ0MkoxSzNOQmZ4V1lyQ0xodXZnQzBRalY0Zkp2TUNKdE94dnBuMnUxVko3UXRBZFV0QkRUcGwyVzBDSFB3Y1l3OFhjUnZNM25LLS16MXFNME9DdW9tazJReXZWVm5LLUhLdlE?oc=5",
+      "date": "2026-12-25T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Inférence par lot avec Gemini - Google Cloud Documentation",
+      "summary": "Inférence par lot avec Gemini Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTXZUNlo3ZjQ5eXU1VTRxdzF4eDNNdDhVYS03OVFmcUxwUU1hVmc5NDZrUDhSSkZGVkRfekI2ajVHWC1ZdU5jUzBMeEtMZURIZVBqY20wR3UzVE52SUc2VEZwNjYxaE1hRWM5djByd1hTSk8tUTF2SC1YY2xNbDNhMjIwT05uMmppZ1Z3cHFWTzM3TlRHLWVVcmhR?oc=5",
       "date": "2026-12-25T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
@@ -9758,15 +9875,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Gemini 4 Traduction instantanée - Google Cloud Documentation",
-      "summary": "Gemini 4 Traduction instantanée Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa0ttckZCei1Nc2ZtVTg5ZjkwcVN6RHlVOV9DTFZFZVQ0MkoxSzNOQmZ4V1lyQ0xodXZnQzBRalY0Zkp2TUNKdE94dnBuMnUxVko3UXRBZFV0QkRUcGwyVzBDSFB3Y1l3OFhjUnZNM25LLS16MXFNME9DdW9tazJReXZWVm5LLUhLdlE?oc=5",
-      "date": "2026-12-18T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Modèles Grok xAI | Gemini platform - Google Cloud Documentation",
       "summary": "Modèles Grok xAI | Gemini platform Google Cloud Documentation",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNjVsb0dMaXNfQ0NqN0lWb3cya19Kc1RadlVsV1d1VzlYT0pXbVNXWDVRdG5VZ0l5NnVCRnJvMUE2SkJ3dV9Lb1AzUzJ6OEd1TkkycTF2V3IzRkN0LVBoazBoNHd3U0xOOUxyNVllRllyM1oyODZuYU53alUyZ1JrWFhPeFc?oc=5",
@@ -12080,15 +12188,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Inférence par lot avec Gemini - Google Cloud Documentation",
-      "summary": "Inférence par lot avec Gemini Google Cloud Documentation",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTXZUNlo3ZjQ5eXU1VTRxdzF4eDNNdDhVYS03OVFmcUxwUU1hVmc5NDZrUDhSSkZGVkRfekI2ajVHWC1ZdU5jUzBMeEtMZURIZVBqY20wR3UzVE52SUc2VEZwNjYxaE1hRWM5djByd1hTSk8tUTF2SC1YY2xNbDNhMjIwT05uMmppZ1Z3cHFWTzM3TlRHLWVVcmhR?oc=5",
-      "date": "2026-12-16T08:00:00+00:00",
-      "source": "cloud.google.com (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Economie et Régulation - Le Mag IT",
       "summary": "Economie et Régulation Le Mag IT",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rUS1EMDdlQkcyMmIwSDZESDdqamFTZDJGdThCTmFmZFpwUlpNSnVTckZnd3R2UURGemNmdnVHWlcwcnlqUzBGOEk4WUQwVGdIem1ZMQ?oc=5",
@@ -13502,57 +13601,12 @@
       "priority": "À examiner"
     },
     {
-      "title": "Gemini se connecte à Salesforce, Slack et Tableau - Le Mag IT",
-      "summary": "Gemini se connecte à Salesforce, Slack et Tableau Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNkV0ckZZcmx0alNtTkZEeFRFLWpzSUVuT0QybE12TUZEcmVOOF84MDE0SGNyOWpPUGpsczU3Mld5VjdIY3lpTFZxWV9WSHpMMlhGNDAwTkt3ZFozTDVRaFlQOUdYcVRvNnBETzEyUkpxS1VQVFlwXzJ0akFzWXBMV2dhbjQzOHFycFlMZHZHNlRseG00RXd3?oc=5",
-      "date": "2026-12-14T18:17:52+00:00",
-      "source": "lemagit.fr (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "La flotte d’agents IA de CMA CGM - Le Mag IT",
-      "summary": "La flotte d’agents IA de CMA CGM Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lVTlJZjNldXBYWXI0azJkTF9VWHZUenExQXlZLXYwYVBkd2hjMlpVZFQydTdaeTBDclI4SXBwb3AzcWxnZXJ4MUFTRlpaUVg2OUtZWTJZUUhmNDVMcF9fcm9FZXd3aVZsSW1CUA?oc=5",
-      "date": "2026-12-14T18:02:52+00:00",
-      "source": "lemagit.fr (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "De ClickFix à Rhysida : une litanie d’occasions manquées - Le Mag IT",
-      "summary": "De ClickFix à Rhysida : une litanie d’occasions manquées Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcXlHaU9iaHVSdDFleWhtb0lKN1AwTy0yeFZqa2g2MFFKNFE5eEZSWmo5cURyV3FtMGUtMXFac1dwZWRNMktJeXdqVWlpbmxQSmtOTG9HaFltWkk5SVBueG9YekN1QjdGSUxyWDFBcktrVjhlVVdXOU1XNnVRQ3RxaTg1Y3dLXzIzSHc?oc=5",
-      "date": "2026-12-14T18:02:52+00:00",
-      "source": "lemagit.fr (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Rançongiciel Akira, une opération vise ses hébergeurs",
-      "summary": "L’OFAC participe à l’opération contre le rançongiciel Akira. Un suspect arrêté et plus de 3 millions d’euros saisis. Cet article Rançongiciel Akira, une opération vise ses hébergeurs est apparu en premier sur ZATAZ.COM .",
-      "url": "https://www.zataz.com/rancongiciel-akira-une-operation-vise-ses-hebergeurs/",
-      "date": "2026-12-14T17:44:50+00:00",
-      "source": "ZATAZ",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "BHV Marais : L’Appartement français met « en pause » son projet de reprise, le sort du magasin parisien pourrait se jouer vendredi - Le Parisien",
       "summary": "BHV Marais : L’Appartement français met « en pause » son projet de reprise, le sort du magasin parisien pourrait se jouer vendredi Le Parisien",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOOFJ6U2NhWmpJYkhXd2FQT1VzellteGR3VlhTSlJqWEZyWl8xQlBQZ1NYbmZwbXN5Y290M3hXc2Y3bHJZM1ZDbGRTRVhKZUdVZDlmZFV2ZmlRSVlmdUZaTFFmSWhnVFYzMHM0ZTFjd21GMW01TFJGMnV0TGpfdnM2YWd0Sk5CSlc1RXdqWWkwR2FpeFdzQ0NIcTRqY2p6WHU3Vm1MODY1SVdUbkp0cTRKcVgyLW1HZUZaRGtEODkxZnlJdXA5WXAtOXVCOFBjWVctNURZcDV2SlhqUmp3bDlzQjhpdGpZcE4xS3FDLTR3TERkbFdyTTZB?oc=5",
       "date": "2026-12-14T17:05:39+00:00",
       "source": "leparisien.fr (Google Actualités)",
       "category": "Police Paris",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-      "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is estimated to have sent tens of millions of",
-      "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-      "date": "2026-12-14T17:01:55+00:00",
-      "source": "The Hacker News",
-      "category": "Menaces",
       "priority": "À examiner"
     },
     {
@@ -13625,24 +13679,6 @@
       "date": "2026-12-14T15:42:17+00:00",
       "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
-      "priority": "À examiner"
-    },
-    {
-      "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-      "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had been tampered with before buyers even opened the box. And attackers used a company’s own bots to",
-      "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-      "date": "2026-12-14T15:37:39+00:00",
-      "source": "The Hacker News",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Déclaration du groupe de travail du G7 sur la cybersécurité sur le renforcement de la sécurité des TPE et PME - cyber.gouv.fr",
-      "summary": "Déclaration du groupe de travail du G7 sur la cybersécurité sur le renforcement de la sécurité des TPE et PME cyber.gouv.fr",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWmw0QlFmUk1ybjRfcjhwUjJnSGU3RzNTMEVXQ18taU5GdWJCZ1B5MDdoY1NRV2tMbmM0Tl9vdDQ1UnYxWjlnMHh6R2p3YTNJelNIUVVrUnhUalpEMms2QmxXZkFpYzlDbGZQeTBWNnNTYmJHRlNuLXZTeUxCOEUxbWF2Zms0OTVOOVpFYjJOM0ZHM2thWFVxZXBKWjBoTEU?oc=5",
-      "date": "2026-12-14T15:33:40+00:00",
-      "source": "cyber.gouv.fr (Google Actualités)",
-      "category": "Menaces",
       "priority": "À examiner"
     },
     {
