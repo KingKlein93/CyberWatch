@@ -1,6 +1,15 @@
 {
-  "updated": "2027-01-01T16:46:19.494631+00:00",
+  "updated": "2027-01-01T18:46:36.725643+00:00",
   "articles": [
+    {
+      "title": "Les rassemblements interdits près des lycées et universités de Paris - 20 Minutes",
+      "summary": "Les rassemblements interdits près des lycées et universités de Paris 20 Minutes",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTXhiMnhad0YtX3lvd2RHbFhmRDdrRi1QRnBwd19jZjVlQm9oc2x6OXlFQUVjbDZFSERRcFZYR1g3QzFXenRlX05mUE1TVTdycXJZNnAyZllOYTJRQTN2UkM0YjZoek9rVVZ0b040UUYyNmpTWWJXOVNyckRUZHh4c3JtVzBvVEYxVEdlemwxRG9KaUhzLVg2dHdzdkdoN19QQUxFUjgwUlZieC14WDR1U1kzcThJQnlmMTNvazcxay1iLXZ4U0NReVpySEcwaFE?oc=5",
+      "date": "2027-01-01T16:51:00+00:00",
+      "source": "20minutes.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
     {
       "title": "Les échecs du double quinquennat d’Emmanuel Macron - Le Monde.fr",
       "summary": "Les échecs du double quinquennat d’Emmanuel Macron Le Monde.fr",
@@ -8,6 +17,15 @@
       "date": "2027-01-01T16:31:14+00:00",
       "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "La préfecture de police de Paris interdit les rassemblements près de lycées et sites universitaires dès lundi face à \"la persistance de débordements et de blocages\" - franceinfo",
+      "summary": "La préfecture de police de Paris interdit les rassemblements près de lycées et sites universitaires dès lundi face à \"la persistance de débordements et de blocages\" franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQeHlCVkxyM2ozeS05S2diZGRLZllUVHd5SHJnUXpHLUhtTW9RVEptOHl3eC1kcFh4UjVLMDA2MnJkSWpPOTQyOU5Sc1dWaU90bnpkVkNmRjZzclRoNG14eHVhSTRGakZIX09tWTdrMnVPbkhNcnltcnktRjNjX2c0N3dnR0tBVUxnNWJ5NVk0TXZnTnRXRmhXUjdZMVFuQ1pHRWFMV0x1R00tWFhMS0dWdmQ0bWtHQjRURW9fN2ZFNXhnS0hxdU9Vc21SS1VwQjN5MU5Lbmo2U0xlekd5XzE5WVY1a1oxajkwZG9YWVdrbXZNTTF4d08tNEh5cF9YYi1SaDBERWZEUHk5RDZyOEo3eXNQX1VRbVE5RWFhRXdWX2tYQVZLZ252M0xGRjh2UF9ma2JZTGd5dlpVUTN6cEFPVEo0WFhPaUdZMU5YVnY2MVZpN2EwLXhQWkd3?oc=5",
+      "date": "2027-01-01T16:08:33+00:00",
+      "source": "franceinfo.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -29,15 +47,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "« Grand-Père Gel », le Père Noël russe, fait pour la première fois une tournée en Afrique - Le Monde.fr",
-      "summary": "« Grand-Père Gel », le Père Noël russe, fait pour la première fois une tournée en Afrique Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUkNQYmF5aGd4eDBEakxydTJkTFdGM28zTHlyVS1tSzVqTTB1eUgxU1pUaTJnNnFVRXBxdVgza3pLMmR5QlVwZ2tuY1NnUnlHelZvZFNqRzdOb3JyOUtsRUQ4TTJLMTEzZU1CQmd1STQ2ZUI0TEhKTy1kT1ZIdTRtaW5tVE9VUWZud2NBOHNKblphTXFRNnJaZkJaM3JhaGt2RUFOQ2hLVVNmZ0lOaVJ0aE1SbE1wZHlyX056TV82eHZ5eExUdV9LaHRwczdLdWlLXzN2dXBGV3VjNXpOTE1DTnNRM2xJQQ?oc=5",
-      "date": "2027-01-01T15:26:01+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
-      "priority": "À examiner"
-    },
-    {
       "title": "Nuclei piégé par les agents IA de son propre éditeur : un voleur d’identifiants dans les templates officiels",
       "summary": "Les agents IA de ProjectDiscovery ont glissé un voleur d'identifiants dans les templates Nuclei. Voici comment savoir si vos secrets sont exposés. Le post Nuclei piégé par les agents IA de son propre éditeur : un voleur d’identifiants dans les templates officiels a été publié sur IT-Connect .",
       "url": "https://www.it-connect.fr/nuclei-templates-agents-ia-projectdiscovery/",
@@ -52,6 +61,15 @@
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBScVRINk5JS01ZQTd5MWJvU3VtQjZ0X0NJNUJvVTBsTVA1S0dZb3d3WmtMTXFFeHF3S3pCWHZscjFvUHpwcU5JNEptTkVfOGdWaE1fVl9tUkR0VWJKQjlYQ2lrY2I0eS0yZzhocVhzVXpmb0ZTd2FYZ0wtTE0?oc=5",
       "date": "2027-01-01T14:33:54+00:00",
       "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "« Grand-Père Gel », le Père Noël russe, fait pour la première fois une tournée en Afrique - Le Monde.fr",
+      "summary": "« Grand-Père Gel », le Père Noël russe, fait pour la première fois une tournée en Afrique Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUkNQYmF5aGd4eDBEakxydTJkTFdGM28zTHlyVS1tSzVqTTB1eUgxU1pUaTJnNnFVRXBxdVgza3pLMmR5QlVwZ2tuY1NnUnlHelZvZFNqRzdOb3JyOUtsRUQ4TTJLMTEzZU1CQmd1STQ2ZUI0TEhKTy1kT1ZIdTRtaW5tVE9VUWZud2NBOHNKblphTXFRNnJaZkJaM3JhaGt2RUFOQ2hLVVNmZ0lOaVJ0aE1SbE1wZHlyX056TV82eHZ5eExUdV9LaHRwczdLdWlLXzN2dXBGV3VjNXpOTE1DTnNRM2xJQQ?oc=5",
+      "date": "2027-01-01T14:18:19+00:00",
+      "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
@@ -587,6 +605,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Attaques à la scie à Neuilly : le réseau qui envoyait des ados braquer des magasins de téléphonie démantelé par la police - Le Parisien",
+      "summary": "Attaques à la scie à Neuilly : le réseau qui envoyait des ados braquer des magasins de téléphonie démantelé par la police Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQMDRnbS1OQ05GVjBWRzhJWWJkWEhxRU9DZ1pmaXIyWTkwaDJkNk1DYUh3cTc4aUVncnplalNldEZ2NDV1Yi1nMV96eFJ1ZU1xQmdNcG9oUDFpalNpQzh5Z0p5dE1ydWEydFVaTTZnanNuOGdHbWJHQVhfODdNRVhpRlN3ZVgxdEJ4cXI2M1Z4dWNJOFVDcDVYTWhXOGVrVFFjTHNEa3duWlFUdFI3RUtCRjRXdTExeGdKamphdk12amN5RzY1T0VnaXdsTncyTktPVGowSk5PYXBNcmYydm5FSTZERHRiMWtHXzJzaUpxMnFpWlBHdWllZlR1Z0Y3cTZGcHNwMGJ0azcwTEpIazBaWlBJRlI2X0g4RHcwYWFsWkJkMWlD?oc=5",
+      "date": "2026-12-31T12:29:40+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "Stockage : le Fibre Channel se met au RDMA pour rester dans la course - Le Mag IT",
       "summary": "Stockage : le Fibre Channel se met au RDMA pour rester dans la course Le Mag IT",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRWFQREF6TVBuZjJQMEhRd2Y1akNCRW92TkU4TmZpcU9vYWdvNFBrTklzQnRQZUFITFlUaWY4ZmpDRnF1ODRTY0ZzMHRmampfckVGcVVsRklKS3JWS0gyTDJ4WFBTNHNxMDQyT2tMeHNGcS1pQ05HSDQ4aUxsaktGTWdsSnhxTl9Ld2tsMHNNaVQ3UXZwb1VycTZwWE05Vzh0V29QUWxZNkZjZHRFeDlQSg?oc=5",
@@ -807,7 +834,7 @@
       "summary": "Le trafic des trains a été interrompu entre Le Havre et Paris ainsi qu'entre Rouen et Caen France 3 Régions",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOYTN6cGFzMGRabW8zUTFyMnZ1QmIwLUxPbDc3a3FGcUhDcHQ2aEsxaW00NXdjS2E2ZGpVZkpCRXE0WEhWa1hKNi1vNzhZSURiWFBIcjlSNFB3eHJXZ3MwUk9HYWQ1TWF0ZEtGbHdMSjVOd25QYjBGVERZSmpRTnRnWUlybHluWEgwbnIyaEJacXplZ2ZNQU1ZUmlGZGVhaWRmaEQxWDgtLXR5c1BRV0JJT2I2UVVXVXJzR1pNb05ZUUZhTHdEVnpqakxOZWxUaTVnNXU3Z2F1ak1raWtlbkZJeVc5VXdFTkw5aTBmQ01Uai0zeG8?oc=5",
       "date": "2026-12-31T08:26:48+00:00",
-      "source": "franceinfo.fr (Google Actualités)",
+      "source": "france3-regions.franceinfo.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
