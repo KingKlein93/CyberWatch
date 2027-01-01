@@ -1,6 +1,24 @@
 {
-  "updated": "2027-01-01T00:33:26.487304+00:00",
+  "updated": "2027-01-01T03:37:15.832612+00:00",
   "articles": [
+    {
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
+      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "date": "2027-01-01T02:03:26+00:00",
+      "source": "The Hacker News",
+      "category": "Ransomwares",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Soudan: des soldats ukrainiens auraient prêté main-forte aux FSR lors de la chute d'El-Fasher - RFI",
+      "summary": "Soudan: des soldats ukrainiens auraient prêté main-forte aux FSR lors de la chute d'El-Fasher RFI",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRHJ5cVB1OFB5TlhaNkNCSjZnckwyMVhITjVIUHhqSWtFaEpfTjRyMVRJNU5MREVGV1dZelJ1U1dwRk1fbkQyblVfeWZkYS00dG5zYVpBaXdlZ0FjdFdmU2Y3eGpMVmE0THRub3NOeWduNGwzbEc4TTd0bmJQa21EVHk0TXZyVnR0dnhIckdLX1VLMHhtVGdqeHNoWk1pT01iVnBVUjk3ZGFTcnJqUl9ZMzhOSHVqQnZ3S2d2ZjV2SGpYY3VqQVlFV0hWdWNwb25zZmxhVElVYmg?oc=5",
+      "date": "2027-01-01T00:22:40+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
     {
       "title": "Australie, Ukraine, France... Les images des célébrations du Nouvel An dans le monde - RFI",
       "summary": "Australie, Ukraine, France... Les images des célébrations du Nouvel An dans le monde RFI",
@@ -71,15 +89,6 @@
       "date": "2026-12-31T19:35:54+00:00",
       "source": "IT-Connect",
       "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Pourquoi Vladimir Poutine ménage la Finlande après le tir de missile dans son espace aérien - Le Monde.fr",
-      "summary": "Pourquoi Vladimir Poutine ménage la Finlande après le tir de missile dans son espace aérien Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPc0NHdTQyYWtvMkszNEJtUHJOQk0yYXAyQVA3VEY5V0xieUJKSTM5VUdtU19RSFJLYUN2TXJ0WE5QeW5SdTJXdTMxM2dUQnhLU1dnX29IcDE0aTBuY0lsYmJ4UFlJSXJiRTBhMjhTRTdVYkVMdFdPTG1jaEl6R3V4eTJWWFVXeExzTFZadUpsODlYNXpNMjMwYmVoTzNfbjRoY3c4S1FweGVSdWZQWG15U1ZUQmNOMW1Wai16WGtIajl4WlVrZlRkVlhkNnFxT3JEWm5LZzZGSTdoN014NFhoV19HZXZrYXZkajNlNHdXZlFuZmYzcFdlOA?oc=5",
-      "date": "2026-12-31T19:00:08+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -344,8 +353,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "La trêve de Nouvel An en vigueur entre l'Ukraine et la Russie - France 24",
-      "summary": "La trêve de Nouvel An en vigueur entre l'Ukraine et la Russie France 24",
+      "title": "Fragile trêve de Nouvel An entre l'Ukraine et la Russie - France 24",
+      "summary": "Fragile trêve de Nouvel An entre l'Ukraine et la Russie France 24",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT1htOFMyNWRDQld5ZlB4X1ZORmR6LWxjb3BKcHFYYVYyMHlKb2dqT2JMWElraEJibG1nZlZzOUI2S3BVX19ZQTFqRU05YVBQMFllOXN5V05iZXZ0aHJSVGRTQXB6dlZuVlc5aDVyRlhRamVHQ2FyVkMzMWw3Z2lESzZvRzRiRFYwRHJqWFVHdlBTWTBqbmVnWktrbXBubWw3TklqT3lvczZrNGtHSjhoVkFzT0o1N0lPdjQ4?oc=5",
       "date": "2026-12-31T10:42:23+00:00",
       "source": "france24.com (Google Actualités)",
@@ -587,6 +596,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "VIDÉO | Guerre en Ukraine : en pleine trêve, un adolescent tué par un drone russe à Kharkiv - Le Monde.fr",
+      "summary": "VIDÉO | Guerre en Ukraine : en pleine trêve, un adolescent tué par un drone russe à Kharkiv Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTS1hb1ZUZUVPZFV1c3VpeWhsTnJqT0YtVTVadUs5SEljRUdfOUhoTDctNEVsdVRObzNHTzJwRXpXb21HM3ItZVY1ZWlBN1RBeTFhbzNMWnVSeTNaRnhKZU92azV3YzJqaWdNZkZPMUFWa0tNSlUyNWY5bW1rUFRPUHBXLXpUOVhPUGpVOHRja1FvUHVIMndWRUtPZEQ4YURENTdWUXFrZ2hCWjZQUW1JTlpXaldzTWxwazFUZ3NRdzVSUW51LXlUSVB0ZWNsQ2NqN3FiN2l1WUhaLU5adnBoek5rVjB6c2k2aXc?oc=5",
+      "date": "2026-12-31T03:21:44+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "« Notre sécurité doit devenir plus robuste » : même Anthropic a dû résister à une attaque, après le vol de code chez Google - Le Parisien",
       "summary": "« Notre sécurité doit devenir plus robuste » : même Anthropic a dû résister à une attaque, après le vol de code chez Google Le Parisien",
       "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNanlScHhlYmZybXA0eEhxcHVQYjA1cHRWTTZkNTF1cURVSW5JV2Itd2p0NkRxaU03LVB2c0VoZVpMeVV3elFTY3lhS0RNaUxhaExRYi05b3Z4WFhhbEpLODN0V1pqUXdnOWhDNVJrTFE0WDVnWmtKY2R4MUkyS3JvaEJBX2o5WE9xZ3QxcmJPZ0psa24wcVRGZ3dVYzRVNl9WelVsbG15ck93TGpqZkJyRmxlbDhnSHlhUUh0b3NHT0NBcVlqX09QVmtPdXJway1RQ1JIXzFsVHJSNW9QUnBqV2xiSzZNX1BFcUJHbTlqRTBTSFExa2dGSUg4M2hnNFZId20xS3FNeWxrbUJiY1Y3S1dtdmIweHFscUlZU0lJbw?oc=5",
@@ -601,6 +619,24 @@
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZHBoVUx0OS1LUktGNGxVNWpCNFJGUTk1N1FMTkpJZ3hTMjc1bG54NTEzRy0xcWN3YWFITjF0VDBkMzRhRUoxcl9lU1V2NFRTS0EyYmtsRVFHTmt2VjlBeGg0R21wS0lOazZ1elBPb3JmXzN2V2VaU0VTOEFtcDJrLWhvdW14c3l2d2c3TFZjWGRiLWl4THc5TXFoQmt3OFdxQ0drZDBTWUdaX2xHZGkzWGpEbWtVdURNS05GbVltenpNc3dUSm9nLUwwTkREazhNSmZzN2FwWTg?oc=5",
       "date": "2026-12-31T02:46:44+00:00",
       "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "En Russie, le déclin de la population met à mal les rêves impérialistes de Vladimir Poutine - Le Monde.fr",
+      "summary": "En Russie, le déclin de la population met à mal les rêves impérialistes de Vladimir Poutine Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNHU5dmFlanVadFpjdlJ6WWY3di1kaEJPbVdpWThBMmtFV0hjVFlLa2EyU3VqamRfbTN5dDYwTHhJS2twTUhVZkhBd0djWHlJZ29UZzFFbmFCX204X0swX01SQWU4eGNLSVZZZFdVSkppbzZfalc0NVhubmJqODdqYWRMTHNxSXdSVnNJVGZNb2RsWG04b0pyTEpmZlJaSmZCcTQ2Q3VMZl9fUURvZzZhNFdGVmxLUUpWUk5FNmtHbTlKU1dZZnd2dUtZQW8xSHNKY3hPZE1RdTE5ZlFqOEhlcFIwaG1qaTR4cGg3M0JsLTZpcU5GdGpv?oc=5",
+      "date": "2026-12-31T02:41:22+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Pourquoi Vladimir Poutine ménage la Finlande après le tir de missile dans son espace aérien - Le Monde.fr",
+      "summary": "Pourquoi Vladimir Poutine ménage la Finlande après le tir de missile dans son espace aérien Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPc0NHdTQyYWtvMkszNEJtUHJOQk0yYXAyQVA3VEY5V0xieUJKSTM5VUdtU19RSFJLYUN2TXJ0WE5QeW5SdTJXdTMxM2dUQnhLU1dnX29IcDE0aTBuY0lsYmJ4UFlJSXJiRTBhMjhTRTdVYkVMdFdPTG1jaEl6R3V4eTJWWFVXeExzTFZadUpsODlYNXpNMjMwYmVoTzNfbjRoY3c4S1FweGVSdWZQWG15U1ZUQmNOMW1Wai16WGtIajl4WlVrZlRkVlhkNnFxT3JEWm5LZzZGSTdoN014NFhoV19HZXZrYXZkajNlNHdXZlFuZmYzcFdlOA?oc=5",
+      "date": "2026-12-31T02:30:46+00:00",
+      "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
@@ -650,30 +686,12 @@
       "priority": "À examiner"
     },
     {
-      "title": "VIDÉO | Guerre en Ukraine : en pleine trêve, un adolescent tué par un drone russe à Kharkiv - Le Monde.fr",
-      "summary": "VIDÉO | Guerre en Ukraine : en pleine trêve, un adolescent tué par un drone russe à Kharkiv Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTS1hb1ZUZUVPZFV1c3VpeWhsTnJqT0YtVTVadUs5SEljRUdfOUhoTDctNEVsdVRObzNHTzJwRXpXb21HM3ItZVY1ZWlBN1RBeTFhbzNMWnVSeTNaRnhKZU92azV3YzJqaWdNZkZPMUFWa0tNSlUyNWY5bW1rUFRPUHBXLXpUOVhPUGpVOHRja1FvUHVIMndWRUtPZEQ4YURENTdWUXFrZ2hCWjZQUW1JTlpXaldzTWxwazFUZ3NRdzVSUW51LXlUSVB0ZWNsQ2NqN3FiN2l1WUhaLU5adnBoek5rVjB6c2k2aXc?oc=5",
-      "date": "2026-12-31T00:21:44+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
-      "priority": "À examiner"
-    },
-    {
       "title": "Prévisions météo du jeudi 31 décembre 2026 à Paris - 20 Minutes",
       "summary": "Prévisions météo du jeudi 31 décembre 2026 à Paris 20 Minutes",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSUVnZGVwNUwzbnd0T1JFX1JoUVByaktXU01hWUpvSlJMS1hRRWx0YWJ5eGVsOHBWeEwwNWhTNW9NbHRTTDRJejNKaS1TTXdTalBPbjZLaFZObkJXQVpTdFd5V0NLbW53WDBvQ0JnVmFhQURYTzFvNFB6Uk8wX2Z3Wl82NmhnVVRqMUFXUGE2eW1ocVdzemRqS0c1Rm5aZWxuTnVwb0gzcHJlSmVkSjZPOUZB?oc=5",
       "date": "2026-12-31T00:00:12+00:00",
       "source": "20minutes.fr (Google Actualités)",
       "category": "Police Paris",
-      "priority": "À examiner"
-    },
-    {
-      "title": "En Russie, le déclin de la population met à mal les rêves impérialistes de Vladimir Poutine - Le Monde.fr",
-      "summary": "En Russie, le déclin de la population met à mal les rêves impérialistes de Vladimir Poutine Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNHU5dmFlanVadFpjdlJ6WWY3di1kaEJPbVdpWThBMmtFV0hjVFlLa2EyU3VqamRfbTN5dDYwTHhJS2twTUhVZkhBd0djWHlJZ29UZzFFbmFCX204X0swX01SQWU4eGNLSVZZZFdVSkppbzZfalc0NVhubmJqODdqYWRMTHNxSXdSVnNJVGZNb2RsWG04b0pyTEpmZlJaSmZCcTQ2Q3VMZl9fUURvZzZhNFdGVmxLUUpWUk5FNmtHbTlKU1dZZnd2dUtZQW8xSHNKY3hPZE1RdTE5ZlFqOEhlcFIwaG1qaTR4cGg3M0JsLTZpcU5GdGpv?oc=5",
-      "date": "2026-12-30T23:42:37+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -1572,7 +1590,7 @@
       "summary": "Paris, le Préfecture de Police",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ1Y2UUdkQTRJWE8zTnNRdHdndVV6ejFuanI4aU40WDNuTTY0Z1MyQ1dyYUdlcW40WVdFMXl2ZGJ6REJ4V3F5c0t4M1pCZlJHbXhLUDBFME5Ld3dlbGN1YV83UXpFUVpoQkN4QmZ6N0FjVGxscWVvb3FMdFp4WFJDYU5DWmg2OXdBcWo2Tm9zR2U3bjF4TUhhVHlJaWdrdS1NMGQ0MllOOXVMVFpxc2c?oc=5",
       "date": "2026-12-29T22:18:40+00:00",
-      "source": "prefecturedepolice.interieur.gouv.fr (Google Actualités)",
+      "source": "interieur.gouv.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -16202,6 +16220,6 @@
       "priority": "Alerte officielle"
     }
   ],
-  "sources_ok": 41,
+  "sources_ok": 40,
   "sources_total": 43
 }
