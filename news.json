@@ -1,6 +1,60 @@
 {
-  "updated": "2027-01-01T03:37:15.832612+00:00",
+  "updated": "2027-01-01T08:16:56.994689+00:00",
   "articles": [
+    {
+      "title": "Mouvement lycéen : la préfecture de police de Paris prend une nouvelle mesure contre les blocages - Actu.fr",
+      "summary": "Mouvement lycéen : la préfecture de police de Paris prend une nouvelle mesure contre les blocages Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdVlMb2JkQnRpdi1UODR4Q0JhaGVfQW1VRDg2YnczTzhJR3h0RV8yUEhENTZZMS1FV1pweFVZdmNNNkIzRVNCT3RkbVpQaGx4RmRvOUxHeUxaSlRlTGhzclpVb3VHdHVzVjh1T0ZYcjBCSUdIUW5sZEpWZFhoN2szZUJ6dkp4TzZNcm5TNnZUTFJKVDVRRmhaM2lRUnF0cUhKUllDTjZoUy1JU1hLNFV0X3V1ajdiaEFOSU0zSTdGYzJ3eXNxQTNBYm9ydGlzSU5xckFOdVBTeVY1eEVMTmhjQlBoX2hWdw?oc=5",
+      "date": "2027-01-01T08:03:22+00:00",
+      "source": "actu.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
+      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "date": "2027-01-01T07:02:29+00:00",
+      "source": "The Hacker News",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not",
+      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "date": "2027-01-01T06:54:38+00:00",
+      "source": "The Hacker News",
+      "category": "Fuites de données",
+      "priority": "À examiner"
+    },
+    {
+      "title": "La Lituanie prend la présidence tournante de l'UE avec la sécurité et la défense en ligne de mire - RFI",
+      "summary": "La Lituanie prend la présidence tournante de l'UE avec la sécurité et la défense en ligne de mire RFI",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNd0tJLVI2N3BDbmR4akNEOUZoQXFYcXZFWFlzcXh5Sm9KMk1GenV1ZlBObHJKZVJ4U0dla3I4QWJMdDVwMnIzU0J6WS1mbG5SNXBzeG11UldDMm1oaHlhQkFtQ3kyeWxNbUFBWTZzN1p2Ql9uZWRmd3dxMlVDaU1Ua3JyVXJmZEN5TmJ3YzlqblNVZVRPbTItRXFScWtObGJJd1FGVHU2eUdWY2d3bU1mQ2F2cXpEOEJfZHpTRGxVd29Ia2xzUDNVbTNZSTJvMFoyZDdNMFVRUVBjRDlxR2dVaWJGaDhFSW9xU1l0M3VTQzBLeE51?oc=5",
+      "date": "2027-01-01T06:27:20+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Nouveau scandale à l’école des officiers de police : des écrits font l’apologie des tirs de LBD sur les manifestants - Le Parisien",
+      "summary": "Nouveau scandale à l’école des officiers de police : des écrits font l’apologie des tirs de LBD sur les manifestants Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQeFNqZmZVTmtudlBSNVVjaFBBemk1Q0VtSV9Cb3FKT3o0UGZiQUFnSWktWXRwdVl0Uk0ybjZmeEF6eC1DOThYeVJjbUJIanI2VTBGdVVfU2NwbE9vOVNiR1lSZFZMbkpiUjdKdmJBUUxJWnUycVNxaDB4MVIxQmpsMmNXaXMteVdRZ0ZldjNWeFRBXzlJZExhSUxPUkFSX2lFUVoxMUp5YlRoM1dvODVkS2VVNzQ4YVEzdEthVjY1cTc2STF0MTRETmZ6R0poaUdYelhSYjk1T3c5YldJVm5NY0xBNTZ1YUhuekowSTg3WGdmVXo3Q0VQNEN6QzhCTHY4Rmg3enlBZ1J6VmRQTGFXTVBHZzdUekdf?oc=5",
+      "date": "2027-01-01T06:00:00+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by January 3, 2027. \"",
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "date": "2027-01-01T05:47:13+00:00",
+      "source": "The Hacker News",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
     {
       "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
       "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
@@ -106,6 +160,15 @@
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRlMyRDBod2M0LURzbG5HZzBSRjJMRW5sT2pPQ21kTVFVdllZRklvaHAzOFIxQ084X1IyLTNydU9GM0FEVUx6WTB4ekdxYzZXRDlLeVVFd09Zc1J5QVQ4UDFmU0hXYmdYRWUxRWk2MTM5MFh2N1pQN3E2RWRzeGo3bHZTd19SMjhiakM5amNZVnlEc3RkdUtFVGxDeXRwSzJadkVSNWxsVHQyeE1DSlZPc2d4dEJLNktXNmg0RjFnNldjODRabHAyeWRySThqb0R4SnBIT0V2Q0dLZU1sNmphYVloZEhYQy1vSnUydTJIdzY5clg2bTVFX1BFbGM1QU1w?oc=5",
       "date": "2026-12-31T18:31:15+00:00",
       "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "\"Un même acteur malveillant\": le parquet de Paris sur la piste d'un seul hacker après les cyberattaques contre l'Assemblée et Parcoursup - BFM",
+      "summary": "\"Un même acteur malveillant\": le parquet de Paris sur la piste d'un seul hacker après les cyberattaques contre l'Assemblée et Parcoursup BFM",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOdzNiaUxrZVFwSy1SSkZ3YjY1eEtGZ0ptTkVialNYNWtITE9vaHNKQmtXMVBlSTFwc3hwOG9fRmo5UmY5eUg5R2FHQ21uQll3ZnRDeUtIRlRJdzBzLTRiOFpkQXNReEt0c18yQzA1Q2NocnlxUnFsdE1DZXIyeTNVdVRhbXpjOVVXMFF0MHN0U1Niam1TR2tLQXgzWXQxQzUxSUppYTZYMXg0YjNSck9IVnJDbDd5NW5WcjZndGZlekdmSG9ZZUhQekY4TnE0UHRMUUt0R0JyQk5NWTFvTWtDZUM3SjlhT09UNmVtcUFGNFJEV0d0cUxRWWdyZUgzdXpEa200cXNFNXNrR0YtOThQRjdVVVFpYXRDZi16Qg?oc=5",
+      "date": "2026-12-31T18:13:34+00:00",
+      "source": "bfmtv.com (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -224,6 +287,15 @@
       "date": "2026-12-31T14:37:00+00:00",
       "source": "The Record",
       "category": "Ransomwares",
+      "priority": "À examiner"
+    },
+    {
+      "title": "53 tables réservées, plus de 60 000 euros en jeu : la justice sauve in extremis le réveillon du Nouvel An de cette discothèque d’Île-de-France - Le Parisien",
+      "summary": "53 tables réservées, plus de 60 000 euros en jeu : la justice sauve in extremis le réveillon du Nouvel An de cette discothèque d’Île-de-France Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPZTVVaTd0eHNOZXlqTldpMVZzdUw5T3lyYWFWSl9DbktrSmozTlRpc3pjR1ppQXdtZ3V2VDRMZVhSMC1TNC1rVExRaW9SWmE3ZXd6YXdxNDZvY015VWF6bWxtOF9oM05nS2lMNVRyeDVSOWxHNUNiUUpHakZyT0VneFd4cVVWbVYxb3ZYWVdKYXJGNEZKdUtneWRjczdCaS1FbGtWWEllU2pvTlA5eEtzaWotSWVLVldVS2c0bllwWUJuWVJ3NFlVbWgwUXJoUDFGVHZYWHh1ZlB3Wl9OVVZxakJpODZfdmhZazY4cEJvQy1uUkVENHhtNDNadEd4U2FXM09IX1RtRnJ0OWxWbXJpSXMtRFdFM05EcDQyXzAyYUhrdGtPVWN0MnpPS1psUTRMVmVfUllVQm1aM2ZoQVNBX05B?oc=5",
+      "date": "2026-12-31T14:18:59+00:00",
+      "source": "leparisien.fr (Google Actualités)",
+      "category": "Police Paris",
       "priority": "À examiner"
     },
     {
@@ -371,6 +443,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Guerre en Ukraine: fragile trêve du Nouvel An, Kiev annonce la mort de trois civils - RFI",
+      "summary": "Guerre en Ukraine: fragile trêve du Nouvel An, Kiev annonce la mort de trois civils RFI",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPU3FpMmdCVkl0THRPWDdzSDV2cVZmcm5xbjJSWGJIY0Y3aTFyZGxrSnRva05QbWtBU25vTE81ZW5CZFphdHpwWTV2SFZPb2RlOE52d3g4Rzg0bU5KQld6S3VSQlBOQlE2eGxlRVNsMU1vVG9kX0JSSUhmRkFTbk5QSmFEeXNtRTN5b2ZUYl9LbmRnUWdNNGMzWnBxWmJPbnJfc0g4aHFoNzVmWVd5Q1VsVW0wZDZFVEdCUW9za1NvUTZRbnBGSnVMam1jekJRU0tMTkJjOEZac0JwU1JWLXR4TlIwYmhHRG92aXFIcWhkYVF4aDA?oc=5",
+      "date": "2026-12-31T10:18:24+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
       "summary": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek .",
       "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
@@ -506,6 +587,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "VIDÉO | Guerre en Ukraine : en pleine trêve, un adolescent tué par un drone russe à Kharkiv - Le Monde.fr",
+      "summary": "VIDÉO | Guerre en Ukraine : en pleine trêve, un adolescent tué par un drone russe à Kharkiv Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTS1hb1ZUZUVPZFV1c3VpeWhsTnJqT0YtVTVadUs5SEljRUdfOUhoTDctNEVsdVRObzNHTzJwRXpXb21HM3ItZVY1ZWlBN1RBeTFhbzNMWnVSeTNaRnhKZU92azV3YzJqaWdNZkZPMUFWa0tNSlUyNWY5bW1rUFRPUHBXLXpUOVhPUGpVOHRja1FvUHVIMndWRUtPZEQ4YURENTdWUXFrZ2hCWjZQUW1JTlpXaldzTWxwazFUZ3NRdzVSUW51LXlUSVB0ZWNsQ2NqN3FiN2l1WUhaLU5adnBoek5rVjB6c2k2aXc?oc=5",
+      "date": "2026-12-31T07:51:44+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Toute l’actualité en continu - Le Monde.fr",
       "summary": "Toute l’actualité en continu Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tU2x5TlB2OERiRFk5Y3c3bFZ6am8yUmRLLXdWdUdDdFFBdjNhbWtGY0xaMzUyYnpGR1NNd0Y2NkRDTU1ZSmxwa1NmclhKd2ZDdHJiclNhSUxKb24yQXBuSWpB?oc=5",
@@ -533,10 +623,28 @@
       "priority": "À examiner"
     },
     {
+      "title": "Pourquoi Vladimir Poutine ménage la Finlande après le tir de missile dans son espace aérien - Le Monde.fr",
+      "summary": "Pourquoi Vladimir Poutine ménage la Finlande après le tir de missile dans son espace aérien Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPc0NHdTQyYWtvMkszNEJtUHJOQk0yYXAyQVA3VEY5V0xieUJKSTM5VUdtU19RSFJLYUN2TXJ0WE5QeW5SdTJXdTMxM2dUQnhLU1dnX29IcDE0aTBuY0lsYmJ4UFlJSXJiRTBhMjhTRTdVYkVMdFdPTG1jaEl6R3V4eTJWWFVXeExzTFZadUpsODlYNXpNMjMwYmVoTzNfbjRoY3c4S1FweGVSdWZQWG15U1ZUQmNOMW1Wai16WGtIajl4WlVrZlRkVlhkNnFxT3JEWm5LZzZGSTdoN014NFhoV19HZXZrYXZkajNlNHdXZlFuZmYzcFdlOA?oc=5",
+      "date": "2026-12-31T07:13:19+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Bases d’espionnage russes et chinoises à Cuba : l’argument peu étayé des frappes américaines - Le Monde.fr",
       "summary": "Bases d’espionnage russes et chinoises à Cuba : l’argument peu étayé des frappes américaines Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUzEwaTFhejFOZmdnZ1pCMzNySk5GYV9jVEpwLWI2N2pFank0NHBQRnJSendVR1RMV2dMZ1lzamQyb1Uwb2lwREh0ajRGTkhHYVdIbW9pc2hSV0hWcUsycWh4SlAycHo4cFd4TmMxS2gwanNWN2NmQVJpVl9oN1lUQWhqR25MLXl3cjA4V21hQ0V3UkFFelV0cHJNMndqVFZNZzRGdU5QX0xsQmpqbENYbnp0VHhqalFacUxUZGJjaXVsYWdTTGRUcjg5a20zQ0RsUmRPeW9TZU56Tm94dXMzbFlYanZhUGV5U2NWUFM1YzRVWHB0YmVF?oc=5",
       "date": "2026-12-31T07:06:07+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "En Russie, le déclin de la population met à mal les rêves impérialistes de Vladimir Poutine - Le Monde.fr",
+      "summary": "En Russie, le déclin de la population met à mal les rêves impérialistes de Vladimir Poutine Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNHU5dmFlanVadFpjdlJ6WWY3di1kaEJPbVdpWThBMmtFV0hjVFlLa2EyU3VqamRfbTN5dDYwTHhJS2twTUhVZkhBd0djWHlJZ29UZzFFbmFCX204X0swX01SQWU4eGNLSVZZZFdVSkppbzZfalc0NVhubmJqODdqYWRMTHNxSXdSVnNJVGZNb2RsWG04b0pyTEpmZlJaSmZCcTQ2Q3VMZl9fUURvZzZhNFdGVmxLUUpWUk5FNmtHbTlKU1dZZnd2dUtZQW8xSHNKY3hPZE1RdTE5ZlFqOEhlcFIwaG1qaTR4cGg3M0JsLTZpcU5GdGpv?oc=5",
+      "date": "2026-12-31T07:00:48+00:00",
       "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
@@ -596,15 +704,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "VIDÉO | Guerre en Ukraine : en pleine trêve, un adolescent tué par un drone russe à Kharkiv - Le Monde.fr",
-      "summary": "VIDÉO | Guerre en Ukraine : en pleine trêve, un adolescent tué par un drone russe à Kharkiv Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTS1hb1ZUZUVPZFV1c3VpeWhsTnJqT0YtVTVadUs5SEljRUdfOUhoTDctNEVsdVRObzNHTzJwRXpXb21HM3ItZVY1ZWlBN1RBeTFhbzNMWnVSeTNaRnhKZU92azV3YzJqaWdNZkZPMUFWa0tNSlUyNWY5bW1rUFRPUHBXLXpUOVhPUGpVOHRja1FvUHVIMndWRUtPZEQ4YURENTdWUXFrZ2hCWjZQUW1JTlpXaldzTWxwazFUZ3NRdzVSUW51LXlUSVB0ZWNsQ2NqN3FiN2l1WUhaLU5adnBoek5rVjB6c2k2aXc?oc=5",
-      "date": "2026-12-31T03:21:44+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
-      "priority": "À examiner"
-    },
-    {
       "title": "« Notre sécurité doit devenir plus robuste » : même Anthropic a dû résister à une attaque, après le vol de code chez Google - Le Parisien",
       "summary": "« Notre sécurité doit devenir plus robuste » : même Anthropic a dû résister à une attaque, après le vol de code chez Google Le Parisien",
       "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNanlScHhlYmZybXA0eEhxcHVQYjA1cHRWTTZkNTF1cURVSW5JV2Itd2p0NkRxaU03LVB2c0VoZVpMeVV3elFTY3lhS0RNaUxhaExRYi05b3Z4WFhhbEpLODN0V1pqUXdnOWhDNVJrTFE0WDVnWmtKY2R4MUkyS3JvaEJBX2o5WE9xZ3QxcmJPZ0psa24wcVRGZ3dVYzRVNl9WelVsbG15ck93TGpqZkJyRmxlbDhnSHlhUUh0b3NHT0NBcVlqX09QVmtPdXJway1RQ1JIXzFsVHJSNW9QUnBqV2xiSzZNX1BFcUJHbTlqRTBTSFExa2dGSUg4M2hnNFZId20xS3FNeWxrbUJiY1Y3S1dtdmIweHFscUlZU0lJbw?oc=5",
@@ -619,24 +718,6 @@
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZHBoVUx0OS1LUktGNGxVNWpCNFJGUTk1N1FMTkpJZ3hTMjc1bG54NTEzRy0xcWN3YWFITjF0VDBkMzRhRUoxcl9lU1V2NFRTS0EyYmtsRVFHTmt2VjlBeGg0R21wS0lOazZ1elBPb3JmXzN2V2VaU0VTOEFtcDJrLWhvdW14c3l2d2c3TFZjWGRiLWl4THc5TXFoQmt3OFdxQ0drZDBTWUdaX2xHZGkzWGpEbWtVdURNS05GbVltenpNc3dUSm9nLUwwTkREazhNSmZzN2FwWTg?oc=5",
       "date": "2026-12-31T02:46:44+00:00",
       "source": "france24.com (Google Actualités)",
-      "category": "Russie-Ukraine",
-      "priority": "À examiner"
-    },
-    {
-      "title": "En Russie, le déclin de la population met à mal les rêves impérialistes de Vladimir Poutine - Le Monde.fr",
-      "summary": "En Russie, le déclin de la population met à mal les rêves impérialistes de Vladimir Poutine Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNHU5dmFlanVadFpjdlJ6WWY3di1kaEJPbVdpWThBMmtFV0hjVFlLa2EyU3VqamRfbTN5dDYwTHhJS2twTUhVZkhBd0djWHlJZ29UZzFFbmFCX204X0swX01SQWU4eGNLSVZZZFdVSkppbzZfalc0NVhubmJqODdqYWRMTHNxSXdSVnNJVGZNb2RsWG04b0pyTEpmZlJaSmZCcTQ2Q3VMZl9fUURvZzZhNFdGVmxLUUpWUk5FNmtHbTlKU1dZZnd2dUtZQW8xSHNKY3hPZE1RdTE5ZlFqOEhlcFIwaG1qaTR4cGg3M0JsLTZpcU5GdGpv?oc=5",
-      "date": "2026-12-31T02:41:22+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Pourquoi Vladimir Poutine ménage la Finlande après le tir de missile dans son espace aérien - Le Monde.fr",
-      "summary": "Pourquoi Vladimir Poutine ménage la Finlande après le tir de missile dans son espace aérien Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPc0NHdTQyYWtvMkszNEJtUHJOQk0yYXAyQVA3VEY5V0xieUJKSTM5VUdtU19RSFJLYUN2TXJ0WE5QeW5SdTJXdTMxM2dUQnhLU1dnX29IcDE0aTBuY0lsYmJ4UFlJSXJiRTBhMjhTRTdVYkVMdFdPTG1jaEl6R3V4eTJWWFVXeExzTFZadUpsODlYNXpNMjMwYmVoTzNfbjRoY3c4S1FweGVSdWZQWG15U1ZUQmNOMW1Wai16WGtIajl4WlVrZlRkVlhkNnFxT3JEWm5LZzZGSTdoN014NFhoV19HZXZrYXZkajNlNHdXZlFuZmYzcFdlOA?oc=5",
-      "date": "2026-12-31T02:30:46+00:00",
-      "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
@@ -1010,8 +1091,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "\"Il a le profil parfait pour cette fonction\" : l'ancien préfet de police de Paris, Didier Lallement, nommé à la commission de qualification des émeutes - franceinfo",
-      "summary": "\"Il a le profil parfait pour cette fonction\" : l'ancien préfet de police de Paris, Didier Lallement, nommé à la commission de qualification des émeutes franceinfo",
+      "title": "\"Il a le profil parfait pour cette fonction\" : l'ancien préfet de police de Paris, Didier Lallement, nommé à la commission de qualification des émeutes - Franceinfo",
+      "summary": "\"Il a le profil parfait pour cette fonction\" : l'ancien préfet de police de Paris, Didier Lallement, nommé à la commission de qualification des émeutes Franceinfo",
       "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNNHF0UTVyR3dFNWRjOWVidW5RaWVNem5KcUo4aE5BUnBfZG5TeUY4el9od3B3ZHRmYWJBdC01TGNjNi1DN3ZZMlVmRktrNGhoODF4RFUtajRrMmZtS0lKZUFDOTh0cno2cWV5LXJ5TTJNV1ZQZTBRZW4tWHVLNzY4RjRSZDdCN01CMlFDUm1KalREb2hJVnRlblJRWGNTX3Y3eldaaVd2R01YSGRPTmJZRThZVjNid0hkUWJHbnNLLVpFN1I5cVNacmhuTlVGREpOYjhOT3hRdVhLcG1ibEltSk9hNW5NR2cwdThBTTAtRkQyYk91MjZSbUxJRk0yaWl3U3VQaEw3ak5ZcEtZRGdaUzRqeV96TzJpN29WQ1pKa0wwZmU5WHBVbjRYcWM?oc=5",
       "date": "2026-12-30T15:13:50+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -1321,6 +1402,24 @@
       "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
       "date": "2026-12-30T08:14:11+00:00",
       "source": "BleepingComputer",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Générer des SVG multicouches modifiables avec Gemini - Google Cloud Documentation",
+      "summary": "Générer des SVG multicouches modifiables avec Gemini Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc1ZhSlhJVkRpblZjOXE1Tm12UmVGSWVhU2s1R1dkQlEza3c0bzRnLWx5VDliWmNkVTAwM3UzRl81UXFBNWFybkdfc0dWdlllT1kxQUJENmZnWkQwRHJKRjB5MWpFaXNuM01iUGp0RFdQbU5tUXUzX2lyaU81cmR2ZnBIZlRzcjRXVDZMbw?oc=5",
+      "date": "2026-12-30T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Augmenter la résolution d'une image avec Gemini - Google Cloud Documentation",
+      "summary": "Augmenter la résolution d'une image avec Gemini Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLTBSZVhEX2JBZVR4Nzk5RURYdlVIeG44LWt6a2gzYWhkNWdPaGo3aXVnTkczb01WSVUzZ2RieGpmYldwQWh6MFJKcDVhQ0VGaVM3aEltQXpJdk1VTGxaS0V2UWRsSUNoNXpuM2VNVkpvRklaYUw0eVBYN19ja25oUXFucXVVeDZwZGdhX1dQUQ?oc=5",
+      "date": "2026-12-30T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
     },
@@ -2315,6 +2414,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Objet : [Màj] Multiples vulnérabilités dans les produits Papercut - cyber.gouv.fr",
+      "summary": "Objet : [Màj] Multiples vulnérabilités dans les produits Papercut cyber.gouv.fr",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Ec0k2QW0wQm94emIxX2plVUNIRFExUHNiZEFRSzh6UW5CdW5kZTVTYWpwQ1pzcFRPTzV3WHphVUhpTFZFM0xzSUxmMl9HYU1GYmZMVXU0bkd1NWtNU0FkdC1LZnlrc0JCVFE?oc=5",
+      "date": "2026-12-29T08:00:00+00:00",
+      "source": "cyber.gouv.fr (Google Actualités)",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
       "title": "Ubuntu : supprimer la pop-up « Problème logiciel détecté » et désactiver Apport",
       "summary": "Comment faire disparaître la pop-up \"Un problème logiciel a été détecté\" qui s'affiche au démarrage d'Ubuntu ? Et quel est le rôle du programme Apport ? Le post Ubuntu : supprimer la pop-up « Problème logiciel détecté » et désactiver Apport a été publié sur IT-Connect .",
       "url": "https://www.it-connect.fr/supprimer-pop-up-probleme-logiciel-a-ete-detecte-apport-ubuntu/",
@@ -2338,6 +2446,15 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pNW5oOW8xUXE3X1lhRHVMUktZQ1h4TVZSeUpfbnM3S1FOSlVwTXY5bUVPMS15YU1CR1kyMml3dWNSdjNzUXR5MjZKaFRHNDY3Z0RwREVqeUtac0x2WjhxS2g0a0loQmNp?oc=5",
       "date": "2026-12-29T08:00:00+00:00",
       "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Prévision avec Prophet - Google Cloud Documentation",
+      "summary": "Prévision avec Prophet Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY3NFanQ1bW16dUF0a3VWbUc4QlRpcjdIX3poYmJhUTBWTmNxYlFDUXhKeUZTbkVkeHpybGxBNWNWUENyNzB2aDBId1BSM1hsMmotLUFCYXhDVGd0M3RpRjY0aGlZTFduSkhKZzB4WVBvUGo3LXNocm9fUnNvTW9TeDdRd19sMHBLYllSb2pKc2NhelhFaDZKN195bWtXMFhaY0NLYmtyeGI1UG90a2hmMFZQWFBmUXpuT3c?oc=5",
+      "date": "2026-12-29T08:00:00+00:00",
+      "source": "cloud.google.com (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
     },
@@ -4805,15 +4922,6 @@
       "date": "2026-12-25T05:11:53+00:00",
       "source": "france24.com (Google Actualités)",
       "category": "Russie-Ukraine",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Objet : Multiples vulnérabilités dans les produits Papercut - cyber.gouv.fr",
-      "summary": "Objet : Multiples vulnérabilités dans les produits Papercut cyber.gouv.fr",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Ec0k2QW0wQm94emIxX2plVUNIRFExUHNiZEFRSzh6UW5CdW5kZTVTYWpwQ1pzcFRPTzV3WHphVUhpTFZFM0xzSUxmMl9HYU1GYmZMVXU0bkd1NWtNU0FkdC1LZnlrc0JCVFE?oc=5",
-      "date": "2026-12-25T04:11:37+00:00",
-      "source": "cyber.gouv.fr (Google Actualités)",
-      "category": "Vulnérabilités",
       "priority": "À examiner"
     },
     {
@@ -12269,6 +12377,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Premiers pas avec l'API Gemini Live à l'aide de WebSockets | Gemini platform - Google Cloud Documentation",
+      "summary": "Premiers pas avec l'API Gemini Live à l'aide de WebSockets | Gemini platform Google Cloud Documentation",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbWNuNzdtMDJ6NVJReWtlT2laa1k5VWR0UEwtQkF6dzdfdkZBcmdrcXVwQ0JGak83NTFIZTY0SldjcHpNU2lMWkRnNmJNOHNYbDF3dDEza29ITUxUdDdnb193RWxVVnNZUHM4N2s1TXRYelpOQXhGS1VYVTEtcXZtLXMzUUVadFFZWDFFWmFQRTlWUGc?oc=5",
+      "date": "2026-12-16T18:46:10+00:00",
+      "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
       "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
       "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
@@ -13520,30 +13637,12 @@
       "priority": "À examiner"
     },
     {
-      "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-      "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it holds. The researchers never used the keys, and they are not publishing them or the addresses they",
-      "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-      "date": "2026-12-15T16:10:25+00:00",
-      "source": "The Hacker News",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Policier blessé par balle dans le 10e arrondissement de Paris: \"Ses jours ne sont pas en danger\", déclare Mickaël Dequin, délégué national Un1té Police - BFM",
       "summary": "Policier blessé par balle dans le 10e arrondissement de Paris: \"Ses jours ne sont pas en danger\", déclare Mickaël Dequin, délégué national Un1té Police BFM",
       "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPZXF0X195eVI2aEtOcU4zUmF2d2FaeVV0LTQ2TGd2T25FbWx3TVVyLTM2enhqbHpxSDl3R2YzSE1JNXRtbk1DbGpMVlpVT0NqWFdmVWtGNFhZQW1PRkFoZEo5OTJqbWJ5NHlzMndXTEFjSHk3WHRsLXJSZjJXQnNKYkQzMnRQSVNsTzM5NGpiSUpTcFpRbVVQTXAwSjloa3gzdFdUZGk3RjFzTUtBa1pDS1Vua0JsSmxXTW5QdS1pZkliQldPUlktZHp4ZUZMbXlnWlcxaWlBa0M5RV81a3N0elpXMHlnamJqSGc1UG1hMVlEZ2RJNk1vT1VpMUFKVmhfaEJpQ2ZnRjFvVVZvb3ZjWGxBckRDRlZvX1hmWTY1bEFPNmM4Qy15ZmNQZFFERmJDMmhKSQ?oc=5",
       "date": "2026-12-15T16:09:30+00:00",
       "source": "bfmtv.com (Google Actualités)",
       "category": "Police Paris",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Synology DP340 : comment sauvegarder Proxmox VE avec ActiveProtect ?",
-      "summary": "Sauvegarde Proxmox VE avec l'appliance Synology DP340 : préparation de l'hôte, compte de service, ajout dans ActiveProtect, première sauvegarde et limites. Le post Synology DP340 : comment sauvegarder Proxmox VE avec ActiveProtect ? a été publié sur IT-Connect .",
-      "url": "https://www.it-connect.fr/synology-dp340-sauvegarde-proxmox-ve-activeprotect/",
-      "date": "2026-12-15T16:00:00+00:00",
-      "source": "IT-Connect",
-      "category": "Menaces",
       "priority": "À examiner"
     },
     {
@@ -13664,15 +13763,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-      "summary": "Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory. The post Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2 appeared first on Unit 42 .",
-      "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
-      "date": "2026-12-15T15:00:08+00:00",
-      "source": "Unit 42",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire",
       "summary": "Cybercriminalité 2026 : retour sur les piratages, fuites de données et sabotages qui ont marqué l’année. Cet article Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire est apparu en premier sur ZATAZ.COM .",
       "url": "https://www.zataz.com/retrospective-2026-cybercriminalite/",
@@ -13697,15 +13787,6 @@
       "date": "2026-12-15T14:36:09+00:00",
       "source": "rfi.fr (Google Actualités)",
       "category": "Russie-Ukraine",
-      "priority": "À examiner"
-    },
-    {
-      "title": "France 2030 : ouverture de l’appel à projets sur les technologies cyber critiques - cyber.gouv.fr",
-      "summary": "France 2030 : ouverture de l’appel à projets sur les technologies cyber critiques cyber.gouv.fr",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSUNiNGZuUG92QWdWUHRJaWJmN29RbjhCZ2JtcGVIcGNBMDFDX1R2dG52Mm5VVWFyVHZ4M1IxdWVGSElONHdGdkE3VWdJNW5BX29vNERYX3hKaHNfSlJTR1pTcXVfbW5pR3N1clYyYUZMWUt5RmwtUjdIeEFoNl8yalRVdFE?oc=5",
-      "date": "2026-12-15T14:35:36+00:00",
-      "source": "cyber.gouv.fr (Google Actualités)",
-      "category": "Menaces",
       "priority": "À examiner"
     },
     {
@@ -15977,6 +16058,15 @@
       "priority": "Alerte officielle"
     },
     {
+      "title": "Useful contacts - Poste de plaintes Paris centre - Ma Sécurité",
+      "summary": "Useful contacts - Poste de plaintes Paris centre Ma Sécurité",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNc3lja1prVHNFc2dYdkszNzA0eF9rNzFlS0JaU1cySXBfbEFha2owbkR4bHZwdXpJbjZwaUFXVWl4cW5YcjI3TGxadEZMUjRYQUI5akJHQXZpS25seXBDeWlGSGhsQmJSOEZGMXlWbDZ3Z3lpWnhIS09ENm91U3gya1psZEt1dC05SlU2VTVRbXBUUjdpeHRmQmNObzlpZkptRmFsc1ZhdjlDU1lyVmMzMHd2UHJTTHRtNU9saw?oc=5",
+      "date": "2026-08-02T16:42:34+00:00",
+      "source": "interieur.gouv.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "Multiples vulnérabilités dans Microsoft Sharepoint (22 juillet 2026)",
       "summary": "Le 14 juillet 2026, à l'occasion de sa mise à jour mensuelle, Microsoft a publié, entre autres, des correctifs pour deux vulnérabilités critiques affectant SharePoint. Les vulnérabilités CVE-2026-50522 et CVE-2026-58644 permettent à un attaquant non authentifié d'exécuter du code arbitraire à...",
       "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-008/",
@@ -16184,6 +16274,15 @@
       "priority": "Alerte officielle"
     },
     {
+      "title": "Gaza - The Kyiv Independent",
+      "summary": "Gaza The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NWlgzdDA4dFNsb29uTGVtSGxsMVB5TXF6NGRla3dqLUU3VlU5WVVXYUtMTUlvc2tJcklBZFcwd1VnOEtvcHhBLXZHUVRoZw?oc=5",
+      "date": "2023-10-15T21:06:29+00:00",
+      "source": "kyivindependent.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Ukraine | ONU Info - UN News",
       "summary": "Ukraine | ONU Info UN News",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pSlYzTXNZRzYxOVFZMFhFWXpOTWRuaGlCNHBPd05pUjNqdXYwVXBfZjY4TnpfZTJWSnBJOGNFUDJYLWNIenlZTkpoUDBDeVRRa0cw?oc=5",
@@ -16220,6 +16319,6 @@
       "priority": "Alerte officielle"
     }
   ],
-  "sources_ok": 40,
+  "sources_ok": 42,
   "sources_total": 43
 }
