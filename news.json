@@ -1,6 +1,42 @@
 {
-  "updated": "2027-01-01T18:46:36.725643+00:00",
+  "updated": "2027-01-01T22:45:04.107922+00:00",
   "articles": [
+    {
+      "title": "Caisse d’Épargne, Banque Populaire : des IBAN de pros potentiellement exposés suite à une cyberattaque",
+      "summary": "La Caisse d'Épargne et Banque Populaire alertent leurs clients pros : des IBAN ont pu être exposés chez iPaidThat. Risques, réflexes : voici l'essentiel. Le post Caisse d’Épargne, Banque Populaire : des IBAN de pros potentiellement exposés suite à une cyberattaque a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/caisse-epargne-banque-populaire-ipaidthat-iban/",
+      "date": "2027-01-01T22:13:44+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Fin de la trêve du Nouvel An entre l'Ukraine et la Russie, alerte aux missiles à Kiev - RFI",
+      "summary": "Fin de la trêve du Nouvel An entre l'Ukraine et la Russie, alerte aux missiles à Kiev RFI",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcXJ1Vjg0NW4xa08wd0NFeTZjUFpQM0lucmhvaTZJaDBxV2R0Mm9fT0phaG9aYnhCTHBfaEUxWXBaR1lEdjZjb0lmcTUtaU5YejZ6RFY4WVdZRjlsYk9JM3M0a3Fqc095VHVnSFllcVozTzVBb1FZYzhnMWNjVFFRaDRqNUV6N1ZDamIydWZpSVlKbVdRUEVzXzVMazVUVlFrZkZaME5jalhjZHJHRXZJR3JFTVRwZ2pfa0pGR3N1eERTaDd3VXpPY2Ruc05vdw?oc=5",
+      "date": "2027-01-01T21:12:39+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "A Kiev, des adieux à un soldat dans un cimetière à une soirée festive en club techno, un réveillon entre gravité et détermination : « J’aimerais que ça aille mieux en 2027, mais on n’y croit plus vraiment » - Le Monde.fr",
+      "summary": "A Kiev, des adieux à un soldat dans un cimetière à une soirée festive en club techno, un réveillon entre gravité et détermination : « J’aimerais que ça aille mieux en 2027, mais on n’y croit plus vraiment » Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxNaXFZUUpHUUpXRG4yUW5kbS1ncGRxRkp6cjlQR2p3MUFqRk9CZVo3QWN1dUM1WktJZDk0cnlITERaQ2g1QXhUVXVZR2FzMWhWZVY5Sjc0Qkg2MDB6UWdHYTVCUzdWZFFZQVZudGVNUlQ3S3Zpb2NQYm9TU0JJVF9ldVM3NnZCWlJCOTY1QVJaVnBuc3c2NjdvRks3QUZ3SVBfd2NNVEctQjhOSXlLZ1FJVVFDOUhmblNURk9SUEJuQmEwUnltNzQ4alpJN2l5SUJzQUJhRzFpdlgyYWNQNER5UEdiU2d5WlR6ZjAxN0I4UEloNTRZT0ZPYUozSmRKOEpWZmFNbnpvNlkyOGsweF9oTVJId2xzeUZpWndwa05oOURZVmI0VWxIWEtsNEFmX3h3alZEQkcwalpjd0RDeHdIRWR0MXE5QnJaekpuRF92cUFZNDdiQ25ZUWNvZ1gzMHY2ZjVhcXdZajFYSndUVHg1bWNNOXI1V3Yxd1hlNC1Ea2JsRHNnVkE?oc=5",
+      "date": "2027-01-01T19:00:09+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Interrompu depuis deux semaines en raison d'un incendie, le trafic du RER B au sud de Paris va reprendre ce samedi - BFM",
+      "summary": "Interrompu depuis deux semaines en raison d'un incendie, le trafic du RER B au sud de Paris va reprendre ce samedi BFM",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPeHhyVThCWUtsdHVQNlEya1N6UGxvR1loVWE3NlUyQjQxZDN4WFJZLWkyV1l2b3U5enpkQXhBZ2xuQUM1UnpURGpocFhWNzdGanlBWVJmSmZnU2N6SWFFNnBzOXJoQnI2OEZuM2I1Xy14Yl9oTC00OGV3MXFCMWZvM2piTE9LdV9kMFhpWEdmMGMya184WnJjVS1kdzdxbXVRaXR2d2hsQ0FRYW1RZUZBVzVFbmMtZ1YyTkFNN3Y4N1FvMF9PZE1ubGR2d3RlSWtnbGxRYk82MFF3ZFZCRXB0djJES2s3bExnZmpPS3JnTldRblFWSThmbU9yZWFBSFVhbjV0Z09KOWRnWWJkSGNCNHVZN19Ba2c?oc=5",
+      "date": "2027-01-01T18:51:14+00:00",
+      "source": "bfmtv.com (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
     {
       "title": "Les rassemblements interdits près des lycées et universités de Paris - 20 Minutes",
       "summary": "Les rassemblements interdits près des lycées et universités de Paris 20 Minutes",
@@ -20,8 +56,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "La préfecture de police de Paris interdit les rassemblements près de lycées et sites universitaires dès lundi face à \"la persistance de débordements et de blocages\" - franceinfo",
-      "summary": "La préfecture de police de Paris interdit les rassemblements près de lycées et sites universitaires dès lundi face à \"la persistance de débordements et de blocages\" franceinfo",
+      "title": "La préfecture de police de Paris interdit les rassemblements près de lycées et sites universitaires dès lundi face à \"la persistance de débordements et de blocages\" - Franceinfo",
+      "summary": "La préfecture de police de Paris interdit les rassemblements près de lycées et sites universitaires dès lundi face à \"la persistance de débordements et de blocages\" Franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQeHlCVkxyM2ozeS05S2diZGRLZllUVHd5SHJnUXpHLUhtTW9RVEptOHl3eC1kcFh4UjVLMDA2MnJkSWpPOTQyOU5Sc1dWaU90bnpkVkNmRjZzclRoNG14eHVhSTRGakZIX09tWTdrMnVPbkhNcnltcnktRjNjX2c0N3dnR0tBVUxnNWJ5NVk0TXZnTnRXRmhXUjdZMVFuQ1pHRWFMV0x1R00tWFhMS0dWdmQ0bWtHQjRURW9fN2ZFNXhnS0hxdU9Vc21SS1VwQjN5MU5Lbmo2U0xlekd5XzE5WVY1a1oxajkwZG9YWVdrbXZNTTF4d08tNEh5cF9YYi1SaDBERWZEUHk5RDZyOEo3eXNQX1VRbVE5RWFhRXdWX2tYQVZLZ252M0xGRjh2UF9ma2JZTGd5dlpVUTN6cEFPVEo0WFhPaUdZMU5YVnY2MVZpN2EwLXhQWkd3?oc=5",
       "date": "2027-01-01T16:08:33+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -695,6 +731,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Fin de la fragile trêve du Nouvel An entre l'Ukraine et la Russie, alerte aérienne à Kiev - France 24",
+      "summary": "Fin de la fragile trêve du Nouvel An entre l'Ukraine et la Russie, alerte aérienne à Kiev France 24",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUE9xUXVkeWhrbHFsWGdnaHVac01DLV9PNDhvM1R0NGItQjR6LTE5WEswakZjVEY5UEJxaXBoSmpyMnpSVWY1UHFmMG1zQ3c2eWZBYm0wemNmSWFqMkVFMEQyRFgydy11UmZGWmtoX2dlS0REM1VuZ1dRYlg1NkFaaTE1WkxZYVZmMTdjdDRyLUdHVjgyMkhyZHFzRUlHUWZFWE0zVEVZaEktaUVzUTN0YXYxSHA?oc=5",
+      "date": "2026-12-31T10:42:23+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
       "summary": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek .",
       "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
@@ -834,7 +879,7 @@
       "summary": "Le trafic des trains a été interrompu entre Le Havre et Paris ainsi qu'entre Rouen et Caen France 3 Régions",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOYTN6cGFzMGRabW8zUTFyMnZ1QmIwLUxPbDc3a3FGcUhDcHQ2aEsxaW00NXdjS2E2ZGpVZkpCRXE0WEhWa1hKNi1vNzhZSURiWFBIcjlSNFB3eHJXZ3MwUk9HYWQ1TWF0ZEtGbHdMSjVOd25QYjBGVERZSmpRTnRnWUlybHluWEgwbnIyaEJacXplZ2ZNQU1ZUmlGZGVhaWRmaEQxWDgtLXR5c1BRV0JJT2I2UVVXVXJzR1pNb05ZUUZhTHdEVnpqakxOZWxUaTVnNXU3Z2F1ak1raWtlbkZJeVc5VXdFTkw5aTBmQ01Uai0zeG8?oc=5",
       "date": "2026-12-31T08:26:48+00:00",
-      "source": "france3-regions.franceinfo.fr (Google Actualités)",
+      "source": "franceinfo.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -2480,6 +2525,15 @@
       "title": "11H00 - 11H10 TU - Journal 29/12/2026 11h00 GMT - RFI",
       "summary": "11H00 - 11H10 TU - Journal 29/12/2026 11h00 GMT RFI",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRHRjZXBLb0lXVmhnNExFNDNJcFZaTjRncWUzYlQ5SHh6X19xY3M1anBRbi1Od3d1WmdGTHk2a00wMlQ5YnZVZ3pDbmdlYm5zcWRZOEJsOHpHX3Fpc0Y4UEltTWthakJoVm14b011VWdHMzZqcDN6QldLT2lZd0pwWElpNF9nRjY4a09CN2N0WFNUbXZvc2lOTV9R?oc=5",
+      "date": "2026-12-29T11:12:37+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "11H00 - 11H10 TU - Journal 29/12/2026 11h00 GMT - RFI",
+      "summary": "11H00 - 11H10 TU - Journal 29/12/2026 11h00 GMT RFI",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPenlZZTVTS1pQWVhGV0lOWXQzbktMTGVQODMxeGxtS0I0U1NzRkUtQ0lkTHJRdmRjbVdzOTdPcHlxa2NvODA0Vjd0bmtyVjgxdTNLaXMxNTg0N3ZOVEpLMmdYZlFuMkV1RmFTZ1ZadG1RUzRWaEptRVI5bDJad25SY2J5aFJuZWNhc20w?oc=5",
       "date": "2026-12-29T11:12:37+00:00",
       "source": "rfi.fr (Google Actualités)",
       "category": "Russie-Ukraine",
@@ -13750,15 +13804,6 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdzhNbUttMmNmZWdLbm15V19rSC1aZHR3LWpaeFBnLWRueXluVFNOX1FYNTFfbGlJU08tMEZKN0R2d3pRSWRHTzdRdm5wY2IxcFY5Q2NGdmEyN3hFdW1KNGN4cHZQT3kwUkkwRHNXQVRzX2QzQlN3N1BpUTFKbjNLWmJaOXBBSm5WWVFpRWV0d1o1R3lhLVlvT1VYSkpENjJFVHJkcVUyZ2JRLWdiNVhSNTFB?oc=5",
       "date": "2026-12-15T19:48:12+00:00",
       "source": "lemagit.fr (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
-      "summary": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026 appeared first on Microsoft Security Blog .",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
-      "date": "2026-12-15T19:15:00+00:00",
-      "source": "Microsoft Security",
       "category": "Menaces",
       "priority": "À examiner"
     },
