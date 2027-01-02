@@ -1,6 +1,24 @@
 {
-  "updated": "2027-01-01T22:45:04.107922+00:00",
+  "updated": "2027-01-02T03:12:34.697694+00:00",
   "articles": [
+    {
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based. Specifically, it leverages a working exploit for CVE-2026-132519 that was",
+      "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "date": "2027-01-02T01:52:58+00:00",
+      "source": "The Hacker News",
+      "category": "Vulnérabilités",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Vos conversations avec Claude n’étaient pas si privées : leurs titres partaient chez un prestataire",
+      "summary": "Anthropic a transmis à Sift les titres des conversations Claude de juin 2024 à décembre 2026. Données, services concernés : voici ce qu'il faut savoir. Le post Vos conversations avec Claude n’étaient pas si privées : leurs titres partaient chez un prestataire a été publié sur IT-Connect .",
+      "url": "https://www.it-connect.fr/claude-titres-conversations-sift-anthropic/",
+      "date": "2027-01-01T23:15:00+00:00",
+      "source": "IT-Connect",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
     {
       "title": "Caisse d’Épargne, Banque Populaire : des IBAN de pros potentiellement exposés suite à une cyberattaque",
       "summary": "La Caisse d'Épargne et Banque Populaire alertent leurs clients pros : des IBAN ont pu être exposés chez iPaidThat. Risques, réflexes : voici l'essentiel. Le post Caisse d’Épargne, Banque Populaire : des IBAN de pros potentiellement exposés suite à une cyberattaque a été publié sur IT-Connect .",
@@ -20,15 +38,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "A Kiev, des adieux à un soldat dans un cimetière à une soirée festive en club techno, un réveillon entre gravité et détermination : « J’aimerais que ça aille mieux en 2027, mais on n’y croit plus vraiment » - Le Monde.fr",
-      "summary": "A Kiev, des adieux à un soldat dans un cimetière à une soirée festive en club techno, un réveillon entre gravité et détermination : « J’aimerais que ça aille mieux en 2027, mais on n’y croit plus vraiment » Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxNaXFZUUpHUUpXRG4yUW5kbS1ncGRxRkp6cjlQR2p3MUFqRk9CZVo3QWN1dUM1WktJZDk0cnlITERaQ2g1QXhUVXVZR2FzMWhWZVY5Sjc0Qkg2MDB6UWdHYTVCUzdWZFFZQVZudGVNUlQ3S3Zpb2NQYm9TU0JJVF9ldVM3NnZCWlJCOTY1QVJaVnBuc3c2NjdvRks3QUZ3SVBfd2NNVEctQjhOSXlLZ1FJVVFDOUhmblNURk9SUEJuQmEwUnltNzQ4alpJN2l5SUJzQUJhRzFpdlgyYWNQNER5UEdiU2d5WlR6ZjAxN0I4UEloNTRZT0ZPYUozSmRKOEpWZmFNbnpvNlkyOGsweF9oTVJId2xzeUZpWndwa05oOURZVmI0VWxIWEtsNEFmX3h3alZEQkcwalpjd0RDeHdIRWR0MXE5QnJaekpuRF92cUFZNDdiQ25ZUWNvZ1gzMHY2ZjVhcXdZajFYSndUVHg1bWNNOXI1V3Yxd1hlNC1Ea2JsRHNnVkE?oc=5",
-      "date": "2027-01-01T19:00:09+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
-      "priority": "À examiner"
-    },
-    {
       "title": "Interrompu depuis deux semaines en raison d'un incendie, le trafic du RER B au sud de Paris va reprendre ce samedi - BFM",
       "summary": "Interrompu depuis deux semaines en raison d'un incendie, le trafic du RER B au sud de Paris va reprendre ce samedi BFM",
       "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPeHhyVThCWUtsdHVQNlEya1N6UGxvR1loVWE3NlUyQjQxZDN4WFJZLWkyV1l2b3U5enpkQXhBZ2xuQUM1UnpURGpocFhWNzdGanlBWVJmSmZnU2N6SWFFNnBzOXJoQnI2OEZuM2I1Xy14Yl9oTC00OGV3MXFCMWZvM2piTE9LdV9kMFhpWEdmMGMya184WnJjVS1kdzdxbXVRaXR2d2hsQ0FRYW1RZUZBVzVFbmMtZ1YyTkFNN3Y4N1FvMF9PZE1ubGR2d3RlSWtnbGxRYk82MFF3ZFZCRXB0djJES2s3bExnZmpPS3JnTldRblFWSThmbU9yZWFBSFVhbjV0Z09KOWRnWWJkSGNCNHVZN19Ba2c?oc=5",
@@ -44,15 +53,6 @@
       "date": "2027-01-01T16:51:00+00:00",
       "source": "20minutes.fr (Google Actualités)",
       "category": "Police Paris",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Les échecs du double quinquennat d’Emmanuel Macron - Le Monde.fr",
-      "summary": "Les échecs du double quinquennat d’Emmanuel Macron Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ3NqTkZ6aFIwQ3Axd2pVNVQ4bXdFTm9iQ0tJblVrNUpkNlZPaHpOSG1lRTJsbXN5bTZqSlZWU3VTSDBIaFo4bWswVm1WdE5MbXdRZWhOcW9ZazctVnAxcjNMMV9sY1hDazJQYmhIQ1otRGEzRnFHbDRuRjZYYldDVmM0TG5WQVJiRTBWVUtTUE1MdERmalpKdThfOXRUMjJZcUxjV1hnay1nZXRxakdNdnFyUU1Lc1E?oc=5",
-      "date": "2027-01-01T16:31:14+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -101,15 +101,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "« Grand-Père Gel », le Père Noël russe, fait pour la première fois une tournée en Afrique - Le Monde.fr",
-      "summary": "« Grand-Père Gel », le Père Noël russe, fait pour la première fois une tournée en Afrique Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUkNQYmF5aGd4eDBEakxydTJkTFdGM28zTHlyVS1tSzVqTTB1eUgxU1pUaTJnNnFVRXBxdVgza3pLMmR5QlVwZ2tuY1NnUnlHelZvZFNqRzdOb3JyOUtsRUQ4TTJLMTEzZU1CQmd1STQ2ZUI0TEhKTy1kT1ZIdTRtaW5tVE9VUWZud2NBOHNKblphTXFRNnJaZkJaM3JhaGt2RUFOQ2hLVVNmZ0lOaVJ0aE1SbE1wZHlyX056TV82eHZ5eExUdV9LaHRwczdLdWlLXzN2dXBGV3VjNXpOTE1DTnNRM2xJQQ?oc=5",
-      "date": "2027-01-01T14:18:19+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
-      "priority": "À examiner"
-    },
-    {
       "title": "Guerre en Ukraine: une trêve du Nouvel An fragile et des accusations de violations sur la ligne de front - RFI",
       "summary": "Guerre en Ukraine: une trêve du Nouvel An fragile et des accusations de violations sur la ligne de front RFI",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQXzNGQzUwRGdiZzNUelNScEJYUlVFZGk3SURTdDl5RzBCeFlyTHZqV2NSRlpVQVNNZjdSTlBkaEFYcklyX090b1lDUWJuaGhLajdyempZUnktNHlEa3hnd3FIOXZTT0dwcTN6c0Eyc19uazl4T1NEem1HZXp5WnRKYWU1U0pUWjBYWDdPWFltNDlUVVhzakY4QXIxUWRaME1WWTVoN040NU5qWmhRQzZlVDRHYnlScERYMzlvbGRmRmlJamJEbERPMDNuRWxmdkJyRkh6eW1rYTUzMWIyUWQ4?oc=5",
@@ -143,15 +134,6 @@
       "date": "2027-01-01T13:20:57+00:00",
       "source": "SANS ISC",
       "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Dorothée Schmid, géopolitiste : « Le futur équilibre du monde dépendra beaucoup de l’issue des guerres en Ukraine et en Iran » - Le Monde.fr",
-      "summary": "Dorothée Schmid, géopolitiste : « Le futur équilibre du monde dépendra beaucoup de l’issue des guerres en Ukraine et en Iran » Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOcmk3TWdCaVBKX0k3THlfRWYtTmlHZzdTbGlJa21sd1pjNHctSTluZnM0Y1JPTnJOdnhxUV82OTltRmZtd0xjUTdLNmdqVHlENXo5Zjc2Uks1X2ZkaTVaZ0ItOC1zNENBemxhdUgwTnljZ3U5X1N1aHNPdk1CaE0yZXJlQW1ESnctVlhCUElqSG5qRmNWVDlDTmlzRVhNR0tGY0I0amZzT2tGVkJobjBKS0NxYkdaZ045d2huRE9INGxTUFI4VmxJSEJ6UHZ0T0twQm5Ec2s0cFFweDRVSTRQMmRfeXM4WFF6ME1RWmxjQnE2MXpnTTJ2ME5TMUFLdXFTSTgwZlhXeDdSUUFudl9HT3EwRFBlaG9vYTZwZUZ3?oc=5",
-      "date": "2027-01-01T13:00:02+00:00",
-      "source": "lemonde.fr (Google Actualités)",
-      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -203,7 +185,7 @@
       "title": "Ces civils lituaniens qui se préparent à la guerre, les armes à la main : « Je n’ai plus peur, notre unité agit comme un aimant » - Le Monde.fr",
       "summary": "Ces civils lituaniens qui se préparent à la guerre, les armes à la main : « Je n’ai plus peur, notre unité agit comme un aimant » Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxONFl2OXdqZjh2aFduZUdDcFQ0dkVmMnI3eG9vbGlZekl5c1V4dkNUeVgzRXBtQjhONGp5Y21GWmo4TV9kYV9fMWNfNUtveG5LRUpPdjJGSkpPNk85MUJERVRqUkNyYm1MUC1vWDRlV25vY3dDT3ExdmVWZTJmcDdiR0ZwZVItam9zTnVhYWcwTXg2d3p3UGwwa2tsRXlYNXFxVjlCTzFPMFZyMXgxNnctcnpLTVA2YjEzR2VySnlKaUFrbmhFRkJpancwbmxCcVkySFRGRExycnAwZmhFMkFwQXA3Vnptd1RXSzltVUhfQzczSnAwTDFJeWV0WS1WMVVNWVktTUxteGFCTVNYZ1ZNeGpqNHBvVFg5YkFSYk1RX1k?oc=5",
-      "date": "2027-01-01T09:00:14+00:00",
+      "date": "2027-01-01T09:00:05+00:00",
       "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
@@ -242,6 +224,15 @@
       "date": "2027-01-01T08:03:22+00:00",
       "source": "actu.fr (Google Actualités)",
       "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "L'Ukraine et la Russie s'accusent mutuellement de centaines de violations de la trêve - France 24",
+      "summary": "L'Ukraine et la Russie s'accusent mutuellement de centaines de violations de la trêve France 24",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUjFwR2xDd0hPclNvOV9nUzIxMmhXVGkyd0V6dm1wUmVreklOSEhFWXJRc3JsZm01Q1g0eFJuVC10aFRTbTFxSUQ5SWM2ZFk2ZHNMOXNWa0tMUzgyRExmNHVtNXRQUE1rcnVLUmxxaF8xbFNQNnRxMU9xV1BIRm0yTzdXMncwNTNFTTVMZkxoakZOUkhGWFpEMVRQSTR1YmhXcUVJcGFWUVhjYXBfbTJ4eklYRWRXYkZrOGliTzdLcml1djJGQVRuT0tRbUVmMGVTUF9KalN1YjdvOTA?oc=5",
+      "date": "2027-01-01T07:52:07+00:00",
+      "source": "france24.com (Google Actualités)",
+      "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
     {
@@ -308,6 +299,42 @@
       "priority": "À examiner"
     },
     {
+      "title": "Les échecs du double quinquennat d’Emmanuel Macron - Le Monde.fr",
+      "summary": "Les échecs du double quinquennat d’Emmanuel Macron Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ3NqTkZ6aFIwQ3Axd2pVNVQ4bXdFTm9iQ0tJblVrNUpkNlZPaHpOSG1lRTJsbXN5bTZqSlZWU3VTSDBIaFo4bWswVm1WdE5MbXdRZWhOcW9ZazctVnAxcjNMMV9sY1hDazJQYmhIQ1otRGEzRnFHbDRuRjZYYldDVmM0TG5WQVJiRTBWVUtTUE1MdERmalpKdThfOXRUMjJZcUxjV1hnay1nZXRxakdNdnFyUU1Lc1E?oc=5",
+      "date": "2027-01-01T03:02:27+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "« Grand-Père Gel », le Père Noël russe, fait pour la première fois une tournée en Afrique - Le Monde.fr",
+      "summary": "« Grand-Père Gel », le Père Noël russe, fait pour la première fois une tournée en Afrique Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUkNQYmF5aGd4eDBEakxydTJkTFdGM28zTHlyVS1tSzVqTTB1eUgxU1pUaTJnNnFVRXBxdVgza3pLMmR5QlVwZ2tuY1NnUnlHelZvZFNqRzdOb3JyOUtsRUQ4TTJLMTEzZU1CQmd1STQ2ZUI0TEhKTy1kT1ZIdTRtaW5tVE9VUWZud2NBOHNKblphTXFRNnJaZkJaM3JhaGt2RUFOQ2hLVVNmZ0lOaVJ0aE1SbE1wZHlyX056TV82eHZ5eExUdV9LaHRwczdLdWlLXzN2dXBGV3VjNXpOTE1DTnNRM2xJQQ?oc=5",
+      "date": "2027-01-01T02:47:49+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "A Kiev, des adieux à un soldat dans un cimetière à une soirée festive en club techno, un réveillon entre gravité et détermination : « J’aimerais que ça aille mieux en 2027, mais on n’y croit plus vraiment » - Le Monde.fr",
+      "summary": "A Kiev, des adieux à un soldat dans un cimetière à une soirée festive en club techno, un réveillon entre gravité et détermination : « J’aimerais que ça aille mieux en 2027, mais on n’y croit plus vraiment » Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxNaXFZUUpHUUpXRG4yUW5kbS1ncGRxRkp6cjlQR2p3MUFqRk9CZVo3QWN1dUM1WktJZDk0cnlITERaQ2g1QXhUVXVZR2FzMWhWZVY5Sjc0Qkg2MDB6UWdHYTVCUzdWZFFZQVZudGVNUlQ3S3Zpb2NQYm9TU0JJVF9ldVM3NnZCWlJCOTY1QVJaVnBuc3c2NjdvRks3QUZ3SVBfd2NNVEctQjhOSXlLZ1FJVVFDOUhmblNURk9SUEJuQmEwUnltNzQ4alpJN2l5SUJzQUJhRzFpdlgyYWNQNER5UEdiU2d5WlR6ZjAxN0I4UEloNTRZT0ZPYUozSmRKOEpWZmFNbnpvNlkyOGsweF9oTVJId2xzeUZpWndwa05oOURZVmI0VWxIWEtsNEFmX3h3alZEQkcwalpjd0RDeHdIRWR0MXE5QnJaekpuRF92cUFZNDdiQ25ZUWNvZ1gzMHY2ZjVhcXdZajFYSndUVHg1bWNNOXI1V3Yxd1hlNC1Ea2JsRHNnVkE?oc=5",
+      "date": "2027-01-01T02:30:47+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "Dorothée Schmid, géopolitiste : « Le futur équilibre du monde dépendra beaucoup de l’issue des guerres en Ukraine et en Iran » - Le Monde.fr",
+      "summary": "Dorothée Schmid, géopolitiste : « Le futur équilibre du monde dépendra beaucoup de l’issue des guerres en Ukraine et en Iran » Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOcmk3TWdCaVBKX0k3THlfRWYtTmlHZzdTbGlJa21sd1pjNHctSTluZnM0Y1JPTnJOdnhxUV82OTltRmZtd0xjUTdLNmdqVHlENXo5Zjc2Uks1X2ZkaTVaZ0ItOC1zNENBemxhdUgwTnljZ3U5X1N1aHNPdk1CaE0yZXJlQW1ESnctVlhCUElqSG5qRmNWVDlDTmlzRVhNR0tGY0I0amZzT2tGVkJobjBKS0NxYkdaZ045d2huRE9INGxTUFI4VmxJSEJ6UHZ0T0twQm5Ec2s0cFFweDRVSTRQMmRfeXM4WFF6ME1RWmxjQnE2MXpnTTJ2ME5TMUFLdXFTSTgwZlhXeDdSUUFudl9HT3EwRFBlaG9vYTZwZUZ3?oc=5",
+      "date": "2027-01-01T02:30:33+00:00",
+      "source": "lemonde.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
       "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
       "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
@@ -322,6 +349,15 @@
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRHJ5cVB1OFB5TlhaNkNCSjZnckwyMVhITjVIUHhqSWtFaEpfTjRyMVRJNU5MREVGV1dZelJ1U1dwRk1fbkQyblVfeWZkYS00dG5zYVpBaXdlZ0FjdFdmU2Y3eGpMVmE0THRub3NOeWduNGwzbEc4TTd0bmJQa21EVHk0TXZyVnR0dnhIckdLX1VLMHhtVGdqeHNoWk1pT01iVnBVUjk3ZGFTcnJqUl9ZMzhOSHVqQnZ3S2d2ZjV2SGpYY3VqQVlFV0hWdWNwb25zZmxhVElVYmg?oc=5",
       "date": "2027-01-01T00:22:40+00:00",
       "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
+      "title": "World news, culture and opinion from the unique perspective of the leading French newspaper - Le Monde.fr",
+      "summary": "World news, culture and opinion from the unique perspective of the leading French newspaper Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPS2hfSmZkc3pnY2ZJMGVxZVRxb19xMGJFRkRPVHNVM1JteWQ5OEVtRDRHcEFFZF9DZVpXdF8teU5FTkV4bTFVUzZtYzY5RXRPQUdyX2VRaFpkTDFEM0dmSkkwakdKQQ?oc=5",
+      "date": "2027-01-01T00:02:20+00:00",
+      "source": "lemonde.fr (Google Actualités)",
       "category": "Russie-Ukraine",
       "priority": "À examiner"
     },
@@ -879,7 +915,7 @@
       "summary": "Le trafic des trains a été interrompu entre Le Havre et Paris ainsi qu'entre Rouen et Caen France 3 Régions",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOYTN6cGFzMGRabW8zUTFyMnZ1QmIwLUxPbDc3a3FGcUhDcHQ2aEsxaW00NXdjS2E2ZGpVZkpCRXE0WEhWa1hKNi1vNzhZSURiWFBIcjlSNFB3eHJXZ3MwUk9HYWQ1TWF0ZEtGbHdMSjVOd25QYjBGVERZSmpRTnRnWUlybHluWEgwbnIyaEJacXplZ2ZNQU1ZUmlGZGVhaWRmaEQxWDgtLXR5c1BRV0JJT2I2UVVXVXJzR1pNb05ZUUZhTHdEVnpqakxOZWxUaTVnNXU3Z2F1ak1raWtlbkZJeVc5VXdFTkw5aTBmQ01Uai0zeG8?oc=5",
       "date": "2026-12-31T08:26:48+00:00",
-      "source": "franceinfo.fr (Google Actualités)",
+      "source": "france3-regions.franceinfo.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -1379,8 +1415,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "\"Il a le profil parfait pour cette fonction\" : l'ancien préfet de police de Paris, Didier Lallement, nommé à la commission de qualification des émeutes - franceinfo",
-      "summary": "\"Il a le profil parfait pour cette fonction\" : l'ancien préfet de police de Paris, Didier Lallement, nommé à la commission de qualification des émeutes franceinfo",
+      "title": "\"Il a le profil parfait pour cette fonction\" : l'ancien préfet de police de Paris, Didier Lallement, nommé à la commission de qualification des émeutes - Franceinfo",
+      "summary": "\"Il a le profil parfait pour cette fonction\" : l'ancien préfet de police de Paris, Didier Lallement, nommé à la commission de qualification des émeutes Franceinfo",
       "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNNHF0UTVyR3dFNWRjOWVidW5RaWVNem5KcUo4aE5BUnBfZG5TeUY4el9od3B3ZHRmYWJBdC01TGNjNi1DN3ZZMlVmRktrNGhoODF4RFUtajRrMmZtS0lKZUFDOTh0cno2cWV5LXJ5TTJNV1ZQZTBRZW4tWHVLNzY4RjRSZDdCN01CMlFDUm1KalREb2hJVnRlblJRWGNTX3Y3eldaaVd2R01YSGRPTmJZRThZVjNid0hkUWJHbnNLLVpFN1I5cVNacmhuTlVGREpOYjhOT3hRdVhLcG1ibEltSk9hNW5NR2cwdThBTTAtRkQyYk91MjZSbUxJRk0yaWl3U3VQaEw3ak5ZcEtZRGdaUzRqeV96TzJpN29WQ1pKa0wwZmU5WHBVbjRYcWM?oc=5",
       "date": "2026-12-30T15:13:50+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -1717,6 +1753,15 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaWFreUpFdW8ycDVnN2JnNHpaYkRRNG9nb3hNOXJtX3JaalZwYTFudnh2QnpmX0w5S0hMTWpEZXdaT2FzTi1FdWMxSGRibDdyVXpJSm1KZ3hyTEVYTEdLa2ZGUW5EdnNwcVR4cW4ycVlqRlliQ25RM1BuY3dKU0VWM3BpRzI1MURsR3I0RFhJTzhFMlhF?oc=5",
       "date": "2026-12-30T08:00:00+00:00",
       "source": "cloud.google.com (Google Actualités)",
+      "category": "Menaces",
+      "priority": "À examiner"
+    },
+    {
+      "title": "IA appliquée, GenAI, IA infusée - Le Mag IT",
+      "summary": "IA appliquée, GenAI, IA infusée Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OemFQb0dKOW16UF9fQ2JsNk55YkgwM3NHN2FnZmZiZmFjNGVPTEdzQ1JJNVlMZUR2eWRFQlFHN0pUdkVfR0xKcTNCQUdoWEkycW1ETVNDa3lBcFRrVTFxeXJSOElHY3JWbHhEUmFuaw?oc=5",
+      "date": "2026-12-30T08:00:00+00:00",
+      "source": "lemagit.fr (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
     },
@@ -3314,6 +3359,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Amerik: Donald Trump nantinii wonnde o yamirtaa piyanɗe goɗɗe so Cuba wiyaani ina yoɓtoo - RFI",
+      "summary": "Amerik: Donald Trump nantinii wonnde o yamirtaa piyanɗe goɗɗe so Cuba wiyaani ina yoɓtoo RFI",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVEU5anRjNDBKbTF5b2FlU0lXUHNIWjNmemQ3aUwxSmJSdVdSVHgxYVN3a3VORXVmVm5Vc3RDS1hxWXlBTGFGVTVIRHRmSDZSQ0VzOGt0UWQ4d0JFaVZEVGFaenlkQloyUlRpc3FjR2p2eUJhVmk4MjMwcC0tVHdRaGxlYXktN1BmNHVhcnBnek5zV2g1bnl3ZlVSMWZTb3JWR0Zfck13ZUV1d2M5SzRaQW80WHJuMHpKSGt6RXZnWnFZSVN0ek04dHZqTXZYZHQxbXlmXzF4cmlTUnFjeUh0bg?oc=5",
+      "date": "2026-12-28T15:39:07+00:00",
+      "source": "rfi.fr (Google Actualités)",
+      "category": "Russie-Ukraine",
+      "priority": "À examiner"
+    },
+    {
       "title": "Microsoft Teams : vous pouvez enfin choisir les extensions de fichiers à bloquer",
       "summary": "Microsoft Teams laisse enfin les administrateurs choisir les extensions de fichiers à bloquer dans les messages. Voici ce qu'il faut savoir avant d'y toucher. Le post Microsoft Teams : vous pouvez enfin choisir les extensions de fichiers à bloquer a été publié sur IT-Connect .",
       "url": "https://www.it-connect.fr/microsoft-teams-extensions-fichiers-bloquees/",
@@ -3535,15 +3589,6 @@
       "url": "https://www.it-connect.fr/calendrier-avent-2026-24-outils-open-source/",
       "date": "2026-12-28T08:00:00+00:00",
       "source": "IT-Connect",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "IA appliquée, GenAI, IA infusée - Le Mag IT",
-      "summary": "IA appliquée, GenAI, IA infusée Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OemFQb0dKOW16UF9fQ2JsNk55YkgwM3NHN2FnZmZiZmFjNGVPTEdzQ1JJNVlMZUR2eWRFQlFHN0pUdkVfR0xKcTNCQUdoWEkycW1ETVNDa3lBcFRrVTFxeXJSOElHY3JWbHhEUmFuaw?oc=5",
-      "date": "2026-12-28T08:00:00+00:00",
-      "source": "lemagit.fr (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
     },
@@ -13795,15 +13840,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
       "date": "2026-12-15T20:00:03+00:00",
       "source": "BleepingComputer",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
-      "title": "Dossier re:Invent26 : AWS veut démontrer qu’il est davantage un artisan de l’IA - Le Mag IT",
-      "summary": "Dossier re:Invent26 : AWS veut démontrer qu’il est davantage un artisan de l’IA Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdzhNbUttMmNmZWdLbm15V19rSC1aZHR3LWpaeFBnLWRueXluVFNOX1FYNTFfbGlJU08tMEZKN0R2d3pRSWRHTzdRdm5wY2IxcFY5Q2NGdmEyN3hFdW1KNGN4cHZQT3kwUkkwRHNXQVRzX2QzQlN3N1BpUTFKbjNLWmJaOXBBSm5WWVFpRWV0d1o1R3lhLVlvT1VYSkpENjJFVHJkcVUyZ2JRLWdiNVhSNTFB?oc=5",
-      "date": "2026-12-15T19:48:12+00:00",
-      "source": "lemagit.fr (Google Actualités)",
       "category": "Menaces",
       "priority": "À examiner"
     },
