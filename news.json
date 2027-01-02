@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T03:12:34.697694+00:00",
+  "updated": "2027-01-02T03:29:45.843402+00:00",
   "articles": [
     {
       "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
@@ -785,6 +785,15 @@
       "priority": "À examiner"
     },
     {
+      "title": "Nouvel An à Paris : une \"safe place\" installée sur les Champs-Élysées pour prévenir les violences - Actu.fr",
+      "summary": "Nouvel An à Paris : une \"safe place\" installée sur les Champs-Élysées pour prévenir les violences Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOT0FYLURBTlc1MjRibkZxNEVDZU5HMnRfb3lQeVdfLWRtZDVOUGxFeGloU3NfLUh1Mk8zUXE0OVFUaVkwTjQ5bHFrX3lfZ1B1UG5VVkxRdFljVndRWlVvU1FnR016WkduNk5LSkF6QlZVaHBVYWdLblB1b01fZEwtMEVNV2gtLVBXRlFsaUdvZDE3YS1YT0tDNUZ5aFAwZnpkaG12LXdLNVVYYkdCQkd5ZF8xSDRORFBtMXZvNGo1Wm5tMVVMSzhiZXRqUERnbjhtVWJjTU1XcWRMNGE0NWNILTlLUQ?oc=5",
+      "date": "2026-12-31T10:29:32+00:00",
+      "source": "actu.fr (Google Actualités)",
+      "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
       "title": "Guerre en Ukraine: fragile trêve du Nouvel An, Kiev annonce la mort de trois civils - RFI",
       "summary": "Guerre en Ukraine: fragile trêve du Nouvel An, Kiev annonce la mort de trois civils RFI",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPU3FpMmdCVkl0THRPWDdzSDV2cVZmcm5xbjJSWGJIY0Y3aTFyZGxrSnRva05QbWtBU25vTE81ZW5CZFphdHpwWTV2SFZPb2RlOE52d3g4Rzg0bU5KQld6S3VSQlBOQlE2eGxlRVNsMU1vVG9kX0JSSUhmRkFTbk5QSmFEeXNtRTN5b2ZUYl9LbmRnUWdNNGMzWnBxWmJPbnJfc0g4aHFoNzVmWVd5Q1VsVW0wZDZFVEdCUW9za1NvUTZRbnBGSnVMam1jekJRU0tMTkJjOEZac0JwU1JWLXR4TlIwYmhHRG92aXFIcWhkYVF4aDA?oc=5",
@@ -915,7 +924,7 @@
       "summary": "Le trafic des trains a été interrompu entre Le Havre et Paris ainsi qu'entre Rouen et Caen France 3 Régions",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOYTN6cGFzMGRabW8zUTFyMnZ1QmIwLUxPbDc3a3FGcUhDcHQ2aEsxaW00NXdjS2E2ZGpVZkpCRXE0WEhWa1hKNi1vNzhZSURiWFBIcjlSNFB3eHJXZ3MwUk9HYWQ1TWF0ZEtGbHdMSjVOd25QYjBGVERZSmpRTnRnWUlybHluWEgwbnIyaEJacXplZ2ZNQU1ZUmlGZGVhaWRmaEQxWDgtLXR5c1BRV0JJT2I2UVVXVXJzR1pNb05ZUUZhTHdEVnpqakxOZWxUaTVnNXU3Z2F1ak1raWtlbkZJeVc5VXdFTkw5aTBmQ01Uai0zeG8?oc=5",
       "date": "2026-12-31T08:26:48+00:00",
-      "source": "france3-regions.franceinfo.fr (Google Actualités)",
+      "source": "franceinfo.fr (Google Actualités)",
       "category": "Police Paris",
       "priority": "À examiner"
     },
@@ -1757,15 +1766,6 @@
       "priority": "À examiner"
     },
     {
-      "title": "IA appliquée, GenAI, IA infusée - Le Mag IT",
-      "summary": "IA appliquée, GenAI, IA infusée Le Mag IT",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OemFQb0dKOW16UF9fQ2JsNk55YkgwM3NHN2FnZmZiZmFjNGVPTEdzQ1JJNVlMZUR2eWRFQlFHN0pUdkVfR0xKcTNCQUdoWEkycW1ETVNDa3lBcFRrVTFxeXJSOElHY3JWbHhEUmFuaw?oc=5",
-      "date": "2026-12-30T08:00:00+00:00",
-      "source": "lemagit.fr (Google Actualités)",
-      "category": "Menaces",
-      "priority": "À examiner"
-    },
-    {
       "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
       "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,",
       "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
@@ -1811,8 +1811,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "\"En une heure, il gagne 10 000 dollars\" : nouveaux soupçons de paris frauduleux sur Polymarket après les frappes américaines sur Cuba - franceinfo",
-      "summary": "\"En une heure, il gagne 10 000 dollars\" : nouveaux soupçons de paris frauduleux sur Polymarket après les frappes américaines sur Cuba franceinfo",
+      "title": "\"En une heure, il gagne 10 000 dollars\" : nouveaux soupçons de paris frauduleux sur Polymarket après les frappes américaines sur Cuba - Franceinfo",
+      "summary": "\"En une heure, il gagne 10 000 dollars\" : nouveaux soupçons de paris frauduleux sur Polymarket après les frappes américaines sur Cuba Franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWXg3UU53MS1iQlFabE01VE12WGM0VDJZcm9XbVhKb0N4cUZmemwxbFBXd0M2MHFYY0tWaW40dWxUSi1FS3h6dEJ4YlVvdDF5SnYwWldIdnFheFF3UTdZQW9MX1hIeHVaOFRfdFB0SG9ZQ0JmeWFicTRzMWdpV0dMRVNfZzl5anpPQWlUd08wTzlFQmlPYlFDZ1NzTEdjQVQ2bHNUWFFHTm5JSmQzakZvb2ZFQ2x6STBOZmhRUDFDdmxCenl4RU9GMVFoWk5MMkk3S3pxWDRKWTd2VHZ5ZXIxbWZrTVh6WVBEYWxqMEdCcHd1T1I4U082QjNEQVhwTWc?oc=5",
       "date": "2026-12-30T06:58:41+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -2162,8 +2162,8 @@
       "priority": "À examiner"
     },
     {
-      "title": "Les pertes liées à la grève à l'Opéra de Paris s'élèvent désormais à 6,2 millions d'euros - franceinfo",
-      "summary": "Les pertes liées à la grève à l'Opéra de Paris s'élèvent désormais à 6,2 millions d'euros franceinfo",
+      "title": "Les pertes liées à la grève à l'Opéra de Paris s'élèvent désormais à 6,2 millions d'euros - Franceinfo",
+      "summary": "Les pertes liées à la grève à l'Opéra de Paris s'élèvent désormais à 6,2 millions d'euros Franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWEJUajkyR0JYN0tqcVNkRDJuNWZfdkhkcnlXZ3lJZ3dLUG1EcXJwN3RnQ3NmVEdXWFpZR2RNVTZDZkZXbUtYTW1JaU1zSzNMV3ZmSG41aUpTd3hkV2xDQXF0c2NMd1BoNWc3RVN4X3hkUEkxYjhGb0hwMnRLNjdWQXNEdWZKcWx4NUF5WndUNFlYQldqa29PN19pWUtzS0hEclRVOHJNV1RsZ280djhUMTZPTjdLdU5EQXpJYURUYUVPZGY1MzJ0RkJMR0hrOWh2Wmc?oc=5",
       "date": "2026-12-29T19:14:29+00:00",
       "source": "franceinfo.fr (Google Actualités)",
@@ -3581,6 +3581,15 @@
       "date": "2026-12-28T08:02:00+00:00",
       "source": "20minutes.fr (Google Actualités)",
       "category": "Police Paris",
+      "priority": "À examiner"
+    },
+    {
+      "title": "IA appliquée, GenAI, IA infusée - Le Mag IT",
+      "summary": "IA appliquée, GenAI, IA infusée Le Mag IT",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OemFQb0dKOW16UF9fQ2JsNk55YkgwM3NHN2FnZmZiZmFjNGVPTEdzQ1JJNVlMZUR2eWRFQlFHN0pUdkVfR0xKcTNCQUdoWEkycW1ETVNDa3lBcFRrVTFxeXJSOElHY3JWbHhEUmFuaw?oc=5",
+      "date": "2026-12-28T08:00:00+00:00",
+      "source": "lemagit.fr (Google Actualités)",
+      "category": "Menaces",
       "priority": "À examiner"
     },
     {
